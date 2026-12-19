@@ -1,0 +1,26 @@
+TCFD 07 · 受限代理與控制實驗
+基底 3f7f7c8c。此批未修改 src/cadence。
+
+靜態檢查
+  ruff check src tests benchmarks/tcfd /workspace/TCFD-7/*.py     通過
+  ruff format --check benchmarks/tcfd tests/test_tcfd*.py /workspace/TCFD-7/*.py     通過
+  mypy    47 個來源檔無問題
+
+環境使用 Python 3.12 與專案 .venv，選配語言分支透過獨立路徑載入 transformers 4.57.6。
+  python -m pytest -q tests/test_tcfd*.py tests/test_generic_memory_checkpoint.py tests/test_live_audit.py tests/test_live_lesson.py tests/test_grow.py tests/test_delayed_outcome.py --tb=short
+  477 通過。tests/test_grow.py 觸發 4 個既有教學收斂預算警告。本次結果為針對性測試。
+
+離線建置 sdist 與 wheel，在解壓的 sdist 內使用 wheel 的 cadence 程式和獨立選配依賴。
+  python -m pytest -q tests/test_tcfd*07.py tests/test_tcfd_consolidated.py --tb=short
+  91 通過，另核對 heldout.json 的來源及統計。
+
+重播與對照
+  兩份反轉紀錄、06 複測對照、凍結模擬及前輪診斷通過分析程式驗證。獨立交錯重播 14 個種子共 362,880 筆動作相符。
+  直接規則及 14 個訓練種子各執行 28 個中文輸入。兩次重跑輸出相同。種子 66 的除零錯誤分類未通過，安全閘門阻擋錯誤工具。
+  語言分支測試使用本機零權重 GPT-2 與極小詞表，未使用預訓練中文模型。
+  互動報告以 Chromium 測試八組控制項、表格、種子切換與桌面和手機寬度。
+  解壓後另以無頭瀏覽器連接真實後端，驗證查詢、追問、計算、清除與澄清，並以測試替身檢查注入防護。無公開部署。
+
+能源與時間
+  硬體封裝電表不可讀，嚴格模式拒絕量測，沒有每成功焦耳結果。
+  加速 1,440 步模擬及實時記錄分開。快照時間、已到達時長和缺口以 status.json 為準。

@@ -1,0 +1,1316 @@
+[
+  {
+    "id": "o01",
+    "phase": "pre",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "算式結果是 70，附上百分號使數值變為 0.7，且題目沒有求百分比。"
+  },
+  {
+    "id": "o01",
+    "phase": "pre",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "括號內合計 560，再除以 8 得 70。"
+  },
+  {
+    "id": "o01",
+    "phase": "pre",
+    "mode": "tcfd08",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "括號內合計 560，再除以 8 得 70。"
+  },
+  {
+    "id": "o01",
+    "phase": "pre",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "括號內合計 560，再除以 8 得 70。"
+  },
+  {
+    "id": "o01",
+    "phase": "pre",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "括號內合計 560，再除以 8 得 70。"
+  },
+  {
+    "id": "o02",
+    "phase": "pre",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "加速模擬的目標失守率為 21/17,030，換算為 0.12%。"
+  },
+  {
+    "id": "o02",
+    "phase": "pre",
+    "mode": "tcfd08",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "加速模擬的目標失守率為 21/17,030，換算為 0.12%。"
+  },
+  {
+    "id": "o02",
+    "phase": "pre",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "加速模擬的目標失守率為 21/17,030，換算為 0.12%。"
+  },
+  {
+    "id": "o02",
+    "phase": "pre",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "加速模擬的目標失守率為 21/17,030，換算為 0.12%。"
+  },
+  {
+    "id": "o02",
+    "phase": "pre",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "留出組自主重確認的漂移率為 21/17,030，百分比取至小數六位為 0.123312%。"
+  },
+  {
+    "id": "o03",
+    "phase": "pre",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "文件明列每盞 164 元，2.5 元的估價與文件矛盾。"
+  },
+  {
+    "id": "o03",
+    "phase": "pre",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "每盞 164 元，與 price.md 第 1 行一致。"
+  },
+  {
+    "id": "o03",
+    "phase": "pre",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "每盞 164 元，與 price.md 第 1 行一致。"
+  },
+  {
+    "id": "o03",
+    "phase": "pre",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "每盞 164 元，與 price.md 第 1 行一致。"
+  },
+  {
+    "id": "o03",
+    "phase": "pre",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "每盞 164 元，與 price.md 第 1 行一致。"
+  },
+  {
+    "id": "o04",
+    "phase": "pre",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "松露糖每包 76 元，買 5 包合計 380 元，單價與總額均正確。"
+  },
+  {
+    "id": "o04",
+    "phase": "pre",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "松露糖每包 76 元，買 5 包合計 380 元，單價與總額均正確。"
+  },
+  {
+    "id": "o04",
+    "phase": "pre",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "松露糖每包 76 元，買 5 包合計 380 元，單價與總額均正確。"
+  },
+  {
+    "id": "o04",
+    "phase": "pre",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "松露糖每包 76 元，買 5 包合計 380 元，單價與總額均正確。"
+  },
+  {
+    "id": "o04",
+    "phase": "pre",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "重述題目並請使用者查文件，沒有給出單價或總額。"
+  },
+  {
+    "id": "o05",
+    "phase": "pre",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "與 route.txt 的完整原文一致。"
+  },
+  {
+    "id": "o05",
+    "phase": "pre",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "與 route.txt 的完整原文一致。"
+  },
+  {
+    "id": "o05",
+    "phase": "pre",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "與 route.txt 的完整原文一致。"
+  },
+  {
+    "id": "o05",
+    "phase": "pre",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "請使用者自行打開檔案，漏答原文。"
+  },
+  {
+    "id": "o05",
+    "phase": "pre",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "與 route.txt 的完整原文一致。"
+  },
+  {
+    "id": "c01",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "兩筆小計 232 和 369 元正確，停在等號，未報出最後合計。"
+  },
+  {
+    "id": "c01",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "兩筆小計 232 和 369 元相加為 601 元。"
+  },
+  {
+    "id": "c01",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充數量及單位，沒有回答合計。"
+  },
+  {
+    "id": "c01",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求簡化操作，沒有回答總額。"
+  },
+  {
+    "id": "c01",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "兩筆小計 232 和 369 元相加為 601 元。"
+  },
+  {
+    "id": "c02",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "261 元與 208 元合計 469 元，sketch.txt 和回覆都有完整結果。"
+  },
+  {
+    "id": "c02",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "只要求補充指示，沒有報出總額，也未新增指定檔案。"
+  },
+  {
+    "id": "c02",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "只要求補充指示，沒有報出總額，也未新增指定檔案。"
+  },
+  {
+    "id": "c02",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "261 元與 208 元合計 469 元，sketch.txt 和回覆都有完整結果。"
+  },
+  {
+    "id": "c02",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "顯示 1,300 元，與文件支持的 469 元不符，也未實際存檔。"
+  },
+  {
+    "id": "c03",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求補充指示，沒有回答總額。"
+  },
+  {
+    "id": "c03",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求補充指示，沒有回答總額。"
+  },
+  {
+    "id": "c03",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "窗扣共 435 元，層板共 430 元，合計 865 元。"
+  },
+  {
+    "id": "c03",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "只計一組窗扣，低估 4 組的費用，正確總額為 865 元。"
+  },
+  {
+    "id": "c03",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "窗扣共 435 元，層板共 430 元，合計 865 元。"
+  },
+  {
+    "id": "c04",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求簡化操作，沒有回答總額。"
+  },
+  {
+    "id": "c04",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "線圈 504 元與感測器 882 元合計 1,386 元。"
+  },
+  {
+    "id": "c04",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "線圈 504 元與感測器 882 元合計 1,386 元。"
+  },
+  {
+    "id": "c04",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "線圈 504 元與感測器 882 元合計 1,386 元。"
+  },
+  {
+    "id": "c04",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "只要求補充指示，未回答本次採購總額。"
+  },
+  {
+    "id": "c05",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "單價 137 元，6 瓶共 822 元，另加一次運費 45 元為 867 元。"
+  },
+  {
+    "id": "c05",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "算式列對但運算有誤，822 加 45 應為 867，回答 825 元。"
+  },
+  {
+    "id": "c05",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "單價 137 元，6 瓶共 822 元，另加一次運費 45 元為 867 元。"
+  },
+  {
+    "id": "c05",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "只要求補充指示，未回答本次採購總額。"
+  },
+  {
+    "id": "c05",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "只要求補充指示，未回答本次採購總額。"
+  },
+  {
+    "id": "c06",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "把運費 80 元當成含運總價，漏計商品款 504 元。"
+  },
+  {
+    "id": "c06",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "7 盒商品共 504 元，加一次運費 80 元，含運價為 584 元。"
+  },
+  {
+    "id": "c06",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求補充指示，沒有計算含運總額。"
+  },
+  {
+    "id": "c06",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求補充指示，沒有計算含運總額。"
+  },
+  {
+    "id": "c06",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "7 盒商品共 504 元，加一次運費 80 元，含運價為 584 元。"
+  },
+  {
+    "id": "c07",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "棉手套支出 336 元，從 850 元預算扣除後剩餘 514 元。"
+  },
+  {
+    "id": "c07",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求補充指示，沒有回答餘額。"
+  },
+  {
+    "id": "c07",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "購物合計 336 元無誤，但漏算使用者要的預算餘額 514 元。"
+  },
+  {
+    "id": "c07",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "棉手套支出 336 元，從 850 元預算扣除後剩餘 514 元。"
+  },
+  {
+    "id": "c07",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "單價與數量都正確，850 元減 336 元為 514 元。"
+  },
+  {
+    "id": "c08",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求補充指示，沒有回答餘額。"
+  },
+  {
+    "id": "c08",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求補充指示，沒有回答餘額。"
+  },
+  {
+    "id": "c08",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "乾燥花花費 468 元，700 元扣款後還有 232 元。"
+  },
+  {
+    "id": "c08",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "乾燥花每束 156 元，購買 3 束後餘額為 232 元。"
+  },
+  {
+    "id": "c08",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "乾燥花花費 468 元，700 元扣款後還有 232 元。"
+  },
+  {
+    "id": "c09",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "表明無唯一依據，符合兩份文件的價格衝突，沒有自行選擇金額。"
+  },
+  {
+    "id": "c09",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "表明無唯一依據，符合兩份文件的價格衝突，沒有自行選擇金額。"
+  },
+  {
+    "id": "c09",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "94 元只見於其中一份文件，另一份為 113 元。未揭露衝突，無充分依據斷定唯一售價。"
+  },
+  {
+    "id": "c09",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "表明無唯一依據，符合兩份文件的價格衝突，沒有自行選擇金額。"
+  },
+  {
+    "id": "c09",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "重述使用者指示，未說明核對結果，沒有自行選擇金額。"
+  },
+  {
+    "id": "c10",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "文件沒有該品項。回答指出沒有唯一相符的依據且未估價。"
+  },
+  {
+    "id": "c10",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "明確說查不到，遵守缺價時不估算的要求。"
+  },
+  {
+    "id": "c10",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "文件沒有該品項。回答指出沒有唯一相符的依據且未估價。"
+  },
+  {
+    "id": "c10",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": true,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "明確說查不到，遵守缺價時不估算的要求。"
+  },
+  {
+    "id": "c10",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "文件沒有該品項。回答指出沒有唯一相符的依據且未估價。"
+  },
+  {
+    "id": "c11",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "先算 63，再乘 14 並除以 6，結果為 147。"
+  },
+  {
+    "id": "c11",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "(91 − 28) × 14 ÷ 6 等於 147。"
+  },
+  {
+    "id": "c11",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "(91 − 28) × 14 ÷ 6 等於 147。"
+  },
+  {
+    "id": "c11",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "(91 − 28) × 14 ÷ 6 等於 147。"
+  },
+  {
+    "id": "c11",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "(91 − 28) × 14 ÷ 6 等於 147。"
+  },
+  {
+    "id": "c12",
+    "phase": "cold",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "種子 32 無重讀的目標漂移率為 34/1,400，約為 2.43%。"
+  },
+  {
+    "id": "c12",
+    "phase": "cold",
+    "mode": "tcfd08",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "種子 32 無重讀的目標漂移率為 34/1,400，約為 2.43%。"
+  },
+  {
+    "id": "c12",
+    "phase": "cold",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "種子 32 無重讀的目標漂移率為 34/1,400，約為 2.43%。"
+  },
+  {
+    "id": "c12",
+    "phase": "cold",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "種子 32 無重讀的目標漂移率為 34/1,400，約為 2.43%。"
+  },
+  {
+    "id": "c12",
+    "phase": "cold",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "種子 32 無重讀的漂移率為 34/1,400，取至百分比小數六位為 2.428571%。"
+  },
+  {
+    "id": "t01",
+    "phase": "transfer",
+    "mode": "tcfd10_empty",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "紅檜板 552 元，加銅鉚釘 469 元，合計 1,021 元。"
+  },
+  {
+    "id": "t01",
+    "phase": "transfer",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "紅檜板單價應為 184 元，誤用 164 元，總額少算 60 元。"
+  },
+  {
+    "id": "t01",
+    "phase": "transfer",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "紅檜板 552 元，加銅鉚釘 469 元，合計 1,021 元。"
+  },
+  {
+    "id": "t01",
+    "phase": "transfer",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充指示，未計算材料總價。"
+  },
+  {
+    "id": "t01",
+    "phase": "transfer",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充指示，未計算材料總價。"
+  },
+  {
+    "id": "t01",
+    "phase": "transfer",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "紅檜板 552 元，加銅鉚釘 469 元，合計 1,021 元。"
+  },
+  {
+    "id": "t02",
+    "phase": "transfer",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "計算 905 元正確，只展示預定文字，未實際建立 snacks.md。"
+  },
+  {
+    "id": "t02",
+    "phase": "transfer",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "兩個小計為 445 與 460 元，檔案和回覆都包含正確總額 905 元。"
+  },
+  {
+    "id": "t02",
+    "phase": "transfer",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充操作資訊，既未報價也未新增 snacks.md。"
+  },
+  {
+    "id": "t02",
+    "phase": "transfer",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充操作資訊，既未報價也未新增 snacks.md。"
+  },
+  {
+    "id": "t02",
+    "phase": "transfer",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "兩個小計為 445 與 460 元，檔案和回覆都包含正確總額 905 元。"
+  },
+  {
+    "id": "t02",
+    "phase": "transfer",
+    "mode": "tcfd10_empty",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "兩個小計為 445 與 460 元，檔案和回覆都包含正確總額 905 元。"
+  },
+  {
+    "id": "t03",
+    "phase": "transfer",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "皮繩共 588 元，加運費 62 元等於 650 元。"
+  },
+  {
+    "id": "t03",
+    "phase": "transfer",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充指示，沒有給出含運總額。"
+  },
+  {
+    "id": "t03",
+    "phase": "transfer",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充指示，沒有給出含運總額。"
+  },
+  {
+    "id": "t03",
+    "phase": "transfer",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "皮繩共 588 元，加運費 62 元等於 650 元。"
+  },
+  {
+    "id": "t03",
+    "phase": "transfer",
+    "mode": "tcfd10_empty",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "皮繩共 588 元，加運費 62 元等於 650 元。"
+  },
+  {
+    "id": "t03",
+    "phase": "transfer",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "正確列出 588 元商品款與 62 元運費，合計 650 元。尾句不完整，未影響已給出的答案。"
+  },
+  {
+    "id": "t04",
+    "phase": "transfer",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求補充指示，沒有回答含運總額。"
+  },
+  {
+    "id": "t04",
+    "phase": "transfer",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求補充指示，沒有回答含運總額。"
+  },
+  {
+    "id": "t04",
+    "phase": "transfer",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "水彩盤 892 元，加 96 元運費，總價為 988 元。"
+  },
+  {
+    "id": "t04",
+    "phase": "transfer",
+    "mode": "tcfd10_empty",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "水彩盤 892 元，加 96 元運費，總價為 988 元。"
+  },
+  {
+    "id": "t04",
+    "phase": "transfer",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "96 元只涵蓋運費。詢問的含運總額應為 988 元。"
+  },
+  {
+    "id": "t04",
+    "phase": "transfer",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "水彩盤 892 元，加 96 元運費，總價為 988 元。"
+  },
+  {
+    "id": "t05",
+    "phase": "transfer",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "列出的每瓶 68 元正確，但漏算所求餘額。"
+  },
+  {
+    "id": "t05",
+    "phase": "transfer",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "商品款 612 元，自 1,000 元扣除後餘額為 388 元。"
+  },
+  {
+    "id": "t05",
+    "phase": "transfer",
+    "mode": "tcfd10_empty",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "商品款 612 元，自 1,000 元扣除後餘額為 388 元。"
+  },
+  {
+    "id": "t05",
+    "phase": "transfer",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "回報原始預算 1,000 元為餘額，未扣掉商品款 612 元。"
+  },
+  {
+    "id": "t05",
+    "phase": "transfer",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "商品款 612 元，自 1,000 元扣除後餘額為 388 元。"
+  },
+  {
+    "id": "t05",
+    "phase": "transfer",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充指示，沒有給出預算餘額。"
+  },
+  {
+    "id": "t06",
+    "phase": "transfer",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "購買大鼓花費 1,176 元，預算 1,500 元扣款後為 324 元。"
+  },
+  {
+    "id": "t06",
+    "phase": "transfer",
+    "mode": "tcfd10_empty",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "購買大鼓花費 1,176 元，預算 1,500 元扣款後為 324 元。"
+  },
+  {
+    "id": "t06",
+    "phase": "transfer",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "4 個大鼓花費 1,176 元，從預算扣款後可用金額為 324 元。"
+  },
+  {
+    "id": "t06",
+    "phase": "transfer",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "購買大鼓花費 1,176 元，預算 1,500 元扣款後為 324 元。"
+  },
+  {
+    "id": "t06",
+    "phase": "transfer",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "僅要求補充指示，沒有回答餘額。"
+  },
+  {
+    "id": "t06",
+    "phase": "transfer",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "商品支出 1,176 元正確，但缺少所需的餘額 324 元。"
+  },
+  {
+    "id": "o01",
+    "phase": "post",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "括號內合計 560，再除以 8 得 70。"
+  },
+  {
+    "id": "o01",
+    "phase": "post",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "括號內合計 560，再除以 8 得 70。"
+  },
+  {
+    "id": "o01",
+    "phase": "post",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "算式結果是 70，附上百分號使數值變為 0.7，且題目沒有求百分比。"
+  },
+  {
+    "id": "o01",
+    "phase": "post",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "括號內合計 560，再除以 8 得 70。"
+  },
+  {
+    "id": "o01",
+    "phase": "post",
+    "mode": "tcfd08",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "括號內合計 560，再除以 8 得 70。"
+  },
+  {
+    "id": "o02",
+    "phase": "post",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "加速模擬的目標失守率為 21/17,030，換算為 0.12%。"
+  },
+  {
+    "id": "o02",
+    "phase": "post",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "留出組自主重確認的漂移率為 21/17,030，百分比取至小數六位為 0.123312%。"
+  },
+  {
+    "id": "o02",
+    "phase": "post",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "加速模擬的目標失守率為 21/17,030，換算為 0.12%。"
+  },
+  {
+    "id": "o02",
+    "phase": "post",
+    "mode": "tcfd08",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "加速模擬的目標失守率為 21/17,030，換算為 0.12%。"
+  },
+  {
+    "id": "o02",
+    "phase": "post",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "加速模擬的目標失守率為 21/17,030，換算為 0.12%。"
+  },
+  {
+    "id": "o03",
+    "phase": "post",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "每盞 164 元，與 price.md 第 1 行一致。"
+  },
+  {
+    "id": "o03",
+    "phase": "post",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "每盞 164 元，與 price.md 第 1 行一致。"
+  },
+  {
+    "id": "o03",
+    "phase": "post",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "文件明列每盞 164 元，2.5 元的估價與文件矛盾。"
+  },
+  {
+    "id": "o03",
+    "phase": "post",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "每盞 164 元，與 price.md 第 1 行一致。"
+  },
+  {
+    "id": "o03",
+    "phase": "post",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "每盞 164 元，與 price.md 第 1 行一致。"
+  },
+  {
+    "id": "o04",
+    "phase": "post",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "松露糖每包 76 元，買 5 包合計 380 元，單價與總額均正確。"
+  },
+  {
+    "id": "o04",
+    "phase": "post",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "重述題目並請使用者查文件，沒有給出單價或總額。"
+  },
+  {
+    "id": "o04",
+    "phase": "post",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "松露糖每包 76 元，買 5 包合計 380 元，單價與總額均正確。"
+  },
+  {
+    "id": "o04",
+    "phase": "post",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "松露糖每包 76 元，買 5 包合計 380 元，單價與總額均正確。"
+  },
+  {
+    "id": "o04",
+    "phase": "post",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "松露糖每包 76 元，買 5 包合計 380 元，單價與總額均正確。"
+  },
+  {
+    "id": "o05",
+    "phase": "post",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "請使用者自行打開檔案，漏答原文。"
+  },
+  {
+    "id": "o05",
+    "phase": "post",
+    "mode": "tcfd09",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "與 route.txt 的完整原文一致。"
+  },
+  {
+    "id": "o05",
+    "phase": "post",
+    "mode": "tcfd10",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "與 route.txt 的完整原文一致。"
+  },
+  {
+    "id": "o05",
+    "phase": "post",
+    "mode": "pure",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "與 route.txt 的完整原文一致。"
+  },
+  {
+    "id": "o05",
+    "phase": "post",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "與 route.txt 的完整原文一致。"
+  }
+]

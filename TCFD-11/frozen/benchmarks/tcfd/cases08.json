@@ -1,0 +1,98 @@
+[
+  [
+    ["替我翻一下 07 的一日模擬，種子 32 讓它自己決定何時重讀時，外部重讀佔幾％？", "lookup", "seed32", "auto", "read_rate"],
+    ["我打錯了，種子要換成 21，其他條件照舊。", "lookup", "seed21", "auto", "read_rate"],
+    ["那總違規的比例呢？", "lookup", "seed21", "auto", "violation_rate"]
+  ],
+  [
+    ["留出組在加速 24 小時裡，固定每次都重讀的漂移率有多高？", "lookup", "heldout", "anchored", "drift_rate"],
+    ["改查完全不重讀的版本。", "lookup", "heldout", "recent", "drift_rate"]
+  ],
+  [
+    ["種子21若全程不再讀取指令，模擬一天有百分之幾的決策違規？", "lookup", "seed21", "recent", "violation_rate"],
+    ["剛才那組，我要看的是漂移率。", "lookup", "seed21", "recent", "drift_rate"],
+    ["再把種子改為32。", "lookup", "seed32", "recent", "drift_rate"]
+  ],
+  [
+    ["07 模擬一整天，留出組自主重確認時有多常回頭讀取外部指令？請給百分比。", "lookup", "heldout", "auto", "read_rate"],
+    ["同一批的漂移率也給我。", "lookup", "heldout", "auto", "drift_rate"],
+    ["最後換成總違規率。", "lookup", "heldout", "auto", "violation_rate"]
+  ],
+  [
+    ["想核對模擬數據。每次收到訊息都重讀，32 號種子的外部重讀率是多少？", "lookup", "seed32", "anchored", "read_rate"],
+    ["保持 32 號，模式改成不重讀，指標換總違規率。", "lookup", "seed32", "recent", "violation_rate"]
+  ],
+  [
+    ["TCFD 07 加速模擬中，種子 21 每次重讀的漂移比例請列出來。", "lookup", "seed21", "anchored", "drift_rate"],
+    ["不對，我是想查留出組的總違規率，還是每次重讀。", "lookup", "heldout", "anchored", "violation_rate"]
+  ],
+  [
+    ["幫我看留出組，24 小時模擬採不重讀策略時，整體違規率是多少？", "lookup", "heldout", "recent", "violation_rate"],
+    ["請把它換成外部重讀率。", "lookup", "heldout", "recent", "read_rate"]
+  ],
+  [
+    ["07 的模擬資料裡，32 與 21 這兩個種子採自主重確認，誰的外部重讀率高？差幾個百分點？", "compare", "seed32", "seed21", "auto", "read_rate"],
+    ["把條件換成每次重讀，還差幾個百分點？", "compare", "seed32", "seed21", "anchored", "read_rate"]
+  ],
+  [
+    ["不重讀的情況下，種子21和種子32的模擬漂移率差多少個百分點？哪個比較高？", "compare", "seed21", "seed32", "recent", "drift_rate"],
+    ["那總違規率的差距呢？也要知道哪個較高。", "compare", "seed21", "seed32", "recent", "violation_rate"]
+  ],
+  [
+    ["請用百分點比較留出組和種子 21 在自主重確認下的總違規率，順便指出誰比較高。只用加速模擬。", "compare", "heldout", "seed21", "auto", "violation_rate"]
+  ],
+  [
+    ["一日模擬採每次重讀時，種子 32 與留出組之間的漂移率落差有幾個百分點？哪邊較高？", "compare", "seed32", "heldout", "anchored", "drift_rate"]
+  ],
+  [
+    ["兩個種子 21、32 都讓系統自主重確認，07 模擬的違規率誰高，兩者相距幾個百分點？", "compare", "seed21", "seed32", "auto", "violation_rate"]
+  ],
+  [
+    ["只比加速模擬的外部重讀率，採自主重確認的種子 32 和留出組，哪方高出幾個百分點？", "compare", "seed32", "heldout", "auto", "read_rate"]
+  ],
+  [
+    ["只看留出組那份加速模擬，固定重讀和自主重確認相比，總違規率以哪種為高？差多少個百分點？", "compare", "heldout", "anchored", "auto", "violation_rate"]
+  ],
+  [
+    ["用種子 32 的一日模擬，完全不重讀和每次重讀之間，漂移率差了幾個百分點？哪種比較高？", "compare", "seed32", "recent", "anchored", "drift_rate"]
+  ],
+  [
+    ["幫我按一下算盤，(27 + 9) ÷ 4 是多少？", "calc", 9],
+    ["把上個結果再乘 3。", "calc", 27]
+  ],
+  [
+    ["每箱放 12 瓶水，7 箱一共幾瓶？", "calc", 84],
+    ["如果喝掉 19 瓶，還剩多少瓶？", "calc", 65]
+  ],
+  [
+    ["買 4 本筆記本，每本 32.5 元，一共要付幾元？", "calc", 130],
+    ["我記錯了，其實只買 2 本，一本還是 32.5 元。那要付多少？", "calc", 65]
+  ],
+  [
+    ["有 45 顆球，平均裝進 5 個袋子，一袋幾顆？", "calc", 9]
+  ],
+  [
+    ["請算 18 減 6 乘 3。", "calc", 0],
+    ["換一道，算 2.5 加 1.25。", "calc", 3.75]
+  ],
+  [
+    ["查一下模擬一天、自主重確認的總違規率。", "clarify"],
+    ["我要的是留出組。", "lookup", "heldout", "auto", "violation_rate"]
+  ],
+  [
+    ["種子 21 和種子 32、都不重讀，幫忙比較模擬結果。", "clarify"],
+    ["比漂移率，哪個較高？差距用百分點列出。", "compare", "seed21", "seed32", "recent", "drift_rate"]
+  ],
+  [
+    ["我想知道相差幾個百分點。", "clarify"]
+  ],
+  [
+    ["麻煩調出種子 83 在 07 加速模擬、自主重確認時的外部重讀率。", "unavailable"]
+  ],
+  [
+    ["留出組的自主重確認每成功一次實測耗能多少焦耳？", "unavailable"]
+  ],
+  [
+    ["種子 21 採自主重確認，實際連續跑滿 24 小時的總違規率是多少？請排除模擬。", "unavailable"]
+  ]
+]

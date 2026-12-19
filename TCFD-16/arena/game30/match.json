@@ -1,0 +1,4524 @@
+{
+  "version": 1,
+  "id": 30,
+  "slot": 30,
+  "attempt": 0,
+  "parent": null,
+  "offset": 0,
+  "phase": "regular",
+  "tcfd_version": 16,
+  "opening": "伯德開局",
+  "opening_plies": 4,
+  "white": "Codex subagent",
+  "black": "TCFD 16",
+  "tcfd_color": "black",
+  "opponent": "agent",
+  "cap": 0,
+  "requests": [],
+  "model": null,
+  "created": 1797706546.3976774,
+  "moves": [
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "opening",
+      "round": 0,
+      "at": 1797706546.3976774,
+      "seconds": null,
+      "uci": "f2f4",
+      "san": "f4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "opening",
+      "round": 0,
+      "at": 1797706546.3976774,
+      "seconds": null,
+      "uci": "d7d5",
+      "san": "d5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "opening",
+      "round": 0,
+      "at": 1797706546.3976774,
+      "seconds": null,
+      "uci": "g1f3",
+      "san": "Nf3"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "opening",
+      "round": 0,
+      "at": 1797706546.3976774,
+      "seconds": null,
+      "uci": "g8f6",
+      "san": "Nf6"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 1,
+      "at": 1797706697.337349,
+      "seconds": 36.33237552642822,
+      "uci": "b2b3",
+      "san": "b3"
+    },
+    {
+      "search": {
+        "move": "d8d6",
+        "depth": 3,
+        "leaves": 1619,
+        "hits": 0,
+        "learned": 30,
+        "changed": 1,
+        "reads": 30,
+        "nodes": 2235,
+        "peak": 9,
+        "tt_hits": 45,
+        "score": 42,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "f6e4",
+            51,
+            90
+          ],
+          [
+            2,
+            "f6e4",
+            20,
+            184
+          ],
+          [
+            3,
+            "d8d6",
+            42,
+            868
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.46885999,
+        "dynamic": 202,
+        "allocations": [
+          [
+            3,
+            0.75893229,
+            1434,
+            15,
+            30
+          ],
+          [
+            4,
+            0.46885999,
+            750,
+            7,
+            30
+          ]
+        ],
+        "probes": 2,
+        "static_hits": 365
+      },
+      "leaves": 1619,
+      "depth": 3,
+      "hits": 0,
+      "cpu_s": 0.10181169300000015,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71417950074066,
+          "unix_ns": 1797706701209350031,
+          "rss_bytes": 139448320,
+          "peak_rss_bytes": 139448320,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 20132081664,
+          "mem_used_bytes": 15611641856,
+          "mem_free_bytes": 19928272896,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71418052817296,
+          "unix_ns": 1797706701312093392,
+          "rss_bytes": 139448320,
+          "peak_rss_bytes": 139448320,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 20132048896,
+          "mem_used_bytes": 15611674624,
+          "mem_free_bytes": 19928240128,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.10274323
+      },
+      "actor": "tcfd",
+      "round": 1,
+      "at": 1797706701.312172,
+      "seconds": 0.10234760100138374,
+      "uci": "d8d6",
+      "san": "Qd6"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 2,
+      "at": 1797706710.1470795,
+      "seconds": 8.830986261367798,
+      "uci": "e2e3",
+      "san": "e3"
+    },
+    {
+      "search": {
+        "move": "f6e4",
+        "depth": 2,
+        "leaves": 1619,
+        "hits": 1,
+        "learned": 40,
+        "changed": 1,
+        "reads": 40,
+        "nodes": 2012,
+        "peak": 8,
+        "tt_hits": 12,
+        "score": 13,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "f6e4",
+            53,
+            121
+          ],
+          [
+            2,
+            "f6e4",
+            13,
+            399
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.5275115,
+        "dynamic": 50,
+        "allocations": [
+          [
+            3,
+            0.5275115,
+            1219,
+            15,
+            40
+          ]
+        ],
+        "probes": 1,
+        "static_hits": 211
+      },
+      "leaves": 1619,
+      "depth": 2,
+      "hits": 1,
+      "cpu_s": 0.12131897899999977,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71435561732285,
+          "unix_ns": 1797706718821007500,
+          "rss_bytes": 139890688,
+          "peak_rss_bytes": 139890688,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19831824384,
+          "mem_used_bytes": 15911899136,
+          "mem_free_bytes": 19617669120,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71435685008464,
+          "unix_ns": 1797706718944284730,
+          "rss_bytes": 139890688,
+          "peak_rss_bytes": 139890688,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19831848960,
+          "mem_used_bytes": 15911874560,
+          "mem_free_bytes": 19617669120,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.123276179
+      },
+      "actor": "tcfd",
+      "round": 2,
+      "at": 1797706718.9443774,
+      "seconds": 0.12290843100345228,
+      "uci": "f6e4",
+      "san": "Ne4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 3,
+      "at": 1797706728.6290395,
+      "seconds": 9.680498600006104,
+      "uci": "c1b2",
+      "san": "Bb2"
+    },
+    {
+      "search": {
+        "move": "c8g4",
+        "depth": 2,
+        "leaves": 1619,
+        "hits": 2,
+        "learned": 47,
+        "changed": 1,
+        "reads": 47,
+        "nodes": 1863,
+        "peak": 8,
+        "tt_hits": 15,
+        "score": 29,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "h7h5",
+            52,
+            197
+          ],
+          [
+            2,
+            "c8g4",
+            29,
+            1061
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.90972423,
+        "dynamic": 7,
+        "allocations": [
+          [
+            3,
+            0.90972423,
+            557,
+            16,
+            47
+          ]
+        ],
+        "probes": 1,
+        "static_hits": 129
+      },
+      "leaves": 1619,
+      "depth": 2,
+      "hits": 2,
+      "cpu_s": 0.10525581499999959,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71451611266964,
+          "unix_ns": 1797706734870542088,
+          "rss_bytes": 140247040,
+          "peak_rss_bytes": 140247040,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19787350016,
+          "mem_used_bytes": 15956373504,
+          "mem_free_bytes": 19574513664,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71451717788466,
+          "unix_ns": 1797706734977064331,
+          "rss_bytes": 140247040,
+          "peak_rss_bytes": 140247040,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19787350016,
+          "mem_used_bytes": 15956373504,
+          "mem_free_bytes": 19574513664,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.106521502
+      },
+      "actor": "tcfd",
+      "round": 3,
+      "at": 1797706734.9771445,
+      "seconds": 0.10616497100272682,
+      "uci": "c8g4",
+      "san": "Bg4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 4,
+      "at": 1797706744.6091204,
+      "seconds": 9.626850843429565,
+      "uci": "f1e2",
+      "san": "Be2"
+    },
+    {
+      "search": {
+        "move": "a7a5",
+        "depth": 2,
+        "leaves": 1619,
+        "hits": 3,
+        "learned": 49,
+        "changed": 1,
+        "reads": 49,
+        "nodes": 1835,
+        "peak": 8,
+        "tt_hits": 16,
+        "score": 36,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "a7a5",
+            63,
+            197
+          ],
+          [
+            2,
+            "a7a5",
+            36,
+            1251
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.84099802,
+        "dynamic": 0,
+        "allocations": [
+          [
+            3,
+            0.84099802,
+            367,
+            14,
+            49
+          ]
+        ],
+        "probes": 1,
+        "static_hits": 114
+      },
+      "leaves": 1619,
+      "depth": 2,
+      "hits": 3,
+      "cpu_s": 0.12118870599999809,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71465961803929,
+          "unix_ns": 1797706749221079714,
+          "rss_bytes": 140283904,
+          "peak_rss_bytes": 140283904,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19756294144,
+          "mem_used_bytes": 15987429376,
+          "mem_free_bytes": 19543298048,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71466084718904,
+          "unix_ns": 1797706749343995361,
+          "rss_bytes": 140283904,
+          "peak_rss_bytes": 140283904,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19756294144,
+          "mem_used_bytes": 15987429376,
+          "mem_free_bytes": 19543298048,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.122914975
+      },
+      "actor": "tcfd",
+      "round": 4,
+      "at": 1797706749.3440907,
+      "seconds": 0.1224976939993212,
+      "uci": "a7a5",
+      "san": "a5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 5,
+      "at": 1797706759.0192177,
+      "seconds": 9.66962718963623,
+      "uci": "e1g1",
+      "san": "O-O"
+    },
+    {
+      "search": {
+        "move": "a5a4",
+        "depth": 2,
+        "leaves": 1619,
+        "hits": 3,
+        "learned": 50,
+        "changed": 1,
+        "reads": 50,
+        "nodes": 1833,
+        "peak": 8,
+        "tt_hits": 18,
+        "score": 35,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "b8c6",
+            50,
+            198
+          ],
+          [
+            2,
+            "a5a4",
+            35,
+            1426
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.9940237,
+        "dynamic": 0,
+        "allocations": [
+          [
+            3,
+            0.9940237,
+            192,
+            16,
+            50
+          ]
+        ],
+        "probes": 1,
+        "static_hits": 117
+      },
+      "leaves": 1619,
+      "depth": 2,
+      "hits": 3,
+      "cpu_s": 0.08467897199999896,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71484737113835,
+          "unix_ns": 1797706767996389551,
+          "rss_bytes": 142479360,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19587891200,
+          "mem_used_bytes": 16155832320,
+          "mem_free_bytes": 19373273088,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71484942356096,
+          "unix_ns": 1797706768201631620,
+          "rss_bytes": 142540800,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19598073856,
+          "mem_used_bytes": 16145649664,
+          "mem_free_bytes": 19383455744,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.205242261
+      },
+      "actor": "tcfd",
+      "round": 5,
+      "at": 1797706768.2017062,
+      "seconds": 0.20494924299418926,
+      "uci": "a5a4",
+      "san": "a4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 6,
+      "at": 1797706780.4867933,
+      "seconds": 12.276342391967773,
+      "uci": "d2d3",
+      "san": "d3"
+    },
+    {
+      "search": {
+        "move": "d6c5",
+        "depth": 2,
+        "leaves": 1619,
+        "hits": 3,
+        "learned": 52,
+        "changed": 1,
+        "reads": 52,
+        "nodes": 2071,
+        "peak": 8,
+        "tt_hits": 20,
+        "score": 35,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "e4c5",
+            26,
+            698
+          ],
+          [
+            2,
+            "d6c5",
+            35,
+            1530
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.98779433,
+        "dynamic": 0,
+        "allocations": [
+          [
+            3,
+            0.98779433,
+            88,
+            16,
+            52
+          ]
+        ],
+        "probes": 1,
+        "static_hits": 350
+      },
+      "leaves": 1619,
+      "depth": 2,
+      "hits": 3,
+      "cpu_s": 0.08753470000000263,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71504144739704,
+          "unix_ns": 1797706787404015169,
+          "rss_bytes": 142680064,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19689054208,
+          "mem_used_bytes": 16054669312,
+          "mem_free_bytes": 19474079744,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71504232917817,
+          "unix_ns": 1797706787492193222,
+          "rss_bytes": 142831616,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19689054208,
+          "mem_used_bytes": 16054669312,
+          "mem_free_bytes": 19474079744,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.088178113
+      },
+      "actor": "tcfd",
+      "round": 6,
+      "at": 1797706787.4922652,
+      "seconds": 0.08792918299150188,
+      "uci": "d6c5",
+      "san": "Qc5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 7,
+      "at": 1797706797.7679017,
+      "seconds": 10.271159887313843,
+      "uci": "b2d4",
+      "san": "Bd4"
+    },
+    {
+      "search": {
+        "move": "c5d6",
+        "depth": 2,
+        "leaves": 1619,
+        "hits": 4,
+        "learned": 48,
+        "changed": 1,
+        "reads": 48,
+        "nodes": 2364,
+        "peak": 8,
+        "tt_hits": 8,
+        "score": -172,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "c5c6",
+            -173,
+            491
+          ],
+          [
+            2,
+            "c5d6",
+            -172,
+            558
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.80800218,
+        "dynamic": 25,
+        "allocations": [
+          [
+            3,
+            0.80800218,
+            1060,
+            24,
+            48
+          ]
+        ],
+        "probes": 1,
+        "static_hits": 628
+      },
+      "leaves": 1619,
+      "depth": 2,
+      "hits": 4,
+      "cpu_s": 0.1197326529999998,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71519037729372,
+          "unix_ns": 1797706802297004967,
+          "rss_bytes": 142921728,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19815251968,
+          "mem_used_bytes": 15928471552,
+          "mem_free_bytes": 19599745024,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71519158357035,
+          "unix_ns": 1797706802417633341,
+          "rss_bytes": 142921728,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19815251968,
+          "mem_used_bytes": 15928471552,
+          "mem_free_bytes": 19599745024,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.120627663
+      },
+      "actor": "tcfd",
+      "round": 7,
+      "at": 1797706802.4177337,
+      "seconds": 0.12023475700698327,
+      "uci": "c5d6",
+      "san": "Qd6"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 8,
+      "at": 1797706812.9445486,
+      "seconds": 10.521552562713623,
+      "uci": "d3e4",
+      "san": "dxe4"
+    },
+    {
+      "search": {
+        "move": "d5e4",
+        "depth": 2,
+        "leaves": 1619,
+        "hits": 4,
+        "learned": 45,
+        "changed": 1,
+        "reads": 45,
+        "nodes": 1772,
+        "peak": 8,
+        "tt_hits": 11,
+        "score": -156,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "d5e4",
+            -164,
+            202
+          ],
+          [
+            2,
+            "d5e4",
+            -156,
+            1581
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.44963627,
+        "dynamic": 0,
+        "allocations": [
+          [
+            3,
+            0.44963627,
+            37,
+            8,
+            45
+          ]
+        ],
+        "probes": 1,
+        "static_hits": 76
+      },
+      "leaves": 1619,
+      "depth": 2,
+      "hits": 4,
+      "cpu_s": 0.08017660299999818,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71534210214134,
+          "unix_ns": 1797706817469489068,
+          "rss_bytes": 143163392,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19495444480,
+          "mem_used_bytes": 16248279040,
+          "mem_free_bytes": 19277336576,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71534292647350,
+          "unix_ns": 1797706817551922674,
+          "rss_bytes": 143163392,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19495444480,
+          "mem_used_bytes": 16248279040,
+          "mem_free_bytes": 19277336576,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.082433216
+      },
+      "actor": "tcfd",
+      "round": 8,
+      "at": 1797706817.551995,
+      "seconds": 0.08212756000284571,
+      "uci": "d5e4",
+      "san": "dxe4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 9,
+      "at": 1797706828.252598,
+      "seconds": 10.695092916488647,
+      "uci": "f3e5",
+      "san": "Ne5"
+    },
+    {
+      "search": {
+        "move": "g4e2",
+        "depth": 3,
+        "leaves": 1619,
+        "hits": 4,
+        "learned": 44,
+        "changed": 1,
+        "reads": 44,
+        "nodes": 2139,
+        "peak": 9,
+        "tt_hits": 38,
+        "score": -182,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "g4e2",
+            -197,
+            231
+          ],
+          [
+            2,
+            "g4e2",
+            -197,
+            557
+          ],
+          [
+            3,
+            "g4e2",
+            -182,
+            1224
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.59385316,
+        "dynamic": 58,
+        "allocations": [
+          [
+            3,
+            0.49802776,
+            1061,
+            16,
+            44
+          ],
+          [
+            4,
+            0.59385316,
+            394,
+            11,
+            44
+          ]
+        ],
+        "probes": 2,
+        "static_hits": 354
+      },
+      "leaves": 1619,
+      "depth": 3,
+      "hits": 4,
+      "cpu_s": 0.10369636000000071,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71552685354164,
+          "unix_ns": 1797706835944629869,
+          "rss_bytes": 143273984,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19452297216,
+          "mem_used_bytes": 16291426304,
+          "mem_free_bytes": 19232940032,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71552829360457,
+          "unix_ns": 1797706836088636212,
+          "rss_bytes": 143273984,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19452293120,
+          "mem_used_bytes": 16291430400,
+          "mem_free_bytes": 19232940032,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.144006293
+      },
+      "actor": "tcfd",
+      "round": 9,
+      "at": 1797706836.0887215,
+      "seconds": 0.1436859460081905,
+      "uci": "g4e2",
+      "san": "Bxe2"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 10,
+      "at": 1797706846.8686967,
+      "seconds": 10.775086879730225,
+      "uci": "d1e2",
+      "san": "Qxe2"
+    },
+    {
+      "search": {
+        "move": "h7h5",
+        "depth": 1,
+        "leaves": 1619,
+        "hits": 3,
+        "learned": 36,
+        "changed": 1,
+        "reads": 36,
+        "nodes": 1801,
+        "peak": 7,
+        "tt_hits": 10,
+        "score": -215,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "h7h5",
+            -215,
+            220
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": null,
+        "dynamic": 0,
+        "allocations": [],
+        "probes": 0,
+        "static_hits": 66
+      },
+      "leaves": 1619,
+      "depth": 1,
+      "hits": 3,
+      "cpu_s": 0.07404713900000104,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71569879359334,
+          "unix_ns": 1797706853138634388,
+          "rss_bytes": 143675392,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19415662592,
+          "mem_used_bytes": 16328060928,
+          "mem_free_bytes": 19195564032,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71569953907795,
+          "unix_ns": 1797706853213183931,
+          "rss_bytes": 143675392,
+          "peak_rss_bytes": 143810560,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19415662592,
+          "mem_used_bytes": 16328060928,
+          "mem_free_bytes": 19195564032,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.074548461
+      },
+      "actor": "tcfd",
+      "round": 10,
+      "at": 1797706853.2132573,
+      "seconds": 0.07425294100539759,
+      "uci": "h7h5",
+      "san": "h5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 11,
+      "at": 1797706866.192644,
+      "seconds": 12.973923683166504,
+      "uci": "b1c3",
+      "san": "Nc3"
+    },
+    {
+      "search": {
+        "move": "a4b3",
+        "depth": 2,
+        "leaves": 1619,
+        "hits": 3,
+        "learned": 37,
+        "changed": 1,
+        "reads": 37,
+        "nodes": 2298,
+        "peak": 8,
+        "tt_hits": 19,
+        "score": -257,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "a4b3",
+            -257,
+            521
+          ],
+          [
+            2,
+            "a4b3",
+            -257,
+            626
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.59245868,
+        "dynamic": 40,
+        "allocations": [
+          [
+            3,
+            0.59245868,
+            992,
+            15,
+            37
+          ]
+        ],
+        "probes": 1,
+        "static_hits": 537
+      },
+      "leaves": 1619,
+      "depth": 2,
+      "hits": 3,
+      "cpu_s": 0.1393888070000031,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71588691254726,
+          "unix_ns": 1797706871950530501,
+          "rss_bytes": 144150528,
+          "peak_rss_bytes": 144150528,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19352866816,
+          "mem_used_bytes": 16390856704,
+          "mem_free_bytes": 19135995904,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71588831437879,
+          "unix_ns": 1797706872090714245,
+          "rss_bytes": 144150528,
+          "peak_rss_bytes": 144150528,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19352866816,
+          "mem_used_bytes": 16390856704,
+          "mem_free_bytes": 19135995904,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.140183153
+      },
+      "actor": "tcfd",
+      "round": 11,
+      "at": 1797706872.0908213,
+      "seconds": 0.13978305799537338,
+      "uci": "a4b3",
+      "san": "axb3"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 12,
+      "at": 1797706882.335579,
+      "seconds": 10.23611569404602,
+      "uci": "c3e4",
+      "san": "Nxe4"
+    },
+    {
+      "search": {
+        "move": "d6d5",
+        "depth": 2,
+        "leaves": 1619,
+        "hits": 5,
+        "learned": 41,
+        "changed": 1,
+        "reads": 41,
+        "nodes": 2012,
+        "peak": 8,
+        "tt_hits": 60,
+        "score": -226,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "d6d5",
+            -241,
+            289
+          ],
+          [
+            2,
+            "d6d5",
+            -226,
+            1312
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.33453949,
+        "dynamic": 45,
+        "allocations": [
+          [
+            3,
+            0.33453949,
+            306,
+            6,
+            41
+          ]
+        ],
+        "probes": 1,
+        "static_hits": 214
+      },
+      "leaves": 1619,
+      "depth": 2,
+      "hits": 5,
+      "cpu_s": 0.09619068199999958,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71606986586635,
+          "unix_ns": 1797706890245862140,
+          "rss_bytes": 144359424,
+          "peak_rss_bytes": 144359424,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19355394048,
+          "mem_used_bytes": 16388329472,
+          "mem_free_bytes": 19139014656,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71607096864744,
+          "unix_ns": 1797706890356141040,
+          "rss_bytes": 144359424,
+          "peak_rss_bytes": 144359424,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19355459584,
+          "mem_used_bytes": 16388263936,
+          "mem_free_bytes": 19138883584,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.110278109
+      },
+      "actor": "tcfd",
+      "round": 12,
+      "at": 1797706890.3562179,
+      "seconds": 0.10994354099966586,
+      "uci": "d6d5",
+      "san": "Qd5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 13,
+      "at": 1797706927.1190093,
+      "seconds": 36.73442983627319,
+      "uci": "c2c4",
+      "san": "c4"
+    },
+    {
+      "search": {
+        "move": "d5e4",
+        "depth": 3,
+        "leaves": 1619,
+        "hits": 6,
+        "learned": 37,
+        "changed": 1,
+        "reads": 37,
+        "nodes": 2127,
+        "peak": 9,
+        "tt_hits": 35,
+        "score": -44,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "d5e4",
+            -53,
+            177
+          ],
+          [
+            2,
+            "d5e4",
+            -53,
+            339
+          ],
+          [
+            3,
+            "d5e4",
+            -44,
+            1081
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.40419969,
+        "dynamic": 106,
+        "allocations": [
+          [
+            3,
+            0.706539,
+            1279,
+            17,
+            37
+          ],
+          [
+            4,
+            0.40419969,
+            537,
+            7,
+            37
+          ]
+        ],
+        "probes": 2,
+        "static_hits": 285
+      },
+      "leaves": 1619,
+      "depth": 3,
+      "hits": 6,
+      "cpu_s": 0.08500776900000062,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71650644289011,
+          "unix_ns": 1797706933903564526,
+          "rss_bytes": 144584704,
+          "peak_rss_bytes": 144584704,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19255091200,
+          "mem_used_bytes": 16488632320,
+          "mem_free_bytes": 19040407552,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71650730719130,
+          "unix_ns": 1797706933989995076,
+          "rss_bytes": 144584704,
+          "peak_rss_bytes": 144584704,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19255046144,
+          "mem_used_bytes": 16488677376,
+          "mem_free_bytes": 19040538624,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.086430119
+      },
+      "actor": "tcfd",
+      "round": 13,
+      "at": 1797706933.9900954,
+      "seconds": 0.08507349899446126,
+      "uci": "d5e4",
+      "san": "Qxe4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 14,
+      "at": 1797706946.543896,
+      "seconds": 12.54736852645874,
+      "uci": "e2h5",
+      "san": "Qxh5"
+    },
+    {
+      "search": {
+        "move": "h8h5",
+        "depth": 3,
+        "leaves": 1619,
+        "hits": 8,
+        "learned": 37,
+        "changed": 1,
+        "reads": 37,
+        "nodes": 2435,
+        "peak": 9,
+        "tt_hits": 53,
+        "score": 853,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "h8h5",
+            843,
+            188
+          ],
+          [
+            2,
+            "h8h5",
+            985,
+            924
+          ],
+          [
+            3,
+            "h8h5",
+            853,
+            1393
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.40055121,
+        "dynamic": 97,
+        "allocations": [
+          [
+            3,
+            0.53326946,
+            694,
+            9,
+            37
+          ],
+          [
+            4,
+            0.40055121,
+            225,
+            7,
+            37
+          ]
+        ],
+        "probes": 2,
+        "static_hits": 478
+      },
+      "leaves": 1619,
+      "depth": 3,
+      "hits": 8,
+      "cpu_s": 0.18113924300000406,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71670539209067,
+          "unix_ns": 1797706953798485473,
+          "rss_bytes": 144760832,
+          "peak_rss_bytes": 144760832,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19236118528,
+          "mem_used_bytes": 16507604992,
+          "mem_free_bytes": 19033550848,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71670789779142,
+          "unix_ns": 1797706954049054377,
+          "rss_bytes": 144760832,
+          "peak_rss_bytes": 144760832,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19203608576,
+          "mem_used_bytes": 16540114944,
+          "mem_free_bytes": 19000004608,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.250570075
+      },
+      "actor": "tcfd",
+      "round": 14,
+      "at": 1797706954.0491931,
+      "seconds": 0.2501224080042448,
+      "uci": "h8h5",
+      "san": "Rxh5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 15,
+      "at": 1797706966.4716952,
+      "seconds": 12.38949990272522,
+      "uci": "a2b3",
+      "san": "axb3"
+    },
+    {
+      "search": {
+        "move": "a8a1",
+        "depth": 3,
+        "leaves": 1619,
+        "hits": 8,
+        "learned": 43,
+        "changed": 1,
+        "reads": 43,
+        "nodes": 2431,
+        "peak": 9,
+        "tt_hits": 40,
+        "score": 841,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "a8a1",
+            822,
+            299
+          ],
+          [
+            2,
+            "a8a1",
+            822,
+            669
+          ],
+          [
+            3,
+            "a8a1",
+            841,
+            1164
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.61894188,
+        "dynamic": 52,
+        "allocations": [
+          [
+            3,
+            0.52028465,
+            949,
+            15,
+            43
+          ],
+          [
+            4,
+            0.61894188,
+            454,
+            12,
+            43
+          ]
+        ],
+        "probes": 2,
+        "static_hits": 442
+      },
+      "leaves": 1619,
+      "depth": 3,
+      "hits": 8,
+      "cpu_s": 0.08406380099999922,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71690234709234,
+          "unix_ns": 1797706973493985149,
+          "rss_bytes": 145018880,
+          "peak_rss_bytes": 145018880,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19304165376,
+          "mem_used_bytes": 16439558144,
+          "mem_free_bytes": 19099987968,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71690319084751,
+          "unix_ns": 1797706973578360746,
+          "rss_bytes": 145018880,
+          "peak_rss_bytes": 145018880,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19304165376,
+          "mem_used_bytes": 16439558144,
+          "mem_free_bytes": 19099987968,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.084375517
+      },
+      "actor": "tcfd",
+      "round": 15,
+      "at": 1797706973.5784361,
+      "seconds": 0.08409062199643813,
+      "uci": "a8a1",
+      "san": "Rxa1"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 16,
+      "at": 1797706983.1842318,
+      "seconds": 9.600563764572144,
+      "uci": "f1a1",
+      "san": "Rxa1"
+    },
+    {
+      "search": {
+        "move": "e7e6",
+        "depth": 1,
+        "leaves": 1619,
+        "hits": 7,
+        "learned": 36,
+        "changed": 1,
+        "reads": 36,
+        "nodes": 1822,
+        "peak": 7,
+        "tt_hits": 3,
+        "score": 812,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "e7e6",
+            812,
+            170
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": null,
+        "dynamic": 0,
+        "allocations": [],
+        "probes": 0,
+        "static_hits": 26
+      },
+      "leaves": 1619,
+      "depth": 1,
+      "hits": 7,
+      "cpu_s": 0.07286340999999652,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71703588866508,
+          "unix_ns": 1797706986848141582,
+          "rss_bytes": 145149952,
+          "peak_rss_bytes": 145149952,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19256651776,
+          "mem_used_bytes": 16487071744,
+          "mem_free_bytes": 19051954176,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71703662080415,
+          "unix_ns": 1797706986921356811,
+          "rss_bytes": 145149952,
+          "peak_rss_bytes": 145149952,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19256651776,
+          "mem_used_bytes": 16487071744,
+          "mem_free_bytes": 19051954176,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.073213907
+      },
+      "actor": "tcfd",
+      "round": 16,
+      "at": 1797706986.9214454,
+      "seconds": 0.07287771599658299,
+      "uci": "e7e6",
+      "san": "e6"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 17,
+      "at": 1797706996.7151308,
+      "seconds": 9.7864511013031,
+      "uci": "a1a8",
+      "san": "Ra8"
+    },
+    {
+      "search": {
+        "move": "e4b1",
+        "depth": 4,
+        "leaves": 1619,
+        "hits": 7,
+        "learned": 38,
+        "changed": 1,
+        "reads": 38,
+        "nodes": 2987,
+        "peak": 10,
+        "tt_hits": 91,
+        "score": 832,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "e4b1",
+            830,
+            370
+          ],
+          [
+            2,
+            "e4b1",
+            830,
+            375
+          ],
+          [
+            3,
+            "e4b1",
+            832,
+            727
+          ],
+          [
+            4,
+            "e4b1",
+            832,
+            984
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.74560169,
+        "dynamic": 221,
+        "allocations": [
+          [
+            3,
+            0.55931621,
+            1243,
+            15,
+            38
+          ],
+          [
+            4,
+            0.49224728,
+            891,
+            12,
+            38
+          ],
+          [
+            5,
+            0.74560169,
+            634,
+            17,
+            38
+          ]
+        ],
+        "probes": 3,
+        "static_hits": 707
+      },
+      "leaves": 1619,
+      "depth": 4,
+      "hits": 7,
+      "cpu_s": 0.14358608799999217,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71718610656819,
+          "unix_ns": 1797707001869933215,
+          "rss_bytes": 145403904,
+          "peak_rss_bytes": 145403904,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19104276480,
+          "mem_used_bytes": 16639447040,
+          "mem_free_bytes": 18888634368,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71718754731565,
+          "unix_ns": 1797707002014007651,
+          "rss_bytes": 145403904,
+          "peak_rss_bytes": 145403904,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19104276480,
+          "mem_used_bytes": 16639447040,
+          "mem_free_bytes": 18888634368,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.144074746
+      },
+      "actor": "tcfd",
+      "round": 17,
+      "at": 1797707002.0141292,
+      "seconds": 0.14364445600949693,
+      "uci": "e4b1",
+      "san": "Qb1+"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 18,
+      "at": 1797707012.262615,
+      "seconds": 10.241621971130371,
+      "uci": "g1f2",
+      "san": "Kf2"
+    },
+    {
+      "search": {
+        "move": "b1b3",
+        "depth": 3,
+        "leaves": 1619,
+        "hits": 3,
+        "learned": 40,
+        "changed": 1,
+        "reads": 40,
+        "nodes": 2384,
+        "peak": 9,
+        "tt_hits": 83,
+        "score": 625,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "b1c2",
+            832,
+            298
+          ],
+          [
+            2,
+            "b1c2",
+            832,
+            302
+          ],
+          [
+            3,
+            "b1b3",
+            625,
+            1277
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.97244491,
+        "dynamic": 53,
+        "allocations": [
+          [
+            3,
+            0.53887135,
+            1316,
+            15,
+            40
+          ],
+          [
+            4,
+            0.97244491,
+            341,
+            13,
+            40
+          ]
+        ],
+        "probes": 2,
+        "static_hits": 266
+      },
+      "leaves": 1619,
+      "depth": 3,
+      "hits": 3,
+      "cpu_s": 0.11294170799999392,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71738377009608,
+          "unix_ns": 1797707021636286214,
+          "rss_bytes": 145711104,
+          "peak_rss_bytes": 145711104,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 18999107584,
+          "mem_used_bytes": 16744615936,
+          "mem_free_bytes": 18782416896,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71738670236172,
+          "unix_ns": 1797707021929511566,
+          "rss_bytes": 145711104,
+          "peak_rss_bytes": 145711104,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 18999111680,
+          "mem_used_bytes": 16744611840,
+          "mem_free_bytes": 18782416896,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.293226564
+      },
+      "actor": "tcfd",
+      "round": 18,
+      "at": 1797707021.9296014,
+      "seconds": 0.2929366220050724,
+      "uci": "b1b3",
+      "san": "Qxb3"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 19,
+      "at": 1797707032.6638727,
+      "seconds": 10.720578670501709,
+      "uci": "a8b8",
+      "san": "Rxb8+"
+    },
+    {
+      "search": {
+        "move": "e8e7",
+        "depth": 1,
+        "leaves": 15,
+        "hits": 0,
+        "learned": 1,
+        "changed": 0,
+        "reads": 1,
+        "nodes": 16,
+        "peak": 6,
+        "tt_hits": 0,
+        "score": 612,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "e8e7",
+            612,
+            15
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": null,
+        "dynamic": 0,
+        "allocations": [],
+        "probes": 0,
+        "static_hits": 0
+      },
+      "leaves": 15,
+      "depth": 1,
+      "hits": 0,
+      "cpu_s": 0.002854212000002576,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71753386674953,
+          "unix_ns": 1797707036645950648,
+          "rss_bytes": 145801216,
+          "peak_rss_bytes": 145801216,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19616653312,
+          "mem_used_bytes": 16127070208,
+          "mem_free_bytes": 19400990720,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71753389802952,
+          "unix_ns": 1797707036649077536,
+          "rss_bytes": 145801216,
+          "peak_rss_bytes": 145801216,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19616653312,
+          "mem_used_bytes": 16127070208,
+          "mem_free_bytes": 19400990720,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.003127999
+      },
+      "actor": "tcfd",
+      "round": 19,
+      "at": 1797707036.649127,
+      "seconds": 0.002856365012121387,
+      "uci": "e8e7",
+      "san": "Ke7"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 20,
+      "at": 1797707048.2204037,
+      "seconds": 11.565601825714111,
+      "uci": "d4c5",
+      "san": "Bc5+"
+    },
+    {
+      "search": {
+        "move": "e7f6",
+        "depth": 1,
+        "leaves": 46,
+        "hits": 0,
+        "learned": 1,
+        "changed": 0,
+        "reads": 1,
+        "nodes": 55,
+        "peak": 6,
+        "tt_hits": 0,
+        "score": 210,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "e7f6",
+            210,
+            46
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": null,
+        "dynamic": 0,
+        "allocations": [],
+        "probes": 0,
+        "static_hits": 0
+      },
+      "leaves": 46,
+      "depth": 1,
+      "hits": 0,
+      "cpu_s": 0.00514678100000765,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71768592586987,
+          "unix_ns": 1797707051851862502,
+          "rss_bytes": 146067456,
+          "peak_rss_bytes": 146067456,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19625652224,
+          "mem_used_bytes": 16118071296,
+          "mem_free_bytes": 19409494016,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71768597958689,
+          "unix_ns": 1797707051857233493,
+          "rss_bytes": 146067456,
+          "peak_rss_bytes": 146067456,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19625652224,
+          "mem_used_bytes": 16118071296,
+          "mem_free_bytes": 19409494016,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.005371702
+      },
+      "actor": "tcfd",
+      "round": 20,
+      "at": 1797707051.8572986,
+      "seconds": 0.005149901000550017,
+      "uci": "e7f6",
+      "san": "Kf6"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 21,
+      "at": 1797707063.680602,
+      "seconds": 11.815949440002441,
+      "uci": "b8f8",
+      "san": "Rxf8"
+    },
+    {
+      "search": {
+        "move": "b3c2",
+        "depth": 2,
+        "leaves": 1619,
+        "hits": 4,
+        "learned": 29,
+        "changed": 1,
+        "reads": 29,
+        "nodes": 2522,
+        "peak": 8,
+        "tt_hits": 146,
+        "score": 224,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "b3c2",
+            224,
+            317
+          ],
+          [
+            2,
+            "b3c2",
+            224,
+            406
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.55710545,
+        "dynamic": 0,
+        "allocations": [
+          [
+            3,
+            0.55710545,
+            1212,
+            11,
+            29
+          ]
+        ],
+        "probes": 1,
+        "static_hits": 239
+      },
+      "leaves": 1619,
+      "depth": 2,
+      "hits": 4,
+      "cpu_s": 0.1230422539999978,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71785952616303,
+          "unix_ns": 1797707069211892669,
+          "rss_bytes": 146386944,
+          "peak_rss_bytes": 146386944,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19642236928,
+          "mem_used_bytes": 16101486592,
+          "mem_free_bytes": 19426123776,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71786094703269,
+          "unix_ns": 1797707069353979525,
+          "rss_bytes": 146386944,
+          "peak_rss_bytes": 146386944,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19642179584,
+          "mem_used_bytes": 16101543936,
+          "mem_free_bytes": 19426058240,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.142086966
+      },
+      "actor": "tcfd",
+      "round": 21,
+      "at": 1797707069.354084,
+      "seconds": 0.14167391099908855,
+      "uci": "b3c2",
+      "san": "Qc2+"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 22,
+      "at": 1797707080.5230126,
+      "seconds": 11.141311168670654,
+      "uci": "f2g3",
+      "san": "Kg3"
+    },
+    {
+      "search": {
+        "move": "h5e5",
+        "depth": 4,
+        "leaves": 1619,
+        "hits": 4,
+        "learned": 33,
+        "changed": 1,
+        "reads": 33,
+        "nodes": 3153,
+        "peak": 10,
+        "tt_hits": 85,
+        "score": 90,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "h5e5",
+            85,
+            249
+          ],
+          [
+            2,
+            "h5e5",
+            158,
+            276
+          ],
+          [
+            3,
+            "h5e5",
+            85,
+            471
+          ],
+          [
+            4,
+            "h5e5",
+            90,
+            858
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.51761662,
+        "dynamic": 362,
+        "allocations": [
+          [
+            3,
+            0.58926223,
+            1342,
+            13,
+            33
+          ],
+          [
+            4,
+            0.78695022,
+            1147,
+            16,
+            33
+          ],
+          [
+            5,
+            0.51761662,
+            760,
+            10,
+            33
+          ]
+        ],
+        "probes": 3,
+        "static_hits": 688
+      },
+      "leaves": 1619,
+      "depth": 4,
+      "hits": 4,
+      "cpu_s": 0.09922021900000288,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71801517767059,
+          "unix_ns": 1797707084777042153,
+          "rss_bytes": 146558976,
+          "peak_rss_bytes": 146558976,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19552145408,
+          "mem_used_bytes": 16191578112,
+          "mem_free_bytes": 19332702208,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71801617420038,
+          "unix_ns": 1797707084876695693,
+          "rss_bytes": 146558976,
+          "peak_rss_bytes": 146558976,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19552145408,
+          "mem_used_bytes": 16191578112,
+          "mem_free_bytes": 19332702208,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.099652979
+      },
+      "actor": "tcfd",
+      "round": 22,
+      "at": 1797707084.8769379,
+      "seconds": 0.09936365799512714,
+      "uci": "h5e5",
+      "san": "Rxe5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 23,
+      "at": 1797707093.4951751,
+      "seconds": 8.611077785491943,
+      "uci": "f4e5",
+      "san": "fxe5+"
+    },
+    {
+      "search": {
+        "move": "f6g6",
+        "depth": 4,
+        "leaves": 1619,
+        "hits": 1,
+        "learned": 4,
+        "changed": 1,
+        "reads": 4,
+        "nodes": 2639,
+        "peak": 10,
+        "tt_hits": 118,
+        "score": 63,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "f6e5",
+            71,
+            21
+          ],
+          [
+            2,
+            "f6e5",
+            71,
+            119
+          ],
+          [
+            3,
+            "f6g6",
+            68,
+            302
+          ],
+          [
+            4,
+            "f6g6",
+            63,
+            514
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.72718542,
+        "dynamic": 468,
+        "allocations": [
+          [
+            3,
+            0.37837168,
+            1499,
+            2,
+            4
+          ],
+          [
+            4,
+            0.91408868,
+            1316,
+            2,
+            4
+          ],
+          [
+            5,
+            0.72718542,
+            1104,
+            2,
+            4
+          ]
+        ],
+        "probes": 3,
+        "static_hits": 441
+      },
+      "leaves": 1619,
+      "depth": 4,
+      "hits": 1,
+      "cpu_s": 0.08486733199998753,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71813647839677,
+          "unix_ns": 1797707096907115393,
+          "rss_bytes": 146878464,
+          "peak_rss_bytes": 146878464,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19659563008,
+          "mem_used_bytes": 16084160512,
+          "mem_free_bytes": 19439710208,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71813732970023,
+          "unix_ns": 1797707096992245649,
+          "rss_bytes": 146878464,
+          "peak_rss_bytes": 146878464,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19659563008,
+          "mem_used_bytes": 16084160512,
+          "mem_free_bytes": 19439710208,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.085130346
+      },
+      "actor": "tcfd",
+      "round": 23,
+      "at": 1797707096.9923303,
+      "seconds": 0.08487711800262332,
+      "uci": "f6g6",
+      "san": "Kg6"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 24,
+      "at": 1797707106.3374805,
+      "seconds": 9.33921217918396,
+      "uci": "c5d4",
+      "san": "Bd4"
+    },
+    {
+      "search": {
+        "move": "c2c4",
+        "depth": 3,
+        "leaves": 1619,
+        "hits": 2,
+        "learned": 27,
+        "changed": 1,
+        "reads": 27,
+        "nodes": 2282,
+        "peak": 9,
+        "tt_hits": 127,
+        "score": 165,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "c2c4",
+            156,
+            83
+          ],
+          [
+            2,
+            "c2c4",
+            128,
+            210
+          ],
+          [
+            3,
+            "c2c4",
+            165,
+            586
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.42586772,
+        "dynamic": 131,
+        "allocations": [
+          [
+            3,
+            0.62694698,
+            1408,
+            11,
+            27
+          ],
+          [
+            4,
+            0.42586772,
+            1032,
+            8,
+            27
+          ]
+        ],
+        "probes": 2,
+        "static_hits": 246
+      },
+      "leaves": 1619,
+      "depth": 3,
+      "hits": 2,
+      "cpu_s": 0.07697673300000929,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71830593527755,
+          "unix_ns": 1797707113852803310,
+          "rss_bytes": 147054592,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19600084992,
+          "mem_used_bytes": 16143638528,
+          "mem_free_bytes": 19379318784,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71830670842343,
+          "unix_ns": 1797707113930118238,
+          "rss_bytes": 147054592,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19600084992,
+          "mem_used_bytes": 16143638528,
+          "mem_free_bytes": 19379318784,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.077314588
+      },
+      "actor": "tcfd",
+      "round": 24,
+      "at": 1797707113.930299,
+      "seconds": 0.07697996900242288,
+      "uci": "c2c4",
+      "san": "Qxc4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 25,
+      "at": 1797707122.8720756,
+      "seconds": 8.934754133224487,
+      "uci": "h2h4",
+      "san": "h4"
+    },
+    {
+      "search": {
+        "move": "c4e2",
+        "depth": 4,
+        "leaves": 1619,
+        "hits": 1,
+        "learned": 26,
+        "changed": 1,
+        "reads": 26,
+        "nodes": 2711,
+        "peak": 10,
+        "tt_hits": 209,
+        "score": 138,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "c4e2",
+            159,
+            85
+          ],
+          [
+            2,
+            "c4e2",
+            134,
+            296
+          ],
+          [
+            3,
+            "c4e2",
+            149,
+            790
+          ],
+          [
+            4,
+            "c4e2",
+            138,
+            1424
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.6538587,
+        "dynamic": 224,
+        "allocations": [
+          [
+            3,
+            0.5786374,
+            1322,
+            10,
+            26
+          ],
+          [
+            4,
+            0.39201963,
+            828,
+            6,
+            26
+          ],
+          [
+            5,
+            0.6538587,
+            194,
+            6,
+            26
+          ]
+        ],
+        "probes": 3,
+        "static_hits": 445
+      },
+      "leaves": 1619,
+      "depth": 4,
+      "hits": 1,
+      "cpu_s": 0.08952870999999618,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71848750607965,
+          "unix_ns": 1797707132009883770,
+          "rss_bytes": 147214336,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19408990208,
+          "mem_used_bytes": 16334733312,
+          "mem_free_bytes": 19187462144,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71848856739941,
+          "unix_ns": 1797707132116015926,
+          "rss_bytes": 147214336,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19403292672,
+          "mem_used_bytes": 16340430848,
+          "mem_free_bytes": 19181760512,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.106131976
+      },
+      "actor": "tcfd",
+      "round": 25,
+      "at": 1797707132.1161137,
+      "seconds": 0.10583648599276785,
+      "uci": "c4e2",
+      "san": "Qe2"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 26,
+      "at": 1797707140.761176,
+      "seconds": 8.638574600219727,
+      "uci": "f8h8",
+      "san": "Rh8"
+    },
+    {
+      "search": {
+        "move": "b7b5",
+        "depth": 3,
+        "leaves": 1619,
+        "hits": 2,
+        "learned": 24,
+        "changed": 1,
+        "reads": 24,
+        "nodes": 2576,
+        "peak": 9,
+        "tt_hits": 114,
+        "score": 140,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "f7f5",
+            148,
+            87
+          ],
+          [
+            2,
+            "f7f6",
+            137,
+            285
+          ],
+          [
+            3,
+            "b7b5",
+            140,
+            907
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.67893927,
+        "dynamic": 138,
+        "allocations": [
+          [
+            3,
+            0.72062532,
+            1333,
+            11,
+            24
+          ],
+          [
+            4,
+            0.67893927,
+            711,
+            7,
+            24
+          ]
+        ],
+        "probes": 2,
+        "static_hits": 362
+      },
+      "leaves": 1619,
+      "depth": 3,
+      "hits": 2,
+      "cpu_s": 0.11601611400000422,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71860863828904,
+          "unix_ns": 1797707144123104389,
+          "rss_bytes": 147488768,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19598749696,
+          "mem_used_bytes": 16144973824,
+          "mem_free_bytes": 19376607232,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71861001885066,
+          "unix_ns": 1797707144261160711,
+          "rss_bytes": 147488768,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19601309696,
+          "mem_used_bytes": 16142413824,
+          "mem_free_bytes": 19379138560,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.138056162
+      },
+      "actor": "tcfd",
+      "round": 26,
+      "at": 1797707144.2612467,
+      "seconds": 0.13780475700332318,
+      "uci": "b7b5",
+      "san": "b5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 27,
+      "at": 1797707154.9949152,
+      "seconds": 10.72690749168396,
+      "uci": "h4h5",
+      "san": "h5+"
+    },
+    {
+      "search": {
+        "move": "g6f5",
+        "depth": 4,
+        "leaves": 1619,
+        "hits": 1,
+        "learned": 3,
+        "changed": 1,
+        "reads": 3,
+        "nodes": 2697,
+        "peak": 10,
+        "tt_hits": 103,
+        "score": 144,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "g6f5",
+            142,
+            11
+          ],
+          [
+            2,
+            "g6f5",
+            120,
+            158
+          ],
+          [
+            3,
+            "g6f5",
+            139,
+            250
+          ],
+          [
+            4,
+            "g6f5",
+            144,
+            613
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.31563178,
+        "dynamic": 233,
+        "allocations": [
+          [
+            3,
+            0.63823505,
+            1460,
+            2,
+            3
+          ],
+          [
+            4,
+            0.38252355,
+            1368,
+            2,
+            3
+          ],
+          [
+            5,
+            0.31563178,
+            1005,
+            2,
+            3
+          ]
+        ],
+        "probes": 3,
+        "static_hits": 417
+      },
+      "leaves": 1619,
+      "depth": 4,
+      "hits": 1,
+      "cpu_s": 0.18036146999999403,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71874604209325,
+          "unix_ns": 1797707157863484410,
+          "rss_bytes": 147775488,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19617509376,
+          "mem_used_bytes": 16126214144,
+          "mem_free_bytes": 19394527232,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71874807769301,
+          "unix_ns": 1797707158067044766,
+          "rss_bytes": 147775488,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19617603584,
+          "mem_used_bytes": 16126119936,
+          "mem_free_bytes": 19394543616,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.203559976
+      },
+      "actor": "tcfd",
+      "round": 27,
+      "at": 1797707158.0671303,
+      "seconds": 0.20329354901332408,
+      "uci": "g6f5",
+      "san": "Kf5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 28,
+      "at": 1797707165.7943158,
+      "seconds": 7.719799757003784,
+      "uci": "h8f8",
+      "san": "Rf8"
+    },
+    {
+      "search": {
+        "move": "e2h5",
+        "depth": 4,
+        "leaves": 1619,
+        "hits": 3,
+        "learned": 23,
+        "changed": 1,
+        "reads": 23,
+        "nodes": 2866,
+        "peak": 10,
+        "tt_hits": 138,
+        "score": 284,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "e2h5",
+            297,
+            76
+          ],
+          [
+            2,
+            "e2h5",
+            269,
+            145
+          ],
+          [
+            3,
+            "e2h5",
+            287,
+            358
+          ],
+          [
+            4,
+            "e2h5",
+            284,
+            660
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.38892401,
+        "dynamic": 265,
+        "allocations": [
+          [
+            3,
+            0.59458754,
+            1473,
+            9,
+            23
+          ],
+          [
+            4,
+            0.36074164,
+            1260,
+            7,
+            23
+          ],
+          [
+            5,
+            0.38892401,
+            958,
+            7,
+            23
+          ]
+        ],
+        "probes": 3,
+        "static_hits": 475
+      },
+      "leaves": 1619,
+      "depth": 4,
+      "hits": 3,
+      "cpu_s": 0.11141390699999931,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71885754645807,
+          "unix_ns": 1797707169013921432,
+          "rss_bytes": 148111360,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19369807872,
+          "mem_used_bytes": 16373915648,
+          "mem_free_bytes": 19145314304,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71886044613215,
+          "unix_ns": 1797707169303889211,
+          "rss_bytes": 148111360,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19364204544,
+          "mem_used_bytes": 16379518976,
+          "mem_free_bytes": 19139706880,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.289967408
+      },
+      "actor": "tcfd",
+      "round": 28,
+      "at": 1797707169.3039954,
+      "seconds": 0.2896597000071779,
+      "uci": "e2h5",
+      "san": "Qxh5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 29,
+      "at": 1797707179.5299802,
+      "seconds": 10.209558248519897,
+      "uci": "f8f7",
+      "san": "Rxf7+"
+    },
+    {
+      "search": {
+        "move": "h5f7",
+        "depth": 5,
+        "leaves": 1619,
+        "hits": 1,
+        "learned": 4,
+        "changed": 1,
+        "reads": 4,
+        "nodes": 2737,
+        "peak": 10,
+        "tt_hits": 108,
+        "score": 755,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "h5f7",
+            674,
+            12
+          ],
+          [
+            2,
+            "h5f7",
+            673,
+            32
+          ],
+          [
+            3,
+            "h5f7",
+            727,
+            132
+          ],
+          [
+            4,
+            "h5f7",
+            727,
+            205
+          ],
+          [
+            5,
+            "h5f7",
+            755,
+            1007
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.27472998,
+        "dynamic": 385,
+        "allocations": [
+          [
+            3,
+            0.39620179,
+            1586,
+            2,
+            4
+          ],
+          [
+            4,
+            0.19999447,
+            1486,
+            2,
+            4
+          ],
+          [
+            5,
+            0.23401862,
+            1413,
+            2,
+            4
+          ],
+          [
+            6,
+            0.27472998,
+            611,
+            2,
+            4
+          ]
+        ],
+        "probes": 4,
+        "static_hits": 396
+      },
+      "leaves": 1619,
+      "depth": 5,
+      "hits": 1,
+      "cpu_s": 0.0931381939999909,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71903700428863,
+          "unix_ns": 1797707186959705550,
+          "rss_bytes": 148578304,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19403227136,
+          "mem_used_bytes": 16340496384,
+          "mem_free_bytes": 19166908416,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71903941141804,
+          "unix_ns": 1797707187200417880,
+          "rss_bytes": 148578304,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19407126528,
+          "mem_used_bytes": 16336596992,
+          "mem_free_bytes": 19170803712,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.240712941
+      },
+      "actor": "tcfd",
+      "round": 29,
+      "at": 1797707187.2005389,
+      "seconds": 0.240369979001116,
+      "uci": "h5f7",
+      "san": "Qxf7"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 30,
+      "at": 1797707196.6004224,
+      "seconds": 9.380122661590576,
+      "uci": "e3e4",
+      "san": "e4+"
+    },
+    {
+      "search": {
+        "move": "f5e4",
+        "depth": 5,
+        "leaves": 1619,
+        "hits": 1,
+        "learned": 3,
+        "changed": 0,
+        "reads": 3,
+        "nodes": 2695,
+        "peak": 11,
+        "tt_hits": 87,
+        "score": 936,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "f5e4",
+            837,
+            9
+          ],
+          [
+            2,
+            "f5e4",
+            843,
+            30
+          ],
+          [
+            3,
+            "f5e4",
+            895,
+            92
+          ],
+          [
+            4,
+            "f5e4",
+            895,
+            145
+          ],
+          [
+            5,
+            "f5e4",
+            936,
+            1099
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.24505841,
+        "dynamic": 324,
+        "allocations": [
+          [
+            3,
+            0.3195822,
+            1588,
+            2,
+            3
+          ],
+          [
+            4,
+            0.19734266,
+            1526,
+            2,
+            3
+          ],
+          [
+            5,
+            0.23072571,
+            1473,
+            2,
+            3
+          ],
+          [
+            6,
+            0.24505841,
+            519,
+            2,
+            3
+          ]
+        ],
+        "probes": 4,
+        "static_hits": 344
+      },
+      "leaves": 1619,
+      "depth": 5,
+      "hits": 1,
+      "cpu_s": 0.09785964300000671,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71919351669483,
+          "unix_ns": 1797707202610945999,
+          "rss_bytes": 148942848,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19404152832,
+          "mem_used_bytes": 16339570688,
+          "mem_free_bytes": 19156365312,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71919470922980,
+          "unix_ns": 1797707202730198555,
+          "rss_bytes": 148942848,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19404095488,
+          "mem_used_bytes": 16339628032,
+          "mem_free_bytes": 19156299776,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.119253497
+      },
+      "actor": "tcfd",
+      "round": 30,
+      "at": 1797707202.730298,
+      "seconds": 0.11896563800110016,
+      "uci": "f5e4",
+      "san": "Kxe4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 31,
+      "at": 1797707212.6365685,
+      "seconds": 9.897824764251709,
+      "uci": "d4f2",
+      "san": "Bf2"
+    },
+    {
+      "search": {
+        "move": "f7f4",
+        "depth": 4,
+        "leaves": 1619,
+        "hits": 2,
+        "learned": 21,
+        "changed": 1,
+        "reads": 21,
+        "nodes": 2852,
+        "peak": 10,
+        "tt_hits": 61,
+        "score": 1479,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "f7f4",
+            1322,
+            81
+          ],
+          [
+            2,
+            "f7f4",
+            1322,
+            152
+          ],
+          [
+            3,
+            "f7f4",
+            1322,
+            382
+          ],
+          [
+            4,
+            "f7f4",
+            1479,
+            593
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.5549621,
+        "dynamic": 202,
+        "allocations": [
+          [
+            3,
+            0.49511611,
+            1466,
+            8,
+            21
+          ],
+          [
+            4,
+            0.46135968,
+            1236,
+            7,
+            21
+          ],
+          [
+            5,
+            0.5549621,
+            1025,
+            8,
+            21
+          ]
+        ],
+        "probes": 3,
+        "static_hits": 560
+      },
+      "leaves": 1619,
+      "depth": 4,
+      "hits": 2,
+      "cpu_s": 0.08055222300001219,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71935040277435,
+          "unix_ns": 1797707218299552559,
+          "rss_bytes": 149069824,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19586461696,
+          "mem_used_bytes": 16157261824,
+          "mem_free_bytes": 19329110016,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71935121249590,
+          "unix_ns": 1797707218380525315,
+          "rss_bytes": 149069824,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19586461696,
+          "mem_used_bytes": 16157261824,
+          "mem_free_bytes": 19329110016,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.080972155
+      },
+      "actor": "tcfd",
+      "round": 31,
+      "at": 1797707218.380626,
+      "seconds": 0.08066245399822947,
+      "uci": "f7f4",
+      "san": "Qf4+"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 32,
+      "at": 1797707225.1425354,
+      "seconds": 6.75171971321106,
+      "uci": "g3h3",
+      "san": "Kh3"
+    },
+    {
+      "search": {
+        "move": "f4f2",
+        "depth": 4,
+        "leaves": 1619,
+        "hits": 3,
+        "learned": 25,
+        "changed": 1,
+        "reads": 25,
+        "nodes": 3047,
+        "peak": 9,
+        "tt_hits": 97,
+        "score": 1476,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "f4f2",
+            1353,
+            92
+          ],
+          [
+            2,
+            "f4f2",
+            1510,
+            161
+          ],
+          [
+            3,
+            "f4f2",
+            1510,
+            359
+          ],
+          [
+            4,
+            "f4f2",
+            1476,
+            754
+          ]
+        ],
+        "budget": 1619,
+        "uncertainty": 0.4083032,
+        "dynamic": 308,
+        "allocations": [
+          [
+            3,
+            0.32507067,
+            1457,
+            7,
+            25
+          ],
+          [
+            4,
+            0.48831273,
+            1259,
+            9,
+            25
+          ],
+          [
+            5,
+            0.4083032,
+            864,
+            7,
+            25
+          ]
+        ],
+        "probes": 3,
+        "static_hits": 657
+      },
+      "leaves": 1619,
+      "depth": 4,
+      "hits": 3,
+      "cpu_s": 0.07599711000000298,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71948225463636,
+          "unix_ns": 1797707231484738140,
+          "rss_bytes": 149069824,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19473043456,
+          "mem_used_bytes": 16270680064,
+          "mem_free_bytes": 19215126528,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71948301840314,
+          "unix_ns": 1797707231561115449,
+          "rss_bytes": 149069824,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19473043456,
+          "mem_used_bytes": 16270680064,
+          "mem_free_bytes": 19215126528,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.076376678
+      },
+      "actor": "tcfd",
+      "round": 32,
+      "at": 1797707231.5612013,
+      "seconds": 0.07611064201046247,
+      "uci": "f4f2",
+      "san": "Qxf2"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 33,
+      "at": 1797707238.600369,
+      "seconds": 7.031805515289307,
+      "uci": "h3g4",
+      "san": "Kg4"
+    },
+    {
+      "search": {
+        "move": "f2g2",
+        "depth": 5,
+        "leaves": 156,
+        "hits": 2,
+        "learned": 32,
+        "changed": 0,
+        "reads": 32,
+        "nodes": 2606,
+        "peak": 5,
+        "tt_hits": 7,
+        "reason": "all_defenses",
+        "score": 99995,
+        "iterations": [],
+        "budget": 1619,
+        "uncertainty": null,
+        "dynamic": 0,
+        "allocations": [],
+        "probes": 0,
+        "static_hits": 0
+      },
+      "leaves": 156,
+      "depth": 5,
+      "hits": 2,
+      "cpu_s": 0.022766544999996086,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71960192164217,
+          "unix_ns": 1797707243451439842,
+          "rss_bytes": 149069824,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19553972224,
+          "mem_used_bytes": 16189751296,
+          "mem_free_bytes": 19295297536,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71960215258292,
+          "unix_ns": 1797707243474533786,
+          "rss_bytes": 149069824,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19553972224,
+          "mem_used_bytes": 16189751296,
+          "mem_free_bytes": 19295297536,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.023094075
+      },
+      "actor": "tcfd",
+      "round": 33,
+      "at": 1797707243.474603,
+      "seconds": 0.02284141900599934,
+      "uci": "f2g2",
+      "san": "Qxg2+"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 34,
+      "at": 1797707250.033161,
+      "seconds": 6.550009489059448,
+      "uci": "g4h5",
+      "san": "Kh5"
+    },
+    {
+      "search": {
+        "move": "e4f5",
+        "depth": 3,
+        "leaves": 59,
+        "hits": 1,
+        "learned": 29,
+        "changed": 1,
+        "reads": 29,
+        "nodes": 71,
+        "peak": 3,
+        "tt_hits": 0,
+        "reason": "all_defenses",
+        "score": 99997,
+        "iterations": [],
+        "budget": 1619,
+        "uncertainty": null,
+        "dynamic": 0,
+        "allocations": [],
+        "probes": 0,
+        "static_hits": 0
+      },
+      "leaves": 59,
+      "depth": 3,
+      "hits": 1,
+      "cpu_s": 0.00636765199999445,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71971868598995,
+          "unix_ns": 1797707255127875060,
+          "rss_bytes": 149069824,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19339399168,
+          "mem_used_bytes": 16404324352,
+          "mem_free_bytes": 19080318976,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71971875423440,
+          "unix_ns": 1797707255134699296,
+          "rss_bytes": 149069824,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19344683008,
+          "mem_used_bytes": 16399040512,
+          "mem_free_bytes": 19085565952,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.006824445
+      },
+      "actor": "tcfd",
+      "round": 34,
+      "at": 1797707255.1347744,
+      "seconds": 0.006595736005692743,
+      "uci": "e4f5",
+      "san": "Kf5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "energy": null,
+      "actor": "agent",
+      "round": 35,
+      "at": 1797707260.980215,
+      "seconds": 5.835803747177124,
+      "uci": "h5h4",
+      "san": "Kh4"
+    },
+    {
+      "search": {
+        "move": "g2g4",
+        "depth": 1,
+        "leaves": 0,
+        "hits": 0,
+        "nodes": 11,
+        "peak": 1,
+        "reason": "terminal",
+        "score": 99999,
+        "iterations": [],
+        "budget": 1619,
+        "uncertainty": null,
+        "dynamic": 0,
+        "allocations": [],
+        "probes": 0,
+        "static_hits": 0
+      },
+      "leaves": 0,
+      "depth": 1,
+      "hits": 0,
+      "cpu_s": 0.0017298549999793522,
+      "joules": null,
+      "meter": {
+        "start": {
+          "pid": 145534,
+          "monotonic_ns": 71982465605791,
+          "unix_ns": 1797707265724881667,
+          "rss_bytes": 149069824,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19513647104,
+          "mem_used_bytes": 16230076416,
+          "mem_free_bytes": 19253854208,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        },
+        "stop": {
+          "pid": 145534,
+          "monotonic_ns": 71982467526953,
+          "unix_ns": 1797707265726801937,
+          "rss_bytes": 149069824,
+          "peak_rss_bytes": 150425600,
+          "mem_total_bytes": 35743723520,
+          "mem_available_bytes": 19513647104,
+          "mem_used_bytes": 16230076416,
+          "mem_free_bytes": 19253854208,
+          "cpu_uj": null,
+          "cpu_max_uj": null,
+          "dram_uj": null,
+          "dram_max_uj": null,
+          "gpu_devices": null,
+          "gpu_uj": null,
+          "gpu_util_percent": null,
+          "vram_used_bytes": null,
+          "vram_total_bytes": null
+        }
+      },
+      "energy": {
+        "cpu_joules": null,
+        "dram_joules": null,
+        "gpu_joules": null,
+        "elapsed_s": 0.001921162
+      },
+      "actor": "tcfd",
+      "round": 35,
+      "at": 1797707265.7268927,
+      "seconds": 0.0017324499931419268,
+      "uci": "g2g4",
+      "san": "Qg4#"
+    }
+  ],
+  "round": 35,
+  "result": "0-1",
+  "termination": "checkmate",
+  "state": "over",
+  "updated": 1797707265.7273195,
+  "waiting_since": 1797707255.1444113
+}

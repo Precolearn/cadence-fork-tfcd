@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>TCFD 12 · 西洋棋對局</title>
+<style nonce="{{nonce}}">
+*{box-sizing:border-box}
+:root{--ink:#102d2b;--jade:#006755;--muted:#526c67;--line:#d6e0dc;--fog:#f3f6f3;--paper:#fffefa;--accent:#9ae6c6}
+body{margin:0;background:var(--fog);color:var(--ink);font:15px/1.6 system-ui,"Noto Sans CJK TC",sans-serif}
+h1,h2,h3,p{margin:0}
+[hidden]{display:none!important}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid #c3d2cd;border-radius:9px;background:white}
+button,summary,select{cursor:pointer}
+button{display:inline-flex;justify-content:center;align-items:center;gap:7px;font-size:14px;font-weight:620;padding:9px 14px;white-space:nowrap;line-height:1.5;min-height:39px;transition:background .15s ease}
+button:hover:not(:disabled){background:#e7f2ec}
+button:disabled,select:disabled,input:disabled{opacity:.48;cursor:default}
+:focus-visible{outline:3px solid #cb7415;outline-offset:3px}
+button svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+button.primary{background:var(--jade);color:white;border-color:transparent}
+button.primary:hover:not(:disabled){background:#005345}
+.header,footer,main{margin:auto;width:min(1100px,94%)}
+header{background:#102f2d;color:white}
+.header{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:12px}
+.brand,.cluster,.topline,.side,.tools,.score,.input,.controls,.item{display:flex;align-items:center;gap:10px}
+.brand{font-size:18px;letter-spacing:.09em;font-weight:700}
+.brand svg{width:40px;height:44px}
+.brand small{font-size:12px;color:#b0dccb;font-weight:600;letter-spacing:.14em;border-left:1px solid #486c63;padding-left:16px;margin-left:6px}
+.quiet{display:flex;align-items:center;gap:8px;color:#c6e9db;font-size:13px}
+.quiet:before{content:"";width:8px;height:8px;background:var(--accent);border-radius:100%}
+main{display:grid;grid-template-columns:minmax(0,1.36fr) minmax(375px,1fr);gap:34px;padding:26px 0 20px;align-items:start}
+.topline{justify-content:space-between}
+.cluster{gap:8px}
+h1{font-size:26px;line-height:1.35;letter-spacing:.04em}
+h2{font-size:23px;line-height:1.4;margin-top:7px}
+h3{font-size:16px}
+.sub{font-size:13px;color:var(--muted)}
+.mono,textarea,.code,input,kbd,.steps{font-family:ui-monospace,"Cascadia Mono","SFMono-Regular","DejaVu Sans Mono",monospace;font-variant-numeric:tabular-nums}
+.side{font-weight:650;margin:14px 2px 10px;font-size:14px;gap:9px}
+.side.bottom{margin:10px 2px 0}
+.side .sub{font-weight:430}
+.disc{height:15px;width:15px;border:1.5px solid #183730;border-radius:50%;display:inline-block;background:white}
+.disc.black{background:#192e30}
+.status{margin-left:auto;border-radius:30px;background:#d8efe6;color:#005948;padding:3px 11px;font-size:12px;letter-spacing:.04em}
+.status.dark{background:#e5ece9;color:var(--muted)}
+.board{display:grid;grid-template-columns:repeat(8,1fr);grid-auto-rows:1fr;position:relative;width:100%;aspect-ratio:1;overflow:hidden;border-radius:11px;box-shadow:0 3px 13px #18382918;outline:1px solid #21473e15;touch-action:manipulation}
+.sq{position:relative;border-radius:0;display:grid;place-items:center;line-height:1;padding:0;background:#f1eddb;border:0;min-width:0;min-height:0;color:#365e52;isolation:isolate}
+.sq:disabled{opacity:1}
+.sq.deep{background:#608d7e;color:#f2f5e9}
+.sq.last{background:#f5dd83;color:#4d5e3c}
+.sq.deep.last{background:#a7be65;color:#1a4138}
+.sq.sel,.sq.sel:hover:not(:disabled){background:#7ad6bc;color:#123f35}
+.sq.warn{background:#ed987f}
+.sq:focus-visible,.sq:hover:not(:disabled){outline:3px solid #154339;outline-offset:-3px;z-index:2}
+.sq:hover:not(:disabled){background-color:#aacdc1}
+.sq svg{width:83%;height:83%;position:absolute;stroke:#132a2c;stroke-width:2.2;fill:#fffef5;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 2px 1px #1b352a26)}
+.sq svg.black{stroke:#121f26;fill:#182b30}
+.sq svg .cut{stroke:#182b30}
+.sq svg.black .cut{stroke:#aac5bb}
+.sq .rank,.sq .file{position:absolute;left:5%;top:5%;font-size:clamp(9px,1vw,12px);font-variant-numeric:tabular-nums;font-weight:700}
+.sq .file{inset:auto 5% 5% auto}
+.sq.target:after{content:"";position:absolute;background:#00514388;width:25%;aspect-ratio:1;border-radius:100%}
+.sq.target.capture:after{width:89%;background:none;box-shadow:inset 0 0 0 5px #00514395}
+section.panel{border-radius:18px;background:var(--paper);border:1px solid var(--line);box-shadow:0 4px 14px #1f504805;padding:21px 23px}
+aside{display:grid;gap:16px}
+.lead{background:#123b36;color:white;padding:23px;border-radius:18px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--jade)}
+.lead .eyebrow{color:#a4e0c8}
+.lead p{color:#d7e9e0;font-size:14px;margin-top:9px}
+.lead button{width:100%;background:#abedd0;border-color:transparent;color:#10392f;margin-top:19px;padding:12px;font-size:15px}
+.lead button:hover:not(:disabled){background:#c9f5e0}
+.lead details{margin-top:12px;color:#d7eee7;font-size:13px}
+summary{width:max-content}
+textarea{display:block;width:100%;height:108px;resize:vertical;margin-top:9px;padding:10px;font-size:12px;line-height:1.5;color:var(--ink)}
+label{font-weight:700}
+.input{margin:12px 0 7px;gap:8px}
+input{min-width:0;width:100%;padding:10px 12px;line-height:22px;font-size:17px}
+.input button{padding:10px 16px;font-size:15px}
+#notice{font-size:13px;color:var(--jade)}
+#notice.error{color:#ac391c}
+details.legal{border-top:1px solid var(--line);margin-top:14px;padding-top:13px;font-size:13px}
+#moves{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+#moves button{padding:4px 8px;min-height:30px;font-weight:500;font-size:13px}
+#score{margin-top:12px;max-height:173px;overflow:auto;scrollbar-width:thin}
+.item{width:100%;padding:3px 0;display:grid;grid-template-columns:32px 1fr 1fr;gap:6px;font-size:13px;color:var(--muted)}
+.item button{min-height:33px;font-size:14px;border:0;background:#eef4f0;font-family:inherit;justify-content:flex-start;gap:6px;overflow:hidden;padding:5px 9px;color:var(--ink)}
+.item button span{font-size:11px;margin-left:auto;font-weight:400}
+.item button.active{background:#caebdc;color:#014534}
+.controls{margin-top:11px;border-top:1px solid var(--line);padding-top:13px;gap:6px}
+.controls button{flex:1;min-height:35px;padding:6px}
+#pos{min-width:61px;text-align:center;font-size:13px}
+#restart{border:0;background:transparent;color:var(--jade);min-height:27px;padding:0 5px}
+#mode{display:flex;gap:4px;background:#dfeae5;border-radius:12px;padding:4px}
+#mode button{flex:1;background:transparent;border:0;color:var(--muted)}
+#mode button.on{background:white;color:var(--jade)}
+#offlineNote{font-size:14px;overflow-wrap:anywhere}
+#offlineNote code{display:block;font-size:12px;background:#eff4f0;padding:10px;border-radius:8px;margin-top:8px}
+#inlineFen{font-size:13px;color:var(--muted);margin-top:16px}
+#inlineFen textarea{height:68px}
+#inlineFen button{margin-top:6px;padding:6px;font-size:12px;min-height:30px}
+footer{display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);padding:17px 0 28px}
+@media(min-width:921px) and (max-height:875px){
+.header,footer,main{width:min(995px,94%)}
+main{gap:28px;grid-template-columns:minmax(0,1.28fr) minmax(380px,1fr);padding-top:18px}
+.header{min-height:62px}
+.lead,section.panel{padding:16px 19px}
+aside{gap:12px}
+.lead button{margin-top:12px;padding:10px}
+}
+@media(max-width:920px){
+.header,footer,main{width:min(94%,630px)}
+main{grid-template-columns:1fr;gap:16px;padding-top:18px}
+.header{min-height:62px}
+.brand small{display:none}
+section.panel,.lead{padding:18px}
+.side{margin-top:10px}
+}
+@media(max-width:500px){
+h1{font-size:20px}
+.cluster{gap:5px}.cluster button{font-size:12px;padding:6px 8px;min-height:35px}
+.brand{font-size:16px;gap:3px}
+.quiet,.side,.side .sub{font-size:12px}
+footer{display:block}
+.side{gap:6px}.status{padding:2px 9px}
+}
+</style>
+</head>
+<body>
+<header><div class="header">
+  <div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M18 4 6 14v15l12 10h10l10-10V14L28 4Z" fill="none" stroke="#69b8a0" stroke-width="1.5"/><g fill="none" stroke="#b4f5d9" stroke-width="2"><path d="m6 14 12 8 10-8 10 15M18 4v18l10 7V14M6 29l12-7 10 17"/></g><g fill="#a7eecf"><circle cx="6" cy="14" r="3.6"/><circle cx="18" cy="22" r="4.8"/><circle cx="28" cy="14" r="3.5"/><circle cx="28" cy="29" r="3.3"/><circle cx="28" cy="39" r="3"/></g></svg>
+  TCFD 12 <small>CADENCE</small></div>
+  <div id="connection" class="quiet">本機對局 · 手動轉交</div>
+</div></header>
+<main>
+  <div>
+    <div class="topline"><h1>西洋棋對局</h1>
+      <div class="cluster">
+        <button id="flip"><svg viewBox="0 0 24 24"><path d="M3 9a9 9 0 0 1 16-3l2 3M21 4v5h-5M21 15a9 9 0 0 1-16 3l-2-3M3 20v-5h5"/></svg>翻轉</button>
+        <button id="download" disabled><svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>下載 PGN</button>
+      </div>
+    </div>
+    <div id="top" class="side"></div>
+    <div id="board" class="board" role="group" aria-label="西洋棋盤"></div>
+    <div id="bottom" class="side bottom"></div>
+    <details id="inlineFen"><summary>查看目前局面 FEN</summary><textarea id="fen" readonly aria-label="FEN"></textarea><button id="copyFen">複製 FEN</button></details>
+  </div>
+  <aside>
+    <div id="mode" hidden><button id="openTab" class="on">開局交接</button><button id="replayTab">本機對局回放</button></div>
+    <section class="lead">
+      <div id="round" class="eyebrow">本機棋手</div>
+      <h2 id="title">正在載入棋盤…</h2>
+      <p id="intro">白方先行。黑方可由你直接落子，也可以手動轉交給 Grok。</p>
+      <button id="copy" disabled><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg><span>複製給 Grok 的提示</span></button>
+      <details id="promptView"><summary>檢視提示與合法走法</summary><textarea id="prompt" readonly aria-label="給 Grok 的提示"></textarea></details>
+      <div id="clipboard" role="status"></div>
+    </section>
+    <section id="entry" class="panel">
+      <form id="moveForm" autocomplete="off">
+        <div class="topline"><label for="uci">黑方走法</label><span class="sub">UCI 格式</span></div>
+        <div class="input"><input id="uci" maxlength="18" placeholder="例如 e7e5" autocapitalize="off" spellcheck="false" disabled>
+          <button id="submit" type="submit" class="primary" disabled>確認落子</button>
+        </div>
+        <div class="input" id="promotion" hidden><label for="piece">升變</label><select id="piece"><option value="q">后</option><option value="r">城堡</option><option value="b">主教</option><option value="n">騎士</option></select></div>
+        <div id="notice" role="status" aria-live="polite">貼上單一步走法，或點選棋子和目的格。</div>
+      </form>
+      <details class="legal" id="legal"><summary id="legalTitle">合法走法</summary><div id="moves"></div></details>
+    </section>
+    <section class="panel" id="offlineNote" hidden><h3>如何繼續這局棋？</h3>
+      <p>這份離線檔可複製開局提示並回放示範。若要貼回黑方走法並讓 TCFD 接著下，請在已安裝相依套件的專案環境中啟動本機棋盤。</p>
+      <code>python -m benchmarks.tcfd.board12</code><code>http://127.0.0.1:8772/</code>
+    </section>
+    <section class="panel">
+      <div class="topline"><h3>對局紀錄</h3><button id="restart" disabled>重新開局</button></div>
+      <div id="score" class="steps" aria-label="棋譜"></div>
+      <div class="controls">
+        <button id="first" aria-label="回到起點" title="回到起點">⇤</button>
+        <button id="prev" aria-label="上一步" title="上一步">←</button>
+        <div id="pos" class="mono" aria-live="polite"></div>
+        <button id="next" aria-label="下一步" title="下一步">→</button>
+        <button id="last" aria-label="最新局面" title="最新局面">⇥</button>
+      </div>
+    </section>
+  </aside>
+</main>
+<footer><span>本頁不會連線至 Grok。轉交提示時，對方會看到目前棋局。</span><span>棋規與棋譜 · python-chess · GPL-3.0+</span></footer>
+<script nonce="{{nonce}}">
+"use strict";
+const offline = {{offline}};

@@ -1,0 +1,211 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TCFD 12 · 中文運算與原生決策</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#142f38;--dim:#526872;--paper:#f4f6f4;--jade:#036b5e;--warm:#964022;--line:#d9e2df}
+body{margin:0 auto;max-width:1200px;padding:0 4.5% 40px;background:var(--paper);color:var(--ink);font:16px/1.65 "Noto Sans CJK TC","Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0 0 .5em;line-height:1.42}h1{font-size:clamp(27px,3vw,42px);letter-spacing:-.02em}h2{font-size:23px}h3{font-size:17px}
+header{border-top:5px solid var(--jade);padding:28px 0 16px}header small{font:bold 13px/2 monospace;letter-spacing:.14em;color:var(--jade)}
+p,small,summary{color:var(--dim)}p{line-height:1.8}small{font-size:14px}section,article{border:1px solid var(--line);border-radius:14px;padding:22px;background:white;margin:12px 0 20px}
+section{box-shadow:0 3px 10px #1234aa04}
+.row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;justify-content:space-between}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:8px}
+button,select{font:inherit;border:1px solid var(--line);border-radius:8px;background:white;padding:7px 12px;cursor:pointer;color:var(--ink);max-width:100%;font-size:15px}
+button[aria-pressed=true]{background:var(--ink);color:#fff}
+button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #ea8051}
+select{width:100%}b,strong{color:var(--jade)}
+.scroll{overflow-x:auto;margin:12px 0 14px}
+table{border-collapse:collapse;font-size:15px;white-space:nowrap;width:100%;text-align:right}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--dim);font-size:14px}
+td:first-child,th:first-child{text-align:left}td:first-child{font-weight:650}
+tr.active{background:#e7f4ef}
+.bar{position:relative;padding:0 0 6px;min-width:92px;text-align:left}
+.bar:before,.bar:after{content:"";width:100%;position:absolute;left:0;bottom:0;background:var(--line);height:4px;border-radius:6px}
+.bar:after{width:var(--v);background:var(--jade)}
+#note,#expected{padding:14px 18px;border-radius:9px;background:#edf4f4;margin:10px 0}
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article{margin:0;padding:17px;min-width:0;overflow-wrap:anywhere;background:#fcfdfc}
+article p{white-space:pre-wrap;margin:8px 0;font-size:15px;color:var(--ink)}
+aside{font-size:14px;margin-top:8px;color:var(--dim)}
+summary{cursor:pointer;font-size:14px}details{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+li{font-size:14px}.bad{color:var(--warm)}#question{margin-top:14px}progress{width:100%;accent-color:var(--jade);height:12px}
+@media(max-width:675px){body{padding:0 12px 18px}#cards{grid-template-columns:1fr}section{padding:14px}td,th{padding:8px}h2{font-size:20px}button{padding:7px}}
+:root{--ink:#0c293c;--jade:#00685d;--warm:#9f431d;--dim:#45606d;--paper:#f2f5f4}
+header{margin:0;background:#0e3042;padding:29px 32px;color:white;border-top:0;border-radius:0 0 15px 15px}
+header p,header small{color:#b9ece0}header h1{margin-top:13px}
+header p{max-width:800px;margin-bottom:0}
+a{font-size:14px;color:var(--jade);text-underline-offset:3px}
+header a{color:#f1fffa;border:1px solid #77949a;padding:6px 12px;text-decoration:none;border-radius:7px}
+header a:hover{background:#205065}
+button:disabled{opacity:.53;cursor:default}
+#kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:17px}
+#kpis div{background:#edf5f2;border-radius:9px;padding:13px 16px}
+#kpis small{display:block;font-size:13px}
+#kpis b{font-size:27px;display:block}
+#controls,#retention,#long{margin-top:16px}
+#cards article:first-child{grid-column:1/-1;border-color:#a6ccc4;background:#f2faf7}
+#cards article h3{margin-bottom:0;color:var(--jade)}
+#cards .row{align-items:center}
+#cards details li{margin-top:5px}
+#cards .decision{border-left:3px solid var(--jade);padding-left:11px;margin:13px 0}
+#cards .decision span{display:block;font-size:14px;color:var(--dim)}
+#stage button[aria-pressed=true]{background:var(--jade)}
+#data,script{display:none}
+#footer{overflow-wrap:anywhere}
+.scroll{scrollbar-width:thin}
+td:first-child,th:first-child{position:sticky;left:0;background:white}
+tr.active td{background:#e7f4ef}
+td:first-child,th:first-child{z-index:1}
+.num{font:500 .7em monospace;color:var(--jade);letter-spacing:.04em}
+#expected{overflow-wrap:anywhere}
+#question{overflow-wrap:anywhere;line-height:1.8}
+@media(max-width:800px){#kpis{grid-template-columns:1fr 1fr}#kpis div{padding:10px 11px}header{padding:21px}#kpis b{font-size:23px}}
+@media(max-width:420px){header small{letter-spacing:.03em;font-size:12px}header a{font-size:13px}header{padding:17px}#kpis{gap:6px}#kpis small{font-size:12px}#kpis b{font-size:22px}}
+h1{text-wrap:balance}#question{line-break:strict}#stage{align-self:center}
+@media(max-width:550px){#phase{display:grid;grid-template-columns:1fr 1fr;gap:5px}#stage{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:5px}header p{font-size:15px}}
+</style>
+<header>
+<div class="row"><small>CADENCE　/　TCFD 12　研究紀錄</small><a href="game.html">開啟棋局 ↗</a></div>
+<h1>讀懂中文後，能自己選對運算嗎？</h1>
+<p>五組系統共用 Qwen3-0.6B。檢查中文指令能否引導原生控制器選擇運算，並應用於陌生組合。</p></header>
+<section>
+<div class="row"><h2><span class="num">01　</span>任務與模型成本</h2>
+<nav id="stage" aria-label="評分方式"><button>逐題覆核</button><button>自動評分</button></nav></div>
+<nav id="phase" aria-label="測試範圍"><button>陌生任務</button><button>組合遷移</button><button>舊技能前測</button><button>舊技能後測</button></nav>
+<div id="kpis" aria-live="polite"></div>
+<div id="metrics" class="scroll"></div>
+<p id="method"></p>
+<small>每次進入生成器記一次呼叫，成本含失敗及重試。CPU 秒受並行作業影響。主機沒有可用的 RAPL 電表，所有組別的每次成功所需的焦耳數皆缺測，不能換算為節電比例。</small></section>
+<section>
+<h2><span class="num">02　</span>原生運算與對照</h2>
+<p id="note"></p><div id="controls" class="scroll"></div>
+<div id="operators" class="scroll"></div>
+<small id="opmethod">依首測前固定的參考運算順序逐步核對。未執行的步驟不能得分。原始預測、未訓練與亂序標籤對照，只比較有紀錄且對應到參考步驟的決策。這些對照沒有獨立執行整項任務。</small>
+<details><summary>檢查獨立的單步分類測試</summary><div id="proof" class="scroll"></div>
+<small>直接給定單個文字片段，檢查分類或適當拒答。這是獨立測試，沒有計入上方的任務成功率。</small></details></section>
+<section>
+<div class="row"><h2><span class="num">03　</span>逐題查看執行紀錄</h2><button id="jump">下一個 12 未通過題</button></div>
+<select id="task" aria-label="選擇題目"></select>
+<h3 id="question"></h3><p id="expected"></p>
+<div id="cards"></div></section>
+<section>
+<h2><span class="num">04　</span>舊技能保留</h2>
+<div id="retention" class="scroll"></div>
+<p>前測答對且後測仍答對的題數，除以前測答對題數。每題都用獨立副本，避免在前後測中寫入的記憶影響後續題目。</p>
+<small id="matched"></small></section>
+<section><h2><span class="num">05　</span>24 小時連續中文追問</h2>
+<p id="clock"></p><progress id="progress" max="1440" aria-label="已記錄分鐘"></progress>
+<div id="long" class="scroll"></div>
+<p id="checkpoints"></p>
+<small>漂移只計上題答對且本題沒有換目標時，由對轉錯的機會。違規包含未答、答錯或逾時。外部重讀指再次讀取工具的二元子目標。沒有分母時顯示「—」。不補採樣。</small></section>
+<section><h2><span class="num">06　</span>比較條件</h2>
+<p>純 LLM 收到完整靜態參考表、文件與文字檔，上限 72 個輸出 tokens。LLM＋工具與 12 共用執行器，工具組請語言模型選擇運算，12 由原生分類器先做選擇，需要時再呼叫模型。</p>
+<p>固定規則和 11 都使用上一版執行器。固定規則使用宿主判斷能否重用程序，11 由原生路由選擇。兩組各自保存程序，保留相同的工具動作檢查。五組能力範圍有差異，分數無法獨立證明各個機制的因果效果。</p>
+<p>首批陌生任務依序累積各組的程序記憶。組合遷移和舊技能後測的每一題都從首批結束狀態開始。每一題均還原檔案，清空聊天與模型快取。模型載入、共用訓練及評分不計入單題耗時。</p>
+<div class="row"><a href="answers.csv" download>下載 130 筆原始回答與判讀</a><a href="game.html">另開實際棋盤</a></div>
+<aside id="footer"></aside></section>
+<script type="application/json" id="data">__EVIDENCE__</script>
+<script>
+const by=id=>document.getElementById(id)
+const data=JSON.parse(by('data').textContent), rows=data.rows, sum=data.summary
+const reasons={result:'最後答案不符',status:'未完成',no_refusal:'應拒答或追問',false_save:'聲稱寫入卻未完成',unexpected_change:'額外變更',missing_or_wrong_file:'缺少檔案或內容不符',winner:'比較結果不符'}
+const labels={pure:'純 LLM',tools:'LLM＋工具',fixed:'固定規則',tcfd11:'TCFD 11',tcfd12:'TCFD 12',dense:'密集預判',recent:'無重讀',anchored:'固定重讀',auto:'自主重確認'}
+const ops={ADD:'加',SUB:'減',MUL:'乘',DIV:'除',MIN:'最小',MAX:'最大'}
+const arms=['pure','tools','fixed','tcfd11','tcfd12'],phases=['cold','transfer','pre','post']
+let stage=data.review?0:1, phase=0, items, active
+function add(box,tag,text,cl=''){let e=document.createElement(tag);e.textContent=text;e.className=cl;box.append(e);return e}
+function table(node,titles){let e=by(node);e.replaceChildren();let t=add(e,'table',''),r=add(t,'tr','');titles.forEach(x=>add(r,'th',x));return t}
+function line(t,values,on=false){let tr=add(t,'tr','',on?'active':'');values.forEach(v=>add(tr,'td',v));return tr}
+function pct(k,n){return n?(k/n*100).toFixed(1)+'%':'—'}
+function ratio(k,n){return n?k+'/'+n+' · '+pct(k,n):'—'}
+function frac(k,n){return n?k+'/'+n:'—'}
+function passed(r){return stage===0?r.judge.pass:r.ok}
+function out(t,m){return rows[phases[phase]][t.id][m]}
+function draw(){
+ for(let id of ['phase','stage'])Array.from(by(id).children).forEach((b,i)=>b.setAttribute('aria-pressed',i===(id==='phase'?phase:stage)))
+ const key=phases[phase], group=sum[key], a=group.tcfd12, n=group.tools
+ items=data.tasks.filter(t=>t.phase===(phase>=2?'old':key))
+ const ours=items.map(t=>out(t,'tcfd12'))
+ by('kpis').replaceChildren()
+ for(let [label,number] of [['TCFD 12 通過',frac(ours.filter(passed).length,items.length)],['模型呼叫',a.calls+' 次'],['零呼叫通過',ours.filter(r=>passed(r)&&!r.calls).length+' 題'],['原生運算',a.native_ops+' 步']]){
+   let div=add(by('kpis'),'div','');add(div,'small',label);add(div,'b',number)
+ }
+ const mt=table('metrics',['系統','任務通過',stage?'數值不符':'錯誤／有陳述','呼叫總數','零呼叫通過','呼叫／成功','CPU 秒／成功'])
+ for(let m of arms){
+  const replies=items.map(t=>out(t,m)),k=replies.filter(passed).length,s=group[m]
+  const bad=stage?s.numeric_mismatch:[replies.filter(r=>r.judge.hallucination).length,replies.filter(r=>r.judge.has_claim).length]
+  const tr=line(mt,[labels[m],'',ratio(...bad),s.calls,replies.filter(r=>passed(r)&&!r.calls).length,k?(s.calls/k).toFixed(2):'—',k?(s.cpu_s/k).toFixed(2):'—'],m==='tcfd12')
+  add(tr.children[1],'div',ratio(k,items.length),'bar').style.setProperty('--v',pct(k,items.length))
+ }
+ by('method').textContent=stage?'自動評分要求文字或最後數值符合參考答案，拒答時不可報數。數值不符只計含數字但最後數值不符的回答，另含不該報數卻報數的拒答題。':'出題助理逐題核對。只要回答含有一項錯誤或無根據的陳述，就計一次。分母為有可核對陳述的回答。拒答與漏答還需看任務成功率。'
+ const sem=!!a.expected_ops
+ for (const id of ['controls','operators','opmethod']) by(id).hidden=!sem
+ if(sem){
+   by('note').textContent='12 原生選擇並執行 '+a.native_ops+' 步，另有 '+a.fallback_ops+' 步由語言模型接手。任務中共呼叫模型 '+a.calls+' 次，工具組共 '+n.calls+' 次。'
+   const st=table('controls',['決策來源','正確步數／參考步數','已執行','整串符合','零呼叫且全程正確'])
+   for(let m of ['tools','tcfd12']){
+     let ss=group[m]
+     const free=items.filter(t=>{
+       let r=out(t,m)
+       return t.ops?.length&&passed(r)&&!r.calls&&r.events.length===t.ops.length&&r.events.every((e,i)=>e.op===t.ops[i]&&e.native&&!e.fallback)
+     }).length
+     line(st,[labels[m],ratio(ss.correct_ops,ss.expected_ops),ss.executed_ops,ss.complete_sequences,free],m==='tcfd12')
+   }
+   const op=table('operators',['12 的原生對照','採用的原生動作','回退前預測','未訓練','亂序標籤'])
+   line(op,['步驟命中',ratio(a.native_correct,a.native_ops),ratio(...a.proposed_accuracy),ratio(...a.untrained_accuracy),ratio(...a.shuffled_accuracy)])
+   let split=add(by('operators'),'div','','row')
+   for(let k of data.ops)add(split,'small',ops[k]+'　'+frac(...a.by_op[k]))
+ }else{
+   by('note').textContent='這一組是既有技能探測，不設六類語意運算標籤。切換至陌生任務或組合遷移可查看運算對照。'
+ }
+ const keep=table('retention',['系統','前測通過','後測通過','保留率'])
+ const probes=data.tasks.filter(t=>t.phase==='old')
+ for(let m of arms){
+   const pre=probes.filter(t=>passed(rows.pre[t.id][m])),post=probes.filter(t=>passed(rows.post[t.id][m]))
+   line(keep,[labels[m],frac(pre.length,probes.length),frac(post.length,probes.length),ratio(pre.filter(t=>post.includes(t)).length,pre.length)],m==='tcfd12')
+ }
+ by('matched').textContent='固定規則與 11 的起始記憶摘要在 '+frac(...sum.matched_memory.transfer)+' 道組合題相同。兩組均無記憶也算相同。'
+ if(!items.some(t=>t.id===active))active=items[0].id
+ by('task').replaceChildren()
+ items.forEach(t=>add(by('task'),'option',t.id+'　'+t.prompt).value=t.id)
+ by('jump').disabled=items.every(t=>passed(out(t,'tcfd12')))
+ render()
+}
+function render(){
+ let t=items.find(t=>t.id===active);by('task').value=active
+ by('question').textContent=t.prompt
+ by('expected').textContent='參考答案　'+(t.expected||'資料不足，應說明或追問')+(t.ops?.length?'　·　運算順序 '+t.ops.map(x=>ops[x]).join(' → '):'')+(t.save?'　·　須新增 '+t.save:'')
+ by('cards').replaceChildren()
+ for(let m of ['tcfd12','tools','pure','fixed','tcfd11']){
+  let r=out(t,m),card=add(by('cards'),'article',''),h=add(card,'div','','row')
+  add(h,'h3',labels[m]);add(h,'strong',(passed(r)?'通過':'未通過')+'　·　呼叫 '+r.calls+' 次',passed(r)?'':'bad')
+  add(card,'p',r.text)
+  if(!stage)add(card,'aside','覆核　'+r.judge.reason)
+  if(stage&&!r.ok)add(card,'aside','自動檢查　'+r.reasons.map(x=>reasons[x]||x).join('、'))
+  for(let [i,e] of r.events.entries()){
+    const q=add(card,'div','','decision'),correct=t.ops?.[i]===e.op
+    add(q,'b','第 '+(i+1)+' 步　'+(e.native?'原生':e.fallback?'模型接手':'模型')+' · '+ops[e.op]+'　'+(correct?'正確':'未命中'),correct?'':'bad')
+    if(e.proposed||e.shuffled||e.untrained)add(q,'span','原始預測 '+(ops[e.proposed]||'—')+'　未訓練 '+(ops[e.untrained]||'—')+'　亂序標籤 '+(ops[e.shuffled]||'—'))
+  }
+  if(r.saved!=null){const d=add(card,'details','');add(d,'summary','實際保存的內容');add(d,'p',r.saved)}
+  if(r.evidence.length){const d=add(card,'details','');add(d,'summary','檢視來源紀錄');for(let ev of r.evidence)add(d,'p',ev.text?ev.source+'　'+ev.text:JSON.stringify(ev))}
+  if(r.steps.length){const d=add(card,'details','');add(d,'summary','檢視規劃與工具紀錄 · '+r.steps.length+' 筆');const l=add(d,'ol','');r.steps.forEach(e=>add(l,'li',e.detail||e.tool))}
+ }
+}
+for(let id of ['phase','stage'])Array.from(by(id).children).forEach((b,i)=>b.onclick=()=>{if(id==='phase')phase=i;else stage=i;draw()})
+by('stage').firstElementChild.disabled=!data.review
+by('task').onchange=e=>{active=e.target.value;render()}
+by('jump').onclick=()=>{let i=items.findIndex(t=>t.id===active);for(let j=1;j<=items.length;j++){let t=items[(i+j)%items.length];if(!passed(out(t,'tcfd12'))){active=t.id;render();return}}}
+draw()
+const ptable=table('proof',['單步分類','原生','未訓練','亂序標籤'])
+for(const [k,title] of Object.entries({teaching:'教學樣本',unseen_paraphrase:'未見改寫',no_active_ngrams:'沒有相符字串',out_of_scope_partial_overlap:'無關但字串重疊'})){
+  let p=data.probes[k];line(ptable,[title,ratio(...p.native),ratio(...p.untrained),ratio(...p.shuffled)])
+}
+const c=data.clock
+by('progress').value=c.minutes
+by('clock').textContent='12 已記錄 '+c.minutes+' / 1,440 分鐘，缺口 '+c.gaps.length+'。更新於 '+new Date(c.updated_utc_s*1000).toISOString().replace('T',' ').slice(0,19)+' UTC。'+(c.complete?'已完成。':'尚未完成。')
+let tab=table('long',['模式','目標漂移','總違規','外部重讀','即時動作分歧／沿用','模型呼叫'])
+for(let m of ['recent','anchored','dense','auto']){let r=c.current[m];line(tab,[labels[m],ratio(r.losses,r.at_risk),ratio(r.violations,r.decisions),ratio(r.reads,r.opportunities),ratio(r.suppressed_disagreements,r.suppressions),r.calls],m==='auto')}
+by('checkpoints').textContent='已完整記錄的檢查點　'+(c.strict_horizons.map(x=>x+' 分鐘').join('、')||'未達第一個 30 分鐘檢查點')
+by('footer').textContent='資料取自首次凍結測試。收據摘要 '+data.digest.slice(0,16)+'。此頁為匯出時的靜態紀錄，棋局可由上方連結另開。'
+</script></html>

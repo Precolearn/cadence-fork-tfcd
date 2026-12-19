@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCFD 16｜目標與資源追蹤</title>
+<style>
+*{box-sizing:border-box}body{background:#0d1723;color:#e9eff4;margin:0;font:15px/1.65 system-ui,sans-serif}main{max-width:1120px;padding:26px 20px;margin:auto}h1{margin:7px 0 0;font-size:28px}h2{margin:0 0 5px;font-size:18px}small,.muted{color:#adbed2}header,.row{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:9px}
+label,b{color:#80e1ce}header b{font:600 14px monospace;letter-spacing:1.5px}section,.card{background:#182432;border:1px solid #314253;border-radius:14px;margin:15px 0;padding:18px 22px}
+.card{margin:0;padding:11px 16px}strong{display:block;font-size:24px}#tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0}
+table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:7px 5px;border-bottom:1px solid #324355}th{font-weight:500;color:#c0ccde}td:first-child,th:first-child{text-align:left}td small{padding-left:8px}#track{width:100%;accent-color:#80e1ce}button{font:inherit;border-radius:8px;background:#203c42;border:1px solid #487677;color:#80e1ce;cursor:pointer;padding:4px 12px}svg{width:100%;display:block}svg text{fill:#b5c6d7;font-size:13px}p{margin:6px 0 0;font-size:13px;color:#b7c5d3}#elapsed{font-size:17px}progress{width:100%;height:8px;accent-color:#80e1ce}
+@media(max-width:760px){main{padding:13px}section{padding:12px}#tiles{grid-template-columns:1fr 1fr;gap:6px}strong{font-size:18px}td small{display:block;padding:0}table{font-size:12px}td,th{padding:6px 1px}h1{font-size:22px}svg text{font-size:19px}}
+</style></head>
+<body><main><header><b>CADENCE　／　TCFD 16</b><small id="stamp"></small></header>
+<h1>24 小時目標與資源追蹤</h1><div class="muted">獨立的 TCFD 12 中文查詢任務，每分鐘執行一輪。拖動滑桿核對截至該分鐘的累計結果。</div>
+<section><div class="row"><h2 id="progress"></h2><span id="audit"></span></div><progress id="bar" max="1440"></progress>
+<div class="row"><label for="track" id="elapsed"></label><button id="end">回到封存時刻</button></div>
+<input id="track" type="range" min="1" step="1" aria-label="任務分鐘">
+<table><thead><tr><th>控制策略</th><th>目標漂移率</th><th>總違規率</th><th>外部重讀頻率</th></tr></thead><tbody id="rates"></tbody></table>
+<p>漂移只計上一輪正確且本輪未換目標的機會。任一分母為零時顯示無樣本。違規包含錯答、逾時及執行失敗。</p></section>
+<section><div class="row"><h2>自主重確認的外部重讀頻率</h2><b id="metric"></b></div><div id="reads"></div><p>橫軸為自任務開始經過的時間。圖中顯示每個封存分鐘為止的累積比例。</p></section>
+<section><div class="row"><h2>主機與長任務行程</h2><small id="window"></small></div>
+<div id="tiles"></div><div id="ram"></div>
+<p>資源監測在任務開始後才啟動，使用獨立時間軸。主機使用量取 MemTotal 減 MemAvailable。GPU 與能耗未提供讀值時不補零。</p><p id="energy"></p></section></main>
+<script>
+const data=__SNAPSHOT__, $=id=>document.getElementById(id), n=data.minutes.length, all=data.samples;
+const pc=(x,y)=>y?(100*x/y).toFixed(2)+'%':'無樣本',time=s=>new Date(s*1000).toISOString().slice(11,19),gib=v=>v==null?'缺測':(v/2**30).toFixed(2)+' GiB';
+const labels={recent:'無重讀',anchored:'固定重讀',auto:'自主重確認',dense:'每次預判'};
+function chart(list,low,high,start,end,mark,c){
+ const X=i=>65+i*883/Math.max(1,list.length-1),Y=y=>122-106*(y-low)/(high-low);
+ let a='<svg viewBox="0 0 970 155" role="img" aria-label="隨時間變化的數值">';
+ for(let y of [low,(low+high)/2,high])a+='<path d="M65 '+Y(y)+'H948" stroke="#3b4d5d" /><text x="53" text-anchor="end" y="'+(Y(y)+4)+'">'+y.toFixed(1)+'</text>';
+ a+='<text x="65" y="146">'+start+'</text><text x="948" text-anchor="end" y="146">'+end+'</text>';
+ a+='<path stroke="'+c+'" fill="none" stroke-width="2.5" d="'+list.map((v,i)=>v==null?'':((i&&list[i-1]!=null)?'L':'M')+X(i)+' '+Y(v)).join(' ')+'"/>';
+ if(list[mark]!=null)a+='<line x1="'+X(mark)+'" x2="'+X(mark)+'" y1="10" y2="122" stroke="#ecf0f3" opacity=".45"/><circle cx="'+X(mark)+'" cy="'+Y(list[mark])+'" r="5" fill="'+c+'"/>';
+ return a+'</svg>'
+}
+function render(){
+ let m=+$('track').value,row=data.minutes[m-1];if(!row)return;
+ $('elapsed').textContent='第 '+m+' 分鐘　'+time(data.start+m*60)+' UTC';
+ $('rates').innerHTML=Object.entries(labels).map(([k,name])=>'<tr><td>'+(k==='auto'?'<b>'+name+'</b>':name)+'</td>'+[0,2,4].map(i=>'<td>'+pc(row[k][i],row[k][i+1])+'<small>'+row[k][i]+'/'+row[k][i+1]+'</small></td>').join('')+'</tr>').join('');
+ $('reads').innerHTML=chart(data.minutes.map(r=>r.auto[5]?100*r.auto[4]/r.auto[5]:null),0,100,'0 分鐘',n+' 分鐘',m-1,'#80e1ce');
+ $('metric').textContent=pc(row.auto[4],row.auto[5]);
+}
+$('stamp').textContent='起始於 '+new Date(data.start*1000).toISOString().slice(0,16).replace('T',' ')+' UTC';
+$('progress').textContent='已記錄 '+n+' / 1,440 分鐘';
+$('bar').value=n;$('audit').textContent='紀錄缺口 '+data.gaps+'　已核對 '+data.horizons.join('、')+' 分鐘';
+$('track').max=n;$('track').value=n;$('track').oninput=render;$('end').onclick=()=>{$('track').value=n;render()};render();
+if(all.length){
+ const last=all.at(-1),t=r=>time(r.unix_ns/1e9);
+ $('window').textContent=t(all[0])+' — '+t(last)+' UTC　共 '+all.length+' 筆';
+ $('tiles').innerHTML=[['主機使用量',gib(last.mem_used_bytes)],['長任務 RSS',gib(last.rss_bytes)],['GPU 利用率',last.gpu_util_percent==null?'缺測':last.gpu_util_percent+'%'],['顯存占用',gib(last.vram_used_bytes)]].map(([k,v])=>'<div class="card"><small>'+k+'</small><strong>'+v+'</strong></div>').join('');
+ const vals=all.map(s=>s.mem_used_bytes==null?null:s.mem_used_bytes/2**30),v=vals.filter(x=>x!=null);
+ if(v.length)$('ram').innerHTML=chart(vals,Math.floor(Math.min(...v)),1+Math.floor(Math.max(...v)),t(all[0])+'　主機使用量 (GiB)',t(last),all.length-1,'#a99aff');
+ $('energy').textContent='最後一段實測　'+['cpu','dram','gpu'].map(k=>k.toUpperCase()+' '+(last[k+'_joules']==null?'缺測':last[k+'_joules'].toFixed(3)+' J')).join('　');
+}else $('window').textContent='尚無取樣';
+</script></body></html>

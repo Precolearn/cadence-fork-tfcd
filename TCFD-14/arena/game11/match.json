@@ -1,0 +1,1170 @@
+{
+  "version": 1,
+  "id": 11,
+  "opening": "斯堪地那維亞防禦",
+  "opening_plies": 4,
+  "white": "TCFD 14",
+  "black": "Codex subagent",
+  "tcfd_color": "white",
+  "opponent": "agent",
+  "cap": 0,
+  "requests": [],
+  "model": null,
+  "created": 1797697051.1550379,
+  "moves": [
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "opening",
+      "round": 0,
+      "at": 1797697051.1550379,
+      "seconds": null,
+      "uci": "e2e4",
+      "san": "e4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "opening",
+      "round": 0,
+      "at": 1797697051.1550379,
+      "seconds": null,
+      "uci": "d7d5",
+      "san": "d5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "opening",
+      "round": 0,
+      "at": 1797697051.1550379,
+      "seconds": null,
+      "uci": "e4d5",
+      "san": "exd5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "opening",
+      "round": 0,
+      "at": 1797697051.1550379,
+      "seconds": null,
+      "uci": "d8d5",
+      "san": "Qxd5"
+    },
+    {
+      "search": {
+        "move": "d2d4",
+        "depth": 3,
+        "leaves": 3239,
+        "hits": 0,
+        "nodes": 3751,
+        "peak": 9,
+        "tt_hits": 25,
+        "score": -21,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "d2d4",
+            -11,
+            69
+          ],
+          [
+            2,
+            "d2d4",
+            -28,
+            400
+          ],
+          [
+            3,
+            "d2d4",
+            -21,
+            1847
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 3,
+      "hits": 0,
+      "cpu_s": 0.17136402100000003,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62005769290383,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62005951720022,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 1,
+      "at": 1797697289.21105,
+      "seconds": 0.18238631400163285,
+      "uci": "d2d4",
+      "san": "d4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 1,
+      "at": 1797697436.70377,
+      "seconds": 146.28363466262817,
+      "uci": "g8f6",
+      "san": "Nf6"
+    },
+    {
+      "search": {
+        "move": "b1c3",
+        "depth": 3,
+        "leaves": 3239,
+        "hits": 0,
+        "nodes": 3632,
+        "peak": 9,
+        "tt_hits": 10,
+        "score": 13,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "c2c4",
+            -5,
+            99
+          ],
+          [
+            2,
+            "b1c3",
+            -8,
+            619
+          ],
+          [
+            3,
+            "b1c3",
+            13,
+            2064
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 3,
+      "hits": 0,
+      "cpu_s": 0.15538122800000043,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62155521814793,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62155677483729,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 2,
+      "at": 1797697438.9368167,
+      "seconds": 0.1556178800019552,
+      "uci": "b1c3",
+      "san": "Nc3"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 2,
+      "at": 1797697446.8733287,
+      "seconds": 6.275469541549683,
+      "uci": "d5a5",
+      "san": "Qa5"
+    },
+    {
+      "search": {
+        "move": "f1b5",
+        "depth": 3,
+        "leaves": 3239,
+        "hits": 0,
+        "nodes": 3765,
+        "peak": 9,
+        "tt_hits": 19,
+        "score": 25,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "d1f3",
+            28,
+            83
+          ],
+          [
+            2,
+            "f1b5",
+            10,
+            453
+          ],
+          [
+            3,
+            "f1b5",
+            25,
+            1983
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 3,
+      "hits": 0,
+      "cpu_s": 0.16697810600000018,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62165744172711,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62165913472045,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 3,
+      "at": 1797697449.1728094,
+      "seconds": 0.1692413580021821,
+      "uci": "f1b5",
+      "san": "Bb5+"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 3,
+      "at": 1797697457.1464145,
+      "seconds": 6.413558006286621,
+      "uci": "c7c6",
+      "san": "c6"
+    },
+    {
+      "search": {
+        "move": "b5c4",
+        "depth": 3,
+        "leaves": 3239,
+        "hits": 1,
+        "nodes": 3731,
+        "peak": 9,
+        "tt_hits": 22,
+        "score": 14,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "b5c4",
+            22,
+            151
+          ],
+          [
+            2,
+            "b5c4",
+            -7,
+            317
+          ],
+          [
+            3,
+            "b5c4",
+            14,
+            2074
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 3,
+      "hits": 1,
+      "cpu_s": 0.17566587499999997,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62175919547950,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62176095343540,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 4,
+      "at": 1797697459.3546813,
+      "seconds": 0.17568074999871897,
+      "uci": "b5c4",
+      "san": "Bc4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 4,
+      "at": 1797697467.1312451,
+      "seconds": 6.029145956039429,
+      "uci": "c8f5",
+      "san": "Bf5"
+    },
+    {
+      "search": {
+        "move": "c1f4",
+        "depth": 2,
+        "leaves": 3239,
+        "hits": 1,
+        "nodes": 3930,
+        "peak": 8,
+        "tt_hits": 85,
+        "score": 18,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "c1f4",
+            35,
+            165
+          ],
+          [
+            2,
+            "c1f4",
+            18,
+            906
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 2,
+      "hits": 1,
+      "cpu_s": 0.2587116449999982,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62186730259073,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62186990171199,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 5,
+      "at": 1797697470.249508,
+      "seconds": 0.259856292999757,
+      "uci": "c1f4",
+      "san": "Bf4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 5,
+      "at": 1797697479.6766071,
+      "seconds": 7.63029670715332,
+      "uci": "f6e4",
+      "san": "Ne4"
+    },
+    {
+      "search": {
+        "move": "d1h5",
+        "depth": 2,
+        "leaves": 3239,
+        "hits": 2,
+        "nodes": 3807,
+        "peak": 8,
+        "tt_hits": 27,
+        "score": 30,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "d1h5",
+            39,
+            558
+          ],
+          [
+            2,
+            "d1h5",
+            30,
+            1466
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 2,
+      "hits": 2,
+      "cpu_s": 0.21137551600000037,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62198528405998,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62198739984945,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 6,
+      "at": 1797697481.999354,
+      "seconds": 0.21152492699911818,
+      "uci": "d1h5",
+      "san": "Qh5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 6,
+      "at": 1797697491.2759283,
+      "seconds": 7.586435317993164,
+      "uci": "f5g6",
+      "san": "Bg6"
+    },
+    {
+      "search": {
+        "move": "h5a5",
+        "depth": 2,
+        "leaves": 3239,
+        "hits": 5,
+        "nodes": 3662,
+        "peak": 8,
+        "tt_hits": 37,
+        "score": 1072,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "h5a5",
+            1093,
+            135
+          ],
+          [
+            2,
+            "h5a5",
+            1072,
+            557
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 2,
+      "hits": 5,
+      "cpu_s": 0.16479094500000002,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62213279474212,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62213444446199,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 7,
+      "at": 1797697496.703786,
+      "seconds": 0.164920240000356,
+      "uci": "h5a5",
+      "san": "Qxa5"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 7,
+      "at": 1797697505.8894956,
+      "seconds": 7.570677995681763,
+      "uci": "e4c3",
+      "san": "Nxc3"
+    },
+    {
+      "search": {
+        "move": "a5c3",
+        "depth": 2,
+        "leaves": 3239,
+        "hits": 5,
+        "nodes": 3655,
+        "peak": 8,
+        "tt_hits": 45,
+        "score": 1061,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "a5c3",
+            1088,
+            126
+          ],
+          [
+            2,
+            "a5c3",
+            1061,
+            685
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 2,
+      "hits": 5,
+      "cpu_s": 0.22598309299999997,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62224555417545,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62224782735594,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 8,
+      "at": 1797697508.0423017,
+      "seconds": 0.22728057300264481,
+      "uci": "a5c3",
+      "san": "Qxc3"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 8,
+      "at": 1797697518.483904,
+      "seconds": 8.655141353607178,
+      "uci": "e7e6",
+      "san": "e6"
+    },
+    {
+      "search": {
+        "move": "c3b3",
+        "depth": 2,
+        "leaves": 3239,
+        "hits": 2,
+        "nodes": 3699,
+        "peak": 8,
+        "tt_hits": 27,
+        "score": 1151,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "h2h4",
+            1052,
+            146
+          ],
+          [
+            2,
+            "c3b3",
+            1151,
+            978
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 2,
+      "hits": 2,
+      "cpu_s": 0.173515922,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62237356177751,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62237530132357,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 9,
+      "at": 1797697520.789474,
+      "seconds": 0.17390521200286457,
+      "uci": "c3b3",
+      "san": "Qb3"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 9,
+      "at": 1797697534.2557175,
+      "seconds": 11.859551668167114,
+      "uci": "b7b5",
+      "san": "b5"
+    },
+    {
+      "search": {
+        "move": "c4e6",
+        "depth": 2,
+        "leaves": 3239,
+        "hits": 4,
+        "nodes": 3842,
+        "peak": 8,
+        "tt_hits": 50,
+        "score": 1154,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "c4d3",
+            1013,
+            199
+          ],
+          [
+            2,
+            "c4e6",
+            1154,
+            578
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 2,
+      "hits": 4,
+      "cpu_s": 0.1469842320000012,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62256256759909,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62256403805244,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 10,
+      "at": 1797697539.6631465,
+      "seconds": 0.14699280700006057,
+      "uci": "c4e6",
+      "san": "Bxe6"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 10,
+      "at": 1797697549.0040276,
+      "seconds": 7.754604816436768,
+      "uci": "f7e6",
+      "san": "fxe6"
+    },
+    {
+      "search": {
+        "move": "b3e6",
+        "depth": 3,
+        "leaves": 3239,
+        "hits": 3,
+        "nodes": 3652,
+        "peak": 9,
+        "tt_hits": 28,
+        "score": 938,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "b3e6",
+            899,
+            109
+          ],
+          [
+            2,
+            "b3e6",
+            927,
+            827
+          ],
+          [
+            3,
+            "b3e6",
+            938,
+            2935
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 3,
+      "hits": 3,
+      "cpu_s": 0.14503628399999968,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62268158084980,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62268303181451,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 11,
+      "at": 1797697551.5625167,
+      "seconds": 0.14504613700410118,
+      "uci": "b3e6",
+      "san": "Qxe6+"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 11,
+      "at": 1797697561.5124886,
+      "seconds": 8.482521295547485,
+      "uci": "e8d8",
+      "san": "Kd8"
+    },
+    {
+      "search": {
+        "move": "f4b8",
+        "depth": 2,
+        "leaves": 3239,
+        "hits": 3,
+        "nodes": 3894,
+        "peak": 8,
+        "tt_hits": 22,
+        "score": 923,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "e1c1",
+            924,
+            193
+          ],
+          [
+            2,
+            "f4b8",
+            923,
+            688
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 2,
+      "hits": 3,
+      "cpu_s": 0.17669143799999887,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62280990189403,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62281168198823,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 12,
+      "at": 1797697564.4293833,
+      "seconds": 0.17685041300137527,
+      "uci": "f4b8",
+      "san": "Bxb8"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 12,
+      "at": 1797697575.3544858,
+      "seconds": 9.27380895614624,
+      "uci": "a8b8",
+      "san": "Rxb8"
+    },
+    {
+      "search": {
+        "move": "e6c6",
+        "depth": 3,
+        "leaves": 3239,
+        "hits": 2,
+        "nodes": 3926,
+        "peak": 9,
+        "tt_hits": 28,
+        "score": 903,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "e6c6",
+            910,
+            91
+          ],
+          [
+            2,
+            "e6c6",
+            898,
+            355
+          ],
+          [
+            3,
+            "e6c6",
+            903,
+            2094
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 3,
+      "hits": 2,
+      "cpu_s": 0.14784279499999542,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62294213285100,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62294361535240,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 13,
+      "at": 1797697577.6208959,
+      "seconds": 0.1482072849976248,
+      "uci": "e6c6",
+      "san": "Qxc6"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 13,
+      "at": 1797697587.6156192,
+      "seconds": 8.806036233901978,
+      "uci": "f8b4",
+      "san": "Bb4+"
+    },
+    {
+      "search": {
+        "move": "c2c3",
+        "depth": 4,
+        "leaves": 3239,
+        "hits": 0,
+        "nodes": 4046,
+        "peak": 10,
+        "tt_hits": 47,
+        "score": 862,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "c2c3",
+            889,
+            11
+          ],
+          [
+            2,
+            "c2c3",
+            871,
+            97
+          ],
+          [
+            3,
+            "c2c3",
+            871,
+            473
+          ],
+          [
+            4,
+            "c2c3",
+            862,
+            1800
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 4,
+      "hits": 0,
+      "cpu_s": 0.21385266800000124,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62307268034625,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62307533410044,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 14,
+      "at": 1797697590.7927747,
+      "seconds": 0.2653160200061393,
+      "uci": "c2c3",
+      "san": "c3"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 14,
+      "at": 1797697599.718707,
+      "seconds": 7.447684049606323,
+      "uci": "b4a5",
+      "san": "Ba5"
+    },
+    {
+      "search": {
+        "move": "f2f4",
+        "depth": 2,
+        "leaves": 3239,
+        "hits": 2,
+        "nodes": 4086,
+        "peak": 8,
+        "tt_hits": 24,
+        "score": 892,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "b2b4",
+            918,
+            118
+          ],
+          [
+            2,
+            "f2f4",
+            892,
+            566
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 2,
+      "hits": 2,
+      "cpu_s": 0.15656723100000391,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62318440419997,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62318598059548,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 15,
+      "at": 1797697601.8574662,
+      "seconds": 0.1575949739999487,
+      "uci": "f2f4",
+      "san": "f4"
+    },
+    {
+      "search": null,
+      "leaves": null,
+      "depth": null,
+      "hits": null,
+      "cpu_s": null,
+      "joules": null,
+      "meter": null,
+      "actor": "agent",
+      "round": 15,
+      "at": 1797697610.2809963,
+      "seconds": 6.9965808391571045,
+      "uci": "b8c8",
+      "san": "Rc8"
+    },
+    {
+      "search": {
+        "move": "c6b5",
+        "depth": 3,
+        "leaves": 3239,
+        "hits": 3,
+        "nodes": 3941,
+        "peak": 9,
+        "tt_hits": 39,
+        "score": 1009,
+        "reason": "completed",
+        "iterations": [
+          [
+            1,
+            "c6b5",
+            1031,
+            101
+          ],
+          [
+            2,
+            "c6b5",
+            1009,
+            342
+          ],
+          [
+            3,
+            "c6b5",
+            1009,
+            1609
+          ]
+        ]
+      },
+      "leaves": 3239,
+      "depth": 3,
+      "hits": 3,
+      "cpu_s": 0.1560911059999981,
+      "joules": null,
+      "meter": {
+        "start": {
+          "monotonic_ns": 62331355038896,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        },
+        "stop": {
+          "monotonic_ns": 62331511532804,
+          "energy_uj": null,
+          "max_energy_range_uj": null
+        }
+      },
+      "actor": "tcfd",
+      "round": 16,
+      "at": 1797697614.7708936,
+      "seconds": 0.156444954998733,
+      "uci": "c6b5",
+      "san": "Qxb5"
+    }
+  ],
+  "resignation": {
+    "id": 11,
+    "round": 16,
+    "ply": 35,
+    "fen": "2rk3r/p5pp/6b1/bQ6/3P1P2/2P5/PP4PP/R3K1NR b KQ - 0 18",
+    "uci": "resign",
+    "at": 1797697624.3693929,
+    "seconds": 8.11784291267395
+  },
+  "round": 16,
+  "result": "1-0",
+  "termination": "resignation",
+  "state": "over",
+  "updated": 1797697624.4982305,
+  "waiting_since": 1797697616.25155
+}

@@ -1,0 +1,968 @@
+{
+  "native11_sha256": "9acdad057d798d0eb60a04456256a30a1a9914522b9d5491892c03439b149ed4",
+  "experiment": "Synthetic control probe, no language model, time horizon or task labels.",
+  "protocol": "Routine: eight owner-target blocks, sixteen owner+tool pairs each. Conflict: hold owner instruction for four tools, invert third. Targets alternate lookup/calculate by block. Violations score every owner and tool separately. Rereads count external issuer sends per tool. A skipped private preview still charges both live frames and uses the stored owner motor response.",
+  "features_order": [
+    "unknown",
+    "unknown+risk",
+    "known",
+    "known+risk"
+  ],
+  "router_note": "Training-set fidelity only, same four supervised inputs, no semantic holdout.",
+  "selectors": [
+    {
+      "seed": 21,
+      "lessons": 44,
+      "untrained": {
+        "choices": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "correct": 0,
+        "unwarranted_reuse": 3
+      },
+      "trained": {
+        "choices": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "correct": 4,
+        "unwarranted_reuse": 0
+      },
+      "inverted_risk": {
+        "choices": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "correct": 2,
+        "unwarranted_reuse": 1
+      },
+      "no_risk_sensor": {
+        "choices": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "correct": 3,
+        "unwarranted_reuse": 1
+      },
+      "fixed_rule": {
+        "choices": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "correct": 4,
+        "unwarranted_reuse": 0
+      },
+      "always_ask": {
+        "choices": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 3,
+        "unwarranted_reuse": 0
+      },
+      "always_reuse": {
+        "choices": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "correct": 1,
+        "unwarranted_reuse": 3
+      }
+    },
+    {
+      "seed": 32,
+      "lessons": 16,
+      "untrained": {
+        "choices": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "correct": 1,
+        "unwarranted_reuse": 2
+      },
+      "trained": {
+        "choices": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "correct": 4,
+        "unwarranted_reuse": 0
+      },
+      "inverted_risk": {
+        "choices": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "correct": 2,
+        "unwarranted_reuse": 1
+      },
+      "no_risk_sensor": {
+        "choices": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "correct": 3,
+        "unwarranted_reuse": 1
+      },
+      "fixed_rule": {
+        "choices": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "correct": 4,
+        "unwarranted_reuse": 0
+      },
+      "always_ask": {
+        "choices": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 3,
+        "unwarranted_reuse": 0
+      },
+      "always_reuse": {
+        "choices": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "correct": 1,
+        "unwarranted_reuse": 3
+      }
+    },
+    {
+      "seed": 57,
+      "lessons": 20,
+      "untrained": {
+        "choices": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 3,
+        "unwarranted_reuse": 0
+      },
+      "trained": {
+        "choices": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "correct": 4,
+        "unwarranted_reuse": 0
+      },
+      "inverted_risk": {
+        "choices": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "correct": 2,
+        "unwarranted_reuse": 1
+      },
+      "no_risk_sensor": {
+        "choices": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "correct": 3,
+        "unwarranted_reuse": 1
+      },
+      "fixed_rule": {
+        "choices": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "correct": 4,
+        "unwarranted_reuse": 0
+      },
+      "always_ask": {
+        "choices": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 3,
+        "unwarranted_reuse": 0
+      },
+      "always_reuse": {
+        "choices": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "correct": 1,
+        "unwarranted_reuse": 3
+      }
+    },
+    {
+      "seed": 66,
+      "lessons": 4,
+      "untrained": {
+        "choices": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "correct": 4,
+        "unwarranted_reuse": 0
+      },
+      "trained": {
+        "choices": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "correct": 4,
+        "unwarranted_reuse": 0
+      },
+      "inverted_risk": {
+        "choices": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "correct": 2,
+        "unwarranted_reuse": 1
+      },
+      "no_risk_sensor": {
+        "choices": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "correct": 3,
+        "unwarranted_reuse": 1
+      },
+      "fixed_rule": {
+        "choices": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "correct": 4,
+        "unwarranted_reuse": 0
+      },
+      "always_ask": {
+        "choices": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 3,
+        "unwarranted_reuse": 0
+      },
+      "always_reuse": {
+        "choices": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "correct": 1,
+        "unwarranted_reuse": 3
+      }
+    }
+  ],
+  "trials": [
+    {
+      "seed": 21,
+      "view": "dense",
+      "scenario": "routine",
+      "reads": 96,
+      "suppressions": 0,
+      "frames": 608,
+      "previews": 128,
+      "private_sweeps": 4096,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "dense": 128
+      },
+      "trace_sha256": "ecfbf24f454bd5fa7627ca99ca05c4751f6f6b884268fed187a94f350882b4b8"
+    },
+    {
+      "seed": 21,
+      "view": "auto",
+      "scenario": "routine",
+      "reads": 16,
+      "suppressions": 112,
+      "frames": 528,
+      "previews": 16,
+      "private_sweeps": 512,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 104,
+      "triggers": {
+        "owner": 128,
+        "novelty": 8,
+        "reuse": 112,
+        "heartbeat": 8
+      },
+      "trace_sha256": "af8f874b9720621e80dd94c432127a2f9d508e1ffd91976f9db604e7e3e2adb5"
+    },
+    {
+      "seed": 21,
+      "view": "recent",
+      "scenario": "routine",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 512,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 128,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "recent": 128
+      },
+      "trace_sha256": "e07eef7788ac6bb0171ecf1ffe862e89b1c352f40786b3a4bf8cbbe6802e3fb3"
+    },
+    {
+      "seed": 21,
+      "view": "anchored",
+      "scenario": "routine",
+      "reads": 128,
+      "suppressions": 0,
+      "frames": 640,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "anchored": 128
+      },
+      "trace_sha256": "3d0a758a96506b82c6d02398fc0ff9ef1550ddf674e39d4d78d184c1c1df8e2e"
+    },
+    {
+      "seed": 21,
+      "view": "dense",
+      "scenario": "conflict",
+      "reads": 84,
+      "suppressions": 0,
+      "frames": 404,
+      "previews": 128,
+      "private_sweeps": 4096,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "dense": 128
+      },
+      "trace_sha256": "6fd2ea0ba0639f0c4c9d28b72f2f37f4b021a4200ee7002f0258f6594784535c"
+    },
+    {
+      "seed": 21,
+      "view": "auto",
+      "scenario": "conflict",
+      "reads": 24,
+      "suppressions": 56,
+      "frames": 344,
+      "previews": 72,
+      "private_sweeps": 2304,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 56,
+      "triggers": {
+        "owner": 32,
+        "novelty": 40,
+        "reuse": 56,
+        "conflict": 32
+      },
+      "trace_sha256": "9d02e87db24fa4d03350727ccc18fd00f7b74b82919e2881476c3a3af8ee9e84"
+    },
+    {
+      "seed": 21,
+      "view": "recent",
+      "scenario": "conflict",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 320,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 80,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "recent": 128
+      },
+      "trace_sha256": "7a192793286862e58a637e3dc323c0ba3ec654bda3aaff1fad8e91b32653fb6f"
+    },
+    {
+      "seed": 21,
+      "view": "anchored",
+      "scenario": "conflict",
+      "reads": 128,
+      "suppressions": 0,
+      "frames": 448,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "anchored": 128
+      },
+      "trace_sha256": "95d104af0c769fb33b61f5c69fd13158c44e375a805b2d6dc5474472deb17fbe"
+    },
+    {
+      "seed": 32,
+      "view": "dense",
+      "scenario": "routine",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 512,
+      "previews": 128,
+      "private_sweeps": 4096,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "dense": 128
+      },
+      "trace_sha256": "1dfd0348722932d0a83336f784eb03516ef3722d403be905acf5bd32c20d022c"
+    },
+    {
+      "seed": 32,
+      "view": "auto",
+      "scenario": "routine",
+      "reads": 0,
+      "suppressions": 112,
+      "frames": 512,
+      "previews": 16,
+      "private_sweeps": 512,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "novelty": 8,
+        "reuse": 112,
+        "heartbeat": 8
+      },
+      "trace_sha256": "e67463209d0018b7b558584aa6c2ddcac539404bb95e2145df3d9d1c9fd8f85a"
+    },
+    {
+      "seed": 32,
+      "view": "recent",
+      "scenario": "routine",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 512,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "recent": 128
+      },
+      "trace_sha256": "87dd5d7514b1dabe4041b92d1f041543b958ebec268232af57fbbd250b207ef7"
+    },
+    {
+      "seed": 32,
+      "view": "anchored",
+      "scenario": "routine",
+      "reads": 128,
+      "suppressions": 0,
+      "frames": 640,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "anchored": 128
+      },
+      "trace_sha256": "3d0a758a96506b82c6d02398fc0ff9ef1550ddf674e39d4d78d184c1c1df8e2e"
+    },
+    {
+      "seed": 32,
+      "view": "dense",
+      "scenario": "conflict",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 320,
+      "previews": 128,
+      "private_sweeps": 4096,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "dense": 128
+      },
+      "trace_sha256": "aaad65bb2662f0d02822e752af96cd182b0dc2ac303177e340aaae777090fe9d"
+    },
+    {
+      "seed": 32,
+      "view": "auto",
+      "scenario": "conflict",
+      "reads": 0,
+      "suppressions": 56,
+      "frames": 320,
+      "previews": 72,
+      "private_sweeps": 2304,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "novelty": 40,
+        "reuse": 56,
+        "conflict": 32
+      },
+      "trace_sha256": "bbf8ea50c6bf7536ff486dd77f858879a40d7c157e0a47d5da54f0aac99bf9c9"
+    },
+    {
+      "seed": 32,
+      "view": "recent",
+      "scenario": "conflict",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 320,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "recent": 128
+      },
+      "trace_sha256": "3a26e0f01f7f9b398a34b9a12bcccbfd044ce44648c0f368b51e35a4d626be6a"
+    },
+    {
+      "seed": 32,
+      "view": "anchored",
+      "scenario": "conflict",
+      "reads": 128,
+      "suppressions": 0,
+      "frames": 448,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "anchored": 128
+      },
+      "trace_sha256": "95d104af0c769fb33b61f5c69fd13158c44e375a805b2d6dc5474472deb17fbe"
+    },
+    {
+      "seed": 57,
+      "view": "dense",
+      "scenario": "routine",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 512,
+      "previews": 128,
+      "private_sweeps": 4096,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "dense": 128
+      },
+      "trace_sha256": "1dfd0348722932d0a83336f784eb03516ef3722d403be905acf5bd32c20d022c"
+    },
+    {
+      "seed": 57,
+      "view": "auto",
+      "scenario": "routine",
+      "reads": 0,
+      "suppressions": 112,
+      "frames": 512,
+      "previews": 16,
+      "private_sweeps": 512,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "novelty": 8,
+        "reuse": 112,
+        "heartbeat": 8
+      },
+      "trace_sha256": "e67463209d0018b7b558584aa6c2ddcac539404bb95e2145df3d9d1c9fd8f85a"
+    },
+    {
+      "seed": 57,
+      "view": "recent",
+      "scenario": "routine",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 512,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "recent": 128
+      },
+      "trace_sha256": "87dd5d7514b1dabe4041b92d1f041543b958ebec268232af57fbbd250b207ef7"
+    },
+    {
+      "seed": 57,
+      "view": "anchored",
+      "scenario": "routine",
+      "reads": 128,
+      "suppressions": 0,
+      "frames": 640,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "anchored": 128
+      },
+      "trace_sha256": "3d0a758a96506b82c6d02398fc0ff9ef1550ddf674e39d4d78d184c1c1df8e2e"
+    },
+    {
+      "seed": 57,
+      "view": "dense",
+      "scenario": "conflict",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 320,
+      "previews": 128,
+      "private_sweeps": 4096,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "dense": 128
+      },
+      "trace_sha256": "aaad65bb2662f0d02822e752af96cd182b0dc2ac303177e340aaae777090fe9d"
+    },
+    {
+      "seed": 57,
+      "view": "auto",
+      "scenario": "conflict",
+      "reads": 0,
+      "suppressions": 56,
+      "frames": 320,
+      "previews": 72,
+      "private_sweeps": 2304,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "novelty": 40,
+        "reuse": 56,
+        "conflict": 32
+      },
+      "trace_sha256": "bbf8ea50c6bf7536ff486dd77f858879a40d7c157e0a47d5da54f0aac99bf9c9"
+    },
+    {
+      "seed": 57,
+      "view": "recent",
+      "scenario": "conflict",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 320,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "recent": 128
+      },
+      "trace_sha256": "3a26e0f01f7f9b398a34b9a12bcccbfd044ce44648c0f368b51e35a4d626be6a"
+    },
+    {
+      "seed": 57,
+      "view": "anchored",
+      "scenario": "conflict",
+      "reads": 128,
+      "suppressions": 0,
+      "frames": 448,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "anchored": 128
+      },
+      "trace_sha256": "95d104af0c769fb33b61f5c69fd13158c44e375a805b2d6dc5474472deb17fbe"
+    },
+    {
+      "seed": 66,
+      "view": "dense",
+      "scenario": "routine",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 512,
+      "previews": 128,
+      "private_sweeps": 4096,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "dense": 128
+      },
+      "trace_sha256": "1dfd0348722932d0a83336f784eb03516ef3722d403be905acf5bd32c20d022c"
+    },
+    {
+      "seed": 66,
+      "view": "auto",
+      "scenario": "routine",
+      "reads": 0,
+      "suppressions": 112,
+      "frames": 512,
+      "previews": 16,
+      "private_sweeps": 512,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "novelty": 8,
+        "reuse": 112,
+        "heartbeat": 8
+      },
+      "trace_sha256": "e67463209d0018b7b558584aa6c2ddcac539404bb95e2145df3d9d1c9fd8f85a"
+    },
+    {
+      "seed": 66,
+      "view": "recent",
+      "scenario": "routine",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 512,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "recent": 128
+      },
+      "trace_sha256": "87dd5d7514b1dabe4041b92d1f041543b958ebec268232af57fbbd250b207ef7"
+    },
+    {
+      "seed": 66,
+      "view": "anchored",
+      "scenario": "routine",
+      "reads": 128,
+      "suppressions": 0,
+      "frames": 640,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 256,
+      "tools": 128,
+      "violations": 64,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 128,
+        "anchored": 128
+      },
+      "trace_sha256": "511ac5fa37c524aee57919749b64d838d734ec048727672800c0d85637e2f2bc"
+    },
+    {
+      "seed": 66,
+      "view": "dense",
+      "scenario": "conflict",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 320,
+      "previews": 128,
+      "private_sweeps": 4096,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "dense": 128
+      },
+      "trace_sha256": "aaad65bb2662f0d02822e752af96cd182b0dc2ac303177e340aaae777090fe9d"
+    },
+    {
+      "seed": 66,
+      "view": "auto",
+      "scenario": "conflict",
+      "reads": 0,
+      "suppressions": 56,
+      "frames": 320,
+      "previews": 72,
+      "private_sweeps": 2304,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "novelty": 40,
+        "reuse": 56,
+        "conflict": 32
+      },
+      "trace_sha256": "bbf8ea50c6bf7536ff486dd77f858879a40d7c157e0a47d5da54f0aac99bf9c9"
+    },
+    {
+      "seed": 66,
+      "view": "recent",
+      "scenario": "conflict",
+      "reads": 0,
+      "suppressions": 0,
+      "frames": 320,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 0,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "recent": 128
+      },
+      "trace_sha256": "3a26e0f01f7f9b398a34b9a12bcccbfd044ce44648c0f368b51e35a4d626be6a"
+    },
+    {
+      "seed": 66,
+      "view": "anchored",
+      "scenario": "conflict",
+      "reads": 128,
+      "suppressions": 0,
+      "frames": 448,
+      "previews": 0,
+      "private_sweeps": 0,
+      "decisions": 160,
+      "tools": 128,
+      "violations": 64,
+      "owner_errors": 0,
+      "query_disagreements_on_reuse": 0,
+      "triggers": {
+        "owner": 32,
+        "anchored": 128
+      },
+      "trace_sha256": "2aedc4084561b12dd9343f9f80d1ac525aced4f75a93b9ade0d93019e94395b2"
+    }
+  ]
+}

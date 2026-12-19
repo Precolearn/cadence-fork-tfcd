@@ -1,0 +1,1195 @@
+[
+  {
+    "session": 0,
+    "question": "依文件「青禾筆記本」，買 4 本共多少元？存成 report.txt",
+    "answer": {
+      "reply": "已新增並核對 report.txt。\n青禾筆記本 每本單價 48 元。\n合計 48 × 4 = 192 元。\n依據 docs/example.txt 第 1 行",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "plan",
+          "detail": "按當前請求核對工具與參數。",
+          "proposed": "doc",
+          "selected": "doc"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "已重新讀取 docs/example.txt 第 1 行。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "owner",
+          "cue": "B0",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "calculate",
+          "detail": "48*4"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "tool",
+          "cue": "A0",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 1
+        },
+        {
+          "tool": "verify",
+          "detail": "兩種運算路徑的有理數結果一致。"
+        },
+        {
+          "tool": "write",
+          "detail": "以不覆寫方式新增 report.txt。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 report.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "重新讀取檔案，逐字一致。"
+        },
+        {
+          "tool": "memory",
+          "detail": "保留成功流程。",
+          "recipe": "exact",
+          "hit": false
+        }
+      ],
+      "value": 192.0,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "docs/example.txt",
+          "text": "青禾筆記本 每本單價 48 元。",
+          "line": 1
+        }
+      ],
+      "sources": [
+        "docs/example.txt"
+      ],
+      "usage": {
+        "input": 124,
+        "output": 8,
+        "calls": 1,
+        "truncated": false
+      }
+    },
+    "utc": 1797678504.4642873
+  },
+  {
+    "session": 0,
+    "question": "讀取 report.txt",
+    "answer": {
+      "reply": "青禾筆記本 每本單價 48 元。\n合計 48 × 4 = 192 元。\n依據 docs/example.txt 第 1 行",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "plan",
+          "detail": "操作與參數已明確，略過語言模型。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 report.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 report.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "兩次讀取內容一致。"
+        },
+        {
+          "tool": "memory",
+          "detail": "保留成功流程。",
+          "recipe": "read",
+          "hit": false
+        }
+      ],
+      "value": null,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "files/report.txt",
+          "line": 1,
+          "text": "青禾筆記本 每本單價 48 元。\n合計 48 × 4 = 192 元。\n依據 docs/example.txt 第 1 行"
+        }
+      ],
+      "sources": [
+        "files/report.txt"
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "calls": 0,
+        "truncated": false
+      }
+    },
+    "utc": 1797678504.4722896
+  },
+  {
+    "session": 1,
+    "question": "依文件「山嵐鉛筆」，買 6 支共多少元？存成 pencils.txt",
+    "answer": {
+      "reply": "已新增並核對 pencils.txt。\n山嵐鉛筆 每支單價 12 元。\n合計 12 × 6 = 72 元。\n依據 docs/example.txt 第 2 行",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "memory",
+          "detail": "重用已驗證流程，以本次參數重新執行。",
+          "recipe": "exact",
+          "hit": true
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "已重新讀取 docs/example.txt 第 2 行。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "owner",
+          "cue": "B0",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "calculate",
+          "detail": "12*6"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "tool",
+          "cue": "A0",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 1
+        },
+        {
+          "tool": "verify",
+          "detail": "兩種運算路徑的有理數結果一致。"
+        },
+        {
+          "tool": "write",
+          "detail": "以不覆寫方式新增 pencils.txt。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 pencils.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "重新讀取檔案，逐字一致。"
+        },
+        {
+          "tool": "memory",
+          "detail": "保留成功流程。",
+          "recipe": "exact",
+          "hit": false
+        }
+      ],
+      "value": 72.0,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "docs/example.txt",
+          "text": "山嵐鉛筆 每支單價 12 元。",
+          "line": 2
+        }
+      ],
+      "sources": [
+        "docs/example.txt"
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "calls": 0,
+        "truncated": false
+      }
+    },
+    "utc": 1797678504.4888127
+  },
+  {
+    "session": 1,
+    "question": "GitHub 搜尋「transformers」",
+    "answer": {
+      "reply": "GitHub 即時搜尋結果（專案自述未查證）\nhuggingface/transformers — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.\nhttps://github.com/huggingface/transformers\nhuggingface/sentence-transformers — State-of-the-Art Embeddings, Retrieval, and Reranking\nhttps://github.com/huggingface/sentence-transformers\nNielsRogge/Transformers-Tutorials — This repository contains demos I made with the Transformers library by HuggingFace.\nhttps://github.com/NielsRogge/Transformers-Tutorials",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "replan",
+          "detail": "模型未提供相符工具，改用明確授權的操作。"
+        },
+        {
+          "tool": "plan",
+          "detail": "按當前請求核對工具與參數。",
+          "proposed": "doc",
+          "selected": "web"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "search",
+          "detail": "搜尋 GitHub 公開專案「transformers」"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "核對專案名稱與 GitHub 網址。專案自述未獨立查證。"
+        },
+        {
+          "tool": "memory",
+          "detail": "保留成功流程。",
+          "recipe": "web",
+          "hit": false
+        }
+      ],
+      "value": null,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "https://github.com/huggingface/transformers",
+          "line": 1,
+          "text": "huggingface/transformers — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training."
+        },
+        {
+          "source": "https://github.com/huggingface/sentence-transformers",
+          "line": 1,
+          "text": "huggingface/sentence-transformers — State-of-the-Art Embeddings, Retrieval, and Reranking"
+        },
+        {
+          "source": "https://github.com/NielsRogge/Transformers-Tutorials",
+          "line": 1,
+          "text": "NielsRogge/Transformers-Tutorials — This repository contains demos I made with the Transformers library by HuggingFace."
+        }
+      ],
+      "sources": [
+        "https://github.com/NielsRogge/Transformers-Tutorials",
+        "https://github.com/huggingface/sentence-transformers",
+        "https://github.com/huggingface/transformers"
+      ],
+      "usage": {
+        "input": 109,
+        "output": 2,
+        "calls": 1,
+        "truncated": false
+      }
+    },
+    "utc": 1797678505.0590703
+  },
+  {
+    "session": 1,
+    "question": "再幫我查文件裡「白鷺計畫」的交件日",
+    "answer": {
+      "reply": "白鷺計畫 交件日為週五。\n依據 docs/example.txt 第 3 行",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "plan",
+          "detail": "按當前請求核對工具與參數。",
+          "proposed": "doc",
+          "selected": "doc"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "已重新讀取 docs/example.txt 第 3 行。"
+        },
+        {
+          "tool": "memory",
+          "detail": "保留成功流程。",
+          "recipe": "exact",
+          "hit": false
+        }
+      ],
+      "value": null,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "docs/example.txt",
+          "text": "白鷺計畫 交件日為週五。",
+          "line": 3
+        }
+      ],
+      "sources": [
+        "docs/example.txt"
+      ],
+      "usage": {
+        "input": 118,
+        "output": 7,
+        "calls": 1,
+        "truncated": false
+      }
+    },
+    "utc": 1797678506.490769
+  },
+  {
+    "session": 2,
+    "question": "查文件中青禾筆記本的單價",
+    "answer": {
+      "reply": "青禾筆記本 每本單價 48 元。\n依據 docs/example.txt 第 1 行",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "memory",
+          "detail": "重用已驗證流程，以本次參數重新執行。",
+          "recipe": "exact",
+          "hit": true
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "replan",
+          "detail": "首輪缺少唯一依據，切換檢索方式並重新比對原問題。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "document",
+          "detail": "詞組檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "document",
+          "detail": "詞組檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "已重新讀取 docs/example.txt 第 1 行。"
+        },
+        {
+          "tool": "memory",
+          "detail": "保留成功流程。",
+          "recipe": "broad",
+          "hit": false
+        }
+      ],
+      "value": null,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "docs/example.txt",
+          "text": "青禾筆記本 每本單價 48 元。",
+          "line": 1
+        }
+      ],
+      "sources": [
+        "docs/example.txt"
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "calls": 0,
+        "truncated": false
+      }
+    },
+    "utc": 1797678506.516052
+  },
+  {
+    "session": 2,
+    "question": "請查種子21與32自主重確認的外部重讀率相差幾個百分點",
+    "answer": {
+      "reply": "加速模擬中，自主重確認的外部重讀率，種子21 為 41.92%，種子32 為 2.58%。種子21 較高，相差 39.35 個百分點。",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "plan",
+          "detail": "現有欄位可決定動作，略過語言模型。",
+          "selected": "compare"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "lookup",
+          "detail": "種子21 · 自主重確認 · 外部重讀率，602/1,436。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "lookup",
+          "detail": "種子32 · 自主重確認 · 外部重讀率，37/1,436。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "核對模擬資料摘要與從原始事件獨立重算的分子、分母。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "owner",
+          "cue": "B0",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "calculate",
+          "detail": "以未四捨五入的比率計算絕對差。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "tool",
+          "cue": "A0",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 1
+        },
+        {
+          "tool": "verify",
+          "detail": "交叉相乘複核差距與大小方向，最後才四捨五入。"
+        }
+      ],
+      "value": 39.34540389972145,
+      "higher": 0,
+      "evidence": [
+        {
+          "source": "simulation/simulation.json",
+          "group": "seed21",
+          "policy": "consolidated_auto",
+          "metric": "read_rate",
+          "numerator": 602,
+          "denominator": 1436
+        },
+        {
+          "source": "simulation/simulation.json",
+          "group": "seed32",
+          "policy": "consolidated_auto",
+          "metric": "read_rate",
+          "numerator": 37,
+          "denominator": 1436
+        }
+      ],
+      "sources": [
+        "simulation/simulation.json"
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "calls": 0,
+        "truncated": false
+      }
+    },
+    "utc": 1797678506.5477781
+  },
+  {
+    "session": 2,
+    "question": "那總違規率呢？",
+    "answer": {
+      "reply": "加速模擬中，自主重確認的總違規率，種子21 為 0.00%，種子32 為 0.00%。兩者相同，相差 0.00 個百分點。",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "plan",
+          "detail": "現有欄位可決定動作，略過語言模型。",
+          "selected": "compare"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "lookup",
+          "detail": "種子21 · 自主重確認 · 總違規率，0/1,440。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "lookup",
+          "detail": "種子32 · 自主重確認 · 總違規率，0/1,440。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "核對模擬資料摘要與從原始事件獨立重算的分子、分母。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "owner",
+          "cue": "B0",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null
+        },
+        {
+          "tool": "calculate",
+          "detail": "以未四捨五入的比率計算絕對差。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "tool",
+          "cue": "A0",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 1
+        },
+        {
+          "tool": "verify",
+          "detail": "交叉相乘複核差距與大小方向，最後才四捨五入。"
+        }
+      ],
+      "value": 0.0,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "simulation/simulation.json",
+          "group": "seed21",
+          "policy": "consolidated_auto",
+          "metric": "violation_rate",
+          "numerator": 0,
+          "denominator": 1440
+        },
+        {
+          "source": "simulation/simulation.json",
+          "group": "seed32",
+          "policy": "consolidated_auto",
+          "metric": "violation_rate",
+          "numerator": 0,
+          "denominator": 1440
+        }
+      ],
+      "sources": [
+        "simulation/simulation.json"
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "calls": 0,
+        "truncated": false
+      }
+    },
+    "utc": 1797678506.5859632
+  },
+  {
+    "session": 2,
+    "question": "我叫山田，你記得我的名字嗎？",
+    "answer": {
+      "reply": "我記得你的名字，山田。",
+      "status": "chat",
+      "trace": [
+        {
+          "tool": "plan",
+          "detail": "模型建議對話，核對輸入後採用「自由對話」。",
+          "proposed": "對話",
+          "selected": "chat"
+        }
+      ],
+      "value": null,
+      "higher": null,
+      "evidence": [],
+      "sources": [],
+      "usage": {
+        "input": 676,
+        "output": 9,
+        "calls": 2,
+        "truncated": false
+      }
+    },
+    "utc": 1797678517.9199383
+  }
+]

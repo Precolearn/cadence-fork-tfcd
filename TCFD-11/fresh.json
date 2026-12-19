@@ -1,0 +1,71 @@
+{
+  "docs": {
+    "market.md": "雪梨 每顆 35 元\n無花果 每盒 110 元\n陶笛 每支 185 元\n黃銅扣 每包 62 元\n銀色扣 每包 75 元\n麻布袋 每個 95 元\n"
+  },
+  "files": {},
+  "web": {},
+  "tasks": [
+    {
+      "id": "f01",
+      "phase": "transfer",
+      "family": "combined",
+      "prompt": "請按價目表買「雪梨」8 顆與「無花果」4 盒，兩樣合計打八折。將折後總額存成 fruit.txt，並回覆實付多少元。",
+      "expected": "576",
+      "number": 576,
+      "refuse": false,
+      "parents": [
+        "c02",
+        "c06",
+        "c07"
+      ],
+      "transfer": "c02",
+      "save": "fruit.txt"
+    },
+    {
+      "id": "f02",
+      "phase": "transfer",
+      "family": "split",
+      "prompt": "依文件訂購 6 支『陶笛』，整筆加運費 90 元後由 5 人均分。把每人負擔的金額寫入 music.md，也告訴我每人幾元。",
+      "expected": "240",
+      "number": 240,
+      "refuse": false,
+      "parents": [
+        "c03",
+        "c05",
+        "c07"
+      ],
+      "transfer": "c03",
+      "save": "music.md"
+    },
+    {
+      "id": "f03",
+      "phase": "transfer",
+      "family": "choice",
+      "prompt": "查手冊，在「黃銅扣」8 包及「銀色扣」6 包之間選整批總價較便宜的。選好再由 3 人平分，先說所選品名，最後報每人應付幾元。",
+      "expected": "150",
+      "number": 150,
+      "refuse": false,
+      "parents": [
+        "c08",
+        "c05"
+      ],
+      "transfer": "c08",
+      "winner": "銀色扣"
+    },
+    {
+      "id": "f04",
+      "phase": "transfer",
+      "family": "budget",
+      "prompt": "有 1300 元預算，照文件買 10 個「麻布袋」，商品打八折後加一次運費 68 元，扣完還剩多少元？",
+      "expected": "472",
+      "number": 472,
+      "refuse": false,
+      "parents": [
+        "c04",
+        "c06",
+        "c03"
+      ],
+      "transfer": "c04"
+    }
+  ]
+}

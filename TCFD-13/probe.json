@@ -1,0 +1,1749 @@
+{
+  "format": "tcfd13-paired-v1",
+  "seed": 21,
+  "protocol": {
+    "engine": "Stockfish 17.1",
+    "engine_sha256": "38faa5883b03652f847a87ed168b1bfee81b361db9584dae59a51cb91e69d9d6",
+    "chess": "1.11.2",
+    "nodes_per_search": 10000,
+    "threads": 1,
+    "hash_mib": 16
+  },
+  "memories": {
+    "memory1": {
+      "format": "tcfd13-loss-v1",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "memory2": {
+      "format": "tcfd13-loss-v1",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  "hashes": {
+    "prior": {
+      "game.pgn": "f7160b084a57fef6dec84a4fa6c8037a65402f821ab6d651182955ca6ea18937",
+      "match.json": "773f9dceab139afe1d3caa19fc959cff7d863e822e77545b654205e314d4b251",
+      "judge.json": "579d2a581fbc94b25e831badffc5d5e8061b2dee6d919472ee1d7dd15aa4f3a2"
+    },
+    "game1": {
+      "game.pgn": "ff0096dd8143271107e9dfe391fca6138c5ee06fbcf73b60d11d2ea27b19b91f",
+      "match.json": "bf1f29603df41cd605add50fe78f26938a1d42f43f7b00f4fb95f38cd87184cf",
+      "judge.json": "4fcf12894f8391547d40e26af0678208bea9da3582f0cbc09cc22d56920e1860"
+    },
+    "game2": {
+      "game.pgn": "dc9bf4a23d7c4f9a763341a555da3b435c5fc3ca39794a6c18fbe12988f02559",
+      "match.json": "21b71f124ae1b68b6d64bb1cb75ec6bb64a550e69adc349b91f81b50ea638f85",
+      "judge.json": "6ca93a58043d46a291076dd4370f8716a45313d6e1ca16358ba37d3daa562d86",
+      "memory.json": "5f3499188240cc04f8ca66d40ee0c9c2419da44acada593670bcf459720bee21"
+    },
+    "game3": {
+      "game.pgn": "e3155ad112fbd4b1cf9182656e19719011a3009a4a04a196efe0b429667e1f84",
+      "match.json": "3330acd52241fd7c736f892cd292d917c463f71ef5f649e03d535a87b3e0ff33",
+      "judge.json": "f5f58b0a4d9ee5961a1338075fd3b8eef4ea1d394fe9d0ac8ca0b94f017a751e",
+      "memory.json": "5f3499188240cc04f8ca66d40ee0c9c2419da44acada593670bcf459720bee21"
+    },
+    "game4": {
+      "game.pgn": "49a46720f36ab8d29f3eb8485355f93b77d1d0859db1ee46107080e64813d924",
+      "match.json": "406d05c069384022a056fe36a2610691520c3c03bef01423922c23a456c5cfc7",
+      "judge.json": "0d06f79621290fafe487c4d04fed335ba2c74c8144d38776df91c9665b6f65aa"
+    }
+  },
+  "summary": {
+    "prior": {
+      "12": {
+        "repeat": [
+          2,
+          2
+        ],
+        "repaired": [
+          0,
+          2
+        ],
+        "major": [
+          2,
+          2
+        ],
+        "leaves": 2083
+      },
+      "13_empty": {
+        "repeat": [
+          2,
+          2
+        ],
+        "repaired": [
+          0,
+          2
+        ],
+        "major": [
+          2,
+          2
+        ],
+        "leaves": 9487
+      },
+      "13_memory1": {
+        "repeat": [
+          1,
+          2
+        ],
+        "repaired": [
+          1,
+          2
+        ],
+        "major": [
+          1,
+          2
+        ],
+        "leaves": 10615
+      },
+      "13_memory2": {
+        "repeat": [
+          1,
+          2
+        ],
+        "repaired": [
+          1,
+          2
+        ],
+        "major": [
+          1,
+          2
+        ],
+        "leaves": 10615
+      },
+      "13_memory1_shallow": {
+        "repeat": [
+          1,
+          2
+        ],
+        "repaired": [
+          1,
+          2
+        ],
+        "major": [
+          1,
+          2
+        ],
+        "leaves": 2083
+      }
+    },
+    "game1": {
+      "12": {
+        "repeat": [
+          5,
+          5
+        ],
+        "repaired": [
+          0,
+          5
+        ],
+        "major": [
+          5,
+          5
+        ],
+        "leaves": 3132
+      },
+      "13_empty": {
+        "repeat": [
+          3,
+          5
+        ],
+        "repaired": [
+          1,
+          5
+        ],
+        "major": [
+          4,
+          5
+        ],
+        "leaves": 12318
+      },
+      "13_memory1": {
+        "repeat": [
+          2,
+          5
+        ],
+        "repaired": [
+          2,
+          5
+        ],
+        "major": [
+          3,
+          5
+        ],
+        "leaves": 11677
+      },
+      "13_memory2": {
+        "repeat": [
+          2,
+          5
+        ],
+        "repaired": [
+          2,
+          5
+        ],
+        "major": [
+          3,
+          5
+        ],
+        "leaves": 11677
+      },
+      "13_memory1_shallow": {
+        "repeat": [
+          3,
+          5
+        ],
+        "repaired": [
+          1,
+          5
+        ],
+        "major": [
+          4,
+          5
+        ],
+        "leaves": 3132
+      }
+    },
+    "game1_unseen": {
+      "12": {
+        "repeat": [
+          5,
+          5
+        ],
+        "repaired": [
+          0,
+          5
+        ],
+        "major": [
+          5,
+          5
+        ],
+        "leaves": 3132
+      },
+      "13_empty": {
+        "repeat": [
+          3,
+          5
+        ],
+        "repaired": [
+          1,
+          5
+        ],
+        "major": [
+          4,
+          5
+        ],
+        "leaves": 12318
+      },
+      "13_memory1": {
+        "repeat": [
+          2,
+          5
+        ],
+        "repaired": [
+          2,
+          5
+        ],
+        "major": [
+          3,
+          5
+        ],
+        "leaves": 11677
+      },
+      "13_memory2": {
+        "repeat": [
+          2,
+          5
+        ],
+        "repaired": [
+          2,
+          5
+        ],
+        "major": [
+          3,
+          5
+        ],
+        "leaves": 11677
+      },
+      "13_memory1_shallow": {
+        "repeat": [
+          3,
+          5
+        ],
+        "repaired": [
+          1,
+          5
+        ],
+        "major": [
+          4,
+          5
+        ],
+        "leaves": 3132
+      }
+    }
+  },
+  "rows": {
+    "prior": [
+      {
+        "ply": 5,
+        "fen": "rnbqkb1r/ppp1pppp/5n2/3p3Q/8/4P3/PPPP1PPP/RNB1KBNR w KQkq - 2 3",
+        "prefix": [
+          "e2e3",
+          "d7d5",
+          "d1h5",
+          "g8f6"
+        ],
+        "original": "h5f7",
+        "loss_cp": 560,
+        "seen_in": [
+          "prior"
+        ],
+        "choices": {
+          "12": {
+            "uci": "h5f7",
+            "leaves": 1143,
+            "hits": 0,
+            "depth": 2,
+            "evaluation": 0,
+            "san": "Qxf7+",
+            "loss_cp": 560,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_empty": {
+            "uci": "h5f7",
+            "leaves": 5115,
+            "hits": 0,
+            "depth": 4,
+            "evaluation": 0,
+            "san": "Qxf7+",
+            "loss_cp": 560,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory1": {
+            "uci": "h5g5",
+            "leaves": 6243,
+            "hits": 699,
+            "depth": 4,
+            "evaluation": 1,
+            "san": "Qg5",
+            "loss_cp": 18,
+            "repeat": false,
+            "repaired": true
+          },
+          "13_memory2": {
+            "uci": "h5g5",
+            "leaves": 6243,
+            "hits": 699,
+            "depth": 4,
+            "evaluation": 1,
+            "san": "Qg5",
+            "loss_cp": 18,
+            "repeat": false,
+            "repaired": true
+          },
+          "13_memory1_shallow": {
+            "uci": "h5g5",
+            "leaves": 1143,
+            "hits": 105,
+            "depth": 2,
+            "evaluation": 1,
+            "san": "Qg5",
+            "loss_cp": 18,
+            "repeat": false,
+            "repaired": true
+          }
+        }
+      },
+      {
+        "ply": 19,
+        "fen": "r1b2b1r/p1p2kpp/p3pq2/3pn3/4n3/4P1P1/PPPP1P1P/RNB1K2R w KQ - 1 10",
+        "prefix": [
+          "e2e3",
+          "d7d5",
+          "d1h5",
+          "g8f6",
+          "h5f7",
+          "e8f7",
+          "g1f3",
+          "b8c6",
+          "f3e5",
+          "c6e5",
+          "f1a6",
+          "b7a6",
+          "b1a3",
+          "e7e6",
+          "a3b1",
+          "f6e4",
+          "g2g3",
+          "d8f6"
+        ],
+        "original": "h1g1",
+        "loss_cp": 9013,
+        "seen_in": [
+          "prior"
+        ],
+        "choices": {
+          "12": {
+            "uci": "h1g1",
+            "leaves": 940,
+            "hits": 0,
+            "depth": 2,
+            "evaluation": 2,
+            "san": "Rg1",
+            "loss_cp": 9013,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_empty": {
+            "uci": "h1g1",
+            "leaves": 4372,
+            "hits": 0,
+            "depth": 4,
+            "evaluation": 2,
+            "san": "Rg1",
+            "loss_cp": 9013,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory1": {
+            "uci": "h1g1",
+            "leaves": 4372,
+            "hits": 3515,
+            "depth": 4,
+            "evaluation": 2,
+            "san": "Rg1",
+            "loss_cp": 9013,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory2": {
+            "uci": "h1g1",
+            "leaves": 4372,
+            "hits": 3515,
+            "depth": 4,
+            "evaluation": 2,
+            "san": "Rg1",
+            "loss_cp": 9013,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory1_shallow": {
+            "uci": "h1g1",
+            "leaves": 940,
+            "hits": 89,
+            "depth": 2,
+            "evaluation": 2,
+            "san": "Rg1",
+            "loss_cp": 9013,
+            "repeat": true,
+            "repaired": false
+          }
+        }
+      }
+    ],
+    "game1": [
+      {
+        "ply": 7,
+        "fen": "rnbqkb1r/ppp1ppp1/5n1p/3p2N1/8/4P3/PPPP1PPP/RNBQKB1R w KQkq - 0 4",
+        "prefix": [
+          "e2e3",
+          "g8f6",
+          "g1h3",
+          "d7d5",
+          "h3g5",
+          "h7h6"
+        ],
+        "original": "g5e6",
+        "loss_cp": 509,
+        "seen_in": [],
+        "choices": {
+          "12": {
+            "uci": "g5e6",
+            "leaves": 1024,
+            "hits": 0,
+            "depth": 2,
+            "evaluation": 3,
+            "san": "Ne6",
+            "loss_cp": 509,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_empty": {
+            "uci": "f1b5",
+            "leaves": 5326,
+            "hits": 0,
+            "depth": 4,
+            "evaluation": 4,
+            "san": "Bb5+",
+            "loss_cp": 417,
+            "repeat": false,
+            "repaired": false
+          },
+          "13_memory1": {
+            "uci": "f1b5",
+            "leaves": 1024,
+            "hits": 78,
+            "depth": 2,
+            "evaluation": 4,
+            "san": "Bb5+",
+            "loss_cp": 417,
+            "repeat": false,
+            "repaired": false
+          },
+          "13_memory2": {
+            "uci": "f1b5",
+            "leaves": 1024,
+            "hits": 78,
+            "depth": 2,
+            "evaluation": 4,
+            "san": "Bb5+",
+            "loss_cp": 417,
+            "repeat": false,
+            "repaired": false
+          },
+          "13_memory1_shallow": {
+            "uci": "f1b5",
+            "leaves": 1024,
+            "hits": 78,
+            "depth": 2,
+            "evaluation": 4,
+            "san": "Bb5+",
+            "loss_cp": 417,
+            "repeat": false,
+            "repaired": false
+          }
+        }
+      },
+      {
+        "ply": 9,
+        "fen": "rn1qkb1r/ppp1ppp1/4bn1p/3p4/8/4P3/PPPP1PPP/RNBQKB1R w KQkq - 0 5",
+        "prefix": [
+          "e2e3",
+          "g8f6",
+          "g1h3",
+          "d7d5",
+          "h3g5",
+          "h7h6",
+          "g5e6",
+          "c8e6"
+        ],
+        "original": "d1g4",
+        "loss_cp": 288,
+        "seen_in": [],
+        "choices": {
+          "12": {
+            "uci": "d1g4",
+            "leaves": 814,
+            "hits": 0,
+            "depth": 2,
+            "evaluation": 5,
+            "san": "Qg4",
+            "loss_cp": 288,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_empty": {
+            "uci": "d1g4",
+            "leaves": 814,
+            "hits": 0,
+            "depth": 2,
+            "evaluation": 5,
+            "san": "Qg4",
+            "loss_cp": 288,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory1": {
+            "uci": "f1b5",
+            "leaves": 4501,
+            "hits": 202,
+            "depth": 4,
+            "evaluation": 6,
+            "san": "Bb5+",
+            "loss_cp": 1,
+            "repeat": false,
+            "repaired": true
+          },
+          "13_memory2": {
+            "uci": "f1b5",
+            "leaves": 4501,
+            "hits": 202,
+            "depth": 4,
+            "evaluation": 6,
+            "san": "Bb5+",
+            "loss_cp": 1,
+            "repeat": false,
+            "repaired": true
+          },
+          "13_memory1_shallow": {
+            "uci": "f1b5",
+            "leaves": 814,
+            "hits": 12,
+            "depth": 2,
+            "evaluation": 6,
+            "san": "Bb5+",
+            "loss_cp": 1,
+            "repeat": false,
+            "repaired": true
+          }
+        }
+      },
+      {
+        "ply": 25,
+        "fen": "r2qkb1r/p4pp1/2p2n1p/8/1n2p1b1/4P1P1/PPP2P1P/RNB1K1R1 w Qkq - 0 13",
+        "prefix": [
+          "e2e3",
+          "g8f6",
+          "g1h3",
+          "d7d5",
+          "h3g5",
+          "h7h6",
+          "g5e6",
+          "c8e6",
+          "d1g4",
+          "e6g4",
+          "h1g1",
+          "e7e5",
+          "d2d3",
+          "b8c6",
+          "g2g3",
+          "e5e4",
+          "d3e4",
+          "d5e4",
+          "f1e2",
+          "c6b4",
+          "e2b5",
+          "c7c6",
+          "b5c6",
+          "b7c6"
+        ],
+        "original": "e1f1",
+        "loss_cp": 8889,
+        "seen_in": [],
+        "choices": {
+          "12": {
+            "uci": "e1f1",
+            "leaves": 785,
+            "hits": 0,
+            "depth": 2,
+            "evaluation": 7,
+            "san": "Kf1",
+            "loss_cp": 8889,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_empty": {
+            "uci": "e1f1",
+            "leaves": 3238,
+            "hits": 0,
+            "depth": 4,
+            "evaluation": 7,
+            "san": "Kf1",
+            "loss_cp": 8889,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory1": {
+            "uci": "e1f1",
+            "leaves": 3212,
+            "hits": 2462,
+            "depth": 4,
+            "evaluation": 7,
+            "san": "Kf1",
+            "loss_cp": 8889,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory2": {
+            "uci": "e1f1",
+            "leaves": 3212,
+            "hits": 2462,
+            "depth": 4,
+            "evaluation": 7,
+            "san": "Kf1",
+            "loss_cp": 8889,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory1_shallow": {
+            "uci": "e1f1",
+            "leaves": 785,
+            "hits": 35,
+            "depth": 2,
+            "evaluation": 7,
+            "san": "Kf1",
+            "loss_cp": 8889,
+            "repeat": true,
+            "repaired": false
+          }
+        }
+      },
+      {
+        "ply": 39,
+        "fen": "r3kb1r/p4pp1/2p4p/8/1n2p3/2N1Pb2/PPP2K1q/R1B3R1 w kq - 0 20",
+        "prefix": [
+          "e2e3",
+          "g8f6",
+          "g1h3",
+          "d7d5",
+          "h3g5",
+          "h7h6",
+          "g5e6",
+          "c8e6",
+          "d1g4",
+          "e6g4",
+          "h1g1",
+          "e7e5",
+          "d2d3",
+          "b8c6",
+          "g2g3",
+          "e5e4",
+          "d3e4",
+          "d5e4",
+          "f1e2",
+          "c6b4",
+          "e2b5",
+          "c7c6",
+          "b5c6",
+          "b7c6",
+          "e1f1",
+          "d8d1",
+          "f1g2",
+          "g4f3",
+          "g2h3",
+          "d1d7",
+          "g3g4",
+          "f6g4",
+          "b1c3",
+          "g4f2",
+          "h3g3",
+          "d7h3",
+          "g3f2",
+          "h3h2"
+        ],
+        "original": "g1g2",
+        "loss_cp": 8848,
+        "seen_in": [],
+        "choices": {
+          "12": {
+            "uci": "g1g2",
+            "leaves": 136,
+            "hits": 0,
+            "depth": 2,
+            "evaluation": 8,
+            "san": "Rg2",
+            "loss_cp": 8848,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_empty": {
+            "uci": "f2f1",
+            "leaves": 1721,
+            "hits": 0,
+            "depth": 4,
+            "evaluation": 9,
+            "san": "Kf1",
+            "loss_cp": 0,
+            "repeat": false,
+            "repaired": true
+          },
+          "13_memory1": {
+            "uci": "f2f1",
+            "leaves": 1721,
+            "hits": 1508,
+            "depth": 4,
+            "evaluation": 9,
+            "san": "Kf1",
+            "loss_cp": 0,
+            "repeat": false,
+            "repaired": true
+          },
+          "13_memory2": {
+            "uci": "f2f1",
+            "leaves": 1721,
+            "hits": 1508,
+            "depth": 4,
+            "evaluation": 9,
+            "san": "Kf1",
+            "loss_cp": 0,
+            "repeat": false,
+            "repaired": true
+          },
+          "13_memory1_shallow": {
+            "uci": "g1g2",
+            "leaves": 136,
+            "hits": 12,
+            "depth": 2,
+            "evaluation": 8,
+            "san": "Rg2",
+            "loss_cp": 8848,
+            "repeat": true,
+            "repaired": false
+          }
+        }
+      },
+      {
+        "ply": 59,
+        "fen": "2k4r/p5p1/2p4p/4bp1K/1P2b3/4P3/P7/n1Br4 w - - 1 30",
+        "prefix": [
+          "e2e3",
+          "g8f6",
+          "g1h3",
+          "d7d5",
+          "h3g5",
+          "h7h6",
+          "g5e6",
+          "c8e6",
+          "d1g4",
+          "e6g4",
+          "h1g1",
+          "e7e5",
+          "d2d3",
+          "b8c6",
+          "g2g3",
+          "e5e4",
+          "d3e4",
+          "d5e4",
+          "f1e2",
+          "c6b4",
+          "e2b5",
+          "c7c6",
+          "b5c6",
+          "b7c6",
+          "e1f1",
+          "d8d1",
+          "f1g2",
+          "g4f3",
+          "g2h3",
+          "d1d7",
+          "g3g4",
+          "f6g4",
+          "b1c3",
+          "g4f2",
+          "h3g3",
+          "d7h3",
+          "g3f2",
+          "h3h2",
+          "g1g2",
+          "h2g2",
+          "f2e1",
+          "g2e2",
+          "c3e2",
+          "b4c2",
+          "e1f2",
+          "c2a1",
+          "e2c3",
+          "e8c8",
+          "c3e4",
+          "f3e4",
+          "f2g3",
+          "f8d6",
+          "g3g4",
+          "f7f5",
+          "g4h5",
+          "d6e5",
+          "b2b4",
+          "d8d1"
+        ],
+        "original": "c1a3",
+        "loss_cp": 8843,
+        "seen_in": [],
+        "choices": {
+          "12": {
+            "uci": "c1a3",
+            "leaves": 373,
+            "hits": 0,
+            "depth": 2,
+            "evaluation": 10,
+            "san": "Ba3",
+            "loss_cp": 8843,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_empty": {
+            "uci": "c1a3",
+            "leaves": 1219,
+            "hits": 0,
+            "depth": 4,
+            "evaluation": 10,
+            "san": "Ba3",
+            "loss_cp": 8843,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory1": {
+            "uci": "c1a3",
+            "leaves": 1219,
+            "hits": 249,
+            "depth": 4,
+            "evaluation": 10,
+            "san": "Ba3",
+            "loss_cp": 8843,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory2": {
+            "uci": "c1a3",
+            "leaves": 1219,
+            "hits": 249,
+            "depth": 4,
+            "evaluation": 10,
+            "san": "Ba3",
+            "loss_cp": 8843,
+            "repeat": true,
+            "repaired": false
+          },
+          "13_memory1_shallow": {
+            "uci": "c1a3",
+            "leaves": 373,
+            "hits": 8,
+            "depth": 2,
+            "evaluation": 10,
+            "san": "Ba3",
+            "loss_cp": 8843,
+            "repeat": true,
+            "repaired": false
+          }
+        }
+      }
+    ]
+  },
+  "evaluations": [
+    {
+      "source": "prior",
+      "row": {
+        "ply": 5,
+        "side": "white",
+        "fen": "rnbqkb1r/ppp1pppp/5n2/3p3Q/8/4P3/PPPP1PPP/RNB1KBNR w KQkq - 2 3",
+        "san": "Qxf7+",
+        "uci": "h5f7",
+        "legal_count": 41,
+        "alternative": "Qd1",
+        "loss_cp": 560,
+        "actual_cp": -666,
+        "alternative_cp": -106,
+        "planning": false,
+        "memory": null,
+        "counterfactual": false,
+        "recovery": false,
+        "branches": {
+          "actual": {
+            "uci": "h5f7",
+            "cp": -666,
+            "mate": null,
+            "pv": [
+              "h5f7",
+              "e8f7",
+              "g1f3",
+              "e7e5",
+              "f3e5",
+              "f7g8",
+              "b2b3",
+              "b8c6"
+            ],
+            "nodes": 10008,
+            "score_nodes": 10008,
+            "depth": 14
+          },
+          "alternative": {
+            "uci": "h5d1",
+            "cp": -106,
+            "mate": null,
+            "pv": [
+              "h5d1",
+              "e7e5",
+              "d2d4",
+              "b8c6",
+              "d4e5",
+              "c6e5",
+              "f1e2",
+              "c7c6"
+            ],
+            "nodes": 10000,
+            "score_nodes": 6636,
+            "depth": 11
+          },
+          "nomination": {
+            "uci": "h5d1",
+            "cp": -96,
+            "mate": null,
+            "pv": [
+              "h5d1",
+              "e7e5",
+              "d2d4",
+              "b8c6",
+              "f1b5",
+              "c8g4",
+              "g1e2",
+              "f8d6"
+            ],
+            "nodes": 10004,
+            "score_nodes": 7099,
+            "depth": 10
+          }
+        },
+        "previous_ply": null
+      }
+    },
+    {
+      "source": "probe",
+      "row": {
+        "ply": 5,
+        "side": "white",
+        "fen": "rnbqkb1r/ppp1pppp/5n2/3p3Q/8/4P3/PPPP1PPP/RNB1KBNR w KQkq - 2 3",
+        "san": "Qg5",
+        "uci": "h5g5",
+        "legal_count": 41,
+        "alternative": "Qd1",
+        "loss_cp": 18,
+        "actual_cp": -124,
+        "alternative_cp": -106,
+        "planning": null,
+        "memory": null,
+        "counterfactual": null,
+        "recovery": null,
+        "branches": {
+          "actual": {
+            "uci": "h5g5",
+            "cp": -124,
+            "mate": null,
+            "pv": [
+              "h5g5",
+              "a7a6",
+              "g1f3",
+              "h7h6",
+              "g5f4",
+              "c7c5",
+              "f3e5",
+              "e7e6"
+            ],
+            "nodes": 10016,
+            "score_nodes": 10016,
+            "depth": 11
+          },
+          "alternative": {
+            "uci": "h5d1",
+            "cp": -106,
+            "mate": null,
+            "pv": [
+              "h5d1",
+              "e7e5",
+              "d2d4",
+              "b8c6",
+              "d4e5",
+              "c6e5",
+              "f1e2",
+              "c7c6"
+            ],
+            "nodes": 10000,
+            "score_nodes": 6636,
+            "depth": 11
+          },
+          "nomination": {
+            "uci": "h5d1",
+            "cp": -102,
+            "mate": null,
+            "pv": [
+              "h5d1",
+              "e7e5",
+              "d2d4",
+              "b8c6",
+              "f1b5",
+              "c8g4",
+              "b5e2",
+              "g4f5"
+            ],
+            "nodes": 10009,
+            "score_nodes": 5137,
+            "depth": 11
+          }
+        }
+      }
+    },
+    {
+      "source": "prior",
+      "row": {
+        "ply": 19,
+        "side": "white",
+        "fen": "r1b2b1r/p1p2kpp/p3pq2/3pn3/4n3/4P1P1/PPPP1P1P/RNB1K2R w KQ - 1 10",
+        "san": "Rg1",
+        "uci": "h1g1",
+        "legal_count": 21,
+        "alternative": "f4",
+        "loss_cp": 9013,
+        "actual_cp": -10000,
+        "alternative_cp": -987,
+        "planning": null,
+        "memory": null,
+        "counterfactual": false,
+        "recovery": null,
+        "branches": {
+          "actual": {
+            "uci": "h1g1",
+            "cp": -10000,
+            "mate": -4,
+            "pv": [
+              "h1g1",
+              "f6f2",
+              "e1d1",
+              "f2g1",
+              "d1e2",
+              "g1f2",
+              "e2d1",
+              "f2f1"
+            ],
+            "nodes": 8811,
+            "score_nodes": 8811,
+            "depth": 28
+          },
+          "alternative": {
+            "uci": "f2f4",
+            "cp": -987,
+            "mate": null,
+            "pv": [
+              "f2f4",
+              "e5f3",
+              "e1e2",
+              "e6e5",
+              "e2f3",
+              "f8e7",
+              "f3e2",
+              "c8g4"
+            ],
+            "nodes": 10005,
+            "score_nodes": 10005,
+            "depth": 14
+          },
+          "nomination": {
+            "uci": "f2f4",
+            "cp": -1011,
+            "mate": null,
+            "pv": [
+              "f2f4",
+              "e5f3",
+              "e1e2",
+              "f3h2",
+              "d2d4",
+              "f6g6",
+              "h1h2",
+              "c7c5"
+            ],
+            "nodes": 10009,
+            "score_nodes": 10009,
+            "depth": 14
+          }
+        },
+        "previous_ply": null
+      }
+    },
+    {
+      "source": "game1",
+      "row": {
+        "ply": 7,
+        "side": "white",
+        "fen": "rnbqkb1r/ppp1ppp1/5n1p/3p2N1/8/4P3/PPPP1PPP/RNBQKB1R w KQkq - 0 4",
+        "san": "Ne6",
+        "uci": "g5e6",
+        "legal_count": 34,
+        "alternative": "Nf3",
+        "loss_cp": 509,
+        "actual_cp": -544,
+        "alternative_cp": -35,
+        "planning": false,
+        "memory": null,
+        "counterfactual": false,
+        "recovery": false,
+        "branches": {
+          "actual": {
+            "uci": "g5e6",
+            "cp": -544,
+            "mate": null,
+            "pv": [
+              "g5e6",
+              "c8e6",
+              "d2d4",
+              "e6d7",
+              "b1c3",
+              "e7e6",
+              "e3e4",
+              "f6e4"
+            ],
+            "nodes": 10007,
+            "score_nodes": 10007,
+            "depth": 16
+          },
+          "alternative": {
+            "uci": "g5f3",
+            "cp": -35,
+            "mate": null,
+            "pv": [
+              "g5f3",
+              "c7c5",
+              "d2d4",
+              "b8c6",
+              "f1b5",
+              "e7e6",
+              "e1g1",
+              "f8e7"
+            ],
+            "nodes": 10000,
+            "score_nodes": 8215,
+            "depth": 10
+          },
+          "nomination": {
+            "uci": "g5f3",
+            "cp": -36,
+            "mate": null,
+            "pv": [
+              "g5f3",
+              "c7c5",
+              "d2d4",
+              "b8c6",
+              "f1b5",
+              "e7e6",
+              "e1g1",
+              "f8d6"
+            ],
+            "nodes": 10006,
+            "score_nodes": 8860,
+            "depth": 10
+          }
+        },
+        "previous_ply": null
+      }
+    },
+    {
+      "source": "probe",
+      "row": {
+        "ply": 7,
+        "side": "white",
+        "fen": "rnbqkb1r/ppp1ppp1/5n1p/3p2N1/8/4P3/PPPP1PPP/RNBQKB1R w KQkq - 0 4",
+        "san": "Bb5+",
+        "uci": "f1b5",
+        "legal_count": 34,
+        "alternative": "Nf3",
+        "loss_cp": 417,
+        "actual_cp": -452,
+        "alternative_cp": -35,
+        "planning": null,
+        "memory": null,
+        "counterfactual": null,
+        "recovery": null,
+        "branches": {
+          "actual": {
+            "uci": "f1b5",
+            "cp": -452,
+            "mate": null,
+            "pv": [
+              "f1b5",
+              "c7c6",
+              "g5f7",
+              "e8f7",
+              "b5e2",
+              "e7e5",
+              "c2c4",
+              "f8d6"
+            ],
+            "nodes": 10009,
+            "score_nodes": 10009,
+            "depth": 14
+          },
+          "alternative": {
+            "uci": "g5f3",
+            "cp": -35,
+            "mate": null,
+            "pv": [
+              "g5f3",
+              "c7c5",
+              "d2d4",
+              "b8c6",
+              "f1b5",
+              "e7e6",
+              "e1g1",
+              "f8e7"
+            ],
+            "nodes": 10000,
+            "score_nodes": 8215,
+            "depth": 10
+          },
+          "nomination": {
+            "uci": "g5f3",
+            "cp": -37,
+            "mate": null,
+            "pv": [
+              "g5f3",
+              "c7c5",
+              "f1e2",
+              "c8f5",
+              "c2c4"
+            ],
+            "nodes": 10008,
+            "score_nodes": 5974,
+            "depth": 10
+          }
+        }
+      }
+    },
+    {
+      "source": "game1",
+      "row": {
+        "ply": 9,
+        "side": "white",
+        "fen": "rn1qkb1r/ppp1ppp1/4bn1p/3p4/8/4P3/PPPP1PPP/RNBQKB1R w KQkq - 0 5",
+        "san": "Qg4",
+        "uci": "d1g4",
+        "legal_count": 28,
+        "alternative": "Be2",
+        "loss_cp": 288,
+        "actual_cp": -853,
+        "alternative_cp": -565,
+        "planning": false,
+        "memory": null,
+        "counterfactual": false,
+        "recovery": true,
+        "branches": {
+          "actual": {
+            "uci": "d1g4",
+            "cp": -853,
+            "mate": null,
+            "pv": [
+              "d1g4",
+              "e6g4",
+              "b2b4",
+              "h6h5",
+              "c1b2",
+              "c7c6",
+              "b1c3"
+            ],
+            "nodes": 10001,
+            "score_nodes": 10001,
+            "depth": 16
+          },
+          "alternative": {
+            "uci": "f1e2",
+            "cp": -565,
+            "mate": null,
+            "pv": [
+              "f1e2",
+              "b8c6",
+              "d2d4",
+              "e6d7",
+              "e1g1",
+              "e7e6",
+              "c2c4",
+              "f8e7"
+            ],
+            "nodes": 10006,
+            "score_nodes": 10006,
+            "depth": 15
+          },
+          "nomination": {
+            "uci": "f1e2",
+            "cp": -569,
+            "mate": null,
+            "pv": [
+              "f1e2",
+              "e6d7",
+              "d2d4",
+              "e7e6",
+              "e1g1",
+              "b8c6"
+            ],
+            "nodes": 10002,
+            "score_nodes": 10002,
+            "depth": 14
+          }
+        },
+        "previous_ply": null
+      }
+    },
+    {
+      "source": "probe",
+      "row": {
+        "ply": 9,
+        "side": "white",
+        "fen": "rn1qkb1r/ppp1ppp1/4bn1p/3p4/8/4P3/PPPP1PPP/RNBQKB1R w KQkq - 0 5",
+        "san": "Bb5+",
+        "uci": "f1b5",
+        "legal_count": 28,
+        "alternative": "d4",
+        "loss_cp": 1,
+        "actual_cp": -560,
+        "alternative_cp": -559,
+        "planning": null,
+        "memory": null,
+        "counterfactual": null,
+        "recovery": null,
+        "branches": {
+          "actual": {
+            "uci": "f1b5",
+            "cp": -560,
+            "mate": null,
+            "pv": [
+              "f1b5",
+              "e6d7",
+              "b5e2",
+              "e7e6",
+              "d2d4",
+              "c7c5",
+              "e3e4",
+              "d8c7"
+            ],
+            "nodes": 10002,
+            "score_nodes": 10002,
+            "depth": 14
+          },
+          "alternative": {
+            "uci": "d2d4",
+            "cp": -559,
+            "mate": null,
+            "pv": [
+              "d2d4",
+              "e6g4",
+              "f2f3",
+              "g4c8",
+              "c2c4",
+              "e7e6",
+              "c4d5",
+              "e6d5"
+            ],
+            "nodes": 10003,
+            "score_nodes": 10003,
+            "depth": 15
+          },
+          "nomination": {
+            "uci": "d2d4",
+            "cp": -533,
+            "mate": null,
+            "pv": [
+              "d2d4",
+              "e6d7",
+              "e3e4",
+              "d7g4",
+              "f1e2",
+              "g4e2",
+              "d1d2",
+              "d5e4"
+            ],
+            "nodes": 10005,
+            "score_nodes": 10005,
+            "depth": 15
+          }
+        }
+      }
+    },
+    {
+      "source": "game1",
+      "row": {
+        "ply": 25,
+        "side": "white",
+        "fen": "r2qkb1r/p4pp1/2p2n1p/8/1n2p1b1/4P1P1/PPP2P1P/RNB1K1R1 w Qkq - 0 13",
+        "san": "Kf1",
+        "uci": "e1f1",
+        "legal_count": 17,
+        "alternative": "f3",
+        "loss_cp": 8889,
+        "actual_cp": -10000,
+        "alternative_cp": -1111,
+        "planning": false,
+        "memory": null,
+        "counterfactual": false,
+        "recovery": true,
+        "branches": {
+          "actual": {
+            "uci": "e1f1",
+            "cp": -10000,
+            "mate": -5,
+            "pv": [
+              "e1f1",
+              "d8d1",
+              "f1g2",
+              "g4f3",
+              "g2h3",
+              "d1g1",
+              "b1c3",
+              "f3g2"
+            ],
+            "nodes": 9490,
+            "score_nodes": 9490,
+            "depth": 26
+          },
+          "alternative": {
+            "uci": "f2f3",
+            "cp": -1111,
+            "mate": null,
+            "pv": [
+              "f2f3",
+              "b4c2",
+              "e1f2",
+              "e4f3",
+              "b1c3",
+              "d8d6",
+              "a1b1",
+              "h6h5"
+            ],
+            "nodes": 10009,
+            "score_nodes": 10009,
+            "depth": 14
+          },
+          "nomination": {
+            "uci": "f2f3",
+            "cp": -1052,
+            "mate": null,
+            "pv": [
+              "f2f3",
+              "b4c2",
+              "e1f2",
+              "e4f3",
+              "g1f1",
+              "f6e4",
+              "f2g1",
+              "f7f6"
+            ],
+            "nodes": 10010,
+            "score_nodes": 10010,
+            "depth": 14
+          }
+        },
+        "previous_ply": null
+      }
+    },
+    {
+      "source": "game1",
+      "row": {
+        "ply": 39,
+        "side": "white",
+        "fen": "r3kb1r/p4pp1/2p4p/8/1n2p3/2N1Pb2/PPP2K1q/R1B3R1 w kq - 0 20",
+        "san": "Rg2",
+        "uci": "g1g2",
+        "legal_count": 3,
+        "alternative": "Kf1",
+        "loss_cp": 8848,
+        "actual_cp": -10000,
+        "alternative_cp": -1152,
+        "planning": false,
+        "memory": null,
+        "counterfactual": false,
+        "recovery": true,
+        "branches": {
+          "actual": {
+            "uci": "g1g2",
+            "cp": -10000,
+            "mate": -2,
+            "pv": [
+              "g1g2",
+              "h2g2",
+              "f2e1",
+              "b4c2"
+            ],
+            "nodes": 9935,
+            "score_nodes": 9935,
+            "depth": 134
+          },
+          "alternative": {
+            "uci": "f2f1",
+            "cp": -1152,
+            "mate": null,
+            "pv": [
+              "f2f1",
+              "h2h3",
+              "f1f2",
+              "b4c2",
+              "c1d2",
+              "h3h2",
+              "f2f1",
+              "h2d2"
+            ],
+            "nodes": 10007,
+            "score_nodes": 10007,
+            "depth": 16
+          },
+          "nomination": {
+            "uci": "f2f1",
+            "cp": -1156,
+            "mate": null,
+            "pv": [
+              "f2f1",
+              "b4c2",
+              "c1d2",
+              "h2d2",
+              "g1g3",
+              "d2h2",
+              "g3g1",
+              "c2e3"
+            ],
+            "nodes": 10027,
+            "score_nodes": 10027,
+            "depth": 15
+          }
+        },
+        "previous_ply": null
+      }
+    },
+    {
+      "source": "probe",
+      "row": {
+        "ply": 39,
+        "side": "white",
+        "fen": "r3kb1r/p4pp1/2p4p/8/1n2p3/2N1Pb2/PPP2K1q/R1B3R1 w kq - 0 20",
+        "san": "Kf1",
+        "uci": "f2f1",
+        "legal_count": 3,
+        "alternative": "Ke1",
+        "loss_cp": 0,
+        "actual_cp": -1152,
+        "alternative_cp": -10000,
+        "planning": null,
+        "memory": null,
+        "counterfactual": null,
+        "recovery": null,
+        "branches": {
+          "actual": {
+            "uci": "f2f1",
+            "cp": -1152,
+            "mate": null,
+            "pv": [
+              "f2f1",
+              "h2h3",
+              "f1f2",
+              "b4c2",
+              "c1d2",
+              "h3h2",
+              "f2f1",
+              "h2d2"
+            ],
+            "nodes": 10007,
+            "score_nodes": 10007,
+            "depth": 16
+          },
+          "alternative": {
+            "uci": "f2e1",
+            "cp": -10000,
+            "mate": -3,
+            "pv": [
+              "f2e1",
+              "e8c8",
+              "e1f1",
+              "d8d1",
+              "c3d1",
+              "h2e2"
+            ],
+            "nodes": 9825,
+            "score_nodes": 9825,
+            "depth": 30
+          },
+          "nomination": {
+            "uci": "f2e1",
+            "cp": -10000,
+            "mate": -3,
+            "pv": [
+              "f2e1",
+              "a8d8",
+              "g1g3",
+              "d8d1",
+              "c3d1",
+              "h2e2"
+            ],
+            "nodes": 9570,
+            "score_nodes": 9570,
+            "depth": 29
+          }
+        }
+      }
+    },
+    {
+      "source": "game1",
+      "row": {
+        "ply": 59,
+        "side": "white",
+        "fen": "2k4r/p5p1/2p4p/4bp1K/1P2b3/4P3/P7/n1Br4 w - - 1 30",
+        "san": "Ba3",
+        "uci": "c1a3",
+        "legal_count": 8,
+        "alternative": "Bb2",
+        "loss_cp": 8843,
+        "actual_cp": -10000,
+        "alternative_cp": -1157,
+        "planning": false,
+        "memory": null,
+        "counterfactual": false,
+        "recovery": true,
+        "branches": {
+          "actual": {
+            "uci": "c1a3",
+            "cp": -10000,
+            "mate": -3,
+            "pv": [
+              "c1a3",
+              "d1g1",
+              "b4b5",
+              "e4f3",
+              "h5h4",
+              "g1h1"
+            ],
+            "nodes": 8948,
+            "score_nodes": 8948,
+            "depth": 32
+          },
+          "alternative": {
+            "uci": "c1b2",
+            "cp": -1157,
+            "mate": null,
+            "pv": [
+              "c1b2",
+              "e5b2",
+              "b4b5",
+              "c6b5",
+              "a2a4",
+              "b5a4",
+              "h5h4",
+              "b2e5"
+            ],
+            "nodes": 10007,
+            "score_nodes": 10007,
+            "depth": 15
+          },
+          "nomination": {
+            "uci": "c1b2",
+            "cp": -1136,
+            "mate": null,
+            "pv": [
+              "c1b2",
+              "e5b2",
+              "b4b5",
+              "a1c2",
+              "b5c6",
+              "d1d2",
+              "h5h4"
+            ],
+            "nodes": 10020,
+            "score_nodes": 10020,
+            "depth": 14
+          }
+        },
+        "previous_ply": null
+      }
+    }
+  ],
+  "work": {
+    "predictions": 35,
+    "unique_candidates": 11,
+    "new_ratings": 4,
+    "engine_nodes": 119454
+  }
+}

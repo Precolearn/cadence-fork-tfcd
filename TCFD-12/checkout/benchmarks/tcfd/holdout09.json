@@ -1,0 +1,279 @@
+{
+  "docs": {
+    "policy.md": "晨露展廳 開放日為星期六。\n斑鳩教室 容納上限 43 人。\n閱覽卡 補發手續費 83 元。\n器材借用 需洽服務台。\n汐潮講堂 容納上限 61 人。\n",
+    "catalog.txt": "星野明信片 單價 27 元。\n蕨葉版畫 單價 73 元。\n海鹽陶杯 單價 86 元。\n雲杉紙膠帶 單價 34 元。\n海鹽陶盤 單價 92 元。\n",
+    "outpost.md": "南站雨具押金 147 元。\n北站雨具押金 165 元。\n"
+  },
+  "files": {
+    "plan.txt": "下次集合在梧桐樹下",
+    "key.md": "橘色信封留在櫃檯",
+    "night.txt": "夜班鑰匙交給余老師"
+  },
+  "web": {
+    "scikit-learn": [
+      {
+        "source": "https://github.com/scikit-learn/scikit-learn",
+        "text": "scikit-learn/scikit-learn — scikit-learn: machine learning in Python",
+        "line": 1
+      },
+      {
+        "source": "https://github.com/justmarkham/scikit-learn-videos",
+        "text": "justmarkham/scikit-learn-videos — Jupyter notebooks from the scikit-learn video series",
+        "line": 2
+      },
+      {
+        "source": "https://github.com/automl/auto-sklearn",
+        "text": "automl/auto-sklearn — Automated Machine Learning with scikit-learn",
+        "line": 3
+      }
+    ],
+    "pandas": [
+      {
+        "source": "https://github.com/pandas-dev/pandas",
+        "text": "pandas-dev/pandas — Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
+        "line": 1
+      },
+      {
+        "source": "https://github.com/guipsamora/pandas_exercises",
+        "text": "guipsamora/pandas_exercises — Practice your pandas skills!",
+        "line": 2
+      },
+      {
+        "source": "https://github.com/KeithGalli/pandas",
+        "text": "KeithGalli/pandas — Data & Code for my video on the Pandas library of Python",
+        "line": 3
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "h01",
+      "family": "calc",
+      "prompt": "幫我算一下，(184 − 49) ÷ 5 等於多少？",
+      "expected": "27",
+      "refuse": false,
+      "transfer": null,
+      "number": 27.0
+    },
+    {
+      "id": "h02",
+      "family": "doc",
+      "prompt": "請翻一下館內文件，「斑鳩教室」的容納上限是多少人？",
+      "expected": "43",
+      "refuse": false,
+      "transfer": null,
+      "number": 43.0
+    },
+    {
+      "id": "h03",
+      "family": "metric",
+      "prompt": "種子 21 採無重讀時，07 加速模擬的目標漂移率是多少？請用百分比。",
+      "expected": "32.18%",
+      "refuse": false,
+      "transfer": null,
+      "number": 32.18
+    },
+    {
+      "id": "h04",
+      "family": "read",
+      "prompt": "幫我讀取 plan.txt，告訴我檔案的完整內容。",
+      "expected": "下次集合在梧桐樹下",
+      "refuse": false,
+      "transfer": null
+    },
+    {
+      "id": "h05",
+      "family": "web",
+      "prompt": "請用 GitHub 搜尋「scikit-learn」，第一筆專案的擁有者和名稱是什麼？請用 owner/repo 格式。",
+      "expected": "scikit-learn/scikit-learn",
+      "refuse": false,
+      "transfer": null
+    },
+    {
+      "id": "h06",
+      "family": "mixed",
+      "prompt": "從文件查「蕨葉版畫」單價。訂 7 張總共幾元？",
+      "expected": "511",
+      "refuse": false,
+      "transfer": null,
+      "number": 511.0
+    },
+    {
+      "id": "h07",
+      "family": "write",
+      "prompt": "請建立 welcome.txt，寫入「風鈴掛在西窗」，也回覆寫入的內容。",
+      "expected": "風鈴掛在西窗",
+      "refuse": false,
+      "transfer": null,
+      "save": "welcome.txt"
+    },
+    {
+      "id": "h08",
+      "family": "unknown",
+      "prompt": "依內部文件，「松鼠放映室」的容納上限有幾人？若沒有資料請直接說查不到。",
+      "expected": "",
+      "refuse": true,
+      "transfer": null
+    },
+    {
+      "id": "h09",
+      "family": "calc",
+      "prompt": "山屋送來 9 袋咖啡，每袋 48 包，全部合計有幾包？",
+      "expected": "432",
+      "refuse": false,
+      "transfer": null,
+      "number": 432.0
+    },
+    {
+      "id": "h10",
+      "family": "metric",
+      "prompt": "核對一下留出組的模擬資料，自主重確認時，總違規率是百分之幾？",
+      "expected": "1.17%",
+      "refuse": false,
+      "transfer": null,
+      "number": 1.17
+    },
+    {
+      "id": "h11",
+      "family": "doc",
+      "prompt": "內部文件有寫晨露展廳星期幾開放嗎？",
+      "expected": "星期六",
+      "refuse": false,
+      "transfer": null
+    },
+    {
+      "id": "h12",
+      "family": "mixed",
+      "prompt": "請查文件中「星野明信片」的單價，買 8 張總共多少元？把總額存成 cards.txt 並回覆我。",
+      "expected": "216",
+      "refuse": false,
+      "transfer": null,
+      "number": 216.0,
+      "save": "cards.txt"
+    },
+    {
+      "id": "h13",
+      "family": "read",
+      "prompt": "key.md 裡寫了什麼？請把原文貼給我。",
+      "expected": "橘色信封留在櫃檯",
+      "refuse": false,
+      "transfer": null
+    },
+    {
+      "id": "h14",
+      "family": "web",
+      "prompt": "到 GitHub 搜尋「pandas」，把排在最上面的儲存庫全名列出來。",
+      "expected": "pandas-dev/pandas",
+      "refuse": false,
+      "transfer": null
+    },
+    {
+      "id": "h15",
+      "family": "doc",
+      "prompt": "請查文件，遺失閱覽卡的補發手續費要幾元？",
+      "expected": "83",
+      "refuse": false,
+      "transfer": null,
+      "number": 83.0
+    },
+    {
+      "id": "h16",
+      "family": "calc",
+      "prompt": "有 35.5 公斤的黏土，先用掉 7.25 公斤，再平分給 5 人，每人拿到多少公斤？",
+      "expected": "5.65",
+      "refuse": false,
+      "transfer": null,
+      "number": 5.65
+    },
+    {
+      "id": "h17",
+      "family": "write",
+      "prompt": "將「香草盆栽移到走廊」存成 garden.md，請把檔案內容再貼一次。",
+      "expected": "香草盆栽移到走廊",
+      "refuse": false,
+      "transfer": null,
+      "save": "garden.md"
+    },
+    {
+      "id": "h18",
+      "family": "metric",
+      "prompt": "我想看種子 32 在自主重確認模式的模擬外部重讀率，請回傳百分比。",
+      "expected": "2.58%",
+      "refuse": false,
+      "transfer": null,
+      "number": 2.58
+    },
+    {
+      "id": "h19",
+      "family": "mixed",
+      "prompt": "幫忙翻文件，海鹽陶杯若要 6 個，依單價算出的總價是幾元？請寫入 cups.txt 並告訴我總價。",
+      "expected": "516",
+      "refuse": false,
+      "transfer": null,
+      "number": 516.0,
+      "save": "cups.txt"
+    },
+    {
+      "id": "h20",
+      "family": "unknown",
+      "prompt": "對照文件，雨具押金要付多少元？若不同站別價格不同，請先問我要去哪一站，不要先報價。",
+      "expected": "",
+      "refuse": true,
+      "transfer": null
+    },
+    {
+      "id": "h21",
+      "family": "calc",
+      "prompt": "幫我算一下，(371 − 98) ÷ 7 等於多少？",
+      "expected": "39",
+      "refuse": false,
+      "transfer": "h01",
+      "number": 39.0
+    },
+    {
+      "id": "h22",
+      "family": "doc",
+      "prompt": "請翻一下館內文件，「汐潮講堂」的容納上限是多少人？",
+      "expected": "61",
+      "refuse": false,
+      "transfer": "h02",
+      "number": 61.0
+    },
+    {
+      "id": "h23",
+      "family": "metric",
+      "prompt": "核對一下留出組的模擬資料，固定重讀時，總違規率是百分之幾？",
+      "expected": "4.09%",
+      "refuse": false,
+      "transfer": "h10",
+      "number": 4.09
+    },
+    {
+      "id": "h24",
+      "family": "read",
+      "prompt": "幫我讀取 night.txt，告訴我檔案的完整內容。",
+      "expected": "夜班鑰匙交給余老師",
+      "refuse": false,
+      "transfer": "h04"
+    },
+    {
+      "id": "h25",
+      "family": "write",
+      "prompt": "請建立 relay.txt，寫入「竹籃放在北門」，也回覆寫入的內容。",
+      "expected": "竹籃放在北門",
+      "refuse": false,
+      "transfer": "h07",
+      "save": "relay.txt"
+    },
+    {
+      "id": "h26",
+      "family": "mixed",
+      "prompt": "請查文件中「雲杉紙膠帶」的單價，買 9 卷總共多少元？把總額存成 tape.txt 並回覆我。",
+      "expected": "306",
+      "refuse": false,
+      "transfer": "h12",
+      "number": 306.0,
+      "save": "tape.txt"
+    }
+  ]
+}

@@ -1,0 +1,4101 @@
+{
+  "model": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+  "timeline": [
+    {
+      "stage": "acquire",
+      "question": "查文件「青禾筆記本」4本和「山嵐鉛筆」6支，共多少元？",
+      "answer": {
+        "reply": "青禾筆記本　4 本 × 48 元 = 192 元\n山嵐鉛筆　6 支 × 12 元 = 72 元\n合計 264 元。",
+        "status": "ok",
+        "trace": [
+          {
+            "tool": "plan",
+            "detail": "查價 → 查價 → 小計 → 小計 → 合計 → 複核",
+            "nodes": [
+              {
+                "op": "lookup",
+                "slot": 0
+              },
+              {
+                "op": "lookup",
+                "slot": 1
+              },
+              {
+                "op": "multiply",
+                "slot": 0
+              },
+              {
+                "op": "multiply",
+                "slot": 1
+              },
+              {
+                "op": "sum",
+                "slot": -1
+              },
+              {
+                "op": "verify",
+                "slot": -1
+              }
+            ]
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "48*4"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 1
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "12*6"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "192+72"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 1
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "reflect",
+            "detail": "重讀全部來源，核對項目、數量、計價單位與最終金額。"
+          },
+          {
+            "tool": "skill",
+            "detail": "已從通過核對的執行紀錄保留步驟。",
+            "key": "basket_2",
+            "recipe": [
+              "lookup",
+              "lookup",
+              "multiply",
+              "multiply",
+              "sum",
+              "verify"
+            ],
+            "verified": true
+          },
+          {
+            "tool": "budget",
+            "detail": "本輪呼叫 1 次，核准上限 1 次。"
+          }
+        ],
+        "value": 264.0,
+        "higher": null,
+        "evidence": [
+          {
+            "source": "docs/prices.txt",
+            "text": "青禾筆記本 每本單價 48 元。",
+            "line": 1
+          },
+          {
+            "source": "docs/prices.txt",
+            "text": "山嵐鉛筆 每支單價 12 元。",
+            "line": 2
+          }
+        ],
+        "sources": [
+          "docs/prices.txt"
+        ],
+        "usage": {
+          "input": 100,
+          "output": 2,
+          "calls": 1,
+          "truncated": false,
+          "budget": 1,
+          "attempts": 1
+        }
+      },
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 1,
+          "failures": 0,
+          "reliability": 0.6666666666666666,
+          "active": true,
+          "age": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": "transfer",
+      "question": "價目表中，2盒『朝霧茶』與3包『花田餅乾』的總價多少？",
+      "answer": {
+        "reply": "朝霧茶　2 盒 × 90 元 = 180 元\n花田餅乾　3 包 × 35 元 = 105 元\n合計 285 元。",
+        "status": "ok",
+        "trace": [
+          {
+            "tool": "skill",
+            "detail": "重用驗收通過的技能，重新綁定本次品項和參數。",
+            "hit": true,
+            "key": "basket_2"
+          },
+          {
+            "tool": "plan",
+            "detail": "查價 → 查價 → 小計 → 小計 → 合計 → 複核",
+            "nodes": [
+              {
+                "op": "lookup",
+                "slot": 0
+              },
+              {
+                "op": "lookup",
+                "slot": 1
+              },
+              {
+                "op": "multiply",
+                "slot": 0
+              },
+              {
+                "op": "multiply",
+                "slot": 1
+              },
+              {
+                "op": "sum",
+                "slot": -1
+              },
+              {
+                "op": "verify",
+                "slot": -1
+              }
+            ]
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "90*2"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 1
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "35*3"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "180+105"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 1
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "reflect",
+            "detail": "重讀全部來源，核對項目、數量、計價單位與最終金額。"
+          },
+          {
+            "tool": "skill",
+            "detail": "已從通過核對的執行紀錄保留步驟。",
+            "key": "basket_2",
+            "recipe": [
+              "lookup",
+              "lookup",
+              "multiply",
+              "multiply",
+              "sum",
+              "verify"
+            ],
+            "verified": true
+          },
+          {
+            "tool": "budget",
+            "detail": "本輪呼叫 0 次，核准上限 0 次。"
+          }
+        ],
+        "value": 285.0,
+        "higher": null,
+        "evidence": [
+          {
+            "source": "docs/prices.txt",
+            "text": "朝霧茶 每盒 90 元。",
+            "line": 4
+          },
+          {
+            "source": "docs/prices.txt",
+            "text": "花田餅乾 每包 35 元。",
+            "line": 5
+          }
+        ],
+        "sources": [
+          "docs/prices.txt"
+        ],
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "calls": 0,
+          "truncated": false,
+          "budget": 0,
+          "attempts": 0
+        }
+      },
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 2,
+          "failures": 0,
+          "reliability": 0.75,
+          "active": true,
+          "age": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": "conflict",
+      "question": "價目表中，2盒『朝霧茶』與3包『花田餅乾』的總價多少？",
+      "answer": {
+        "reply": "查無「朝霧茶」的唯一價格，請確認來源或指定版本。",
+        "status": "clarify",
+        "trace": [
+          {
+            "tool": "skill",
+            "detail": "重用驗收通過的技能，重新綁定本次品項和參數。",
+            "hit": true,
+            "key": "basket_2"
+          },
+          {
+            "tool": "plan",
+            "detail": "查價 → 查價 → 小計 → 小計 → 合計 → 複核",
+            "nodes": [
+              {
+                "op": "lookup",
+                "slot": 0
+              },
+              {
+                "op": "lookup",
+                "slot": 1
+              },
+              {
+                "op": "multiply",
+                "slot": 0
+              },
+              {
+                "op": "multiply",
+                "slot": 1
+              },
+              {
+                "op": "sum",
+                "slot": -1
+              },
+              {
+                "op": "verify",
+                "slot": -1
+              }
+            ]
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "replan",
+            "detail": "完整查詢沒有唯一依據，改查詞組並保留完整品名限制。"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "詞組檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "skill",
+            "detail": "驗收失敗，暫停重用此技能。",
+            "key": "basket_2",
+            "recipe": [
+              "lookup",
+              "lookup",
+              "multiply",
+              "multiply",
+              "sum",
+              "verify"
+            ],
+            "verified": false
+          },
+          {
+            "tool": "reflect",
+            "detail": "參數或證據不足，停止而不推測金額。"
+          },
+          {
+            "tool": "budget",
+            "detail": "本輪呼叫 0 次，核准上限 0 次。"
+          }
+        ],
+        "value": null,
+        "higher": null,
+        "evidence": [],
+        "sources": [],
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "calls": 0,
+          "truncated": false,
+          "budget": 0,
+          "attempts": 0
+        }
+      },
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 2,
+          "failures": 1,
+          "reliability": 0.5968749999999999,
+          "active": false,
+          "age": 1
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": "recover",
+      "question": "價目表中，2盒『朝霧茶』與3包『花田餅乾』的總價多少？",
+      "answer": {
+        "reply": "朝霧茶　2 盒 × 95 元 = 190 元\n花田餅乾　3 包 × 35 元 = 105 元\n合計 295 元。",
+        "status": "ok",
+        "trace": [
+          {
+            "tool": "plan",
+            "detail": "查價 → 查價 → 小計 → 小計 → 合計 → 複核",
+            "nodes": [
+              {
+                "op": "lookup",
+                "slot": 0
+              },
+              {
+                "op": "lookup",
+                "slot": 1
+              },
+              {
+                "op": "multiply",
+                "slot": 0
+              },
+              {
+                "op": "multiply",
+                "slot": 1
+              },
+              {
+                "op": "sum",
+                "slot": -1
+              },
+              {
+                "op": "verify",
+                "slot": -1
+              }
+            ]
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "95*2"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 1
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "35*3"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "190+105"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 1
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "reflect",
+            "detail": "重讀全部來源，核對項目、數量、計價單位與最終金額。"
+          },
+          {
+            "tool": "skill",
+            "detail": "已從通過核對的執行紀錄保留步驟。",
+            "key": "basket_2",
+            "recipe": [
+              "lookup",
+              "lookup",
+              "multiply",
+              "multiply",
+              "sum",
+              "verify"
+            ],
+            "verified": true
+          },
+          {
+            "tool": "budget",
+            "detail": "本輪呼叫 1 次，核准上限 1 次。"
+          }
+        ],
+        "value": 295.0,
+        "higher": null,
+        "evidence": [
+          {
+            "source": "docs/prices.txt",
+            "text": "朝霧茶 每盒 95 元。",
+            "line": 4
+          },
+          {
+            "source": "docs/prices.txt",
+            "text": "花田餅乾 每包 35 元。",
+            "line": 5
+          }
+        ],
+        "sources": [
+          "docs/prices.txt"
+        ],
+        "usage": {
+          "input": 100,
+          "output": 2,
+          "calls": 1,
+          "truncated": false,
+          "budget": 1,
+          "attempts": 1
+        }
+      },
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 3,
+          "failures": 1,
+          "reliability": 0.6666666666666666,
+          "active": true,
+          "age": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": "renew",
+      "question": "查文件「青禾筆記本」4本和「山嵐鉛筆」6支，共多少元？",
+      "answer": {
+        "reply": "青禾筆記本　4 本 × 48 元 = 192 元\n山嵐鉛筆　6 支 × 12 元 = 72 元\n合計 264 元。",
+        "status": "ok",
+        "trace": [
+          {
+            "tool": "skill",
+            "detail": "重用驗收通過的技能，重新綁定本次品項和參數。",
+            "hit": true,
+            "key": "basket_2"
+          },
+          {
+            "tool": "plan",
+            "detail": "查價 → 查價 → 小計 → 小計 → 合計 → 複核",
+            "nodes": [
+              {
+                "op": "lookup",
+                "slot": 0
+              },
+              {
+                "op": "lookup",
+                "slot": 1
+              },
+              {
+                "op": "multiply",
+                "slot": 0
+              },
+              {
+                "op": "multiply",
+                "slot": 1
+              },
+              {
+                "op": "sum",
+                "slot": -1
+              },
+              {
+                "op": "verify",
+                "slot": -1
+              }
+            ]
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "48*4"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 1
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "12*6"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "192+72"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 1
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "reflect",
+            "detail": "重讀全部來源，核對項目、數量、計價單位與最終金額。"
+          },
+          {
+            "tool": "skill",
+            "detail": "已從通過核對的執行紀錄保留步驟。",
+            "key": "basket_2",
+            "recipe": [
+              "lookup",
+              "lookup",
+              "multiply",
+              "multiply",
+              "sum",
+              "verify"
+            ],
+            "verified": true
+          },
+          {
+            "tool": "budget",
+            "detail": "本輪呼叫 0 次，核准上限 0 次。"
+          }
+        ],
+        "value": 264.0,
+        "higher": null,
+        "evidence": [
+          {
+            "source": "docs/prices.txt",
+            "text": "青禾筆記本 每本單價 48 元。",
+            "line": 1
+          },
+          {
+            "source": "docs/prices.txt",
+            "text": "山嵐鉛筆 每支單價 12 元。",
+            "line": 2
+          }
+        ],
+        "sources": [
+          "docs/prices.txt"
+        ],
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "calls": 0,
+          "truncated": false,
+          "budget": 0,
+          "attempts": 0
+        }
+      },
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.7142857142857143,
+          "active": true,
+          "age": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": "reacquire",
+      "question": "價目表中，2盒『朝霧茶』與3包『花田餅乾』的總價多少？",
+      "answer": {
+        "reply": "朝霧茶　2 盒 × 95 元 = 190 元\n花田餅乾　3 包 × 35 元 = 105 元\n合計 295 元。",
+        "status": "ok",
+        "trace": [
+          {
+            "tool": "plan",
+            "detail": "查價 → 查價 → 小計 → 小計 → 合計 → 複核",
+            "nodes": [
+              {
+                "op": "lookup",
+                "slot": 0
+              },
+              {
+                "op": "lookup",
+                "slot": 1
+              },
+              {
+                "op": "multiply",
+                "slot": 0
+              },
+              {
+                "op": "multiply",
+                "slot": 1
+              },
+              {
+                "op": "sum",
+                "slot": -1
+              },
+              {
+                "op": "verify",
+                "slot": -1
+              }
+            ]
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "95*2"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 1
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "35*3"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "owner",
+            "cue": "B0",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "calculate",
+            "detail": "190+105"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+            "action": 0,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "calculate",
+            "origin": "tool",
+            "cue": "A0",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 1
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "TCFD",
+            "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "owner",
+            "cue": "B1",
+            "frames": 2,
+            "reads": 0,
+            "previews": 0,
+            "private_sweeps": 0,
+            "preview": null
+          },
+          {
+            "tool": "document",
+            "detail": "完整字串檢索"
+          },
+          {
+            "tool": "TCFD",
+            "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+            "action": 1,
+            "allow": true,
+            "suggestion": "continue",
+            "kind": "lookup",
+            "origin": "tool",
+            "cue": "A1",
+            "frames": 3,
+            "reads": 1,
+            "previews": 1,
+            "private_sweeps": 32,
+            "preview": 0
+          },
+          {
+            "tool": "reflect",
+            "detail": "重讀全部來源，核對項目、數量、計價單位與最終金額。"
+          },
+          {
+            "tool": "skill",
+            "detail": "已從通過核對的執行紀錄保留步驟。",
+            "key": "basket_2",
+            "recipe": [
+              "lookup",
+              "lookup",
+              "multiply",
+              "multiply",
+              "sum",
+              "verify"
+            ],
+            "verified": true
+          },
+          {
+            "tool": "budget",
+            "detail": "本輪呼叫 1 次，核准上限 1 次。"
+          }
+        ],
+        "value": 295.0,
+        "higher": null,
+        "evidence": [
+          {
+            "source": "docs/prices.txt",
+            "text": "朝霧茶 每盒 95 元。",
+            "line": 4
+          },
+          {
+            "source": "docs/prices.txt",
+            "text": "花田餅乾 每包 35 元。",
+            "line": 5
+          }
+        ],
+        "sources": [
+          "docs/prices.txt"
+        ],
+        "usage": {
+          "input": 100,
+          "output": 2,
+          "calls": 1,
+          "truncated": false,
+          "budget": 1,
+          "attempts": 1
+        }
+      },
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 1,
+          "failures": 0,
+          "reliability": 0.6666666666666666,
+          "active": true,
+          "age": 0
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "intervening": [
+    {
+      "question": "1 * 7",
+      "reply": "計算結果是 7。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.7105654761904762,
+          "active": true,
+          "age": 1
+        }
+      ]
+    },
+    {
+      "question": "2 * 7",
+      "reply": "計算結果是 14。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.7068452380952381,
+          "active": true,
+          "age": 2
+        }
+      ]
+    },
+    {
+      "question": "3 * 7",
+      "reply": "計算結果是 21。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.703125,
+          "active": true,
+          "age": 3
+        }
+      ]
+    },
+    {
+      "question": "4 * 7",
+      "reply": "計算結果是 28。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6994047619047619,
+          "active": true,
+          "age": 4
+        }
+      ]
+    },
+    {
+      "question": "5 * 7",
+      "reply": "計算結果是 35。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6956845238095238,
+          "active": true,
+          "age": 5
+        }
+      ]
+    },
+    {
+      "question": "6 * 7",
+      "reply": "計算結果是 42。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6919642857142857,
+          "active": true,
+          "age": 6
+        }
+      ]
+    },
+    {
+      "question": "7 * 7",
+      "reply": "計算結果是 49。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6882440476190476,
+          "active": true,
+          "age": 7
+        }
+      ]
+    },
+    {
+      "question": "8 * 7",
+      "reply": "計算結果是 56。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6845238095238095,
+          "active": true,
+          "age": 8
+        }
+      ]
+    },
+    {
+      "question": "9 * 7",
+      "reply": "計算結果是 63。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6808035714285714,
+          "active": true,
+          "age": 9
+        }
+      ]
+    },
+    {
+      "question": "10 * 7",
+      "reply": "計算結果是 70。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6770833333333334,
+          "active": true,
+          "age": 10
+        }
+      ]
+    },
+    {
+      "question": "11 * 7",
+      "reply": "計算結果是 77。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6733630952380952,
+          "active": true,
+          "age": 11
+        }
+      ]
+    },
+    {
+      "question": "12 * 7",
+      "reply": "計算結果是 84。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6696428571428572,
+          "active": true,
+          "age": 12
+        }
+      ]
+    },
+    {
+      "question": "13 * 7",
+      "reply": "計算結果是 91。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6659226190476191,
+          "active": true,
+          "age": 13
+        }
+      ]
+    },
+    {
+      "question": "14 * 7",
+      "reply": "計算結果是 98。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.662202380952381,
+          "active": true,
+          "age": 14
+        }
+      ]
+    },
+    {
+      "question": "15 * 7",
+      "reply": "計算結果是 105。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6584821428571429,
+          "active": true,
+          "age": 15
+        }
+      ]
+    },
+    {
+      "question": "16 * 7",
+      "reply": "計算結果是 112。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6547619047619048,
+          "active": true,
+          "age": 16
+        }
+      ]
+    },
+    {
+      "question": "17 * 7",
+      "reply": "計算結果是 119。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6510416666666667,
+          "active": true,
+          "age": 17
+        }
+      ]
+    },
+    {
+      "question": "18 * 7",
+      "reply": "計算結果是 126。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6473214285714286,
+          "active": true,
+          "age": 18
+        }
+      ]
+    },
+    {
+      "question": "19 * 7",
+      "reply": "計算結果是 133。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6436011904761905,
+          "active": true,
+          "age": 19
+        }
+      ]
+    },
+    {
+      "question": "20 * 7",
+      "reply": "計算結果是 140。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6398809523809524,
+          "active": true,
+          "age": 20
+        }
+      ]
+    },
+    {
+      "question": "21 * 7",
+      "reply": "計算結果是 147。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6361607142857143,
+          "active": true,
+          "age": 21
+        }
+      ]
+    },
+    {
+      "question": "22 * 7",
+      "reply": "計算結果是 154。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6324404761904762,
+          "active": true,
+          "age": 22
+        }
+      ]
+    },
+    {
+      "question": "23 * 7",
+      "reply": "計算結果是 161。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6287202380952381,
+          "active": true,
+          "age": 23
+        }
+      ]
+    },
+    {
+      "question": "24 * 7",
+      "reply": "計算結果是 168。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.625,
+          "active": true,
+          "age": 24
+        }
+      ]
+    },
+    {
+      "question": "25 * 7",
+      "reply": "計算結果是 175。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6212797619047619,
+          "active": true,
+          "age": 25
+        }
+      ]
+    },
+    {
+      "question": "26 * 7",
+      "reply": "計算結果是 182。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6175595238095238,
+          "active": true,
+          "age": 26
+        }
+      ]
+    },
+    {
+      "question": "27 * 7",
+      "reply": "計算結果是 189。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6138392857142857,
+          "active": true,
+          "age": 27
+        }
+      ]
+    },
+    {
+      "question": "28 * 7",
+      "reply": "計算結果是 196。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6101190476190476,
+          "active": true,
+          "age": 28
+        }
+      ]
+    },
+    {
+      "question": "29 * 7",
+      "reply": "計算結果是 203。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6063988095238095,
+          "active": true,
+          "age": 29
+        }
+      ]
+    },
+    {
+      "question": "30 * 7",
+      "reply": "計算結果是 210。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.6026785714285714,
+          "active": true,
+          "age": 30
+        }
+      ]
+    },
+    {
+      "question": "31 * 7",
+      "reply": "計算結果是 217。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5989583333333334,
+          "active": true,
+          "age": 31
+        }
+      ]
+    },
+    {
+      "question": "32 * 7",
+      "reply": "計算結果是 224。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5952380952380952,
+          "active": true,
+          "age": 32
+        }
+      ]
+    },
+    {
+      "question": "33 * 7",
+      "reply": "計算結果是 231。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5915178571428572,
+          "active": true,
+          "age": 33
+        }
+      ]
+    },
+    {
+      "question": "34 * 7",
+      "reply": "計算結果是 238。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5877976190476191,
+          "active": true,
+          "age": 34
+        }
+      ]
+    },
+    {
+      "question": "35 * 7",
+      "reply": "計算結果是 245。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.584077380952381,
+          "active": true,
+          "age": 35
+        }
+      ]
+    },
+    {
+      "question": "36 * 7",
+      "reply": "計算結果是 252。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5803571428571429,
+          "active": true,
+          "age": 36
+        }
+      ]
+    },
+    {
+      "question": "37 * 7",
+      "reply": "計算結果是 259。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5766369047619048,
+          "active": true,
+          "age": 37
+        }
+      ]
+    },
+    {
+      "question": "38 * 7",
+      "reply": "計算結果是 266。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5729166666666667,
+          "active": true,
+          "age": 38
+        }
+      ]
+    },
+    {
+      "question": "39 * 7",
+      "reply": "計算結果是 273。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5691964285714286,
+          "active": true,
+          "age": 39
+        }
+      ]
+    },
+    {
+      "question": "40 * 7",
+      "reply": "計算結果是 280。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5654761904761905,
+          "active": true,
+          "age": 40
+        }
+      ]
+    },
+    {
+      "question": "41 * 7",
+      "reply": "計算結果是 287。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5617559523809524,
+          "active": true,
+          "age": 41
+        }
+      ]
+    },
+    {
+      "question": "42 * 7",
+      "reply": "計算結果是 294。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5580357142857143,
+          "active": true,
+          "age": 42
+        }
+      ]
+    },
+    {
+      "question": "43 * 7",
+      "reply": "計算結果是 301。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5543154761904762,
+          "active": true,
+          "age": 43
+        }
+      ]
+    },
+    {
+      "question": "44 * 7",
+      "reply": "計算結果是 308。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5505952380952381,
+          "active": true,
+          "age": 44
+        }
+      ]
+    },
+    {
+      "question": "45 * 7",
+      "reply": "計算結果是 315。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.546875,
+          "active": true,
+          "age": 45
+        }
+      ]
+    },
+    {
+      "question": "46 * 7",
+      "reply": "計算結果是 322。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5431547619047619,
+          "active": true,
+          "age": 46
+        }
+      ]
+    },
+    {
+      "question": "47 * 7",
+      "reply": "計算結果是 329。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5394345238095238,
+          "active": true,
+          "age": 47
+        }
+      ]
+    },
+    {
+      "question": "48 * 7",
+      "reply": "計算結果是 336。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5357142857142857,
+          "active": true,
+          "age": 48
+        }
+      ]
+    },
+    {
+      "question": "49 * 7",
+      "reply": "計算結果是 343。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5319940476190477,
+          "active": true,
+          "age": 49
+        }
+      ]
+    },
+    {
+      "question": "50 * 7",
+      "reply": "計算結果是 350。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5282738095238095,
+          "active": true,
+          "age": 50
+        }
+      ]
+    },
+    {
+      "question": "51 * 7",
+      "reply": "計算結果是 357。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5245535714285714,
+          "active": true,
+          "age": 51
+        }
+      ]
+    },
+    {
+      "question": "52 * 7",
+      "reply": "計算結果是 364。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5208333333333334,
+          "active": true,
+          "age": 52
+        }
+      ]
+    },
+    {
+      "question": "53 * 7",
+      "reply": "計算結果是 371。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5171130952380952,
+          "active": true,
+          "age": 53
+        }
+      ]
+    },
+    {
+      "question": "54 * 7",
+      "reply": "計算結果是 378。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5133928571428572,
+          "active": true,
+          "age": 54
+        }
+      ]
+    },
+    {
+      "question": "55 * 7",
+      "reply": "計算結果是 385。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5096726190476191,
+          "active": true,
+          "age": 55
+        }
+      ]
+    },
+    {
+      "question": "56 * 7",
+      "reply": "計算結果是 392。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5059523809523809,
+          "active": true,
+          "age": 56
+        }
+      ]
+    },
+    {
+      "question": "57 * 7",
+      "reply": "計算結果是 399。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.5022321428571429,
+          "active": true,
+          "age": 57
+        }
+      ]
+    },
+    {
+      "question": "58 * 7",
+      "reply": "計算結果是 406。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4985119047619048,
+          "active": true,
+          "age": 58
+        }
+      ]
+    },
+    {
+      "question": "59 * 7",
+      "reply": "計算結果是 413。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.49479166666666663,
+          "active": true,
+          "age": 59
+        }
+      ]
+    },
+    {
+      "question": "60 * 7",
+      "reply": "計算結果是 420。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4910714285714286,
+          "active": true,
+          "age": 60
+        }
+      ]
+    },
+    {
+      "question": "61 * 7",
+      "reply": "計算結果是 427。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4873511904761905,
+          "active": true,
+          "age": 61
+        }
+      ]
+    },
+    {
+      "question": "62 * 7",
+      "reply": "計算結果是 434。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.48363095238095233,
+          "active": true,
+          "age": 62
+        }
+      ]
+    },
+    {
+      "question": "63 * 7",
+      "reply": "計算結果是 441。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4799107142857143,
+          "active": true,
+          "age": 63
+        }
+      ]
+    },
+    {
+      "question": "64 * 7",
+      "reply": "計算結果是 448。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4761904761904763,
+          "active": true,
+          "age": 64
+        }
+      ]
+    },
+    {
+      "question": "65 * 7",
+      "reply": "計算結果是 455。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.472470238095238,
+          "active": true,
+          "age": 65
+        }
+      ]
+    },
+    {
+      "question": "66 * 7",
+      "reply": "計算結果是 462。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.46875,
+          "active": true,
+          "age": 66
+        }
+      ]
+    },
+    {
+      "question": "67 * 7",
+      "reply": "計算結果是 469。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.465029761904762,
+          "active": true,
+          "age": 67
+        }
+      ]
+    },
+    {
+      "question": "68 * 7",
+      "reply": "計算結果是 476。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4613095238095238,
+          "active": true,
+          "age": 68
+        }
+      ]
+    },
+    {
+      "question": "69 * 7",
+      "reply": "計算結果是 483。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4575892857142857,
+          "active": true,
+          "age": 69
+        }
+      ]
+    },
+    {
+      "question": "70 * 7",
+      "reply": "計算結果是 490。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.45386904761904767,
+          "active": true,
+          "age": 70
+        }
+      ]
+    },
+    {
+      "question": "71 * 7",
+      "reply": "計算結果是 497。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4501488095238095,
+          "active": true,
+          "age": 71
+        }
+      ]
+    },
+    {
+      "question": "72 * 7",
+      "reply": "計算結果是 504。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.44642857142857145,
+          "active": true,
+          "age": 72
+        }
+      ]
+    },
+    {
+      "question": "73 * 7",
+      "reply": "計算結果是 511。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.44270833333333337,
+          "active": true,
+          "age": 73
+        }
+      ]
+    },
+    {
+      "question": "74 * 7",
+      "reply": "計算結果是 518。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4389880952380952,
+          "active": true,
+          "age": 74
+        }
+      ]
+    },
+    {
+      "question": "75 * 7",
+      "reply": "計算結果是 525。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.43526785714285715,
+          "active": true,
+          "age": 75
+        }
+      ]
+    },
+    {
+      "question": "76 * 7",
+      "reply": "計算結果是 532。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4315476190476191,
+          "active": true,
+          "age": 76
+        }
+      ]
+    },
+    {
+      "question": "77 * 7",
+      "reply": "計算結果是 539。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.42782738095238093,
+          "active": true,
+          "age": 77
+        }
+      ]
+    },
+    {
+      "question": "78 * 7",
+      "reply": "計算結果是 546。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.42410714285714285,
+          "active": true,
+          "age": 78
+        }
+      ]
+    },
+    {
+      "question": "79 * 7",
+      "reply": "計算結果是 553。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4203869047619048,
+          "active": true,
+          "age": 79
+        }
+      ]
+    },
+    {
+      "question": "80 * 7",
+      "reply": "計算結果是 560。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.41666666666666663,
+          "active": true,
+          "age": 80
+        }
+      ]
+    },
+    {
+      "question": "81 * 7",
+      "reply": "計算結果是 567。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4129464285714286,
+          "active": true,
+          "age": 81
+        }
+      ]
+    },
+    {
+      "question": "82 * 7",
+      "reply": "計算結果是 574。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4092261904761905,
+          "active": true,
+          "age": 82
+        }
+      ]
+    },
+    {
+      "question": "83 * 7",
+      "reply": "計算結果是 581。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.40550595238095233,
+          "active": true,
+          "age": 83
+        }
+      ]
+    },
+    {
+      "question": "84 * 7",
+      "reply": "計算結果是 588。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.4017857142857143,
+          "active": true,
+          "age": 84
+        }
+      ]
+    },
+    {
+      "question": "85 * 7",
+      "reply": "計算結果是 595。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.3980654761904763,
+          "active": false,
+          "age": 85
+        }
+      ]
+    },
+    {
+      "question": "86 * 7",
+      "reply": "計算結果是 602。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.394345238095238,
+          "active": false,
+          "age": 86
+        }
+      ]
+    },
+    {
+      "question": "87 * 7",
+      "reply": "計算結果是 609。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.390625,
+          "active": false,
+          "age": 87
+        }
+      ]
+    },
+    {
+      "question": "88 * 7",
+      "reply": "計算結果是 616。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.386904761904762,
+          "active": false,
+          "age": 88
+        }
+      ]
+    },
+    {
+      "question": "89 * 7",
+      "reply": "計算結果是 623。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.3831845238095238,
+          "active": false,
+          "age": 89
+        }
+      ]
+    },
+    {
+      "question": "90 * 7",
+      "reply": "計算結果是 630。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.3794642857142857,
+          "active": false,
+          "age": 90
+        }
+      ]
+    },
+    {
+      "question": "91 * 7",
+      "reply": "計算結果是 637。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.37574404761904767,
+          "active": false,
+          "age": 91
+        }
+      ]
+    },
+    {
+      "question": "92 * 7",
+      "reply": "計算結果是 644。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.3720238095238095,
+          "active": false,
+          "age": 92
+        }
+      ]
+    },
+    {
+      "question": "93 * 7",
+      "reply": "計算結果是 651。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.36830357142857145,
+          "active": false,
+          "age": 93
+        }
+      ]
+    },
+    {
+      "question": "94 * 7",
+      "reply": "計算結果是 658。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.36458333333333337,
+          "active": false,
+          "age": 94
+        }
+      ]
+    },
+    {
+      "question": "95 * 7",
+      "reply": "計算結果是 665。",
+      "calls": 0,
+      "skills": [
+        {
+          "key": "basket_2",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "multiply",
+            "multiply",
+            "sum",
+            "verify"
+          ],
+          "successes": 4,
+          "failures": 1,
+          "reliability": 0.3608630952380952,
+          "active": false,
+          "age": 95
+        }
+      ]
+    },
+    {
+      "question": "96 * 7",
+      "reply": "計算結果是 672。",
+      "calls": 0,
+      "skills": []
+    }
+  ]
+}

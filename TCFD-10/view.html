@@ -1,0 +1,135 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TCFD 10 · 技能遷移實驗</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#142f38;--dim:#526872;--paper:#f4f6f4;--jade:#036b5e;--warm:#964022;--line:#d9e2df}
+body{margin:0 auto;max-width:1200px;padding:0 4.5% 40px;background:var(--paper);color:var(--ink);font:16px/1.65 "Noto Sans CJK TC","Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0 0 .5em;line-height:1.42}h1{font-size:clamp(27px,3vw,42px);letter-spacing:-.02em}h2{font-size:23px}h3{font-size:17px}
+header{border-top:5px solid var(--jade);padding:28px 0 16px}header small{font:bold 13px/2 monospace;letter-spacing:.14em;color:var(--jade)}
+p,small,summary{color:var(--dim)}p{line-height:1.8}small{font-size:14px}section,article{border:1px solid var(--line);border-radius:14px;padding:22px;background:white;margin:12px 0 20px}
+section{box-shadow:0 3px 10px #1234aa04}
+.row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;justify-content:space-between}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:8px}
+button,select{font:inherit;border:1px solid var(--line);border-radius:8px;background:white;padding:7px 12px;cursor:pointer;color:var(--ink);max-width:100%;font-size:15px}
+button[aria-pressed=true]{background:var(--ink);color:#fff}
+button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #ea8051}
+select{width:100%}b,strong{color:var(--jade)}
+.scroll{overflow-x:auto;margin:12px 0 14px}
+table{border-collapse:collapse;font-size:15px;white-space:nowrap;width:100%;text-align:right}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--dim);font-size:14px}
+td:first-child,th:first-child{text-align:left}td:first-child{font-weight:650}
+tr.active{background:#e7f4ef}
+.bar{position:relative;padding:0 0 6px;min-width:92px;text-align:left}
+.bar:before,.bar:after{content:"";width:100%;position:absolute;left:0;bottom:0;background:var(--line);height:4px;border-radius:6px}
+.bar:after{width:var(--v);background:var(--jade)}
+#note,#expected{padding:14px 18px;border-radius:9px;background:#edf4f4;margin:10px 0}
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article{margin:0;padding:17px;min-width:0;overflow-wrap:anywhere;background:#fcfdfc}
+article p{white-space:pre-wrap;margin:8px 0;font-size:15px;color:var(--ink)}
+aside{font-size:14px;margin-top:8px;color:var(--dim)}
+summary{cursor:pointer;font-size:14px}details{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+li{font-size:14px}.bad{color:var(--warm)}#question{margin-top:14px}progress{width:100%;accent-color:var(--jade);height:12px}
+@media(max-width:675px){body{padding:0 12px 18px}#cards{grid-template-columns:1fr}section{padding:14px}td,th{padding:8px}h2{font-size:20px}button{padding:7px}}
+</style>
+<header><small>CADENCE  /  TCFD 10　 ·　 實驗紀錄</small><h1>換了情境，學過的步驟還有用嗎？</h1>
+<p>同一個 Qwen3-0.6B，五組系統。先測 5 項舊任務，再做 12 題陌生任務與 6 題跨情境遷移，最後回測起初答對的舊題。</p></header>
+<section><div class="row"><h2>01　任務與模型成本</h2><nav id="stage"><button>首測覆核</button><button>首測自動評分</button><button>修正後重測</button></nav></div>
+<nav id="phase"><button>陌生任務</button><button>跨情境遷移</button><button>舊技能前測</button><button>舊技能後測</button></nav>
+<div id="metrics" class="scroll"></div>
+<div id="note"></div>
+<small id="method"></small>
+<p><small>CPU 秒含失敗與重試，排除共用模型載入和控制器預訓練。背景負載會影響計時。主機無 RAPL 電表，所有組別的每成功任務焦耳數均缺測。</small></p></section>
+<section><div class="row"><h2>02　逐題查看證據</h2><button id="jump">下一個 10 未通過題</button></div>
+<select id="task" aria-label="測試題"></select><h3 id="question"></h3><p id="expected"></p><div id="cards"></div></section>
+<section><h2>03　舊技能保留與遺忘</h2><div class="scroll" id="retention"></div>
+<p>保留率只追蹤前測答對且後測再次答對的任務。前後測均用隔離副本，不把探測結果寫入後續經驗。沒有前測通過紀錄的項目不計入分母。</p>
+<h3>同一項技能的生命週期</h3><div class="scroll" id="cycle"></div>
+<small>另一次受控練習在預設期限內加入 96 輪無關的算術。衝突當下會暫停技能，驗證成功後可恢復。若連續 96 輪沒有成功使用，流程就會被移除。可靠度反映以往驗收情況，無法保證本次回答正確。</small></section>
+<section><h2>04　連續中文追問</h2><p id="clock"></p><progress id="progress" max="1440"></progress><div class="scroll" id="long"></div>
+<p id="old"></p><small>漂移只計上輪正確且本輪沒有換目標的機會。違規包括漏答、答錯和逾時。外部重讀指原生控制器重讀二元子目標。沒有有效分母時顯示「—」。只讀取已完成的分鐘紀錄，不補樣。</small></section>
+<section><h2>05　如何比較</h2><p>純 LLM 收到測試文件、文字檔和 07 模擬參考表，沒有工具執行權限。08 只有計算與查表。09 有前一版工具。LLM＋工具與 10 都有新任務拆解與金額核對，10 另有原生控制、技能庫及動態推論預算。</p>
+<p>陌生任務依序執行，09 和 10 可延續流程記憶。每題重開會話，檔案還原。10 空白記憶組逐題用相同遷移題冷啟動，隔離已儲存經驗的效果。樣本以結構化文件採購及計算為主。</p><small>這份網頁可以離線開啟。下載後的頁面只顯示匯出時的進度。實際焦耳缺測，請勿以時間或模型呼叫數推算耗電。</small></section>
+<script type="application/json" id="data">__EVIDENCE__</script>
+<script>
+const data=JSON.parse(document.querySelector('#data').textContent), by=id=>document.getElementById(id)
+const labels={pure:'純 LLM',tools:'LLM＋工具',tcfd08:'TCFD 08',tcfd09:'TCFD 09',tcfd10:'TCFD 10',tcfd10_empty:'10 空白記憶',recent:'無重讀',anchored:'固定重讀',auto:'自主重確認'}
+const order=Object.keys(labels).slice(0,6)
+const phases=["cold","transfer","pre","post"]
+let stage=0,phase=0,active,group,items,arms
+function add(box,tag,text,cl=''){let e=document.createElement(tag);e.textContent=text;e.className=cl;box.append(e);return e}
+function table(node,titles){let e=by(node);e.replaceChildren();let t=add(e,'table',''),r=add(t,'tr','');titles.forEach(x=>add(r,'th',x));return t}
+function pct(k,n){return n?(k/n*100).toFixed(1)+'%':'—'}
+function ratio(a,b){return b? a+'/'+b+' · '+pct(a,b):'—'}
+function passed(r){return stage===0?r.judge.pass:r.ok}
+function rowOf(t,m){return group.rows[phases[phase]][t.id][m]}
+function draw(){
+ for(let id of ['phase','stage'])Array.from(by(id).children).forEach((b,i)=>b.setAttribute('aria-pressed',i===(id==='phase'?phase:stage)))
+ group=stage===2?data.release:data.panel
+ items=data.tasks.filter(t=>t.phase===(phase>=2?"old":phases[phase]))
+ const summary=group.summary[phases[phase]]
+ arms=order.filter(m=>m in summary)
+ let metrics=table('metrics',['系統','任務通過',stage===0?'錯誤／可核對':'數值未命中','呼叫總次數','零呼叫任務','呼叫／成功','CPU 秒／成功'])
+ for(let m of arms){
+  let a=items.map(t=>rowOf(t,m)),n=a.length,k=a.filter(passed).length,s=summary[m]
+  const bad=stage===0?[a.filter(r=>r.judge.hallucination).length,a.filter(r=>r.judge.has_claim).length]:s.numeric_mismatch
+  let tr=add(metrics,'tr','',m==='tcfd10'?'active':'')
+  add(tr,'td',labels[m]);add(add(tr,'td',''),'div',ratio(k,n),'bar').style.setProperty('--v',pct(k,n))
+  for(let v of [ratio(...bad),s.calls,s.no_calls,k?(s.calls/k).toFixed(2):'—',k?(s.cpu_s/k).toFixed(2):'—'])add(tr,'td',v)
+ }
+ const a=summary.tcfd10,b=summary[phase===1?'tcfd10_empty':'tools']
+ by('note').textContent=(phase===1?'相同 6 題，10 保留技能與每題清空技能的總呼叫次數分別為 ':'10 與相同工具的 LLM 呼叫次數分別為 ')+a.calls+' 與 '+b.calls+'。'+(stage===2?'本次重測僅包含更新過的工具組及 10，題目已知。':'零呼叫的任務可能包含未作答。')
+ const keep=table('retention',['系統','前測答對','後測答對','舊技能保留率'])
+ const probes=data.tasks.filter(t=>t.phase==='old')
+ for(let m of order.filter(k=>k in group.summary.pre)){
+  const pre=probes.filter(t=>passed(group.rows.pre[t.id][m]))
+  const post=probes.filter(t=>passed(group.rows.post[t.id][m]))
+  const kept=pre.filter(t=>post.includes(t))
+  let tr=add(keep,'tr','',m==='tcfd10'?'active':'')
+  for(let v of [labels[m],pre.length+'/5',post.length+'/5',ratio(kept.length,pre.length)])add(tr,'td',v)
+ }
+ by('method').textContent=stage===0?'一名出題助理事後逐答核對。每則有事實可查的回答，若含錯誤、虛構來源或未執行卻稱完成，記一次。單純漏答會扣任務分。':'自動評分檢查目標文字或數字、拒答與實際寫檔。數值未命中僅計含數字卻缺少主要目標數值的數值題，不能代替語義覆核。'
+ if(!items.some(t=>t.id===active))active=items[0].id
+ by('task').replaceChildren()
+ items.forEach(t=>add(by('task'),'option',t.id+'　'+t.prompt).value=t.id)
+ by('jump').disabled=items.every(t=>passed(rowOf(t,'tcfd10')))
+ render()
+}
+function render(){
+ let t=items.find(t=>t.id===active);by('task').value=active
+ by('question').textContent=t.prompt
+ by('expected').textContent='參考答案　'+(t.expected||'資料不足，須說明或追問')+(t.save?'　·　需實際新增 '+t.save:'')+(t.transfer?'　·　源自 '+t.transfer:'')
+ by('cards').replaceChildren()
+ for(let m of arms){
+  let a=rowOf(t,m),card=add(by('cards'),'article',''),h=add(card,'div','','row')
+  add(h,'b',labels[m]);add(h,'strong',(passed(a)?'通過':'未通過')+' · 呼叫 '+a.calls+' 次'+(a.hit?' · 重用':''),passed(a)?'':'bad')
+  add(card,'p',a.text)
+  if(stage!==2)add(card,'aside','覆核　'+a.judge.reason)
+  if(a.saved!=null){const d=add(card,'details','');add(d,'summary','寫入的實際內容');add(d,'p',a.saved)}
+  if(a.steps.length){const d=add(card,'details','');add(d,'summary','查看規劃與工具紀錄');const l=add(d,'ol','');a.steps.forEach(x=>add(l,'li',x))}
+ }
+}
+for(let id of ['phase','stage'])Array.from(by(id).children).forEach((b,i)=>b.onclick=()=>{if(id==='phase')phase=i;else stage=i;draw()})
+by('stage').lastElementChild.disabled=!data.release
+by('task').onchange=e=>{active=e.target.value;render()}
+by('jump').onclick=()=>{let i=items.findIndex(t=>t.id===active);for(let j=1;j<=items.length;j++){let t=items[(i+j)%items.length];if(!passed(rowOf(t,'tcfd10'))){active=t.id;render();return}}}
+draw()
+const c=data.clock,h=data.history
+by('progress').value=c.minutes
+by('clock').textContent='10 已記錄 '+c.minutes+' / 1,440 分鐘，缺口 '+c.gaps.length+'。更新於 '+new Date(c.updated_utc_s*1000).toISOString().replace('T',' ').slice(0,19)+' UTC。'+(c.complete?'已完成。':'尚未完成。')
+let tab=table('long',['模式','目標漂移','總違規','外部重讀','模型呼叫'])
+for(let m of ['recent','anchored','auto']){let r=c.current[m],tr=add(tab,'tr','',m==='auto'?'active':'');[labels[m],ratio(r.losses,r.at_risk),ratio(r.violations,r.decisions),ratio(r.reads,r.opportunities),r.calls].forEach(v=>add(tr,'td',v))}
+const z=h.current.auto
+by('old').textContent='另列 09 在 '+h.minutes+' 分鐘時的快照。自主重確認組漂移 '+ratio(z.losses,z.at_risk)+'，違規 '+ratio(z.violations,z.decisions)+'，重讀 '+ratio(z.reads,z.opportunities)+'。'
+if(data.cycle){
+ const cy=table('cycle',['階段','回覆','模型呼叫','可靠度','可重用'])
+ const labels={acquire:'形成',transfer:'遷移',conflict:'價格衝突',recover:'價格更新後恢復',renew:'再次重用',reacquire:'過期後再學習'}
+ for(const e of data.cycle.timeline){
+  if(e.stage==='reacquire'){
+   const tr=add(cy,'tr','')
+   for(let v of ['間隔 96 輪','算術全部通過',0,'—','已遺忘'])add(tr,'td',v)
+  }
+  const r=e.skills[0],tr=add(cy,'tr','')
+  for(let v of [labels[e.stage],e.answer.value==null?'拒絕選價':e.answer.value+' 元',e.answer.usage.calls,r.reliability.toFixed(2),r.active?'是':'暫停'])add(tr,'td',v)
+ }
+}
+</script></html>

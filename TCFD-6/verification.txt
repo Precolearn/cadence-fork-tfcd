@@ -1,0 +1,21 @@
+TCFD 06 verification
+
+python -m pytest -q --tb=short
+6565 passed, 496 skipped, 2 xfailed, 135 warnings in 1237.16s (0:20:37)
+
+XFAIL tests/test_audit_bias.py::test_free_hidden_neurons_are_mostly_responsive - builders start biases at zero: about half of the free hidden neurons sit at or below rest and publish nothing (audit 2026-09-15, open)
+XFAIL tests/test_thread_counts.py::test_the_compiled_kernel_acts_alike_at_any_blas_thread_count - #315: on some machines (Ubuntu with OpenBLAS 0.3.31 on CI) the checkpoint's report of the last learning step (last_learning) differs by one ulp at two BLAS threads against one; the actions and every array read the same
+
+New checks and documentation from source distribution against installed wheel
+66 passed, 2 skipped in 164.24s (0:02:44)
+
+Unpacked checkout with tests/test_tcfd*.py
+182 passed in 73.37s (0:01:13)
+
+Verified diagnostic and new-seed panels against installed wheel
+canonical form, digest, sources, arithmetic agree
+canonical form, digest, sources, arithmetic agree
+
+Matched all 17 simulated logs with independent interleaved replay.
+See reproduction.json for the 24,480 events / 293,760 choices.
+Hardware meter availability is recorded in meter.json.

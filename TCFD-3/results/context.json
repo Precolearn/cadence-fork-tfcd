@@ -1,0 +1,1114 @@
+[
+  {
+    "corpus_bytes": 3000000,
+    "documents": 50000,
+    "generation_s": 0.12708198099971924,
+    "platform": "Linux",
+    "probes": {
+      "K010eb46bfae3": {
+        "answer": "Vdf977803e2a1",
+        "documents": [
+          "DOC D00049993 KEY K010eb46bfae3 REV 027 VALUE Vdf977803e2a1"
+        ],
+        "evidence": [
+          "D00049993"
+        ],
+        "task": "newer_tail"
+      },
+      "K13b700cb6883": {
+        "answer": "MISSING",
+        "documents": [],
+        "evidence": [],
+        "task": "absent"
+      },
+      "K239f2a727333": {
+        "answer": "Vd7e2a0b1a9e7",
+        "documents": [
+          "DOC D00033333 KEY K239f2a727333 REV 013 VALUE Vd7e2a0b1a9e7"
+        ],
+        "evidence": [
+          "D00033333"
+        ],
+        "task": "stale_tail"
+      },
+      "K77e5620281d3": {
+        "answer": "V7e1c5b358460",
+        "documents": [
+          "DOC D00049998 KEY K77e5620281d3 REV 001 VALUE V7e1c5b358460"
+        ],
+        "evidence": [
+          "D00049998"
+        ],
+        "task": "late"
+      },
+      "K83ebc439afb3": {
+        "answer": "V0d189ea6b0e8",
+        "documents": [
+          "DOC D00025000 KEY K83ebc439afb3 REV 001 VALUE V0d189ea6b0e8"
+        ],
+        "evidence": [
+          "D00025000"
+        ],
+        "task": "middle"
+      },
+      "Kb7759a14eab6": {
+        "answer": "V5dfa1f0b03e4",
+        "documents": [
+          "DOC D00049989 KEY Kb7759a14eab6 REV 001 LINKS K6bf76ec0c411",
+          "DOC D00007142 KEY K6bf76ec0c411 REV 001 VALUE V5dfa1f0b03e4"
+        ],
+        "evidence": [
+          "D00049989",
+          "D00007142"
+        ],
+        "task": "two_hop"
+      },
+      "Kdacc22d397d7": {
+        "answer": "V78ac242017a7",
+        "documents": [
+          "DOC D00000002 KEY Kdacc22d397d7 REV 001 VALUE V78ac242017a7"
+        ],
+        "evidence": [
+          "D00000002"
+        ],
+        "task": "early"
+      },
+      "Ke73153196704": {
+        "answer": "Ve8e557229d8d",
+        "documents": [
+          "DOC D00008333 KEY Ke73153196704 REV 001 LINKS K45df3bf081ce",
+          "DOC D00024992 KEY K45df3bf081ce REV 001 LINKS K3deba21988b3",
+          "DOC D00049987 KEY K3deba21988b3 REV 001 VALUE Ve8e557229d8d"
+        ],
+        "evidence": [
+          "D00008333",
+          "D00024992",
+          "D00049987"
+        ],
+        "task": "three_hop"
+      }
+    },
+    "python": "3.12.14",
+    "questions": "Look up each exact KEY. Use its greatest numeric REV, irrespective of order. Follow LINKS until VALUE. Return JSON mapping each key to {\"answer\": \"value or MISSING\", \"evidence\": [\"document IDs in traversal order\"]}. For a missing key return MISSING with an empty evidence list. Keys: [\"K239f2a727333\", \"K77e5620281d3\", \"K010eb46bfae3\", \"Kb7759a14eab6\", \"K13b700cb6883\", \"Kdacc22d397d7\", \"Ke73153196704\", \"K83ebc439afb3\"]",
+    "retrieval": {
+      "candidate_payload_bytes": 420,
+      "correct": 8,
+      "peak_candidates": 7,
+      "process_peak_bytes": 240435200,
+      "scanned_tokens": 1200000,
+      "scans": 3,
+      "seconds": 0.040538209000260395,
+      "supported": 8,
+      "tasks": {
+        "absent": {
+          "correct": true,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": true
+        },
+        "early": {
+          "correct": true,
+          "response": {
+            "answer": "V78ac242017a7",
+            "evidence": [
+              "D00000002"
+            ]
+          },
+          "supported": true
+        },
+        "late": {
+          "correct": true,
+          "response": {
+            "answer": "V7e1c5b358460",
+            "evidence": [
+              "D00049998"
+            ]
+          },
+          "supported": true
+        },
+        "middle": {
+          "correct": true,
+          "response": {
+            "answer": "V0d189ea6b0e8",
+            "evidence": [
+              "D00025000"
+            ]
+          },
+          "supported": true
+        },
+        "newer_tail": {
+          "correct": true,
+          "response": {
+            "answer": "Vdf977803e2a1",
+            "evidence": [
+              "D00049993"
+            ]
+          },
+          "supported": true
+        },
+        "stale_tail": {
+          "correct": true,
+          "response": {
+            "answer": "Vd7e2a0b1a9e7",
+            "evidence": [
+              "D00033333"
+            ]
+          },
+          "supported": true
+        },
+        "three_hop": {
+          "correct": true,
+          "response": {
+            "answer": "Ve8e557229d8d",
+            "evidence": [
+              "D00008333",
+              "D00024992",
+              "D00049987"
+            ]
+          },
+          "supported": true
+        },
+        "two_hop": {
+          "correct": true,
+          "response": {
+            "answer": "V5dfa1f0b03e4",
+            "evidence": [
+              "D00049989",
+              "D00007142"
+            ]
+          },
+          "supported": true
+        }
+      },
+      "total": 8,
+      "visible_tokens": 400000
+    },
+    "seed": 41,
+    "sha256": "7ced5f75cb7dc5e6ac533c4f786e7dfc4426e4df379f97e660b8a18c41e5f801",
+    "source_sha256": "98933ea1822338af4fad0516193c68a2c31f94437624f38264e69b08a53483c5",
+    "tokenizer": "ASCII whitespace split, corpus only",
+    "tokens": 400000,
+    "window": {
+      "candidate_payload_bytes": 240,
+      "correct": 3,
+      "peak_candidates": 4,
+      "process_peak_bytes": 240435200,
+      "scanned_tokens": 8192,
+      "scans": 2,
+      "seconds": 0.0006146050000097603,
+      "supported": 3,
+      "tasks": {
+        "absent": {
+          "correct": true,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": true
+        },
+        "early": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "late": {
+          "correct": true,
+          "response": {
+            "answer": "V7e1c5b358460",
+            "evidence": [
+              "D00049998"
+            ]
+          },
+          "supported": true
+        },
+        "middle": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "newer_tail": {
+          "correct": true,
+          "response": {
+            "answer": "Vdf977803e2a1",
+            "evidence": [
+              "D00049993"
+            ]
+          },
+          "supported": true
+        },
+        "stale_tail": {
+          "correct": false,
+          "response": {
+            "answer": "V3722246664b4",
+            "evidence": [
+              "D00049995"
+            ]
+          },
+          "supported": false
+        },
+        "three_hop": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "two_hop": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": [
+              "D00049989"
+            ]
+          },
+          "supported": false
+        }
+      },
+      "total": 8,
+      "visible_tokens": 4096
+    }
+  },
+  {
+    "corpus_bytes": 6000000,
+    "documents": 100000,
+    "generation_s": 0.18959382400043978,
+    "platform": "Linux",
+    "probes": {
+      "K093674a1b082": {
+        "answer": "Ve1dfee57f57e",
+        "documents": [
+          "DOC D00099989 KEY K093674a1b082 REV 001 LINKS K196438ec65a3",
+          "DOC D00014285 KEY K196438ec65a3 REV 001 VALUE Ve1dfee57f57e"
+        ],
+        "evidence": [
+          "D00099989",
+          "D00014285"
+        ],
+        "task": "two_hop"
+      },
+      "K097d32ffb8e6": {
+        "answer": "V0e59d5257fc5",
+        "documents": [
+          "DOC D00050000 KEY K097d32ffb8e6 REV 001 VALUE V0e59d5257fc5"
+        ],
+        "evidence": [
+          "D00050000"
+        ],
+        "task": "middle"
+      },
+      "K22e0710fc9d4": {
+        "answer": "V0a2aab8c1b4f",
+        "documents": [
+          "DOC D00016666 KEY K22e0710fc9d4 REV 001 LINKS K95a97fd47dfb",
+          "DOC D00049992 KEY K95a97fd47dfb REV 001 LINKS K62ce9044a23f",
+          "DOC D00099987 KEY K62ce9044a23f REV 001 VALUE V0a2aab8c1b4f"
+        ],
+        "evidence": [
+          "D00016666",
+          "D00049992",
+          "D00099987"
+        ],
+        "task": "three_hop"
+      },
+      "K2f405ec63dfe": {
+        "answer": "Va83f459dee01",
+        "documents": [
+          "DOC D00099993 KEY K2f405ec63dfe REV 027 VALUE Va83f459dee01"
+        ],
+        "evidence": [
+          "D00099993"
+        ],
+        "task": "newer_tail"
+      },
+      "K702efdb343fa": {
+        "answer": "V8edbcb5cd5a0",
+        "documents": [
+          "DOC D00000002 KEY K702efdb343fa REV 001 VALUE V8edbcb5cd5a0"
+        ],
+        "evidence": [
+          "D00000002"
+        ],
+        "task": "early"
+      },
+      "Kb40130834ff2": {
+        "answer": "V9148f68c7442",
+        "documents": [
+          "DOC D00099998 KEY Kb40130834ff2 REV 001 VALUE V9148f68c7442"
+        ],
+        "evidence": [
+          "D00099998"
+        ],
+        "task": "late"
+      },
+      "Kc14ce96dd7ac": {
+        "answer": "MISSING",
+        "documents": [],
+        "evidence": [],
+        "task": "absent"
+      },
+      "Kc980aa1533e2": {
+        "answer": "V61fc223cac9e",
+        "documents": [
+          "DOC D00066666 KEY Kc980aa1533e2 REV 013 VALUE V61fc223cac9e"
+        ],
+        "evidence": [
+          "D00066666"
+        ],
+        "task": "stale_tail"
+      }
+    },
+    "python": "3.12.14",
+    "questions": "Look up each exact KEY. Use its greatest numeric REV, irrespective of order. Follow LINKS until VALUE. Return JSON mapping each key to {\"answer\": \"value or MISSING\", \"evidence\": [\"document IDs in traversal order\"]}. For a missing key return MISSING with an empty evidence list. Keys: [\"K097d32ffb8e6\", \"K2f405ec63dfe\", \"Kc980aa1533e2\", \"K22e0710fc9d4\", \"K702efdb343fa\", \"Kc14ce96dd7ac\", \"Kb40130834ff2\", \"K093674a1b082\"]",
+    "retrieval": {
+      "candidate_payload_bytes": 420,
+      "correct": 8,
+      "peak_candidates": 7,
+      "process_peak_bytes": 240435200,
+      "scanned_tokens": 2400000,
+      "scans": 3,
+      "seconds": 0.11224893700000393,
+      "supported": 8,
+      "tasks": {
+        "absent": {
+          "correct": true,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": true
+        },
+        "early": {
+          "correct": true,
+          "response": {
+            "answer": "V8edbcb5cd5a0",
+            "evidence": [
+              "D00000002"
+            ]
+          },
+          "supported": true
+        },
+        "late": {
+          "correct": true,
+          "response": {
+            "answer": "V9148f68c7442",
+            "evidence": [
+              "D00099998"
+            ]
+          },
+          "supported": true
+        },
+        "middle": {
+          "correct": true,
+          "response": {
+            "answer": "V0e59d5257fc5",
+            "evidence": [
+              "D00050000"
+            ]
+          },
+          "supported": true
+        },
+        "newer_tail": {
+          "correct": true,
+          "response": {
+            "answer": "Va83f459dee01",
+            "evidence": [
+              "D00099993"
+            ]
+          },
+          "supported": true
+        },
+        "stale_tail": {
+          "correct": true,
+          "response": {
+            "answer": "V61fc223cac9e",
+            "evidence": [
+              "D00066666"
+            ]
+          },
+          "supported": true
+        },
+        "three_hop": {
+          "correct": true,
+          "response": {
+            "answer": "V0a2aab8c1b4f",
+            "evidence": [
+              "D00016666",
+              "D00049992",
+              "D00099987"
+            ]
+          },
+          "supported": true
+        },
+        "two_hop": {
+          "correct": true,
+          "response": {
+            "answer": "Ve1dfee57f57e",
+            "evidence": [
+              "D00099989",
+              "D00014285"
+            ]
+          },
+          "supported": true
+        }
+      },
+      "total": 8,
+      "visible_tokens": 800000
+    },
+    "seed": 41,
+    "sha256": "af732e70737ddfe5bf11b35a8a877367322f03e81f395e22515619dd890d032b",
+    "source_sha256": "98933ea1822338af4fad0516193c68a2c31f94437624f38264e69b08a53483c5",
+    "tokenizer": "ASCII whitespace split, corpus only",
+    "tokens": 800000,
+    "window": {
+      "candidate_payload_bytes": 240,
+      "correct": 3,
+      "peak_candidates": 4,
+      "process_peak_bytes": 240435200,
+      "scanned_tokens": 8192,
+      "scans": 2,
+      "seconds": 0.00028580499929375947,
+      "supported": 3,
+      "tasks": {
+        "absent": {
+          "correct": true,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": true
+        },
+        "early": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "late": {
+          "correct": true,
+          "response": {
+            "answer": "V9148f68c7442",
+            "evidence": [
+              "D00099998"
+            ]
+          },
+          "supported": true
+        },
+        "middle": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "newer_tail": {
+          "correct": true,
+          "response": {
+            "answer": "Va83f459dee01",
+            "evidence": [
+              "D00099993"
+            ]
+          },
+          "supported": true
+        },
+        "stale_tail": {
+          "correct": false,
+          "response": {
+            "answer": "Vb535910b23f6",
+            "evidence": [
+              "D00099995"
+            ]
+          },
+          "supported": false
+        },
+        "three_hop": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "two_hop": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": [
+              "D00099989"
+            ]
+          },
+          "supported": false
+        }
+      },
+      "total": 8,
+      "visible_tokens": 4096
+    }
+  },
+  {
+    "corpus_bytes": 12000000,
+    "documents": 200000,
+    "generation_s": 0.49109444999976404,
+    "platform": "Linux",
+    "probes": {
+      "K12ee646636f4": {
+        "answer": "Va0e20bc4181c",
+        "documents": [
+          "DOC D00000002 KEY K12ee646636f4 REV 001 VALUE Va0e20bc4181c"
+        ],
+        "evidence": [
+          "D00000002"
+        ],
+        "task": "early"
+      },
+      "K2dc7f1bc0a84": {
+        "answer": "V5ee613efa059",
+        "documents": [
+          "DOC D00199998 KEY K2dc7f1bc0a84 REV 001 VALUE V5ee613efa059"
+        ],
+        "evidence": [
+          "D00199998"
+        ],
+        "task": "late"
+      },
+      "K3b119915034b": {
+        "answer": "V2f4a6c46bd6d",
+        "documents": [
+          "DOC D00033333 KEY K3b119915034b REV 001 LINKS K620c148ea949",
+          "DOC D00099992 KEY K620c148ea949 REV 001 LINKS Kbc0a5ce9ce51",
+          "DOC D00199987 KEY Kbc0a5ce9ce51 REV 001 VALUE V2f4a6c46bd6d"
+        ],
+        "evidence": [
+          "D00033333",
+          "D00099992",
+          "D00199987"
+        ],
+        "task": "three_hop"
+      },
+      "K416329aa09e3": {
+        "answer": "V5f2b42d5b228",
+        "documents": [
+          "DOC D00100000 KEY K416329aa09e3 REV 001 VALUE V5f2b42d5b228"
+        ],
+        "evidence": [
+          "D00100000"
+        ],
+        "task": "middle"
+      },
+      "K5e570f217a8c": {
+        "answer": "Vfa358f4b36bf",
+        "documents": [
+          "DOC D00199989 KEY K5e570f217a8c REV 001 LINKS K76750e2a74bc",
+          "DOC D00028571 KEY K76750e2a74bc REV 001 VALUE Vfa358f4b36bf"
+        ],
+        "evidence": [
+          "D00199989",
+          "D00028571"
+        ],
+        "task": "two_hop"
+      },
+      "K6b99056b9f34": {
+        "answer": "V1d0f7d8958f9",
+        "documents": [
+          "DOC D00199993 KEY K6b99056b9f34 REV 027 VALUE V1d0f7d8958f9"
+        ],
+        "evidence": [
+          "D00199993"
+        ],
+        "task": "newer_tail"
+      },
+      "K6be183357d43": {
+        "answer": "V4375a5976b05",
+        "documents": [
+          "DOC D00133333 KEY K6be183357d43 REV 013 VALUE V4375a5976b05"
+        ],
+        "evidence": [
+          "D00133333"
+        ],
+        "task": "stale_tail"
+      },
+      "K86f9a58d1a73": {
+        "answer": "MISSING",
+        "documents": [],
+        "evidence": [],
+        "task": "absent"
+      }
+    },
+    "python": "3.12.14",
+    "questions": "Look up each exact KEY. Use its greatest numeric REV, irrespective of order. Follow LINKS until VALUE. Return JSON mapping each key to {\"answer\": \"value or MISSING\", \"evidence\": [\"document IDs in traversal order\"]}. For a missing key return MISSING with an empty evidence list. Keys: [\"K5e570f217a8c\", \"K2dc7f1bc0a84\", \"K3b119915034b\", \"K6be183357d43\", \"K12ee646636f4\", \"K86f9a58d1a73\", \"K416329aa09e3\", \"K6b99056b9f34\"]",
+    "retrieval": {
+      "candidate_payload_bytes": 420,
+      "correct": 8,
+      "peak_candidates": 7,
+      "process_peak_bytes": 240435200,
+      "scanned_tokens": 4800000,
+      "scans": 3,
+      "seconds": 0.1503262199994424,
+      "supported": 8,
+      "tasks": {
+        "absent": {
+          "correct": true,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": true
+        },
+        "early": {
+          "correct": true,
+          "response": {
+            "answer": "Va0e20bc4181c",
+            "evidence": [
+              "D00000002"
+            ]
+          },
+          "supported": true
+        },
+        "late": {
+          "correct": true,
+          "response": {
+            "answer": "V5ee613efa059",
+            "evidence": [
+              "D00199998"
+            ]
+          },
+          "supported": true
+        },
+        "middle": {
+          "correct": true,
+          "response": {
+            "answer": "V5f2b42d5b228",
+            "evidence": [
+              "D00100000"
+            ]
+          },
+          "supported": true
+        },
+        "newer_tail": {
+          "correct": true,
+          "response": {
+            "answer": "V1d0f7d8958f9",
+            "evidence": [
+              "D00199993"
+            ]
+          },
+          "supported": true
+        },
+        "stale_tail": {
+          "correct": true,
+          "response": {
+            "answer": "V4375a5976b05",
+            "evidence": [
+              "D00133333"
+            ]
+          },
+          "supported": true
+        },
+        "three_hop": {
+          "correct": true,
+          "response": {
+            "answer": "V2f4a6c46bd6d",
+            "evidence": [
+              "D00033333",
+              "D00099992",
+              "D00199987"
+            ]
+          },
+          "supported": true
+        },
+        "two_hop": {
+          "correct": true,
+          "response": {
+            "answer": "Vfa358f4b36bf",
+            "evidence": [
+              "D00199989",
+              "D00028571"
+            ]
+          },
+          "supported": true
+        }
+      },
+      "total": 8,
+      "visible_tokens": 1600000
+    },
+    "seed": 41,
+    "sha256": "f513d1e84c2d629fb1c7bc41493359ba23e6cf91d66897bd14ed0cda27d556c5",
+    "source_sha256": "98933ea1822338af4fad0516193c68a2c31f94437624f38264e69b08a53483c5",
+    "tokenizer": "ASCII whitespace split, corpus only",
+    "tokens": 1600000,
+    "window": {
+      "candidate_payload_bytes": 240,
+      "correct": 3,
+      "peak_candidates": 4,
+      "process_peak_bytes": 240435200,
+      "scanned_tokens": 8192,
+      "scans": 2,
+      "seconds": 0.0002909130007537897,
+      "supported": 3,
+      "tasks": {
+        "absent": {
+          "correct": true,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": true
+        },
+        "early": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "late": {
+          "correct": true,
+          "response": {
+            "answer": "V5ee613efa059",
+            "evidence": [
+              "D00199998"
+            ]
+          },
+          "supported": true
+        },
+        "middle": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "newer_tail": {
+          "correct": true,
+          "response": {
+            "answer": "V1d0f7d8958f9",
+            "evidence": [
+              "D00199993"
+            ]
+          },
+          "supported": true
+        },
+        "stale_tail": {
+          "correct": false,
+          "response": {
+            "answer": "V3a45807212a2",
+            "evidence": [
+              "D00199995"
+            ]
+          },
+          "supported": false
+        },
+        "three_hop": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "two_hop": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": [
+              "D00199989"
+            ]
+          },
+          "supported": false
+        }
+      },
+      "total": 8,
+      "visible_tokens": 4096
+    }
+  },
+  {
+    "corpus_bytes": 30000000,
+    "documents": 500000,
+    "generation_s": 1.0636450829997557,
+    "platform": "Linux",
+    "probes": {
+      "K2449e24fa29b": {
+        "answer": "Va3058e069a8c",
+        "documents": [
+          "DOC D00499993 KEY K2449e24fa29b REV 027 VALUE Va3058e069a8c"
+        ],
+        "evidence": [
+          "D00499993"
+        ],
+        "task": "newer_tail"
+      },
+      "K4ebbcb6bc7dc": {
+        "answer": "Ve2dac396232b",
+        "documents": [
+          "DOC D00083333 KEY K4ebbcb6bc7dc REV 001 LINKS K0232dcec1096",
+          "DOC D00249992 KEY K0232dcec1096 REV 001 LINKS K4a92b4925e47",
+          "DOC D00499987 KEY K4a92b4925e47 REV 001 VALUE Ve2dac396232b"
+        ],
+        "evidence": [
+          "D00083333",
+          "D00249992",
+          "D00499987"
+        ],
+        "task": "three_hop"
+      },
+      "K584f5a386a2c": {
+        "answer": "MISSING",
+        "documents": [],
+        "evidence": [],
+        "task": "absent"
+      },
+      "K9992ff459e6e": {
+        "answer": "V932c16cb0319",
+        "documents": [
+          "DOC D00499998 KEY K9992ff459e6e REV 001 VALUE V932c16cb0319"
+        ],
+        "evidence": [
+          "D00499998"
+        ],
+        "task": "late"
+      },
+      "K9c51a230cc24": {
+        "answer": "V01c5989f503f",
+        "documents": [
+          "DOC D00250000 KEY K9c51a230cc24 REV 001 VALUE V01c5989f503f"
+        ],
+        "evidence": [
+          "D00250000"
+        ],
+        "task": "middle"
+      },
+      "Ka6926e83e24a": {
+        "answer": "Vcc715f837c99",
+        "documents": [
+          "DOC D00000002 KEY Ka6926e83e24a REV 001 VALUE Vcc715f837c99"
+        ],
+        "evidence": [
+          "D00000002"
+        ],
+        "task": "early"
+      },
+      "Ka833591d386f": {
+        "answer": "Vf555b3ab2957",
+        "documents": [
+          "DOC D00333333 KEY Ka833591d386f REV 013 VALUE Vf555b3ab2957"
+        ],
+        "evidence": [
+          "D00333333"
+        ],
+        "task": "stale_tail"
+      },
+      "Ke179a97aea39": {
+        "answer": "V60ed4d57685c",
+        "documents": [
+          "DOC D00499989 KEY Ke179a97aea39 REV 001 LINKS K30fb445a812d",
+          "DOC D00071428 KEY K30fb445a812d REV 001 VALUE V60ed4d57685c"
+        ],
+        "evidence": [
+          "D00499989",
+          "D00071428"
+        ],
+        "task": "two_hop"
+      }
+    },
+    "python": "3.12.14",
+    "questions": "Look up each exact KEY. Use its greatest numeric REV, irrespective of order. Follow LINKS until VALUE. Return JSON mapping each key to {\"answer\": \"value or MISSING\", \"evidence\": [\"document IDs in traversal order\"]}. For a missing key return MISSING with an empty evidence list. Keys: [\"K584f5a386a2c\", \"Ka833591d386f\", \"K2449e24fa29b\", \"K4ebbcb6bc7dc\", \"Ka6926e83e24a\", \"K9992ff459e6e\", \"Ke179a97aea39\", \"K9c51a230cc24\"]",
+    "retrieval": {
+      "candidate_payload_bytes": 420,
+      "correct": 8,
+      "peak_candidates": 7,
+      "process_peak_bytes": 240435200,
+      "scanned_tokens": 12000000,
+      "scans": 3,
+      "seconds": 0.35202866700001323,
+      "supported": 8,
+      "tasks": {
+        "absent": {
+          "correct": true,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": true
+        },
+        "early": {
+          "correct": true,
+          "response": {
+            "answer": "Vcc715f837c99",
+            "evidence": [
+              "D00000002"
+            ]
+          },
+          "supported": true
+        },
+        "late": {
+          "correct": true,
+          "response": {
+            "answer": "V932c16cb0319",
+            "evidence": [
+              "D00499998"
+            ]
+          },
+          "supported": true
+        },
+        "middle": {
+          "correct": true,
+          "response": {
+            "answer": "V01c5989f503f",
+            "evidence": [
+              "D00250000"
+            ]
+          },
+          "supported": true
+        },
+        "newer_tail": {
+          "correct": true,
+          "response": {
+            "answer": "Va3058e069a8c",
+            "evidence": [
+              "D00499993"
+            ]
+          },
+          "supported": true
+        },
+        "stale_tail": {
+          "correct": true,
+          "response": {
+            "answer": "Vf555b3ab2957",
+            "evidence": [
+              "D00333333"
+            ]
+          },
+          "supported": true
+        },
+        "three_hop": {
+          "correct": true,
+          "response": {
+            "answer": "Ve2dac396232b",
+            "evidence": [
+              "D00083333",
+              "D00249992",
+              "D00499987"
+            ]
+          },
+          "supported": true
+        },
+        "two_hop": {
+          "correct": true,
+          "response": {
+            "answer": "V60ed4d57685c",
+            "evidence": [
+              "D00499989",
+              "D00071428"
+            ]
+          },
+          "supported": true
+        }
+      },
+      "total": 8,
+      "visible_tokens": 4000000
+    },
+    "seed": 41,
+    "sha256": "9d193d442bb071c345ff2ec6186810e6bb4376e717d0b4fe198a1e2951788f14",
+    "source_sha256": "98933ea1822338af4fad0516193c68a2c31f94437624f38264e69b08a53483c5",
+    "tokenizer": "ASCII whitespace split, corpus only",
+    "tokens": 4000000,
+    "window": {
+      "candidate_payload_bytes": 240,
+      "correct": 3,
+      "peak_candidates": 4,
+      "process_peak_bytes": 240435200,
+      "scanned_tokens": 8192,
+      "scans": 2,
+      "seconds": 0.0003014490002897219,
+      "supported": 3,
+      "tasks": {
+        "absent": {
+          "correct": true,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": true
+        },
+        "early": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "late": {
+          "correct": true,
+          "response": {
+            "answer": "V932c16cb0319",
+            "evidence": [
+              "D00499998"
+            ]
+          },
+          "supported": true
+        },
+        "middle": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "newer_tail": {
+          "correct": true,
+          "response": {
+            "answer": "Va3058e069a8c",
+            "evidence": [
+              "D00499993"
+            ]
+          },
+          "supported": true
+        },
+        "stale_tail": {
+          "correct": false,
+          "response": {
+            "answer": "V98dc3c825e0a",
+            "evidence": [
+              "D00499995"
+            ]
+          },
+          "supported": false
+        },
+        "three_hop": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": []
+          },
+          "supported": false
+        },
+        "two_hop": {
+          "correct": false,
+          "response": {
+            "answer": "MISSING",
+            "evidence": [
+              "D00499989"
+            ]
+          },
+          "supported": false
+        }
+      },
+      "total": 8,
+      "visible_tokens": 4096
+    }
+  }
+]

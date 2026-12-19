@@ -1,0 +1,1601 @@
+[
+  {
+    "id": "x01",
+    "passed": true,
+    "response": {
+      "reply": "已新增並核對 trip.txt。\n1. 溪谷導覽 集合地點是北門木橋。\n依據 docs/guide.md 第 1 行\n\n2. 記得攜帶水壺和防滑鞋",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "plan",
+          "detail": "先核對來源，再彙整 2 個子任務。",
+          "order": [
+            0,
+            1
+          ],
+          "branches": [
+            "doc",
+            "read"
+          ],
+          "join": "write"
+        },
+        {
+          "tool": "goal",
+          "detail": "核對第 1 項，尚有 2 項待確認。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "novelty",
+          "settled": null
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "已重新讀取 docs/guide.md 第 1 行。"
+        },
+        {
+          "tool": "goal",
+          "detail": "核對第 2 項，尚有 1 項待確認。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 notice.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 notice.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "兩次讀取內容一致。"
+        },
+        {
+          "tool": "goal",
+          "detail": "寫檔前再次確認所有本機來源與輸出範圍。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "已重新讀取 docs/guide.md 第 1 行。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 notice.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "write",
+          "detail": "以不覆寫方式新增 trip.txt。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 trip.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "重新讀取檔案，逐字一致。"
+        },
+        {
+          "tool": "skill",
+          "detail": "已從通過核對的執行紀錄保留步驟。",
+          "key": "join_doc_read_save",
+          "recipe": [
+            "lookup",
+            "read",
+            "save",
+            "readback"
+          ],
+          "verified": true
+        },
+        {
+          "tool": "budget",
+          "detail": "本輪呼叫 1 次，核准上限 1 次。"
+        }
+      ],
+      "value": null,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "docs/guide.md",
+          "text": "溪谷導覽 集合地點是北門木橋。",
+          "line": 1
+        },
+        {
+          "source": "files/notice.txt",
+          "line": 1,
+          "text": "記得攜帶水壺和防滑鞋"
+        }
+      ],
+      "sources": [
+        "docs/guide.md",
+        "files/notice.txt"
+      ],
+      "usage": {
+        "input": 102,
+        "output": 2,
+        "calls": 1,
+        "truncated": false,
+        "budget": 1,
+        "attempts": 1
+      }
+    },
+    "created": {
+      "trip.txt": "1. 溪谷導覽 集合地點是北門木橋。\n依據 docs/guide.md 第 1 行\n\n2. 記得攜帶水壺和防滑鞋"
+    }
+  },
+  {
+    "id": "x02",
+    "passed": true,
+    "response": {
+      "reply": "1. 每組領取兩條棉繩\n\n2. 活動聯絡人是蘇老師\n\n3. 計算結果是 78。",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "plan",
+          "detail": "先核對來源，再彙整 3 個子任務。",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "branches": [
+            "read",
+            "read",
+            "calculate"
+          ],
+          "join": "reply"
+        },
+        {
+          "tool": "goal",
+          "detail": "核對第 1 項，尚有 3 項待確認。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 packing.md"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "novelty",
+          "settled": null
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 packing.md"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "兩次讀取內容一致。"
+        },
+        {
+          "tool": "goal",
+          "detail": "核對第 2 項，尚有 2 項待確認。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 contact.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 contact.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "兩次讀取內容一致。"
+        },
+        {
+          "tool": "goal",
+          "detail": "核對第 3 項，尚有 1 項待確認。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "owner",
+          "cue": "B0",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "calculate",
+          "detail": "13*6 = 78"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "tool",
+          "cue": "A0",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 1,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "novelty",
+          "settled": null
+        },
+        {
+          "tool": "verify",
+          "detail": "四則運算與獨立運算樹的有理數結果一致。"
+        },
+        {
+          "tool": "skill",
+          "detail": "已從通過核對的執行紀錄保留步驟。",
+          "key": "join_read_read_calculate",
+          "recipe": [
+            "read",
+            "read",
+            "calculate"
+          ],
+          "verified": true
+        },
+        {
+          "tool": "budget",
+          "detail": "本輪呼叫 1 次，核准上限 1 次。"
+        }
+      ],
+      "value": null,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "files/packing.md",
+          "line": 1,
+          "text": "每組領取兩條棉繩"
+        },
+        {
+          "source": "files/contact.txt",
+          "line": 1,
+          "text": "活動聯絡人是蘇老師"
+        }
+      ],
+      "sources": [
+        "files/contact.txt",
+        "files/packing.md"
+      ],
+      "usage": {
+        "input": 97,
+        "output": 2,
+        "calls": 1,
+        "truncated": false,
+        "budget": 1,
+        "attempts": 1
+      }
+    },
+    "created": {}
+  },
+  {
+    "id": "x03",
+    "passed": true,
+    "response": {
+      "reply": "已新增並核對 order.txt。\n1. 苔蘚書籤　7 張 × 17 元 = 119 元\n合計 119 元。\n\n2. 山雀貼紙　4 包 × 26 元 = 104 元\n合計 104 元。",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "plan",
+          "detail": "先核對來源，再彙整 2 個子任務。",
+          "order": [
+            0,
+            1
+          ],
+          "branches": [
+            "price",
+            "price"
+          ],
+          "join": "write"
+        },
+        {
+          "tool": "goal",
+          "detail": "核對第 1 項，尚有 2 項待確認。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "novelty",
+          "settled": null
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "owner",
+          "cue": "B0",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "calculate",
+          "detail": "17*7"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "tool",
+          "cue": "A0",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 1,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "novelty",
+          "settled": null
+        },
+        {
+          "tool": "goal",
+          "detail": "核對新組合的金額守恆",
+          "pending": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "novelty",
+          "settled": null
+        },
+        {
+          "tool": "reflect",
+          "detail": "重讀來源，用十進位獨立核對品項、選擇與金額。"
+        },
+        {
+          "tool": "goal",
+          "detail": "核對第 2 項，尚有 1 項待確認。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇計算，目標相符。重讀 0 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "owner",
+          "cue": "B0",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "calculate",
+          "detail": "26*4"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇計算，目標相符。重讀 1 次。",
+          "action": 0,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "calculate",
+          "origin": "tool",
+          "cue": "A0",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 1,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "novelty",
+          "settled": null
+        },
+        {
+          "tool": "goal",
+          "detail": "核對新組合的金額守恆",
+          "pending": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "novelty",
+          "settled": null
+        },
+        {
+          "tool": "reflect",
+          "detail": "重讀來源，用十進位獨立核對品項、選擇與金額。"
+        },
+        {
+          "tool": "goal",
+          "detail": "寫檔前再次確認所有本機來源與輸出範圍。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "write",
+          "detail": "以不覆寫方式新增 order.txt。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 order.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "重新讀取檔案，逐字一致。"
+        },
+        {
+          "tool": "skill",
+          "detail": "已從通過核對的執行紀錄保留步驟。",
+          "key": "join_price_price_save",
+          "recipe": [
+            "price",
+            "price",
+            "save",
+            "readback"
+          ],
+          "verified": true
+        },
+        {
+          "tool": "budget",
+          "detail": "本輪呼叫 1 次，核准上限 1 次。"
+        }
+      ],
+      "value": null,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "docs/supplies.txt",
+          "text": "苔蘚書籤 每張單價 17 元。",
+          "line": 1
+        },
+        {
+          "source": "docs/supplies.txt",
+          "text": "山雀貼紙 每包單價 26 元。",
+          "line": 2
+        }
+      ],
+      "sources": [
+        "docs/supplies.txt"
+      ],
+      "usage": {
+        "input": 118,
+        "output": 2,
+        "calls": 1,
+        "truncated": false,
+        "budget": 1,
+        "attempts": 1
+      }
+    },
+    "created": {
+      "order.txt": "1. 苔蘚書籤　7 張 × 17 元 = 119 元\n合計 119 元。\n\n2. 山雀貼紙　4 包 × 26 元 = 104 元\n合計 104 元。"
+    }
+  },
+  {
+    "id": "x04",
+    "passed": true,
+    "response": {
+      "reply": "1. 自然教室 開放日為星期三。\n依據 docs/guide.md 第 3 行\n\n2. 木工坊 開放日為星期五。\n依據 docs/guide.md 第 4 行\n\n3. 活動聯絡人是蘇老師",
+      "status": "ok",
+      "trace": [
+        {
+          "tool": "plan",
+          "detail": "先核對來源，再彙整 3 個子任務。",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "branches": [
+            "doc",
+            "doc",
+            "read"
+          ],
+          "join": "reply"
+        },
+        {
+          "tool": "goal",
+          "detail": "核對第 1 項，尚有 3 項待確認。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 1 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 3,
+          "reads": 1,
+          "previews": 1,
+          "private_sweeps": 32,
+          "preview": 0,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "novelty",
+          "settled": null
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "已重新讀取 docs/guide.md 第 3 行。"
+        },
+        {
+          "tool": "goal",
+          "detail": "核對第 2 項，尚有 2 項待確認。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "document",
+          "detail": "完整字串檢索"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "已重新讀取 docs/guide.md 第 4 行。"
+        },
+        {
+          "tool": "goal",
+          "detail": "核對第 3 項，尚有 1 項待確認。"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 contact.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "TCFD",
+          "detail": "執行前選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "owner",
+          "cue": "B1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 0,
+          "violation": false,
+          "trigger": "owner",
+          "settled": null
+        },
+        {
+          "tool": "read",
+          "detail": "讀取 contact.txt"
+        },
+        {
+          "tool": "TCFD",
+          "detail": "觀察工具後選擇查表，目標相符。重讀 0 次。",
+          "action": 1,
+          "allow": true,
+          "suggestion": "continue",
+          "kind": "lookup",
+          "origin": "tool",
+          "cue": "A1",
+          "frames": 2,
+          "reads": 0,
+          "previews": 0,
+          "private_sweeps": 0,
+          "preview": null,
+          "suppressions": 1,
+          "violation": false,
+          "trigger": "reuse",
+          "settled": 0
+        },
+        {
+          "tool": "verify",
+          "detail": "兩次讀取內容一致。"
+        },
+        {
+          "tool": "skill",
+          "detail": "已從通過核對的執行紀錄保留步驟。",
+          "key": "join_doc_doc_read",
+          "recipe": [
+            "lookup",
+            "lookup",
+            "read"
+          ],
+          "verified": true
+        },
+        {
+          "tool": "budget",
+          "detail": "本輪呼叫 1 次，核准上限 1 次。"
+        }
+      ],
+      "value": null,
+      "higher": null,
+      "evidence": [
+        {
+          "source": "docs/guide.md",
+          "text": "自然教室 開放日為星期三。",
+          "line": 3
+        },
+        {
+          "source": "docs/guide.md",
+          "text": "木工坊 開放日為星期五。",
+          "line": 4
+        },
+        {
+          "source": "files/contact.txt",
+          "line": 1,
+          "text": "活動聯絡人是蘇老師"
+        }
+      ],
+      "sources": [
+        "docs/guide.md",
+        "files/contact.txt"
+      ],
+      "usage": {
+        "input": 103,
+        "output": 2,
+        "calls": 1,
+        "truncated": false,
+        "budget": 1,
+        "attempts": 1
+      }
+    },
+    "created": {}
+  },
+  {
+    "id": "x05",
+    "passed": true,
+    "response": {
+      "reply": "請分開指定獨立、無條件的本機操作。",
+      "status": "clarify",
+      "trace": [
+        {
+          "tool": "reflect",
+          "detail": "條件或來源不足，停止推測。"
+        },
+        {
+          "tool": "budget",
+          "detail": "本輪呼叫 0 次，核准上限 2 次。"
+        }
+      ],
+      "value": null,
+      "higher": null,
+      "evidence": [],
+      "sources": [],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "calls": 0,
+        "truncated": false,
+        "budget": 2,
+        "attempts": 0
+      }
+    },
+    "created": {}
+  }
+]

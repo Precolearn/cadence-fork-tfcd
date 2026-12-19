@@ -1,0 +1,830 @@
+{
+  "primary": {
+    "14": {
+      "wins": 9,
+      "draws": 0,
+      "losses": 1,
+      "win_rate": [
+        9,
+        10
+      ],
+      "points": 9,
+      "score": [
+        9,
+        10
+      ],
+      "judge": {
+        "planning": [
+          214,
+          315
+        ],
+        "memory": [
+          0,
+          0
+        ],
+        "counterfactual": [
+          279,
+          345
+        ],
+        "recovery": [
+          16,
+          18
+        ]
+      },
+      "across": {
+        "memory": [
+          0,
+          0
+        ],
+        "repeat_major": [
+          0,
+          0
+        ],
+        "still_major": 0,
+        "repeat_drop": [
+          0,
+          295
+        ]
+      },
+      "major": [
+        19,
+        345
+      ],
+      "cost": {
+        "decisions": 349,
+        "successes": 279,
+        "measured": 0,
+        "total": {
+          "cpu_s": 58.92538675499994,
+          "leaves": 1052795,
+          "seconds": 68.03141348407371,
+          "hits": 562,
+          "nodes": 1906550,
+          "joules": null,
+          "cpu_joules": null,
+          "dram_joules": null,
+          "gpu_joules": null
+        },
+        "per_success": {
+          "cpu_s": 0.21120210306451592,
+          "leaves": 3773.4587813620074,
+          "seconds": 0.2438401916991889,
+          "hits": 2.014336917562724,
+          "nodes": 6833.5125448028675,
+          "joules": null,
+          "cpu_joules": null,
+          "dram_joules": null,
+          "gpu_joules": null
+        },
+        "depth_counts": {
+          "3": 176,
+          "2": 65,
+          "4": 72,
+          "5": 15,
+          "1": 13,
+          "6": 5,
+          "7": 3
+        },
+        "decisions_with_hits": 252,
+        "changed": [
+          113,
+          327
+        ],
+        "coverage": {
+          "cpu_joules": 0,
+          "dram_joules": 0,
+          "gpu_joules": 0
+        },
+        "path_reads": 0,
+        "reranked": [
+          0,
+          0
+        ]
+      },
+      "repetition_draws": [
+        0,
+        10
+      ]
+    },
+    "15": {
+      "wins": 8,
+      "draws": 0,
+      "losses": 2,
+      "win_rate": [
+        8,
+        10
+      ],
+      "points": 8,
+      "score": [
+        8,
+        10
+      ],
+      "judge": {
+        "planning": [
+          187,
+          280
+        ],
+        "memory": [
+          2,
+          2
+        ],
+        "counterfactual": [
+          243,
+          310
+        ],
+        "recovery": [
+          17,
+          18
+        ]
+      },
+      "across": {
+        "memory": [
+          0,
+          0
+        ],
+        "repeat_major": [
+          0,
+          0
+        ],
+        "still_major": 0,
+        "repeat_drop": [
+          2,
+          313
+        ]
+      },
+      "major": [
+        20,
+        310
+      ],
+      "cost": {
+        "decisions": 314,
+        "successes": 243,
+        "measured": 0,
+        "total": {
+          "cpu_s": 27.352294815999887,
+          "leaves": 477361,
+          "seconds": 29.86438262993761,
+          "hits": 469,
+          "nodes": 972598,
+          "joules": null,
+          "cpu_joules": null,
+          "dram_joules": null,
+          "gpu_joules": null
+        },
+        "per_success": {
+          "cpu_s": 0.11256088401646044,
+          "leaves": 1964.4485596707818,
+          "seconds": 0.12289869395036053,
+          "hits": 1.9300411522633745,
+          "nodes": 4002.4609053497943,
+          "joules": null,
+          "cpu_joules": null,
+          "dram_joules": null,
+          "gpu_joules": null
+        },
+        "depth_counts": {
+          "2": 135,
+          "1": 16,
+          "3": 108,
+          "4": 35,
+          "5": 18,
+          "6": 2
+        },
+        "decisions_with_hits": 227,
+        "changed": [
+          86,
+          290
+        ],
+        "coverage": {
+          "cpu_joules": 0,
+          "dram_joules": 0,
+          "gpu_joules": 0
+        },
+        "path_reads": 8466,
+        "reranked": [
+          267,
+          306
+        ]
+      },
+      "repetition_draws": [
+        0,
+        10
+      ]
+    },
+    "agent": {
+      "wins": 3,
+      "draws": 0,
+      "losses": 17,
+      "win_rate": [
+        3,
+        20
+      ],
+      "points": 3,
+      "score": [
+        3,
+        20
+      ],
+      "judge": {
+        "planning": [
+          325,
+          570
+        ],
+        "memory": [
+          1,
+          2
+        ],
+        "counterfactual": [
+          462,
+          630
+        ],
+        "recovery": [
+          29,
+          57
+        ]
+      },
+      "across": {
+        "memory": [
+          0,
+          0
+        ],
+        "repeat_major": [
+          0,
+          0
+        ],
+        "still_major": 0,
+        "repeat_drop": [
+          30,
+          922
+        ]
+      },
+      "major": [
+        65,
+        630
+      ],
+      "cost": {
+        "decisions": 656,
+        "successes": 462,
+        "measured": 0,
+        "total": {
+          "cpu_s": null,
+          "leaves": null,
+          "seconds": 7008.867785692215,
+          "hits": null,
+          "nodes": null,
+          "joules": null,
+          "cpu_joules": null,
+          "dram_joules": null,
+          "gpu_joules": null
+        },
+        "per_success": {
+          "cpu_s": null,
+          "leaves": null,
+          "seconds": 15.170709492840292,
+          "hits": null,
+          "nodes": null,
+          "joules": null,
+          "cpu_joules": null,
+          "dram_joules": null,
+          "gpu_joules": null
+        },
+        "depth_counts": {},
+        "decisions_with_hits": null,
+        "changed": [
+          0,
+          0
+        ],
+        "coverage": {
+          "cpu_joules": 0,
+          "dram_joules": 0,
+          "gpu_joules": 0
+        },
+        "path_reads": null,
+        "reranked": [
+          0,
+          0
+        ]
+      },
+      "repetition_draws": [
+        0,
+        20
+      ]
+    }
+  },
+  "regular": {
+    "14": {
+      "n": 349,
+      "cap": 3239,
+      "mean_leaves": 3016.6045845272206,
+      "rss": [
+        133423104,
+        143986688
+      ]
+    },
+    "15": {
+      "n": 314,
+      "cap": 1619,
+      "mean_leaves": 1520.2579617834394,
+      "rss": [
+        134205440,
+        143900672
+      ]
+    }
+  },
+  "game_count": 20,
+  "ends": {
+    "checkmate": 20
+  },
+  "referee": {
+    "nodes_per_search": 3000,
+    "threads": 1,
+    "hash_mib": 16,
+    "chess": "1.11.2",
+    "engine_sha256": "38faa5883b03652f847a87ed168b1bfee81b361db9584dae59a51cb91e69d9d6",
+    "engine": "Stockfish 17.1"
+  },
+  "duration_s": 678.4135229587555,
+  "environment": {
+    "chess": "1.11.2",
+    "cadence": "1.0.0rc1",
+    "numpy": "2.5.5",
+    "python": "3.12.14"
+  },
+  "transfer": {
+    "summary": {
+      "14": {
+        "success": [
+          59,
+          74
+        ],
+        "major": [
+          4,
+          74
+        ],
+        "leaves": 239686,
+        "leaves_per_success": 4062.4745762711864,
+        "cpu_s": 12.717538947000007,
+        "cpu_s_per_success": 0.2155515075762713,
+        "cost": {
+          "total": {
+            "leaves": 239686,
+            "nodes": 289910,
+            "hits": 117,
+            "reads": 0,
+            "changed": 0,
+            "seconds": 15.149612316905404,
+            "cpu_s": 12.717538947000007,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "per_success": {
+            "leaves": 4062.4745762711864,
+            "nodes": 4913.728813559322,
+            "hits": 1.9830508474576272,
+            "reads": 0.0,
+            "changed": 0.0,
+            "seconds": 0.25677309011704075,
+            "cpu_s": 0.2155515075762713,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "coverage": {
+            "cpu_joules": 0,
+            "dram_joules": 0,
+            "gpu_joules": 0
+          }
+        }
+      },
+      "14_half": {
+        "success": [
+          55,
+          74
+        ],
+        "major": [
+          5,
+          74
+        ],
+        "leaves": 119806,
+        "leaves_per_success": 2178.2909090909093,
+        "cpu_s": 6.431745422999999,
+        "cpu_s_per_success": 0.11694082587272725,
+        "cost": {
+          "total": {
+            "leaves": 119806,
+            "nodes": 142703,
+            "hits": 117,
+            "reads": 0,
+            "changed": 0,
+            "seconds": 7.549627931904979,
+            "cpu_s": 6.431745422999999,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "per_success": {
+            "leaves": 2178.2909090909093,
+            "nodes": 2594.6,
+            "hits": 2.1272727272727274,
+            "reads": 0.0,
+            "changed": 0.0,
+            "seconds": 0.13726596239827235,
+            "cpu_s": 0.11694082587272725,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "coverage": {
+            "cpu_joules": 0,
+            "dram_joules": 0,
+            "gpu_joules": 0
+          }
+        }
+      },
+      "15": {
+        "success": [
+          53,
+          74
+        ],
+        "major": [
+          6,
+          74
+        ],
+        "leaves": 119806,
+        "leaves_per_success": 2260.490566037736,
+        "cpu_s": 6.504996594999998,
+        "cpu_s_per_success": 0.12273578481132072,
+        "cost": {
+          "total": {
+            "leaves": 119806,
+            "nodes": 141957,
+            "hits": 117,
+            "reads": 1960,
+            "changed": 67,
+            "seconds": 7.7724161149672,
+            "cpu_s": 6.504996594999998,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "per_success": {
+            "leaves": 2260.490566037736,
+            "nodes": 2678.433962264151,
+            "hits": 2.207547169811321,
+            "reads": 36.9811320754717,
+            "changed": 1.2641509433962264,
+            "seconds": 0.14664936065975848,
+            "cpu_s": 0.12273578481132072,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "coverage": {
+            "cpu_joules": 0,
+            "dram_joules": 0,
+            "gpu_joules": 0
+          }
+        }
+      },
+      "agent": {
+        "success": [
+          54,
+          74
+        ],
+        "major": [
+          10,
+          74
+        ],
+        "leaves": null,
+        "leaves_per_success": null,
+        "cpu_s": null,
+        "cpu_s_per_success": null,
+        "cost": {
+          "total": {
+            "leaves": null,
+            "nodes": null,
+            "hits": null,
+            "reads": null,
+            "changed": null,
+            "seconds": 599.858838558197,
+            "cpu_s": null,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "per_success": {
+            "leaves": null,
+            "nodes": null,
+            "hits": null,
+            "reads": null,
+            "changed": null,
+            "seconds": 11.108497010336983,
+            "cpu_s": null,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "coverage": {
+            "cpu_joules": 0,
+            "dram_joules": 0,
+            "gpu_joules": 0
+          }
+        }
+      }
+    },
+    "paired": {
+      "target": "15 - 14",
+      "unit": "game",
+      "clusters": 20,
+      "decisions": 74,
+      "seed": 1521,
+      "draws": 20000,
+      "margin": 0.05,
+      "delta": -0.08108108108108109,
+      "ci95": [
+        -0.16216216216216217,
+        -0.01282051282051282
+      ],
+      "lower95": -0.14864864864864866,
+      "noninferior": false,
+      "rates": {
+        "14": {
+          "value": 0.7972972972972973,
+          "ci95": [
+            0.7066666666666667,
+            0.8846153846153846
+          ]
+        },
+        "14_half": {
+          "value": 0.7432432432432432,
+          "ci95": [
+            0.6486486486486487,
+            0.8333333333333334
+          ]
+        },
+        "15": {
+          "value": 0.7162162162162162,
+          "ci95": [
+            0.6119402985074627,
+            0.8205128205128205
+          ]
+        },
+        "agent": {
+          "value": 0.7297297297297297,
+          "ci95": [
+            0.6266666666666667,
+            0.8243243243243243
+          ]
+        }
+      },
+      "degenerate": false
+    },
+    "n_forced": 1,
+    "omit_opening": [
+      -0.1,
+      -0.03278688524590164,
+      -0.10344827586206896,
+      -0.06896551724137931,
+      -0.1016949152542373
+    ]
+  },
+  "coverage": {
+    "summary": {
+      "14": {
+        "success": [
+          486,
+          630
+        ],
+        "major": [
+          43,
+          630
+        ],
+        "leaves": 1993100,
+        "leaves_per_success": 4101.028806584362,
+        "cpu_s": 98.81393426,
+        "cpu_s_per_success": 0.20332085238683126,
+        "cost": {
+          "total": {
+            "leaves": 1993100,
+            "nodes": 2690287,
+            "hits": 748,
+            "reads": 0,
+            "changed": 0,
+            "seconds": 104.4179169848212,
+            "cpu_s": 98.81393426,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "per_success": {
+            "leaves": 4101.028806584362,
+            "nodes": 5535.569958847736,
+            "hits": 1.5390946502057614,
+            "reads": 0.0,
+            "changed": 0.0,
+            "seconds": 0.21485168103872676,
+            "cpu_s": 0.20332085238683126,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "coverage": {
+            "cpu_joules": 0,
+            "dram_joules": 0,
+            "gpu_joules": 0
+          }
+        }
+      },
+      "14_half": {
+        "success": [
+          472,
+          630
+        ],
+        "major": [
+          48,
+          630
+        ],
+        "leaves": 1000921,
+        "leaves_per_success": 2120.5953389830506,
+        "cpu_s": 50.56691926700018,
+        "cpu_s_per_success": 0.10713330353178005,
+        "cost": {
+          "total": {
+            "leaves": 1000921,
+            "nodes": 1331890,
+            "hits": 748,
+            "reads": 0,
+            "changed": 0,
+            "seconds": 53.38890785265539,
+            "cpu_s": 50.56691926700018,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "per_success": {
+            "leaves": 2120.5953389830506,
+            "nodes": 2821.8008474576272,
+            "hits": 1.5847457627118644,
+            "reads": 0.0,
+            "changed": 0.0,
+            "seconds": 0.1131120929081682,
+            "cpu_s": 0.10713330353178005,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "coverage": {
+            "cpu_joules": 0,
+            "dram_joules": 0,
+            "gpu_joules": 0
+          }
+        }
+      },
+      "15": {
+        "success": [
+          470,
+          630
+        ],
+        "major": [
+          50,
+          630
+        ],
+        "leaves": 999002,
+        "leaves_per_success": 2125.536170212766,
+        "cpu_s": 50.706075368000135,
+        "cpu_s_per_success": 0.10788526674042583,
+        "cost": {
+          "total": {
+            "leaves": 999002,
+            "nodes": 1317637,
+            "hits": 748,
+            "reads": 14655,
+            "changed": 554,
+            "seconds": 53.529995184973814,
+            "cpu_s": 50.706075368000135,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "per_success": {
+            "leaves": 2125.536170212766,
+            "nodes": 2803.4829787234044,
+            "hits": 1.5914893617021277,
+            "reads": 31.180851063829788,
+            "changed": 1.1787234042553192,
+            "seconds": 0.11389360677654004,
+            "cpu_s": 0.10788526674042583,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "coverage": {
+            "cpu_joules": 0,
+            "dram_joules": 0,
+            "gpu_joules": 0
+          }
+        }
+      },
+      "agent": {
+        "success": [
+          462,
+          630
+        ],
+        "major": [
+          65,
+          630
+        ],
+        "leaves": null,
+        "leaves_per_success": null,
+        "cpu_s": null,
+        "cpu_s_per_success": null,
+        "cost": {
+          "total": {
+            "leaves": null,
+            "nodes": null,
+            "hits": null,
+            "reads": null,
+            "changed": null,
+            "seconds": 6850.519661188126,
+            "cpu_s": null,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "per_success": {
+            "leaves": null,
+            "nodes": null,
+            "hits": null,
+            "reads": null,
+            "changed": null,
+            "seconds": 14.827964634606332,
+            "cpu_s": null,
+            "cpu_joules": null,
+            "dram_joules": null,
+            "gpu_joules": null
+          },
+          "coverage": {
+            "cpu_joules": 0,
+            "dram_joules": 0,
+            "gpu_joules": 0
+          }
+        }
+      }
+    },
+    "paired": {
+      "target": "15 - 14",
+      "unit": "game",
+      "clusters": 20,
+      "decisions": 630,
+      "seed": 1521,
+      "draws": 20000,
+      "margin": 0.05,
+      "delta": -0.025396825396825397,
+      "ci95": [
+        -0.04524198615003424,
+        -0.006134969325153374
+      ],
+      "lower95": -0.04218821674311927,
+      "noninferior": true,
+      "rates": {
+        "14": {
+          "value": 0.7714285714285715,
+          "ci95": [
+            0.7303370786516854,
+            0.8091357213064979
+          ]
+        },
+        "14_half": {
+          "value": 0.7492063492063492,
+          "ci95": [
+            0.7118637467659327,
+            0.782114682115051
+          ]
+        },
+        "15": {
+          "value": 0.746031746031746,
+          "ci95": [
+            0.7098967857355047,
+            0.7786499215070644
+          ]
+        },
+        "agent": {
+          "value": 0.7333333333333333,
+          "ci95": [
+            0.6810799161230197,
+            0.7839725201848479
+          ]
+        }
+      },
+      "degenerate": false
+    },
+    "n_forced": 26,
+    "omit_opening": [
+      -0.021611001964636542,
+      -0.026717557251908396,
+      -0.029585798816568046,
+      -0.01956521739130435,
+      -0.028846153846153848
+    ]
+  }
+}

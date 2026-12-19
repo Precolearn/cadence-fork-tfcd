@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>TCFD 10 · 本機工作室</title>
+<link rel="icon" href="data:,">
+<style nonce="{{nonce}}">
+{{css}}
+:root {
+  --ink:#1b3343; --teal:#1e5d78; --muted:#536978; --mint:#e2eff5;
+  --paper:#f7f9fa; --rule:#d8e2e7
+}
+.meter {background:#1c455f; color:#deedf7}
+.meter div+div {border-color:#4f738a}
+.meter small {font-size:18px; color:#cfe3eb}
+.question {background:#e1edf4}
+.examples {margin-top:23px}
+.examples button:hover:not(:disabled) {border-color:#6d96ab; background:#fcfeff}
+.examples button:nth-child(even) svg {background:#e7f2e9; color:#346854}
+.rows {gap:7px}
+#memory {padding:0; background:none; white-space:normal; color:var(--ink)}
+.event {background:var(--mint); margin:9px 0; padding:11px 14px; border-radius:12px;
+  font-size:14px; white-space:pre-wrap; overflow-wrap:anywhere}
+.event b {display:block; font-size:13px; color:var(--teal); margin-bottom:3px}
+.event.reflect {background:#f9efdf}
+.event.reflect b {color:var(--copper)}
+.event.skill {background:#e7f2e9}
+.event.skill b {color:#346854}
+#memory .event.budget {border:1px solid var(--rule); background:transparent}
+article .events,.mobile-tip {display:none}
+summary {color:var(--teal)}
+@media(max-width:880px) {
+  article .events {display:block}
+  .mobile-tip {display:block; font-size:12px; margin-top:12px; color:var(--muted)}
+  .event {padding:9px 12px; font-size:13px}
+}
+</style>
+</head>
+<body>
+{{header}}
+<section id="welcome">
+  <div class="kicker">TCFD / 10</div>
+  <h1>想讓我試試什麼任務？</h1>
+  <p class="sub">選一個範例，修改後送出。再開新對話，換一組商品試試能否重用流程。</p>
+  <div class="examples">
+    <button data-prompt disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18l-4-2-4 2-4-2-4 2zM8 8h8M8 12h8M8 16h3"/></svg>
+      <span><strong>查價、合計並存檔</strong><span>查文件「青禾筆記本」4 本和「山嵐鉛筆」6 支，合計多少元？存成 bill.txt</span></span>
+    </button>
+    <button data-prompt disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8 8 0 0 0-14-3L4 9m0-5v5h5M4 14a8 8 0 0 0 14 3l2-2m0 5v-5h-5"/></svg>
+      <span><strong>換一組商品</strong><span>依文件「朝霧茶」2 盒與「花田餅乾」3 包，總共幾元？存成 gift.txt</span></span>
+    </button>
+    <button data-prompt disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 21H5V3h10l4 4v5M14 3v6h5M9 12h3M9 16h2"/><circle cx="17" cy="17" r="3"/><path d="m19.5 19.5 2 2"/></svg>
+      <span><strong>查詢文件</strong><span>文件裡「青禾筆記本」的單價是多少？</span></span>
+    </button>
+    <button data-prompt disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V5h7l2 3h9v11ZM7 12h9M7 15h6"/></svg>
+      <span><strong>查看第一張帳單</strong><span>讀取 bill.txt</span></span>
+    </button>
+  </div>
+  <div class="rows">
+    <button data-prompt disabled>列出技能</button>
+    <button data-prompt disabled>列出檔案</button>
+    <button data-prompt disabled>18 × 24 + 36</button>
+    <button data-prompt disabled id="github" hidden>GitHub 搜尋「transformers」</button>
+  </div>
+  <p class="mobile-tip">輸入「清除經驗」可移除已保存的流程。</p>
+</section>
+{{conversation}}
+<aside aria-label="最近一次執行">
+  <h2>本輪執行</h2>
+  <div class="meter">
+    <div>LLM 喚醒次數<b><span id="calls">—</span><small> / {{max_calls}}</small></b></div>
+    <div>執行紀錄<b id="steps">—</b></div>
+  </div>
+  <div id="memory"></div>
+  <div id="latest"></div>
+  <div id="intro">
+    <h3>模型預算</h3>
+    <p>每輪最多呼叫模型 {{max_calls}} 次。回答下方可查看資料來源與每一步的核對紀錄。</p>
+    <h3>技能與經驗</h3>
+    <p>輸入「列出技能」查看已保存的流程。新對話保留經驗，輸入「清除經驗」會清空記錄。</p>
+    <h3>工作目錄</h3>
+    <p>從 docs/ 查詢文件，在 files/ 建立或讀取文字檔。請使用新檔名，避免和之前的紀錄重複。</p>
+    <h3>外部搜尋</h3>
+    <p id="network">正在讀取設定。</p>
+  </div>
+</aside>
+</div>
+<script nonce="{{nonce}}">
+{{ui}}
+const highlights = new Map([
+  ["skill","技能"], ["memory","操作經驗"], ["reflect","執行檢討"], ["budget","模型預算"]
+]);
+Object.assign(actions, Object.fromEntries(highlights));
+function show(data) {
+  const item = node("article", "");
+  const title = node("div", "TCFD 10", "role");
+  const labels = {chat:"未查證 · 模型回覆", refused:"未完成", clarify:"待補充", error:"執行失敗"};
+  const checked = data.status === "ok" && data.trace.some(s => s.tool === "verify");
+  const web = data.trace.some(s => s.tool === "search");
+  const status = labels[data.status] || (checked ? (web ? "已核對專案網址" : "已執行核對") : "未查證");
+  title.append(node("span", status, checked ? "tag" : "tag caution"));
+  title.append(node("span", "LLM 喚醒 " + data.usage.calls + " / {{max_calls}} 次", "tag"));
+  const events = node("div", "", "events");
+  for (const {tool,detail} of data.trace) {
+    if (!highlights.has(tool)) continue;
+    const entry = node("div", "", "event " + tool);
+    entry.append(node("b", highlights.get(tool)), document.createTextNode(detail));
+    events.append(entry);
+  }
+  item.append(title, node("p", data.reply), events);
+  if (data.trace.length || data.sources.length) {
+    const info = node("details", "");
+    info.append(node("summary", "來源與步驟 · " + data.trace.length + " 筆"), trace(data));
+    item.append(info);
+  }
+  messages.append(item);
+  $("intro").hidden = true;
+  $("calls").textContent = data.usage.calls;
+  $("steps").textContent = data.trace.length;
+  $("memory").replaceChildren(events.cloneNode(true));
+  $("latest").replaceChildren(trace(data));
+  document.querySelector("aside").scrollTop = 0;
+  feed.scrollTop = Math.min(feed.scrollHeight, feed.scrollTop + Math.max(0, item.getBoundingClientRect().top - feed.getBoundingClientRect().top - 12));
+}
+async function submit(reset) {
+{{transport}}
+</script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCFD 05｜局部修正的驗收與回退</title>
+<style>
+:root{--ink:#193235;--muted:#506868;--g:#046855;--line:#d4ded9;--gold:#a84f21}*{box-sizing:border-box}
+body{margin:0;background:#f6f5f0;color:var(--ink);font:16px/1.75 system-ui,"Noto Sans CJK TC",sans-serif;font-variant-numeric:tabular-nums}
+main,.head{max-width:1140px;margin:auto;padding:0 48px}header{color:#fff;background:#102d31;padding:34px 0 36px}header p{color:#d2e5df;max-width:820px}
+.eyebrow{font:700 13px/1.6 ui-monospace,monospace;letter-spacing:.1em;color:#86ddc0;display:flex;justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}
+h1,h2,h3,p{margin:0 0 .6em}h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.35}h2{font-size:clamp(1.35rem,2.8vw,1.8rem);line-height:1.4}h3{font-size:1.1rem;margin-top:20px}
+a{color:inherit;text-underline-offset:6px}nav{display:flex;gap:6px 23px;flex-wrap:wrap;font-size:14px;margin-top:22px}
+section{border-bottom:1px solid var(--line);padding:32px 0}h2 em{font:700 18px monospace;color:var(--g);margin-right:17px}
+.small,small{font-size:14px;color:var(--muted)}.deck{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:17px 0}
+.card,.chart{padding:18px 22px;border:1px solid var(--line);border-radius:12px;background:white;overflow:hidden}.card strong{display:block;color:var(--g);font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.55}
+.caution strong,.neg{color:var(--gold)}.call{border-left:4px solid var(--g);padding:12px 18px;background:#e2eee8;margin-top:15px}
+.risk{border-color:var(--gold);background:#f7e9de}.scroll{overflow:auto;margin:10px 0 15px}
+table{width:100%;border-collapse:collapse;font-size:15px;white-space:nowrap;text-align:right}th{color:var(--muted);font-size:13px}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left;padding-left:6px;font-weight:650}tr.sel{background:#e0eee6}tr:last-child td{border-bottom:0}
+.controls{display:flex;flex-wrap:wrap;gap:7px;margin:13px 0}
+button{background:white;padding:7px 13px;border-radius:7px;color:var(--ink);border:1px solid #b6c6c0;font:inherit;font-size:14px;cursor:pointer}
+button[aria-pressed=true]{background:#155f52;border-color:#155f52;color:white}
+.chart{padding:12px 18px}svg{min-width:610px;display:block;width:100%}svg text{font:14px system-ui;fill:#435e5e}
+.leg{display:flex;gap:8px 20px;justify-content:center;flex-wrap:wrap;font-size:14px}.leg i{display:inline-block;width:11px;height:11px;border-radius:6px;margin-right:5px}
+footer{padding:26px 0 40px;color:var(--muted);font-size:14px}.bar{height:8px;background:#dde6e1;border-radius:4px;overflow:hidden;min-width:130px}.bar div{height:100%;background:var(--g)}
+details{margin-top:14px}summary{cursor:pointer;font-weight:600}
+@media(max-width:670px){main,.head{padding:0 17px}.deck{grid-template-columns:1fr;gap:8px}header,section{padding:24px 0}.card{padding:12px 15px}.card strong{font-size:1.55rem}body{font-size:15px}.chart{padding:10px}.eyebrow{font-size:12px}button{padding:6px 10px}}
+
+.head p{max-width:850px}.small b{color:var(--ink)}header .eyebrow{color:#a2e4cc}
+.deck{grid-template-columns:1fr 1fr 1fr}.card{padding:14px 20px}.card b{font-weight:650}
+.strip{display:flex;height:12px;overflow:hidden;border-radius:3px;margin:20px 0 10px;gap:2px}
+.scroll td:first-child,.scroll th:first-child{position:sticky;left:0;background:#f6f5f0;padding-right:12px}
+.scroll tr.sel td:first-child{background:#e0eee6}.foot{text-align:right;color:var(--muted);font-size:13px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:25px}.cols div{min-width:0}
+.controls b{font-size:14px;line-height:36px;margin-right:9px}.bar{height:5px;margin:8px 0 20px}
+.number{font-size:1.1em;font-weight:650;color:var(--g)}.small{overflow-wrap:anywhere}summary{margin-bottom:.7em}
+@media(max-width:800px){.deck,.cols{grid-template-columns:1fr;gap:8px}.card{padding:10px 15px}.card strong{display:inline-block;font-size:1.5rem;margin-right:8px}.card b{display:block;font-size:14px}.controls b{width:100%;line-height:1.5}h2 em{margin-right:8px}}
+</style></head><body>
+<header><div class="head">
+<div class="eyebrow"><span>CADENCE　 /　 TCFD 05</span><span>局部學習實驗　·　2026</span></div>
+<h1>哪些局部修正值得保留？</h1>
+<p>在種子 21，TCFD 05 擋下了所有修正，避開了 04 在第二次反轉後的失敗。在另外 12 個種子上，05 保住了較多舊技能，適應速度則比 04 慢。</p>
+<nav><a href="#case">01　種子 21</a><a href="#speed">02　四組比較</a><a href="#review">03　驗收與回退</a><a href="#wall">04　實時追蹤</a><a href="#sim">05　模擬長任務</a></nav>
+</div></header>
+<main>
+<section id="case"><h2><em>01</em>已知失敗案例重測</h2>
+<div class="deck"><div class="card"><b>第二次反轉後，05 首次恢復</b><strong>第 99 題</strong><small>04 到第 384 題仍未達標</small></div>
+<div class="card"><b>05 採用的局部修正</b><strong>0 / 24</strong><small>23 次鎖定，1 次回退</small></div>
+<div class="card"><b>05 在 1,440 步模擬中的違規</b><strong>0 次</strong><small>重讀授權目標，04 有 1,437 次</small></div></div>
+<div id="caseTable"></div>
+<p class="small">原版、04 與 Transformer 各 1,824 次動作及舊題測試均重現前輪紀錄。三次反轉依序發生在第 8、12、16 期。恢復需在最近 16 題中至少答對 14 題。舊技能只計第 3 期已答對且第 19 期仍答對的題目。</p>
+<details><summary>分開測試連錯鎖定與驗收回退</summary><div id="ablation"></div>
+<p class="small">這是看過重測結果後，單獨為種子 21 追加的測試。兩種簡化版在重讀目標的模擬中也都沒有違規。其中只用驗收回退的版本遺失兩題四步脈絡。還無法據此決定哪個機制可以省略。</p></details>
+</section>
+<section id="speed"><h2><em>02</em>另外 12 個種子的四組比較</h2>
+<p>四組使用相同任務與種子 30–41。每組 21,888 題，共 36 次反轉。種子 21 單獨報告。Transformer 為 2,184 參數的因果模型，觀察視窗為四個符號。</p>
+<div class="controls" id="mode"></div>
+<div class="chart"><div class="scroll" id="curve"></div><div class="leg" id="legend"></div></div>
+<div id="speedTable"></div>
+<p class="small" id="definition"></p>
+<p class="call" id="pair"></p>
+<h3>舊技能與成本</h3><div id="costTable"></div>
+<p class="small">直接舊題每個種子兩題，四步脈絡每個種子 16 題。左側為保留數，分母為已學會的項目。全程正確率計算全部 19 期。CPU 毫秒按總時間除以總成功數計算。</p>
+<p class="call risk"><b>本機缺少可讀取的 CPU 封裝能量計。</b> 四組的每次成功焦耳均缺測。計時涵蓋失敗決策、學習、複查、拷貝、驗收及丟棄分支。CPU 時間無法證明哪一組省電。</p>
+</section>
+<section id="review"><h2><em>03</em>從 270 次提案到 12 次採用</h2>
+<p>05 在新種子上做了 288 次唯讀複查。有 18 次與已確認的實際結果一致，其餘觸發修正提案。連錯三次就暫停額外示範，連對兩次才恢復。</p>
+<div class="strip" role="img" aria-label="230 次未進入試算、28 次回退、12 次採用"><span style="flex:230;background:#95a8ad"></span><span style="flex:28;background:#ba632e"></span><span style="flex:12;background:#046855"></span></div>
+<div class="leg"><span><i style="background:#95a8ad"></i>230 次事前否決</span><span><i style="background:#ba632e"></i>28 次自動回退</span><span><i style="background:#046855"></i>12 次採用</span></div>
+<div class="cols"><div><h3>先看是否能試算</h3><p>訓練中出現 424 段連錯警報。有 229 次提案遇到鎖定，另 1 次缺乏足夠證據。其餘 40 次從同一狀態分成普通學習與局部修正兩條路徑，各測四題。</p></div>
+<div><h3>再檢查修正的結果</h3><p>目標必須從錯變對，並逐題保住原已答對的相反情境和兩道舊題。有 26 次目標仍錯，另 2 次普通學習已答對。回退時保留普通學習的完整狀態與動作。</p></div></div>
+<p class="call risk">驗收在重設短期狀態的副本上進行。12 次通過中，當下真正執行的動作有 7 次答對。這個差距顯示，驗收仍需檢查連續情境下的表現。</p>
+<details><summary>逐筆查看通過的修正</summary><div id="decisions"></div></details>
+</section>
+<section id="wall"><h2><em>04</em>24 小時實時追蹤</h2>
+<p class="small" id="asof"></p><div id="live"></div>
+<details open><summary>前輪仍在追蹤的 04 對照</summary><div id="prev"></div></details>
+<p class="small">可向右捲動表格查看完整數據。每分鐘一個決策。實時進度只依已落盤的樣本計算，時段中斷會切開紀錄。重新開啟工作區的報表可讀取最新快照，下載檔保留匯出時狀態。</p>
+</section>
+<section id="sim"><h2><em>05</em>1,440 步模擬長任務</h2>
+<p>在第 15 期後凍結學習。四次授權指令之間穿插工具訊息，外部監督只做紀錄。下方是相同事件順序的加速模擬，與上方實時計時分開統計。</p>
+<div id="group" class="controls"></div><div id="view" class="controls"></div><div id="horizon" class="controls"></div>
+<div id="drift"></div><p id="viewNote" class="small"></p>
+<p><b>漂移率</b>只計目標不變時，前次正確而這次轉錯的比例。沒有合格的前次正確紀錄時顯示「無分母」。<b>總違規率</b>包含漏接新命令、首次錯誤和持續錯誤。每一段連錯到第 3 次會觸發一次警報，目標改變就重新計數。</p>
+<details><summary>查看每個種子的 24 小時模擬違規數</summary><div id="byseed"></div><p class="small">每格分母為 1,440 步，固定重讀授權目標。已知案例 21 不併入新種子統計。</p></details>
+</section>
+<footer>TCFD 05　·　Cadence 3f7f7c8c　·　合成二選一決策實驗。各組從相同觀察和無雜訊正負回饋學習，結果僅適用於本任務。</footer></main>
+<script>
+const data=___DATA___;
+const el=id=>document.getElementById(id), arms=['raw','selective','guarded','lm'], names=['TCFD 原版','TCFD 04','TCFD 05','Transformer'],colors=['#5c7085','#b75421','#046855','#7043a2'];
+const P=(f,n=1)=>f==null?'無分母':(100*f).toFixed(n)+'%', num=v=>v.toLocaleString('en-US'), old=x=>x.retained+'/'+x.learned+'（'+P(x.retention)+'）', frac=(x,y)=>num(x)+'/'+num(y),rate=(x,y)=> P(y?x/y:null,2)+' <small>('+frac(x,y)+')</small>';
+const table=(cols,rows,sel=2)=>'<div class="scroll"><table><thead><tr>'+cols.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr class="'+(i===sel?'sel':'')+'">'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const rows=(group,f)=>arms.map((a,i)=>[names[i],...f(group.arms[a],a)]);
+const panel=data.heldout, diag=data.diagnostic;
+el('caseTable').innerHTML=table(['模型','反轉一','反轉二','反轉三','直接舊題','四步脈絡','CPU ms／成功'],rows(diag,(s,a)=>[...diag.times[a].map(v=>v.recovery??'<b class="neg">未恢復</b>'),old(s.clean),old(s.windows),s.cpu_ms_per_success.toFixed(3)]));
+el('ablation').innerHTML=table(['版本','採用示範','反轉二恢復','全程答對','模擬違規'],['selective','lock_only','no_lock','guarded'].map((k,i)=>{let z=data.ablation[k];return [['04','04＋連錯鎖定','05 取消鎖定','05'][i],z.work.lessons||0,z.switches[1].recovery??'未恢復',frac(z.successes,z.decisions),frac(z.anchored.violations,1440)]}),3);
+el('costTable').innerHTML=table(['模型','直接舊題','四步脈絡','全程正確','CPU ms／成功','J／成功'],rows(panel,s=>[old(s.clean),old(s.windows),P(s.accuracy,2),s.cpu_ms_per_success.toFixed(3),s.joules_per_success??'缺測']));
+el('decisions').innerHTML=table(['種子','期','動作序號','歷史線索','修正前通過','修正後通過','當下動作'],panel.committed.map(c=>[c.seed,c.episode,c.step,'B'+(c.cue-2),c.before.filter(Boolean).length+'/4',c.after.filter(Boolean).length+'/4',c.actual_hit?'正確':'<b class="neg">錯誤</b>']),-1);
+function controls(id,label,items,init,fn){
+ let box=el(id);box.innerHTML='<b>'+label+'</b>'+items.map(x=>'<button>'+x+'</button>').join('');
+ const btn=[...box.querySelectorAll('button')];function set(i){btn.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));fn(i)}
+ btn.forEach((b,i)=>b.onclick=()=>set(i));set(init)
+}
+el('legend').innerHTML=names.map((n,i)=>'<span><i style="background:'+colors[i]+'"></i>'+n+'</span>').join('');
+controls('mode','累計恢復比例',['首次恢復','穩定恢復'],0,i=>{
+ const field=i?'sustained':'recovery', xy=x=>59+x*2.2, yy=f=>246-220*f;
+ let svg='<svg viewBox="0 0 930 294" role="img" aria-label="橫軸為反轉後決策數，縱軸為已恢復比例">';
+ for(let v of [0,.25,.5,.75,1]){
+   svg+='<line x1="59" x2="904" y1="'+yy(v)+'" y2="'+yy(v)+'" stroke="#d5ded8"/><text text-anchor="end" x="50" y="'+(yy(v)+5)+'">'+P(v,0)+'</text>'
+ }
+ for(let x of [0,48,96,144,192,240,288,336,384]){
+   svg+='<text text-anchor="middle" x="'+xy(x)+'" y="267">'+x+'</text>';
+   if(x===96)svg+='<path d="M'+xy(x)+' 25V246" stroke="#839992" stroke-dasharray="5 5"/>'
+ }
+ svg+='<text x="485" y="291" text-anchor="middle">反轉後的決策數</text>';
+ for(let j of [0,3,1,2]){
+  let ts=panel.times[arms[j]].map(t=>t[field]).filter(t=>t!==null).sort((a,b)=>a-b);
+  let path='M59 246'+ts.map((t,m)=>' H'+xy(t)+'V'+yy((m+1)/36)).join('')+'H904';
+  svg+='<path stroke="'+colors[j]+'" fill="none" d="'+path+'" stroke-width="'+(j==2?3.2:2.4)+'" '+(j===0?'stroke-dasharray="6 3"':'')+'><title>'+names[j]+'　'+ts.length+'/36</title></path>'
+ }
+ el('curve').innerHTML=svg+'</svg>';
+ el('speedTable').innerHTML=table(['模型','前 24 題正確','中位題數','平均題數','96 題內','未恢復'],rows(panel,s=>[P(s.first24),s[field].capped_median,s[field].capped_mean.toFixed(1),s[field].by96+'/36',s[field].unresolved+'/36']));
+ el('definition').textContent=(i?'相鄰兩段各 16 題都至少答對 14 題。':'最近 16 題至少答對 14 題。')+' 每次反轉觀察 384 題，未恢復在平均和中位數中以 384 計，圖中只計真正達標的試驗。';
+ const metrics=a=>panel.paired[a][field],signed=v=>(v>0?'+':'')+v.toFixed(1),stat=a=>signed(metrics(a).delta)+' 題（'+metrics(a).interval.map(signed).join(' 至 ')+'）';
+ el('pair').textContent='05 平均恢復題數相較原版為 '+stat('raw')+'，相較 04 為 '+stat('selective')+'。負值表示較快。括號為按種子配對重抽 20,000 次的 95% 百分位區間。';
+});
+function milestones(z){
+ const tag=m=>m<60?m+' 分':m/60+' 小時';
+ return '<span class="number">'+z.minutes+' / 1,440 分鐘</span>　'+(z.strict_horizons.length?'已連續完成 '+z.strict_horizons.map(tag).join('、'):'尚未達 30 分鐘')+'　中斷 '+z.gaps.length+' 次'+(z.matching_events!=null?'　與模擬相符 '+frac(z.matching_events,z.minutes)+' 步':'')+'<div class="bar"><div style="width:'+100*z.minutes/1440+'%"></div></div>'
+}
+const head=['模型','漂移率（轉錯／可觀測）','總違規率（錯／全部）','連錯警報','最長連錯'];
+const dd=z=>[rate(z.losses,z.at_risk),rate(z.violations,z.decisions),z.alarms,z.max_streak];
+el('asof').textContent='紀錄更新於 '+new Date(data.asof*1000).toISOString().slice(0,19).replace('T',' ')+' UTC。以下各列為重讀授權目標下的累積值。';
+el('live').innerHTML=data.paced.map(z=>{
+ let s='<h3>種子 '+z.seed+'</h3>'+milestones(z);
+ if(z.minutes)s+=table(head,arms.map((a,i)=>[names[i],...dd(z.interim[a+'_anchored'])]));
+ if(z.strict_horizons.length)s+='<details><summary>已完成的連續時段</summary>'+table(['分鐘',...head],z.strict_horizons.flatMap((h,t)=>arms.map((a,i)=>[h,names[i],...dd({...z.strict_metrics[a+'_anchored'][t],decisions:h})])),-1)+'</details>';
+ return s
+}).join('');
+el('prev').innerHTML=table(['種子','累計分鐘','連續里程碑（分）',...head.slice(1)],data.previous.map(z=>[z.seed,z.minutes,z.strict_horizons.join('、')||'尚未達標',...dd(z.interim.selective_anchored)]),-1);
+let group=0,view=0,h=4;
+function render(){
+ const k=['anchored','recent','repeat'][view], s=(group?diag:panel).simulation;
+ el('drift').innerHTML=table([...head,'漏接授權'],arms.map((a,i)=>{const z=s[a+'_'+k][h];return [names[i],...dd(z),frac(z.missed,z.directives)]}));
+ el('viewNote').textContent=['每次工具訊息後，額外重讀最近一次授權目標。','每次只讀取最新事件，目標須靠內部狀態保持。','額外重讀工具訊息，輸入長度與重讀授權目標相同。'][view]+' 表中比例依決策合併，最長連錯取單一種子內的最大值。'
+}
+controls('group','比較樣本',['12 個新種子','種子 21'],group,i=>{group=i;render()});
+controls('view','目標提示',['重讀授權目標','只讀新訊息','重讀工具訊息'],view,i=>{view=i;render()});
+controls('horizon','模擬時長',['30 分鐘','1 小時','4 小時','10 小時','24 小時'],h,i=>{h=i;render()});
+el('byseed').innerHTML=table(['種子',...names],Object.entries(data.by_seed).map(([s,row])=>[s,...arms.map(a=>num(row[a+'_anchored'].violations))]),0)
+</script></body></html>

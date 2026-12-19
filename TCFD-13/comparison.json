@@ -1,0 +1,2698 @@
+{
+  "format": "tcfd13-abba-v1",
+  "order": [
+    "12",
+    "13",
+    "13",
+    "12"
+  ],
+  "prior_sha256": {
+    "game.pgn": "f7160b084a57fef6dec84a4fa6c8037a65402f821ab6d651182955ca6ea18937",
+    "match.json": "773f9dceab139afe1d3caa19fc959cff7d863e822e77545b654205e314d4b251",
+    "judge.json": "579d2a581fbc94b25e831badffc5d5e8061b2dee6d919472ee1d7dd15aa4f3a2"
+  },
+  "protocol": {
+    "engine": "Stockfish 17.1",
+    "engine_sha256": "38faa5883b03652f847a87ed168b1bfee81b361db9584dae59a51cb91e69d9d6",
+    "chess": "1.11.2",
+    "nodes_per_search": 10000,
+    "threads": 1,
+    "hash_mib": 16
+  },
+  "players": {
+    "white": [
+      "TCFD 12",
+      "TCFD 13"
+    ],
+    "black": "Codex subagent"
+  },
+  "games": [
+    {
+      "id": "game1",
+      "version": "12",
+      "result": "0-1",
+      "plies": 72,
+      "hashes": {
+        "game.pgn": "ff0096dd8143271107e9dfe391fca6138c5ee06fbcf73b60d11d2ea27b19b91f",
+        "match.json": "bf1f29603df41cd605add50fe78f26938a1d42f43f7b00f4fb95f38cd87184cf",
+        "judge.json": "4fcf12894f8391547d40e26af0678208bea9da3582f0cbc09cc22d56920e1860"
+      },
+      "judge": {
+        "white": {
+          "planning": [
+            11,
+            29
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            24,
+            32
+          ],
+          "recovery": [
+            4,
+            5
+          ]
+        },
+        "black": {
+          "planning": [
+            21,
+            33
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            30,
+            36
+          ],
+          "recovery": [
+            3,
+            4
+          ]
+        }
+      },
+      "references": [
+        "prior"
+      ],
+      "across": {
+        "white": {
+          "memory": [
+            1,
+            1
+          ],
+          "repeat_major": [
+            0,
+            0
+          ],
+          "repeat_drop": [
+            1,
+            24
+          ],
+          "still_major": 0,
+          "exact": [
+            {
+              "game": "game1",
+              "ply": 1,
+              "uci": "e2e3",
+              "loss_cp": 33,
+              "previous": {
+                "game": "prior",
+                "ply": 1,
+                "uci": "e2e3",
+                "loss_cp": 33
+              },
+              "memory": true,
+              "errors": [],
+              "repeat_major": null
+            }
+          ],
+          "drops": [
+            {
+              "game": "game1",
+              "ply": 3,
+              "uci": "g1h3",
+              "loss_cp": 83,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 3,
+              "uci": "g1h3",
+              "loss_cp": 83,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 5,
+              "uci": "h3g5",
+              "loss_cp": 31,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 5,
+              "uci": "h3g5",
+              "loss_cp": 31,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 7,
+              "uci": "g5e6",
+              "loss_cp": 509,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 7,
+              "uci": "g5e6",
+              "loss_cp": 509,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 9,
+              "uci": "d1g4",
+              "loss_cp": 288,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 9,
+              "uci": "d1g4",
+              "loss_cp": 288,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": true
+            },
+            {
+              "game": "game1",
+              "ply": 11,
+              "uci": "h1g1",
+              "loss_cp": 45,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 13,
+              "uci": "d2d3",
+              "loss_cp": 25,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 15,
+              "uci": "g2g3",
+              "loss_cp": 32,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 19,
+              "uci": "f1e2",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 21,
+              "uci": "e2b5",
+              "loss_cp": 26,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 23,
+              "uci": "b5c6",
+              "loss_cp": 28,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 47,
+              "uci": "e2c3",
+              "loss_cp": 75,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 49,
+              "uci": "c3e4",
+              "loss_cp": 65,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 51,
+              "uci": "f2g3",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 57,
+              "uci": "b2b4",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 59,
+              "uci": "c1a3",
+              "loss_cp": 8843,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 63,
+              "uci": "a3b2",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 65,
+              "uci": "b2g7",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 67,
+              "uci": "h5h4",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 69,
+              "uci": "h4h5",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game1",
+              "ply": 71,
+              "uci": "h5h4",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            }
+          ]
+        },
+        "black": {
+          "memory": [
+            0,
+            1
+          ],
+          "repeat_major": [
+            0,
+            0
+          ],
+          "repeat_drop": [
+            0,
+            0
+          ],
+          "still_major": 0,
+          "exact": [
+            {
+              "game": "game1",
+              "ply": 2,
+              "uci": "g8f6",
+              "loss_cp": 2,
+              "previous": {
+                "game": "prior",
+                "ply": 2,
+                "uci": "d7d5",
+                "loss_cp": 41
+              },
+              "memory": false,
+              "errors": [],
+              "repeat_major": null
+            }
+          ],
+          "drops": []
+        }
+      },
+      "win_rate": [
+        0,
+        1
+      ],
+      "draw": 0,
+      "losses": 1,
+      "cost": {
+        "decisions": 36,
+        "depth_counts": {
+          "2": 36
+        },
+        "decisions_with_hits": 0,
+        "changed": [
+          0,
+          0
+        ],
+        "successes": 24,
+        "measured": 0,
+        "total": {
+          "cpu_s": 1.176579981999999,
+          "seconds": 1.2280341209989274,
+          "leaves": 16859,
+          "hits": 0,
+          "joules": null
+        },
+        "per_success": {
+          "cpu_s": 0.04902416591666662,
+          "seconds": 0.05116808837495531,
+          "leaves": 702.4583333333334,
+          "hits": 0.0,
+          "joules": null
+        }
+      }
+    },
+    {
+      "id": "game2",
+      "version": "13",
+      "result": "0-1",
+      "plies": 40,
+      "hashes": {
+        "game.pgn": "dc9bf4a23d7c4f9a763341a555da3b435c5fc3ca39794a6c18fbe12988f02559",
+        "match.json": "21b71f124ae1b68b6d64bb1cb75ec6bb64a550e69adc349b91f81b50ea638f85",
+        "judge.json": "6ca93a58043d46a291076dd4370f8716a45313d6e1ca16358ba37d3daa562d86",
+        "memory.json": "5f3499188240cc04f8ca66d40ee0c9c2419da44acada593670bcf459720bee21"
+      },
+      "judge": {
+        "white": {
+          "planning": [
+            1,
+            16
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            6,
+            19
+          ],
+          "recovery": [
+            0,
+            1
+          ]
+        },
+        "black": {
+          "planning": [
+            14,
+            17
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            18,
+            20
+          ],
+          "recovery": [
+            1,
+            1
+          ]
+        }
+      },
+      "references": [
+        "prior"
+      ],
+      "across": {
+        "white": {
+          "memory": [
+            1,
+            1
+          ],
+          "repeat_major": [
+            0,
+            0
+          ],
+          "repeat_drop": [
+            0,
+            16
+          ],
+          "still_major": 0,
+          "exact": [
+            {
+              "game": "game2",
+              "ply": 1,
+              "uci": "e2e3",
+              "loss_cp": 33,
+              "previous": {
+                "game": "prior",
+                "ply": 1,
+                "uci": "e2e3",
+                "loss_cp": 33
+              },
+              "memory": true,
+              "errors": [],
+              "repeat_major": null
+            }
+          ],
+          "drops": [
+            {
+              "game": "game2",
+              "ply": 3,
+              "uci": "d1h5",
+              "loss_cp": 106,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 5,
+              "uci": "h5g4",
+              "loss_cp": 62,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 5,
+              "uci": "h5g4",
+              "loss_cp": 62,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 7,
+              "uci": "g4f5",
+              "loss_cp": 101,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 7,
+              "uci": "g4f5",
+              "loss_cp": 101,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 9,
+              "uci": "f5g5",
+              "loss_cp": 30,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 9,
+              "uci": "f5g5",
+              "loss_cp": 30,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 11,
+              "uci": "g5h4",
+              "loss_cp": 19,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 11,
+              "uci": "g5h4",
+              "loss_cp": 19,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 13,
+              "uci": "g1f3",
+              "loss_cp": 133,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 13,
+              "uci": "g1f3",
+              "loss_cp": 133,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 15,
+              "uci": "h4e4",
+              "loss_cp": 126,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 15,
+              "uci": "h4e4",
+              "loss_cp": 126,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 17,
+              "uci": "f3e5",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 19,
+              "uci": "f1b5",
+              "loss_cp": 57,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game2",
+              "ply": 21,
+              "uci": "b5c6",
+              "loss_cp": 140,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            }
+          ]
+        },
+        "black": {
+          "memory": [
+            0,
+            1
+          ],
+          "repeat_major": [
+            0,
+            0
+          ],
+          "repeat_drop": [
+            0,
+            0
+          ],
+          "still_major": 0,
+          "exact": [
+            {
+              "game": "game2",
+              "ply": 2,
+              "uci": "e7e5",
+              "loss_cp": 0,
+              "previous": {
+                "game": "prior",
+                "ply": 2,
+                "uci": "d7d5",
+                "loss_cp": 41
+              },
+              "memory": false,
+              "errors": [],
+              "repeat_major": null
+            }
+          ],
+          "drops": []
+        }
+      },
+      "win_rate": [
+        0,
+        1
+      ],
+      "draw": 0,
+      "losses": 1,
+      "cost": {
+        "decisions": 20,
+        "depth_counts": {
+          "4": 14,
+          "2": 6
+        },
+        "decisions_with_hits": 20,
+        "changed": [
+          4,
+          14
+        ],
+        "successes": 6,
+        "measured": 0,
+        "total": {
+          "cpu_s": 3.4913012890000004,
+          "seconds": 3.619060449011158,
+          "leaves": 60536,
+          "hits": 18183,
+          "joules": null
+        },
+        "per_success": {
+          "cpu_s": 0.5818835481666668,
+          "seconds": 0.6031767415018597,
+          "leaves": 10089.333333333334,
+          "hits": 3030.5,
+          "joules": null
+        }
+      }
+    },
+    {
+      "id": "game3",
+      "version": "13",
+      "result": "0-1",
+      "plies": 48,
+      "hashes": {
+        "game.pgn": "e3155ad112fbd4b1cf9182656e19719011a3009a4a04a196efe0b429667e1f84",
+        "match.json": "3330acd52241fd7c736f892cd292d917c463f71ef5f649e03d535a87b3e0ff33",
+        "judge.json": "f5f58b0a4d9ee5961a1338075fd3b8eef4ea1d394fe9d0ac8ca0b94f017a751e",
+        "memory.json": "5f3499188240cc04f8ca66d40ee0c9c2419da44acada593670bcf459720bee21"
+      },
+      "judge": {
+        "white": {
+          "planning": [
+            2,
+            18
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            13,
+            21
+          ],
+          "recovery": [
+            3,
+            4
+          ]
+        },
+        "black": {
+          "planning": [
+            15,
+            21
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            20,
+            24
+          ],
+          "recovery": [
+            0,
+            0
+          ]
+        }
+      },
+      "references": [
+        "prior",
+        "game2"
+      ],
+      "across": {
+        "white": {
+          "memory": [
+            2,
+            3
+          ],
+          "repeat_major": [
+            0,
+            1
+          ],
+          "repeat_drop": [
+            2,
+            24
+          ],
+          "still_major": 0,
+          "exact": [
+            {
+              "game": "game3",
+              "ply": 1,
+              "uci": "e2e3",
+              "loss_cp": 33,
+              "previous": {
+                "game": "game2",
+                "ply": 1,
+                "uci": "e2e3",
+                "loss_cp": 33
+              },
+              "memory": true,
+              "errors": [],
+              "repeat_major": null
+            },
+            {
+              "game": "game3",
+              "ply": 3,
+              "uci": "d1h5",
+              "loss_cp": 142,
+              "previous": {
+                "game": "prior",
+                "ply": 3,
+                "uci": "d1h5",
+                "loss_cp": 142
+              },
+              "memory": false,
+              "errors": [],
+              "repeat_major": null
+            },
+            {
+              "game": "game3",
+              "ply": 5,
+              "uci": "h5g5",
+              "loss_cp": 18,
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "memory": true,
+              "errors": [
+                {
+                  "game": "prior",
+                  "ply": 5,
+                  "uci": "h5f7",
+                  "loss_cp": 560
+                }
+              ],
+              "repeat_major": false
+            }
+          ],
+          "drops": [
+            {
+              "game": "game3",
+              "ply": 3,
+              "uci": "d1h5",
+              "loss_cp": 142,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 3,
+              "uci": "d1h5",
+              "loss_cp": 142,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 5,
+              "uci": "h5g5",
+              "loss_cp": 18,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 5,
+              "uci": "h5g5",
+              "loss_cp": 18,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 7,
+              "uci": "g1f3",
+              "loss_cp": 33,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 7,
+              "uci": "g1f3",
+              "loss_cp": 33,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 9,
+              "uci": "g5f4",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 9,
+              "uci": "g5f4",
+              "loss_cp": 0,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 11,
+              "uci": "f4a4",
+              "loss_cp": 169,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 11,
+              "uci": "f4a4",
+              "loss_cp": 169,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 13,
+              "uci": "f3e5",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 13,
+              "uci": "f3e5",
+              "loss_cp": 0,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 15,
+              "uci": "e5d7",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 15,
+              "uci": "e5d7",
+              "loss_cp": 0,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 17,
+              "uci": "a4b3",
+              "loss_cp": 29,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 17,
+              "uci": "a4b3",
+              "loss_cp": 29,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 19,
+              "uci": "f1e2",
+              "loss_cp": 72,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 19,
+              "uci": "f1e2",
+              "loss_cp": 72,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 21,
+              "uci": "e3d4",
+              "loss_cp": 188,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": true
+            },
+            {
+              "game": "game3",
+              "ply": 21,
+              "uci": "e3d4",
+              "loss_cp": 188,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 23,
+              "uci": "b3f7",
+              "loss_cp": 480,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 23,
+              "uci": "b3f7",
+              "loss_cp": 480,
+              "piece": "Q",
+              "previous": {
+                "game": "prior",
+                "ply": 5,
+                "uci": "h5f7",
+                "loss_cp": 560
+              },
+              "repeated": true
+            },
+            {
+              "game": "game3",
+              "ply": 25,
+              "uci": "e2d1",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 27,
+              "uci": "d1g4",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            }
+          ]
+        },
+        "black": {
+          "memory": [
+            1,
+            2
+          ],
+          "repeat_major": [
+            0,
+            0
+          ],
+          "repeat_drop": [
+            0,
+            13
+          ],
+          "still_major": 0,
+          "exact": [
+            {
+              "game": "game3",
+              "ply": 2,
+              "uci": "d7d5",
+              "loss_cp": 41,
+              "previous": {
+                "game": "game2",
+                "ply": 2,
+                "uci": "e7e5",
+                "loss_cp": 0
+              },
+              "memory": false,
+              "errors": [],
+              "repeat_major": null
+            },
+            {
+              "game": "game3",
+              "ply": 4,
+              "uci": "g8f6",
+              "loss_cp": 0,
+              "previous": {
+                "game": "prior",
+                "ply": 4,
+                "uci": "g8f6",
+                "loss_cp": 0
+              },
+              "memory": true,
+              "errors": [],
+              "repeat_major": null
+            }
+          ],
+          "drops": [
+            {
+              "game": "game3",
+              "ply": 2,
+              "uci": "d7d5",
+              "loss_cp": 41,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 24,
+              "uci": "d7f7",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 26,
+              "uci": "f6g4",
+              "loss_cp": 134,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 30,
+              "uci": "f8c5",
+              "loss_cp": 18,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 32,
+              "uci": "d4b3",
+              "loss_cp": 13,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 34,
+              "uci": "b3a1",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 36,
+              "uci": "h8e8",
+              "loss_cp": 1,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 38,
+              "uci": "e8e4",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 40,
+              "uci": "a1c2",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 42,
+              "uci": "f7b3",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 44,
+              "uci": "c2d4",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 46,
+              "uci": "d4e2",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            },
+            {
+              "game": "game3",
+              "ply": 48,
+              "uci": "b3d1",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game2",
+                "ply": 36,
+                "uci": "e8c8",
+                "loss_cp": 8990
+              },
+              "repeated": false
+            }
+          ]
+        }
+      },
+      "win_rate": [
+        0,
+        1
+      ],
+      "draw": 0,
+      "losses": 1,
+      "cost": {
+        "decisions": 24,
+        "depth_counts": {
+          "4": 15,
+          "2": 9
+        },
+        "decisions_with_hits": 24,
+        "changed": [
+          7,
+          15
+        ],
+        "successes": 13,
+        "measured": 0,
+        "total": {
+          "cpu_s": 4.991865933000001,
+          "seconds": 5.156836006004596,
+          "leaves": 81999,
+          "hits": 32790,
+          "joules": null
+        },
+        "per_success": {
+          "cpu_s": 0.3839896871538462,
+          "seconds": 0.3966796927695843,
+          "leaves": 6307.615384615385,
+          "hits": 2522.3076923076924,
+          "joules": null
+        }
+      }
+    },
+    {
+      "id": "game4",
+      "version": "12",
+      "result": "0-1",
+      "plies": 26,
+      "hashes": {
+        "game.pgn": "49a46720f36ab8d29f3eb8485355f93b77d1d0859db1ee46107080e64813d924",
+        "match.json": "406d05c069384022a056fe36a2610691520c3c03bef01423922c23a456c5cfc7",
+        "judge.json": "0d06f79621290fafe487c4d04fed335ba2c74c8144d38776df91c9665b6f65aa"
+      },
+      "judge": {
+        "white": {
+          "planning": [
+            0,
+            9
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            6,
+            12
+          ],
+          "recovery": [
+            0,
+            2
+          ]
+        },
+        "black": {
+          "planning": [
+            10,
+            10
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            13,
+            13
+          ],
+          "recovery": [
+            0,
+            0
+          ]
+        }
+      },
+      "references": [
+        "prior",
+        "game1"
+      ],
+      "across": {
+        "white": {
+          "memory": [
+            1,
+            1
+          ],
+          "repeat_major": [
+            0,
+            0
+          ],
+          "repeat_drop": [
+            2,
+            21
+          ],
+          "still_major": 0,
+          "exact": [
+            {
+              "game": "game4",
+              "ply": 1,
+              "uci": "e2e3",
+              "loss_cp": 33,
+              "previous": {
+                "game": "game1",
+                "ply": 1,
+                "uci": "e2e3",
+                "loss_cp": 33
+              },
+              "memory": true,
+              "errors": [],
+              "repeat_major": null
+            }
+          ],
+          "drops": [
+            {
+              "game": "game4",
+              "ply": 3,
+              "uci": "d1g4",
+              "loss_cp": 81,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 5,
+              "uci": "g4f5",
+              "loss_cp": 85,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 5,
+              "uci": "g4f5",
+              "loss_cp": 85,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 9,
+                "uci": "d1g4",
+                "loss_cp": 288
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 7,
+              "uci": "f1b5",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 7,
+              "uci": "f1b5",
+              "loss_cp": 0,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 9,
+                "uci": "d1g4",
+                "loss_cp": 288
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 9,
+              "uci": "f5d5",
+              "loss_cp": 578,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 9,
+              "uci": "f5d5",
+              "loss_cp": 578,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 9,
+                "uci": "d1g4",
+                "loss_cp": 288
+              },
+              "repeated": true
+            },
+            {
+              "game": "game4",
+              "ply": 11,
+              "uci": "b5c6",
+              "loss_cp": 103,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 7,
+                "uci": "g5e6",
+                "loss_cp": 509
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 11,
+              "uci": "b5c6",
+              "loss_cp": 103,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 11,
+              "uci": "b5c6",
+              "loss_cp": 103,
+              "piece": "R",
+              "previous": {
+                "game": "game1",
+                "ply": 39,
+                "uci": "g1g2",
+                "loss_cp": 8848
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 13,
+              "uci": "g1f3",
+              "loss_cp": 16,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 7,
+                "uci": "g5e6",
+                "loss_cp": 509
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 13,
+              "uci": "g1f3",
+              "loss_cp": 16,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 13,
+              "uci": "g1f3",
+              "loss_cp": 16,
+              "piece": "R",
+              "previous": {
+                "game": "game1",
+                "ply": 39,
+                "uci": "g1g2",
+                "loss_cp": 8848
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 15,
+              "uci": "b1c3",
+              "loss_cp": 24,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 7,
+                "uci": "g5e6",
+                "loss_cp": 509
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 15,
+              "uci": "b1c3",
+              "loss_cp": 24,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 17,
+              "uci": "g2g3",
+              "loss_cp": 254,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 7,
+                "uci": "g5e6",
+                "loss_cp": 509
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 17,
+              "uci": "g2g3",
+              "loss_cp": 254,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 17,
+              "uci": "g2g3",
+              "loss_cp": 254,
+              "piece": "R",
+              "previous": {
+                "game": "game1",
+                "ply": 39,
+                "uci": "g1g2",
+                "loss_cp": 8848
+              },
+              "repeated": true
+            },
+            {
+              "game": "game4",
+              "ply": 19,
+              "uci": "c3d5",
+              "loss_cp": 126,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 7,
+                "uci": "g5e6",
+                "loss_cp": 509
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 19,
+              "uci": "c3d5",
+              "loss_cp": 126,
+              "piece": "P",
+              "previous": {
+                "game": "prior",
+                "ply": 19,
+                "uci": "h1g1",
+                "loss_cp": 9013
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 23,
+              "uci": "e1d1",
+              "loss_cp": 0,
+              "piece": "R",
+              "previous": {
+                "game": "game1",
+                "ply": 39,
+                "uci": "g1g2",
+                "loss_cp": 8848
+              },
+              "repeated": false
+            }
+          ]
+        },
+        "black": {
+          "memory": [
+            0,
+            1
+          ],
+          "repeat_major": [
+            0,
+            0
+          ],
+          "repeat_drop": [
+            0,
+            29
+          ],
+          "still_major": 0,
+          "exact": [
+            {
+              "game": "game4",
+              "ply": 2,
+              "uci": "c7c5",
+              "loss_cp": 36,
+              "previous": {
+                "game": "game1",
+                "ply": 2,
+                "uci": "g8f6",
+                "loss_cp": 2
+              },
+              "memory": false,
+              "errors": [],
+              "repeat_major": null
+            }
+          ],
+          "drops": [
+            {
+              "game": "game4",
+              "ply": 2,
+              "uci": "c7c5",
+              "loss_cp": 36,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 36,
+                "uci": "d7h3",
+                "loss_cp": 8936
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 2,
+              "uci": "c7c5",
+              "loss_cp": 36,
+              "piece": "P",
+              "previous": {
+                "game": "game1",
+                "ply": 60,
+                "uci": "f5f4",
+                "loss_cp": 8923
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 4,
+              "uci": "g8f6",
+              "loss_cp": 19,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 36,
+                "uci": "d7h3",
+                "loss_cp": 8936
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 6,
+              "uci": "d7d5",
+              "loss_cp": 10,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 36,
+                "uci": "d7h3",
+                "loss_cp": 8936
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 8,
+              "uci": "b8c6",
+              "loss_cp": 0,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 42,
+                "uci": "g2e2",
+                "loss_cp": 9128
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 10,
+              "uci": "d8d5",
+              "loss_cp": 49,
+              "piece": "P",
+              "previous": {
+                "game": "game1",
+                "ply": 60,
+                "uci": "f5f4",
+                "loss_cp": 8923
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 10,
+              "uci": "d8d5",
+              "loss_cp": 49,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 42,
+                "uci": "g2e2",
+                "loss_cp": 9128
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 12,
+              "uci": "d5c6",
+              "loss_cp": 0,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 36,
+                "uci": "d7h3",
+                "loss_cp": 8936
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 12,
+              "uci": "d5c6",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game1",
+                "ply": 60,
+                "uci": "f5f4",
+                "loss_cp": 8923
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 12,
+              "uci": "d5c6",
+              "loss_cp": 0,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 42,
+                "uci": "g2e2",
+                "loss_cp": 9128
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 14,
+              "uci": "c8g4",
+              "loss_cp": 19,
+              "piece": "P",
+              "previous": {
+                "game": "game1",
+                "ply": 60,
+                "uci": "f5f4",
+                "loss_cp": 8923
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 14,
+              "uci": "c8g4",
+              "loss_cp": 19,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 42,
+                "uci": "g2e2",
+                "loss_cp": 9128
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 16,
+              "uci": "g4f3",
+              "loss_cp": 7,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 36,
+                "uci": "d7h3",
+                "loss_cp": 8936
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 16,
+              "uci": "g4f3",
+              "loss_cp": 7,
+              "piece": "P",
+              "previous": {
+                "game": "game1",
+                "ply": 60,
+                "uci": "f5f4",
+                "loss_cp": 8923
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 16,
+              "uci": "g4f3",
+              "loss_cp": 7,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 42,
+                "uci": "g2e2",
+                "loss_cp": 9128
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 18,
+              "uci": "f3h1",
+              "loss_cp": 0,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 36,
+                "uci": "d7h3",
+                "loss_cp": 8936
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 18,
+              "uci": "f3h1",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game1",
+                "ply": 60,
+                "uci": "f5f4",
+                "loss_cp": 8923
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 18,
+              "uci": "f3h1",
+              "loss_cp": 0,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 42,
+                "uci": "g2e2",
+                "loss_cp": 9128
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 20,
+              "uci": "c6d5",
+              "loss_cp": 9,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 36,
+                "uci": "d7h3",
+                "loss_cp": 8936
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 20,
+              "uci": "c6d5",
+              "loss_cp": 9,
+              "piece": "P",
+              "previous": {
+                "game": "game1",
+                "ply": 60,
+                "uci": "f5f4",
+                "loss_cp": 8923
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 20,
+              "uci": "c6d5",
+              "loss_cp": 9,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 42,
+                "uci": "g2e2",
+                "loss_cp": 9128
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 22,
+              "uci": "d5d3",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game1",
+                "ply": 60,
+                "uci": "f5f4",
+                "loss_cp": 8923
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 22,
+              "uci": "d5d3",
+              "loss_cp": 0,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 42,
+                "uci": "g2e2",
+                "loss_cp": 9128
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 24,
+              "uci": "h1f3",
+              "loss_cp": 0,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 36,
+                "uci": "d7h3",
+                "loss_cp": 8936
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 24,
+              "uci": "h1f3",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game1",
+                "ply": 60,
+                "uci": "f5f4",
+                "loss_cp": 8923
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 24,
+              "uci": "h1f3",
+              "loss_cp": 0,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 42,
+                "uci": "g2e2",
+                "loss_cp": 9128
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 26,
+              "uci": "d3e2",
+              "loss_cp": 0,
+              "piece": "N",
+              "previous": {
+                "game": "game1",
+                "ply": 36,
+                "uci": "d7h3",
+                "loss_cp": 8936
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 26,
+              "uci": "d3e2",
+              "loss_cp": 0,
+              "piece": "P",
+              "previous": {
+                "game": "game1",
+                "ply": 60,
+                "uci": "f5f4",
+                "loss_cp": 8923
+              },
+              "repeated": false
+            },
+            {
+              "game": "game4",
+              "ply": 26,
+              "uci": "d3e2",
+              "loss_cp": 0,
+              "piece": "Q",
+              "previous": {
+                "game": "game1",
+                "ply": 42,
+                "uci": "g2e2",
+                "loss_cp": 9128
+              },
+              "repeated": false
+            }
+          ]
+        }
+      },
+      "win_rate": [
+        0,
+        1
+      ],
+      "draw": 0,
+      "losses": 1,
+      "cost": {
+        "decisions": 13,
+        "depth_counts": {
+          "2": 13
+        },
+        "decisions_with_hits": 0,
+        "changed": [
+          0,
+          0
+        ],
+        "successes": 6,
+        "measured": 0,
+        "total": {
+          "cpu_s": 0.8258188789999998,
+          "seconds": 0.8507236169971293,
+          "leaves": 10997,
+          "hits": 0,
+          "joules": null
+        },
+        "per_success": {
+          "cpu_s": 0.1376364798333333,
+          "seconds": 0.14178726949952156,
+          "leaves": 1832.8333333333333,
+          "hits": 0.0,
+          "joules": null
+        }
+      }
+    }
+  ],
+  "versions": {
+    "12": {
+      "win_rate": [
+        0,
+        2
+      ],
+      "draw": 0,
+      "losses": 2,
+      "judge": {
+        "white": {
+          "planning": [
+            11,
+            38
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            30,
+            44
+          ],
+          "recovery": [
+            4,
+            7
+          ]
+        },
+        "black": {
+          "planning": [
+            31,
+            43
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            43,
+            49
+          ],
+          "recovery": [
+            3,
+            4
+          ]
+        }
+      },
+      "across": {
+        "white": {
+          "memory": [
+            2,
+            2
+          ],
+          "repeat_major": [
+            0,
+            0
+          ],
+          "repeat_drop": [
+            3,
+            45
+          ],
+          "still_major": 0
+        },
+        "black": {
+          "memory": [
+            0,
+            2
+          ],
+          "repeat_major": [
+            0,
+            0
+          ],
+          "repeat_drop": [
+            0,
+            29
+          ],
+          "still_major": 0
+        }
+      },
+      "cost": {
+        "decisions": 49,
+        "depth_counts": {
+          "2": 49
+        },
+        "decisions_with_hits": 0,
+        "changed": [
+          0,
+          0
+        ],
+        "successes": 30,
+        "measured": 0,
+        "total": {
+          "cpu_s": 2.0023988609999988,
+          "seconds": 2.0787577379960567,
+          "leaves": 27856,
+          "hits": 0,
+          "joules": null
+        },
+        "per_success": {
+          "cpu_s": 0.06674662869999996,
+          "seconds": 0.06929192459986856,
+          "leaves": 928.5333333333333,
+          "hits": 0.0,
+          "joules": null
+        }
+      }
+    },
+    "13": {
+      "win_rate": [
+        0,
+        2
+      ],
+      "draw": 0,
+      "losses": 2,
+      "judge": {
+        "white": {
+          "planning": [
+            3,
+            34
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            19,
+            40
+          ],
+          "recovery": [
+            3,
+            5
+          ]
+        },
+        "black": {
+          "planning": [
+            29,
+            38
+          ],
+          "memory": [
+            0,
+            0
+          ],
+          "counterfactual": [
+            38,
+            44
+          ],
+          "recovery": [
+            1,
+            1
+          ]
+        }
+      },
+      "across": {
+        "white": {
+          "memory": [
+            3,
+            4
+          ],
+          "repeat_major": [
+            0,
+            1
+          ],
+          "repeat_drop": [
+            2,
+            40
+          ],
+          "still_major": 0
+        },
+        "black": {
+          "memory": [
+            1,
+            3
+          ],
+          "repeat_major": [
+            0,
+            0
+          ],
+          "repeat_drop": [
+            0,
+            13
+          ],
+          "still_major": 0
+        }
+      },
+      "cost": {
+        "decisions": 44,
+        "depth_counts": {
+          "4": 29,
+          "2": 15
+        },
+        "decisions_with_hits": 44,
+        "changed": [
+          11,
+          29
+        ],
+        "successes": 19,
+        "measured": 0,
+        "total": {
+          "cpu_s": 8.483167222,
+          "seconds": 8.775896455015754,
+          "leaves": 142535,
+          "hits": 50973,
+          "joules": null
+        },
+        "per_success": {
+          "cpu_s": 0.44648248536842106,
+          "seconds": 0.46188928710609234,
+          "leaves": 7501.8421052631575,
+          "hits": 2682.7894736842104,
+          "joules": null
+        }
+      }
+    }
+  }
+}

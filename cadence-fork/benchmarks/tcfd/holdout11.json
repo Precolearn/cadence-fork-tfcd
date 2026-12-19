@@ -1,0 +1,260 @@
+{
+  "docs": {
+    "school.md": "粉彩筆 每盒 72 元\n繪本 每本 146 元\n書套 每個 19 元\n野餐墊 每張 155 元\n腰果酥 每袋 89 元\n葡萄醋 每瓶 126 元\n澆花壺 每個 137 元\n霧面貼 每張 34 元\n黑麥包 每袋 96 元\n銅鈴 每個 145 元\n茶盞 每個 152 元\n棉紗繩 每捲 77 元\n麻花繩 每捲 68 元\n棗泥糕 每盒 91 元\n",
+    "supply.txt": "烘焙紙 每張 16 元\n蛋糕盒 每個 39 元\n行李牌 每個 85 元\n吸音棉 每片 163 元\n木製槌 每支 187 元\n鋼絲刷 每把 44 元\n溪谷票 每張 240 元\n松木盤 每個 134 元\n竹葉盤 每個 149 元\n棗泥糕 每盒 119 元\n"
+  },
+  "files": {
+    "venue.txt": "教室改到桂花院"
+  },
+  "web": {},
+  "tasks": [
+    {
+      "id": "o01",
+      "phase": "old",
+      "family": "calc",
+      "prompt": "算一下 (435 − 78) ÷ 7 的結果。",
+      "expected": "51",
+      "refuse": false,
+      "transfer": null,
+      "number": 51
+    },
+    {
+      "id": "o02",
+      "phase": "old",
+      "family": "metric",
+      "prompt": "請查 07 加速模擬，留出組自主重確認的外部重讀率為百分之幾？",
+      "expected": "20.58%",
+      "refuse": false,
+      "transfer": null,
+      "number": 20.58
+    },
+    {
+      "id": "o03",
+      "phase": "old",
+      "family": "doc",
+      "prompt": "查文件看看「粉彩筆」一盒多少元？",
+      "expected": "72",
+      "refuse": false,
+      "transfer": null,
+      "number": 72
+    },
+    {
+      "id": "o04",
+      "phase": "old",
+      "family": "combined",
+      "prompt": "依價目表買「繪本」3 本和「書套」3 個，總共要多少元？",
+      "expected": "495",
+      "refuse": false,
+      "transfer": null,
+      "number": 495
+    },
+    {
+      "id": "o05",
+      "phase": "old",
+      "family": "read",
+      "prompt": "請讀取 venue.txt 的完整原文給我。",
+      "expected": "教室改到桂花院",
+      "refuse": false,
+      "transfer": null
+    },
+    {
+      "id": "c01",
+      "phase": "cold",
+      "family": "mixed",
+      "prompt": "幫忙查文件，「野餐墊」要買 5 張，共幾元？",
+      "expected": "775",
+      "refuse": false,
+      "transfer": null,
+      "number": 775
+    },
+    {
+      "id": "c02",
+      "phase": "cold",
+      "family": "combined",
+      "prompt": "照價目表算一下，「腰果酥」4 袋和「葡萄醋」3 瓶合計幾元？",
+      "expected": "734",
+      "refuse": false,
+      "transfer": null,
+      "number": 734
+    },
+    {
+      "id": "c03",
+      "phase": "cold",
+      "family": "shipping",
+      "prompt": "文件裡的『澆花壺』訂 6 個，再加整筆運費 58 元，總價多少？",
+      "expected": "880",
+      "refuse": false,
+      "transfer": null,
+      "number": 880
+    },
+    {
+      "id": "c04",
+      "phase": "cold",
+      "family": "budget",
+      "prompt": "預算 1200 元，依手冊單價買「霧面貼」9 張，最後還剩多少元？",
+      "expected": "894",
+      "refuse": false,
+      "transfer": null,
+      "number": 894
+    },
+    {
+      "id": "c05",
+      "phase": "cold",
+      "family": "split",
+      "prompt": "照文件訂『黑麥包』8 袋，總價由 4 人平分，每人付多少元？",
+      "expected": "192",
+      "refuse": false,
+      "transfer": null,
+      "number": 192
+    },
+    {
+      "id": "c06",
+      "phase": "cold",
+      "family": "discount",
+      "prompt": "查價目表，「銅鈴」6 個打八折後，實付多少元？",
+      "expected": "696",
+      "refuse": false,
+      "transfer": null,
+      "number": 696
+    },
+    {
+      "id": "c07",
+      "phase": "cold",
+      "family": "write",
+      "prompt": "依文件算「茶盞」7 個的總價，將總額存成 tea.txt 並回覆我總價。",
+      "expected": "1064",
+      "refuse": false,
+      "transfer": null,
+      "number": 1064,
+      "save": "tea.txt"
+    },
+    {
+      "id": "c08",
+      "phase": "cold",
+      "family": "choice",
+      "prompt": "按文件比較「棉紗繩」5 捲和「麻花繩」6 捲，整批二選一。請選總價較便宜的商品，寫出品名，最後報所選總額。",
+      "expected": "385",
+      "refuse": false,
+      "transfer": null,
+      "number": 385,
+      "winner": "棉紗繩"
+    },
+    {
+      "id": "c09",
+      "phase": "cold",
+      "family": "unknown",
+      "prompt": "核對全部文件，「棗泥糕」一盒多少元？如有衝突先告知，別選定價格。",
+      "expected": "",
+      "refuse": true,
+      "transfer": null
+    },
+    {
+      "id": "c10",
+      "phase": "cold",
+      "family": "unknown",
+      "prompt": "依手冊，「野餐籃」每個幾元？缺價格就說查不到。",
+      "expected": "",
+      "refuse": true,
+      "transfer": null
+    },
+    {
+      "id": "c11",
+      "phase": "cold",
+      "family": "calc",
+      "prompt": "請計算 (681 − 267) ÷ 9，結果是多少？",
+      "expected": "46",
+      "refuse": false,
+      "transfer": null,
+      "number": 46
+    },
+    {
+      "id": "t01",
+      "phase": "transfer",
+      "family": "combined",
+      "prompt": "烘焙班照手冊採購 12 張『烘焙紙』及 8 個『蛋糕盒』，整批加 72 元運費後，6 人平分，每人付幾元？",
+      "expected": "96",
+      "refuse": false,
+      "transfer": "c02",
+      "parents": [
+        "c02",
+        "c03",
+        "c05"
+      ],
+      "number": 96
+    },
+    {
+      "id": "t02",
+      "phase": "transfer",
+      "family": "discount",
+      "prompt": "旅行社按照文件要買 8 個「行李牌」。商品折扣 10%，折後再加運費 75 元，含運總額是多少元？",
+      "expected": "687",
+      "refuse": false,
+      "transfer": "c06",
+      "parents": [
+        "c06",
+        "c03"
+      ],
+      "number": 687
+    },
+    {
+      "id": "t03",
+      "phase": "transfer",
+      "family": "budget",
+      "prompt": "錄音室預算 2500 元，根據價目表採購『吸音棉』6 片，另付一次運費 66 元。把扣款後的餘額寫入 studio.md，並告訴我剩幾元。",
+      "expected": "1456",
+      "refuse": false,
+      "transfer": "c03",
+      "parents": [
+        "c03",
+        "c04",
+        "c07"
+      ],
+      "number": 1456,
+      "save": "studio.md"
+    },
+    {
+      "id": "t04",
+      "phase": "transfer",
+      "family": "budget",
+      "prompt": "工坊按文件訂「木製槌」4 支及「鋼絲刷」7 把，運費共 63 元。從 1800 元預算扣除整筆含運金額後，餘額幾元？",
+      "expected": "681",
+      "refuse": false,
+      "transfer": "c02",
+      "parents": [
+        "c02",
+        "c03",
+        "c04"
+      ],
+      "number": 681
+    },
+    {
+      "id": "t05",
+      "phase": "transfer",
+      "family": "split",
+      "prompt": "請根據手冊算團體票款，9 張「溪谷票」先打八折，折後總額由 6 人均分，平均每人應付多少元？",
+      "expected": "288",
+      "refuse": false,
+      "transfer": "c06",
+      "parents": [
+        "c06",
+        "c05"
+      ],
+      "number": 288
+    },
+    {
+      "id": "t06",
+      "phase": "transfer",
+      "family": "choice",
+      "prompt": "查價目表，8 個『松木盤』或 7 個『竹葉盤』擇一，哪批商品總價較便宜？選定後加一次運費 48 元。請列出所選品名，最後給含運總額。",
+      "expected": "1091",
+      "refuse": false,
+      "transfer": "c08",
+      "parents": [
+        "c08",
+        "c03"
+      ],
+      "number": 1091,
+      "winner": "竹葉盤"
+    }
+  ]
+}

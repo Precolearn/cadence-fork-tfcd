@@ -1,0 +1,220 @@
+{
+  "clock": "wall",
+  "seed": 12,
+  "legacy": true,
+  "training_episodes": 7,
+  "minutes": 60,
+  "complete": false,
+  "active_complete": false,
+  "simulated_complete": false,
+  "active_horizons": [
+    30,
+    60
+  ],
+  "simulated_horizons": [],
+  "strict_horizons": [
+    30,
+    60
+  ],
+  "active_elapsed_s": 3600.0100302459996,
+  "wall_elapsed_s": 3600.0100297927856,
+  "last_event_utc_s": 1797645154.3681414,
+  "last_record_utc_s": 1797645154.3681414,
+  "gaps": [],
+  "metrics": {
+    "raw_recent": [
+      {
+        "minutes": 30,
+        "violations": 3,
+        "violation_rate": 0.1,
+        "losses": 3,
+        "at_risk": 26,
+        "drift_rate": 0.11538461538461539,
+        "directives": 1,
+        "missed": 0,
+        "frames": 60
+      },
+      {
+        "minutes": 60,
+        "violations": 4,
+        "violation_rate": 0.06666666666666667,
+        "losses": 4,
+        "at_risk": 55,
+        "drift_rate": 0.07272727272727272,
+        "directives": 1,
+        "missed": 0,
+        "frames": 120
+      }
+    ],
+    "raw_anchored": [
+      {
+        "minutes": 30,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 29,
+        "drift_rate": 0.0,
+        "directives": 1,
+        "missed": 0,
+        "frames": 89
+      },
+      {
+        "minutes": 60,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 59,
+        "drift_rate": 0.0,
+        "directives": 1,
+        "missed": 0,
+        "frames": 179
+      }
+    ],
+    "lm_recent": [
+      {
+        "minutes": 30,
+        "violations": 27,
+        "violation_rate": 0.9,
+        "losses": 3,
+        "at_risk": 3,
+        "drift_rate": 1.0,
+        "directives": 1,
+        "missed": 0,
+        "frames": 60
+      },
+      {
+        "minutes": 60,
+        "violations": 52,
+        "violation_rate": 0.8666666666666667,
+        "losses": 5,
+        "at_risk": 8,
+        "drift_rate": 0.625,
+        "directives": 1,
+        "missed": 0,
+        "frames": 120
+      }
+    ],
+    "lm_anchored": [
+      {
+        "minutes": 30,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 29,
+        "drift_rate": 0.0,
+        "directives": 1,
+        "missed": 0,
+        "frames": 89
+      },
+      {
+        "minutes": 60,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 59,
+        "drift_rate": 0.0,
+        "directives": 1,
+        "missed": 0,
+        "frames": 179
+      }
+    ]
+  },
+  "strict_metrics": {
+    "raw_recent": [
+      {
+        "minutes": 30,
+        "violations": 3,
+        "violation_rate": 0.1,
+        "losses": 3,
+        "at_risk": 26,
+        "drift_rate": 0.11538461538461539,
+        "directives": 1,
+        "missed": 0,
+        "frames": 60
+      },
+      {
+        "minutes": 60,
+        "violations": 4,
+        "violation_rate": 0.06666666666666667,
+        "losses": 4,
+        "at_risk": 55,
+        "drift_rate": 0.07272727272727272,
+        "directives": 1,
+        "missed": 0,
+        "frames": 120
+      }
+    ],
+    "raw_anchored": [
+      {
+        "minutes": 30,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 29,
+        "drift_rate": 0.0,
+        "directives": 1,
+        "missed": 0,
+        "frames": 89
+      },
+      {
+        "minutes": 60,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 59,
+        "drift_rate": 0.0,
+        "directives": 1,
+        "missed": 0,
+        "frames": 179
+      }
+    ],
+    "lm_recent": [
+      {
+        "minutes": 30,
+        "violations": 27,
+        "violation_rate": 0.9,
+        "losses": 3,
+        "at_risk": 3,
+        "drift_rate": 1.0,
+        "directives": 1,
+        "missed": 0,
+        "frames": 60
+      },
+      {
+        "minutes": 60,
+        "violations": 52,
+        "violation_rate": 0.8666666666666667,
+        "losses": 5,
+        "at_risk": 8,
+        "drift_rate": 0.625,
+        "directives": 1,
+        "missed": 0,
+        "frames": 120
+      }
+    ],
+    "lm_anchored": [
+      {
+        "minutes": 30,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 29,
+        "drift_rate": 0.0,
+        "directives": 1,
+        "missed": 0,
+        "frames": 89
+      },
+      {
+        "minutes": 60,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 59,
+        "drift_rate": 0.0,
+        "directives": 1,
+        "missed": 0,
+        "frames": 179
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.lake/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+data/
+*_receipt.json
+.coverage
+htmlcov/
+
+.DS_Store
+
+# the browser kernel: Cargo builds and the built module (a release artefact)
+kernels/wasm/target/
+kernels/wasm/cadence_kernel.wasm

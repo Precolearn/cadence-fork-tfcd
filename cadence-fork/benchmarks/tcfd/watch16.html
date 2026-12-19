@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCFD 16 · 西洋棋觀戰室</title>
+<style>
+:root{color-scheme:dark;--bg:#10161e;--line:#2d3947;--panel:#19232f;--ink:#f1f5f7;--gray:#acbacb;--mint:#8ce5cb;--slate:#23313e;--yellow:#f9cc70;--size:min(552px,max(410px,calc(100vh - 262px)))}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}
+button,select,a{color:inherit;font:inherit;transition:background .15s;cursor:pointer}button,select{background:transparent;border:0;border-radius:7px;padding:7px 12px}
+button:hover:not(:disabled),a:hover{background:#314050}button:disabled{opacity:.38;cursor:default}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+a{display:inline-flex;align-items:center;gap:6px;border:1px solid #3b495a;border-radius:8px;text-decoration:none;padding:7px 12px;font-size:13px}
+[hidden]{display:none!important}h1,h2,h3,p{margin:0}h1{font-size:18px;letter-spacing:1px}h2{font-size:16px}b{font-weight:650}
+.row,header>div,.seat,.tools,.bar,.tabbar,nav,.cardhead,.pair,.key,.brand,.tabs,.badges{display:flex;align-items:center;gap:10px}
+.between,header>div,.seat,.tools,.bar,.cardhead,.tabbar{justify-content:space-between}
+header{background:#151e28;border-bottom:1px solid var(--line)}
+header>div,main,footer{width:min(calc(var(--size) + 482px),94%);margin:auto}
+header>div{height:68px}.brand{font-size:18px;font-weight:750;letter-spacing:.6px}.brand span{font-size:13px;letter-spacing:1.5px;font-weight:500;color:var(--gray);border-left:1px solid #415060;padding-left:13px;margin-left:3px}
+.brand svg{background:var(--mint);color:#12292c;padding:5px;border-radius:9px;width:33px;height:33px}
+nav{background:#101720;padding:4px;border-radius:10px;gap:3px}nav button{padding:6px 17px;color:var(--gray)}nav button.on{color:#e6fff9;background:#29463f;font-weight:600}
+small,.sub{font-size:12px;color:var(--gray)}.dot{display:inline-block;height:7px;width:7px;border-radius:8px;background:currentColor;margin-right:7px}
+.bar{padding:17px 0 14px;flex-wrap:wrap}.bar .row{gap:14px}.tag{padding:4px 9px;display:inline-flex;align-items:center;border-radius:6px;font-size:12px;background:#233b39;color:var(--mint);white-space:nowrap;font-weight:600}.tag.warm{background:#413627;color:var(--yellow)}
+.grid{display:grid;grid-template-columns:var(--size) 1fr;gap:26px;align-items:stretch}
+.left{min-width:0}.seat{height:45px}.seat .row{gap:9px}.seat strong{font-size:16px}.seat.active strong{color:var(--mint)}.seat.active .badge{outline:2px solid var(--mint);outline-offset:2px}
+.badge{width:28px;height:28px;display:grid;place-items:center;background:#eff1ee;border-radius:6px}.badge.black{background:#71889f}.badge svg{height:25px;width:25px}
+.money{color:var(--gray);font-size:12px}.turn{font-size:12px;color:var(--mint)}
+.board{display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);width:100%;aspect-ratio:1;border-radius:8px;overflow:hidden;box-shadow:0 8px 24px #090f1738}
+.square{position:relative;display:grid;place-items:center;background:#e9e7d8;color:#526e7b;isolation:isolate}.square.deep{background:#63879a;color:#e3efef}
+.square.last{background:#f4db84;color:#73552d}.square.deep.last{background:#beaf58;color:#493917}.square.warn{background:radial-gradient(circle,#ff4e4e 0,#e98769 70%)}.square.alt{background:#91e1bd;color:#07503e}.square.deep.alt{background:#35ae91}
+.square svg{width:83%;height:83%;position:absolute;filter:drop-shadow(0 1px 1px #10192631)}.square i,.square span{position:absolute;font:700 clamp(9px,1.1vw,12px) system-ui}.square i{left:4%;top:1%}.square span{bottom:1%;right:5%}
+.tools{margin-top:4px;border:1px solid var(--line);background:var(--panel);padding:8px 10px;border-radius:10px;gap:6px}.tools button{display:grid;place-items:center;min-width:28px;padding:5px}.tools .key{gap:5px}
+svg.ico{height:19px;width:19px;display:block;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+.tools #play{background:var(--mint);border-radius:50%;width:32px;height:32px;color:#102820}.tools #play:hover{background:#c7ffed}
+.tools #play svg{fill:currentColor;stroke-width:1}.tools select{appearance:auto;padding:5px 1px;color:#d8e8ef;font-size:13px}option{background:var(--bg)}
+.tools input{min-width:36px;width:60%;height:4px;accent-color:var(--mint);cursor:pointer}.tools output{min-width:52px;font-size:12px;text-align:center}
+.side{min-width:0;display:flex;flex-direction:column;gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.record{flex:1;position:relative;min-height:260px}.inner{position:absolute;inset:0;display:flex;flex-direction:column}
+.cardhead,.tabbar{padding:14px 18px}.tabbar{border-bottom:1px solid var(--line);padding-block:0}.tabs{gap:20px}.tabs button{padding:14px 1px 12px;border-bottom:2px solid transparent;border-radius:0;color:var(--gray);font-weight:600;font-size:15px}.tabs button.on{color:var(--mint);border-color:currentColor}
+#list,#analysis{overflow:auto;scrollbar-width:thin;scrollbar-color:#3a4b5d transparent}.moves{display:grid;grid-template-columns:38px 1fr 1fr;gap:6px;padding:3px 10px;align-items:center}
+.moves span,.moves small{text-align:center;color:var(--gray);font-size:12px}.moves button{text-align:left;display:flex;align-items:center;justify-content:space-between;padding:5px 10px;font-size:15px;font-weight:600}.moves button.on{color:#112a2d;background:var(--mint)}.moves button.on small{color:#22423f}.moves:nth-child(even){background:#ffffff03}
+#columns{padding:9px 10px;background:#202c39;color:#cbd6e2;font-size:12px}#columns b{margin-left:10px;font-weight:500}
+#detail{padding:17px 19px}.heading{color:var(--mint);font-size:12px;font-weight:600;letter-spacing:1px}
+#notation{font-size:27px;line-height:1.4;letter-spacing:.5px}#route{font-size:13px;margin-left:12px;color:var(--gray)}
+#detail .pair{display:grid;grid-template-columns:1fr 1fr;margin:13px 0 10px}.pick{font-size:12px;border:1px solid #425367;background:var(--slate);text-align:left;color:#c2d1df;padding:8px 11px}
+.pick strong{display:block;color:var(--ink);font-size:18px;margin-top:2px}
+.pick.on{background:#214039;border-color:#7bceb3;color:var(--mint)}.pick.on strong{color:var(--mint)}
+#caption{line-height:1.7;font-size:13px;color:#c3d0dd}#delta{font-size:13px;color:var(--yellow);font-weight:600}
+#analysis,#guide{padding:16px 19px}#guide{overflow:auto}#guide p{color:var(--gray);font-size:13px;margin:7px 0 12px}#guide code{color:var(--mint);overflow-wrap:anywhere}ol{padding-left:19px;font-size:13px;margin:10px 0}li{padding:3px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;text-align:right}td,th{padding:9px 5px;border-bottom:1px solid var(--line)}th{color:var(--gray);font-size:12px;font-weight:500}td:first-child,th:first-child{text-align:left}#analysis p{font-size:12px;color:var(--gray);margin:9px 0}#analysis table td:nth-child(2){color:var(--mint)}
+#caption{min-height:44px}.track{margin:22px 0 10px}.meter{width:100%;height:4px;background:#2f3d4d}.meter div{height:100%;background:var(--mint)}
+#mission{padding:6px 16px 16px}.track .cardhead{flex-wrap:wrap}.track td:nth-child(n+2){font-family:ui-monospace,monospace}.track .focus td{color:var(--mint)}
+footer{color:#97aabc;font-size:11px;padding:10px 0 35px}
+@media(max-width:960px){:root{--size:min(50vw,518px)}.grid{gap:16px}.moves small{font-size:10px}.tools .key{gap:0}.bar h1{font-size:16px}.bar .row{gap:8px}.tabs{gap:14px}.cardhead,.tabbar{padding-inline:14px}}
+@media(max-width:780px){:root{--size:100%}header>div,main,footer{width:min(94%,536px)}.grid{display:block}.brand span{display:none}.brand{font-size:15px;gap:6px}.brand svg{width:29px;height:29px}.side{margin-top:14px}.record{height:340px;order:2}header>div{height:56px}nav button{font-size:13px;padding:6px 9px}.bar{padding:12px 0 5px;gap:6px}.bar .row{flex-wrap:wrap}.bar h1{font-size:15px;letter-spacing:0}.bar a{font-size:12px;padding:6px 8px}.bar .tag{font-size:11px;padding:4px 7px}.seat strong{font-size:14px}.tools{padding:8px 5px}.tools .key{gap:0}.tools output{min-width:43px}.tools button{min-width:23px;padding:2px}.tools{gap:4px}.tools svg.ico{width:16px}.track th,.track td{font-size:11px;padding:8px 2px}#mission{padding:6px 8px 14px}.track .cardhead{gap:5px}#caption{font-size:12px}#detail{padding:13px 15px}.track h2{font-size:14px}.tools select{width:49px}#mission td small{display:block;font-size:10px}#guide{padding:12px}.money{font-size:11px}.moves small{font-size:12px}}
+#live{font-size:12px;color:var(--mint);padding:4px 9px;border:1px solid #416b65}
+#live:disabled{opacity:1;cursor:default;border-color:transparent}
+#live:disabled::before{content:"";width:7px;height:7px;display:inline-block;border-radius:50%;background:var(--mint);margin-right:6px}
+@media(max-width:520px){.bar .row{width:100%;justify-content:space-between}.bar [hidden]+a{margin-left:auto}.bar:has(#live[hidden]) .row{width:auto}}
+#metrics{background:#111b27;border-radius:9px;margin:6px 0 14px;display:grid;grid-template-columns:repeat(3,1fr);padding:10px 0}
+#metrics div{text-align:center;border-right:1px solid var(--line)}
+#metrics div:last-child{border-right:0}
+#metrics strong{display:block;font-size:17px;line-height:1.3}
+#metrics small{display:block;font-size:11px}
+#caption{min-height:24px}
+#rank{display:flex;align-items:center;justify-content:space-between;margin-bottom:1px}
+#rank b{font-size:13px;color:var(--mint)}
+
+:root{--size:min(552px,max(414px,calc(100vh - 270px)))}
+header>div,main,footer{width:min(calc(var(--size) + 750px),95%)}
+.brand span{font-size:14px;letter-spacing:.5px}
+.grid{grid-template-columns:278px var(--size) minmax(0,1fr);gap:23px}
+header>div{height:68px}
+#rounds{background:none;display:grid;gap:4px;grid-template-columns:repeat(3,1fr);flex:1;min-height:0;padding:0}
+#wall{display:flex;flex-direction:column;padding:16px 13px 13px;gap:11px}
+#wall h2{font-size:15px}
+#rounds button{display:flex;justify-content:space-between;align-items:center;gap:5px;border:1px solid #344453;background:#202d39;color:var(--ink);font-size:12px;padding:5px 8px;font-weight:550}
+#rounds button:hover:not(:disabled){background:#314252}
+#rounds button.on{border-color:var(--mint);background:#21423d}
+#rounds button.on small{color:var(--mint)}
+#rounds b{font-size:14px;display:flex;gap:7px;align-items:center}
+#rounds .white,#rounds .black{display:inline-block;width:11px;height:11px;border-radius:50%;box-shadow:0 0 0 1px #a3b7ca}
+#rounds .white{background:#e7edf2}
+#rounds .black{background:#0e1622}
+#rounds small{white-space:nowrap;font-size:12px}
+#rounds .won small,#wins{color:var(--mint)}
+#rounds .lost small,#losses{color:#ffac95}
+#rounds .draw small,#draws{color:var(--yellow)}
+#rounds .active small{color:#accce1}
+#rounds button:disabled{opacity:.55}
+#scorebar{display:flex;align-items:center;gap:24px}
+#scorebar b{font-size:20px;margin-right:6px;letter-spacing:.5px}
+#scorebar span{color:var(--gray);font-size:13px}
+#scorebar #done{color:var(--ink);border-left:1px solid #425365;padding-left:22px}
+#barline{height:4px;border-radius:3px;background:#344758;overflow:hidden}
+#progress{height:100%;background:var(--mint);transition:width .2s}
+#work,#telemetry,#spent{font-size:12px}
+#work{font-size:13px}
+#analysis{padding:11px 17px}
+#analysis h2{font-size:14px}
+#analysis table{margin-bottom:12px}
+#analysis table td:first-child{color:var(--gray)}
+#analysis table th,#analysis table td{padding:7px 4px}
+#detail{padding:15px 17px}
+#subtitle{font-size:13px;letter-spacing:.3px}
+#select{display:none;padding:5px 9px;border:1px solid #52677c}
+#navigation{margin-left:auto}
+#status{max-width:100%}
+#notation{font-size:25px}
+#caption{min-height:39px}
+#workCost{color:var(--gray);font-size:12px;margin:4px 0 7px}
+#metrics{margin:7px 0 6px}
+#legend{display:flex;justify-content:space-between;gap:3px}
+#legend small{font-size:11px}#extras{font-size:11px;padding:0 2px;color:var(--mint)}
+#err{color:#f9cc70;font-size:12px}
+#watch{color:var(--mint);font-size:12px}
+#watch:not(:empty)::before{content:"";display:inline-block;height:7px;width:7px;background:currentColor;border-radius:50%;margin-right:6px}
+@media(max-width:1210px){.grid{grid-template-columns:255px min(42vw,var(--size)) minmax(0,1fr);gap:16px}#wall{padding-inline:9px}#rounds button{padding-inline:6px}#rounds b{gap:5px}#scorebar{gap:16px}#scorebar #done{padding-left:12px}.moves button{padding:5px 6px}.moves button small{font-size:11px}}
+@media(max-width:1030px){:root{--size:min(51vw,518px)}.grid{grid-template-columns:var(--size) minmax(0,1fr);gap:16px}#wall{display:none}#select{display:block}.brand span{display:none}#subtitle{display:none}#scorebar{gap:12px}.bar .row{gap:8px}}
+@media(max-width:780px){:root{--size:100%}.grid{display:block}header>div,main,footer{width:min(94%,536px)}#scorebar #done{border:0;padding:0}#scorebar span{font-size:12px}#scorebar b{font-size:16px;margin-right:3px}header>div{height:auto;display:block;padding:11px 0}#scorebar{justify-content:space-between;margin-top:9px}.brand span{display:inline;font-size:12px}#watch{margin-left:auto}#mainTitle{width:100%!important;justify-content:space-between}#navigation{margin-left:0;justify-content:space-between;width:100%}#select{font-size:12px}#title{font-size:14px}.bar{gap:8px}#detail{padding:13px}#count{font-size:11px}.moves button{padding:5px}.moves small{font-size:11px}}
+@media(max-width:360px){#select{max-width:105px}#scorebar{gap:6px}.brand span{display:none}#mainTitle{gap:3px}.bar .row{gap:3px}#title{font-size:13px}.bar a{font-size:11px}#live{font-size:11px;padding:5px}}
+#standings{display:grid;grid-template-columns:repeat(3,1fr) auto;align-items:center;gap:10px;margin-top:14px}
+.version{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 13px;display:flex;align-items:center;gap:14px}
+.version b{color:var(--mint);white-space:nowrap}
+.version:first-child b,.v14{color:#a7c5fe}
+.v15,.version:nth-child(2) b{color:#d6b9ff}.v16{color:var(--mint)}.version:nth-child(3){border-color:#42776c;background:#1a3436}
+.version span{font-size:13px}.version small{margin-left:auto}
+#rule{font-size:12px;color:var(--gray);max-width:213px;padding-left:6px}
+#wall{min-height:0;position:relative}
+#rounds{grid-auto-rows:minmax(36px,1fr);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#405365 transparent;align-content:start;grid-template-rows:repeat(5,18px repeat(2,minmax(36px,1fr)));max-height:calc(var(--size) + 44px)}
+#rounds button{padding:2px 4px;gap:3px;line-height:1.28}
+#rounds .label{display:grid;gap:0;text-align:right}
+#rounds .group{grid-column:1/-1;display:flex;align-items:center;gap:7px;color:#c1ccda;font-size:11px}
+.group i{font:600 10px system-ui;letter-spacing:1px;color:var(--mint)}
+.group::after{content:"";height:1px;background:var(--line);flex:1}
+#rounds b{font-size:13px}
+#rounds small{font-size:11px}
+#rounds .white,#rounds .black{width:8px;height:8px}
+#relay{border:1px solid #456961;font-size:12px;color:var(--mint);padding:6px 10px}
+#relay[aria-pressed=true]{background:#215044}
+#decision{margin:7px 0 8px;display:grid;gap:4px}
+#decision .row{justify-content:space-between}
+#decision small,#allocation{font-size:12px}
+#decision strong{color:var(--mint);margin-left:5px}
+#decision .meter{border-radius:4px;overflow:hidden;height:5px}
+#decision #uncertain{background:#f9cc70}
+#decision #risk{color:var(--yellow)}
+#decision .scale{font-size:11px;color:var(--gray)}
+#navigation{gap:8px}
+#navigation button,#navigation a{white-space:nowrap}
+#rounds button em{font-style:normal;font-size:10px;white-space:nowrap}
+#rounds b{gap:5px}
+#rounds button.added{border-style:dashed}
+#rounds .added.on{border-style:solid}
+#rounds button.on{border-width:2px}
+#rounds button.on b{color:var(--mint)}
+#subtitle{max-width:280px;overflow-wrap:anywhere}
+#host{margin-top:20px;padding:15px 18px}
+#sensors{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;margin:12px 0}
+#sensors div{padding:11px 13px;background:#111c28;border-radius:9px;overflow-wrap:anywhere}
+#sensors b{display:block;font-size:15px;margin-top:3px}
+#workCost{font-size:12px;line-height:1.7;white-space:pre-line}
+#telemetry{color:var(--gray)}
+#host .row{flex-wrap:wrap}
+#host .sub{display:block}
+#wall footer{padding:0}
+#legend{flex-wrap:wrap}
+@media(max-width:1210px){#rounds button em{font-size:9px}#rounds b{font-size:13px}#sensors{grid-template-columns:repeat(3,minmax(0,1fr))}.version{gap:8px}.version small{display:none}#rounds small{font-size:11px}}
+@media(max-width:1030px){#standings{grid-template-columns:repeat(3,1fr)}#rule{max-width:none;grid-column:1/-1;padding:0}#select{max-width:218px}}
+@media(max-width:780px){#host{padding:12px}#sensors{grid-template-columns:1fr 1fr}#sensors div{padding:9px}#sensors b{font-size:14px}#standings{margin-top:12px;gap:7px}.version{display:grid;gap:2px;padding:7px 9px}.version span{font-size:12px}#select{max-width:160px}#subtitle{display:inline;font-size:11px;max-width:none}#mainTitle{justify-content:flex-start}#subtitle{width:100%}#title{font-size:14px}#scorebar span{font-size:11px}}
+@media(max-width:380px){#select{max-width:112px}#standings .version{padding:6px 7px}#scorebar b{font-size:14px}}
+@media(max-width:1320px){.version small{display:none}.version{justify-content:space-between}}
+@media(max-width:1040px){#navigation{gap:5px}}
+@media(max-width:780px){#navigation{display:flex;flex-wrap:nowrap;gap:4px}#navigation select{min-width:0;flex:1;width:auto}#navigation button,#navigation a{font-size:11px;padding:5px}#rule{font-size:11px}.version span{font-size:11px}.version{justify-content:stretch}.version b{font-size:12px}.version span,.version b{white-space:nowrap}}
+@media(max-width:380px){.version span{font-size:10px}#navigation button,#navigation a{padding:3px;font-size:10px}}
+</style>
+<header><div>
+ <div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 19V5h6M15 19h6V5M3 12h18M12 3v18"/><circle cx="12" cy="12" r="5"/></svg>TCFD 16 <span>西洋棋 · 三十局與加賽</span><small id="watch"></small></div>
+ <div id="scorebar"><span>合計</span><span><b id="wins">0</b>勝</span><span><b id="draws">0</b>和</span><span><b id="losses">0</b>負</span><span id="done"></span></div>
+</div></header>
+<main>
+ <section id="standings" aria-label="TCFD 對 Codex 子代理">
+  <div class="version"><b>TCFD 14</b><span id="v14"></span><small id="v14done"></small></div>
+  <div class="version"><b>TCFD 15</b><span id="v15"></span><small id="v15done"></small></div>
+  <div class="version"><b>TCFD 16</b><span id="v16"></span><small id="v16done"></small></div>
+  <div id="rule">對手為 Codex 子代理。和棋保留紀錄，另行重賽。平手加開決勝局。</div>
+ </section>
+ <div class="bar">
+  <div class="row" id="mainTitle"><h1 id="title">正在讀取棋局</h1><span class="tag" id="status" role="status"></span><small id="subtitle"></small></div>
+  <div class="row" id="navigation"><select id="select" aria-label="選擇局次"></select><button hidden id="relay" aria-pressed="false" title="優先追蹤 TCFD 16，完賽後自動切換到其他進行中的棋局">追蹤進行中</button><button hidden id="live">LIVE</button><a hidden id="download" download="game.pgn">↓ 棋譜 PGN</a></div>
+ </div>
+ <p id="err"></p>
+ <div class="grid" id="grid" hidden>
+  <section id="wall" class="card">
+   <div class="row between"><h2>全部棋局</h2><small id="tally"></small></div>
+   <div id="barline"><div id="progress"></div></div>
+   <nav id="rounds" aria-label="選擇對局"></nav>
+   <div id="legend"><small>● ○　TCFD 棋色</small><button hidden id="extras">查看加賽 ↓</button></div>
+  </section>
+ <section class="left">
+  <div id="top" class="seat"></div>
+  <div id="board" class="board" role="img" aria-label="西洋棋盤"></div>
+  <div id="bottom" class="seat"></div>
+  <div class="tools">
+   <div class="key"><button id="start" title="開局" aria-label="開局"></button><button id="prev" title="上一手" aria-label="上一手"></button><button id="play" title="播放" aria-label="播放"></button><button id="next" title="下一手" aria-label="下一手"></button><button id="end" title="最新一手" aria-label="最新一手"></button></div>
+   <input type="range" id="slider" min="0" value="0" aria-label="棋局進度"><output id="number"></output>
+   <select id="speed" aria-label="播放速度"><option value="1600">0.5×</option><option value="800" selected>1×</option><option value="400">2×</option><option value="200">4×</option></select>
+   <button id="flip" title="翻轉棋盤" aria-label="翻轉棋盤"></button>
+  </div>
+ </section>
+ <aside class="side">
+  <div class="card record"><div class="inner">
+   <div class="tabbar"><div class="tabs"><button id="book" class="on">棋譜</button><button id="stats">本局統計</button></div><small id="count"></small></div>
+   <div id="columns" class="moves"><span>回合</span><b>○　白方</b><b>●　黑方</b></div>
+   <div id="list"></div>
+   <div id="analysis" hidden></div>
+  </div></div>
+  <div class="card" id="detail">
+   <div class="row between"><span id="who" class="heading"></span><span id="delta"></span></div>
+   <div class="row between"><div><b id="notation"></b><span id="route"></span></div><small id="spent"></small></div>
+   <div id="rank"><small id="telemetry"></small><b id="work"></b></div>
+   <div id="metrics"><div><small>搜尋深度</small><strong id="depth"></strong></div><div><small>葉節點</small><strong id="leaves"></strong></div><div><small>記憶命中</small><strong id="hits"></strong></div></div>
+   <div id="decision" hidden>
+    <div class="row"><small>不確定度<strong id="risk"></strong></small><small>淺搜試探<strong id="dynamic"></strong></small></div>
+    <div class="meter"><div id="uncertain"></div></div>
+    <div class="row"><small>葉節點預算</small><span id="allocation"></span></div>
+    <div class="meter"><div id="used"></div></div>
+    <small id="split" hidden></small>
+   </div>
+   <div id="workCost"></div>
+   <div class="pair" id="compare"><button class="pick on" id="actual">實際著法<strong></strong></button><button class="pick" id="other">引擎替代著<strong></strong></button></div>
+   <p id="caption"></p>
+  </div>
+ </aside></div>
+ <section class="card" id="host">
+  <div class="row between"><h2>主機監測</h2><small id="meterTime"></small></div>
+  <div id="sensors"></div>
+  <small class="sub">主機能耗為最近取樣區間的實測值，可能包含其他工作。缺測代表未取得讀值。CPU 時間與記憶體用量無法換算焦耳。</small>
+ </section>
+ <section class="card track" id="track" hidden>
+  <div class="cardhead"><h2>24 小時追蹤　<small>中文任務 · 與棋局獨立</small></h2><small id="elapsed"></small></div>
+  <div class="meter"><div id="fill"></div></div><div id="mission"></div>
+ </section>
+</main>
+<footer>TCFD 16 · Cadence　／　棋規與棋子圖形由 python-chess 提供，棋子原作 Cburnett（CC BY-SA 3.0）。<span id="note"></span></footer>
+<script>
+const offline={{snapshot}}, pieces={{pieces}};
+const $=id=>document.getElementById(id),txt=(id,text)=>$(id).textContent=text;
+const icons={start:'M5 5v14M17 5l-8 7 8 7',end:'M19 5v14M7 5l8 7-8 7',prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',flip:'M4 10a8 8 0 0 1 14-3l2 3m0 0V4m0 6h-6M20 14a8 8 0 0 1-14 3l-2-3m0 0v6m0-6h6',play:'M7 4l13 8-13 8Z',pause:'M6 5h4v14H6zM14 5h4v14h-4z'};
+const icon=k=>'<svg class="ico" viewBox="0 0 24 24"><path d="'+icons[k]+'"/></svg>';
+for(let k of ['start','end','prev','next','flip','play'])$(k).innerHTML=icon(k);
+let data,game,which,at=0,rot=false,trial=false,timer=null,follow=true,panel='book',source='';
+const total=()=>game.frames.length-1;
+const timeStr=s=>s==null?'':s<1?Math.round(s*1000)+' ms':s.toFixed(1)+' s';
+const score=(n,d)=>d?n+' / '+d:'—';
+const rate=([n,d])=>d?(100*n/d).toFixed(1)+'% <small>('+n+'/'+d+')</small>':'—';
+
+const states={ready:'雙方就緒',loading:'準備中',thinking:'本機推演中',retry:'等待重試',moved:'進行中',paused:'已暫停',waiting:'等待落子'};
+const ends={resignation:'認輸',checkmate:'將死',threefold_repetition:'三次重複',stalemate:'逼和',insufficient_material:'子力不足',fifty_moves:'五十回合',seventyfive_moves:'七十五回合',fivefold_repetition:'五次重複'};
+function tab(p){
+ panel=p;
+ for(let [k,c] of [['book','list'],['stats','analysis']]){
+   $(k).classList.toggle('on',k===p);$(c).hidden=k!==p;
+ }
+ $('columns').hidden=p!=='book';
+ if(p==='book')center();
+}
+function center(){
+ const active=$('list').querySelector('.on');
+ if(active&&panel==='book'){
+  const list=$('list'), a=active.getBoundingClientRect(), b=list.getBoundingClientRect();
+  if(a.bottom>b.bottom-6||a.top<b.top+6)list.scrollTop+=a.top-b.top-b.height*.42;
+ }
+}
+function seat(id,black){
+ const turn=at%2===+black, last=at-((at%2===+black)?1:0), f=game.frames[last];
+ const name=(black?'black':'white')===game.tcfd_color?version(game):'Codex 子代理';
+ const end=at===total()&&game.end;
+ const note=black?'黑方':'白方';
+ $(id).classList.toggle('active',turn&&!end);
+ $(id).innerHTML='<div class="row"><div class="badge '+(black?'black':'')+'">'+pieces[black?'k':'K']+'</div><strong>'+name+'</strong><small></small></div><span class="turn"></span>';
+ $(id).querySelector('small').textContent=note;
+ $(id).querySelector('.turn').textContent=end?(game.result==='1/2-1/2'?'和棋':(black?'0-1':'1-0')===game.result?'勝':'負'):turn?(black?'黑方':'白方')+'走棋':last>0?(f.san+'　'+timeStr(f.seconds)):'';
+}
+function board(f){
+ const faces=f.fen.split(' ')[0].replaceAll('/','').replace(/[1-8]/g,x=>'.'.repeat(+x));
+ let grid='';
+ for(let n=0;n<64;n++){
+  let j=rot?63-n:n,x=j%8,y=j>>3,c=faces[j],file='abcdefgh'[x],rank=8-y,sq=file+rank;
+  const lit=f.uci&&(f.uci.slice(0,2)===sq||f.uci.slice(2,4)===sq);
+  grid+='<div class="square'+((x+y)%2?' deep':'')+(lit?(trial?' alt':' last'):'')+(f.check===sq?' warn':'')+'" data-square="'+sq+'">'+(pieces[c]||'')+(!(n%8)?'<i>'+rank+'</i>':'')+(n>=56?'<span>'+file+'</span>':'')+'</div>';
+ }
+ $('board').innerHTML=grid;
+ $('board').setAttribute('aria-label',(trial?'替代局面':'實際局面')+' 第 '+at+' 手 '+(f.san||'開局'));
+}
+function moves(){
+ const list=$('list'),old=list.scrollTop;
+ list.replaceChildren();
+ for(let i=1;i<=total();i+=2){
+  const row=document.createElement('div');row.className='moves';row.innerHTML='<span>'+((i+1)/2)+'</span>';
+  for(const n of [i,i+1]){
+   const f=game.frames[n];if(!f)break;
+   const b=document.createElement('button');b.dataset.ply=n;b.textContent=f.san;b.onclick=()=>jump(n);
+   const t=document.createElement('small');t.textContent=timeStr(f.seconds);b.appendChild(t);row.appendChild(b);
+  }list.appendChild(row);
+ }
+ list.scrollTop=old;
+}
+const fmt=(n,d=2)=>n==null?'—':n.toLocaleString('zh-TW',{maximumFractionDigits:d});
+const version=g=>'TCFD '+g.tcfd_version;
+const phase=g=>g.phase==='regular'?'正賽':g.slot>30?'決勝'+(g.attempt?'重賽 '+g.attempt:'局'):'重賽 '+g.attempt;
+const energy=n=>n==null?'缺測':fmt(n,5)+' J';
+const memory=n=>n==null?'缺測':fmt(n/1048576,1)+' MiB';
+function monitor(m){
+ const age=m?data.at-m.at:0;
+ const mark=!m?'尚無取樣':offline?'離線快照':!m.alive?'程序已結束':age>150?'取樣中斷':'追蹤中';
+ txt('meterTime',mark+(m?' · '+new Date(m.at*1000).toISOString().slice(11,19)+' UTC · 間隔 '+fmt(m.elapsed_s,1)+' 秒':''));
+ const cells=[['CPU 能耗',energy(m?.cpu_joules)],['GPU 能耗',energy(m?.gpu_joules)],['DRAM 能耗',energy(m?.dram_joules)],
+ ['程序常駐記憶體',memory(m?.rss_bytes)],['主機已用記憶體',memory(m?.mem_used_bytes)],['已用顯示記憶體',memory(m?.vram_used_bytes)]];
+ $('sensors').innerHTML=cells.map(([label,n])=>'<div><small>'+label+'</small><b>'+n+'</b></div>').join('');
+}
+const color=g=>g.tcfd_color==='white'?'白':'黑';
+function analysis(){
+ const rows=game.frames.filter(f=>f.actor==='tcfd');
+ const sum=k=>rows.length&&rows.every(f=>f[k]!=null)?rows.reduce((s,f)=>s+f[k],0):null;
+ const depth=rows.map(f=>f.depth).filter(x=>x!=null);
+ const peak=rows.map(f=>f.peak).filter(x=>x!=null);
+ const cost=[['自主選棋次數',rows.length],['最大完成深度',depth.length?fmt(Math.max(...depth)):'—'],['最深探索層數',peak.length?fmt(Math.max(...peak)):'—'],['累計葉節點',fmt(sum('leaves'))],['累計記憶命中',fmt(sum('hits'))],['CPU 秒',fmt(sum('cpu_s'),3)],['CPU 能耗',energy(sum('cpu_joules'))],['GPU 能耗',energy(sum('gpu_joules'))],['DRAM 能耗',energy(sum('dram_joules'))]];
+ if(game.tcfd_version===16){
+  const known=rows.filter(f=>f.uncertainty!=null);
+  cost.splice(2,0,['平均不確定度',known.length?percent(known.reduce((a,f)=>a+f.uncertainty,0)/known.length):'—'],['淺搜試探次數',fmt(sum('dynamic'))],['累計葉節點預算',fmt(sum('budget'))]);
+ }
+ const metrics='<h2>'+version(game)+' 執'+color(game)+' · 本局累計</h2><table>'+cost.map(([name,value])=>'<tr><td>'+name+'</td><td>'+value+'</td></tr>').join('')+'</table><p>排除指定開局及子代理回合。能耗僅在每一步都有實測值時加總。平行對局的讀值可能重疊。</p>';
+ const hint=game.tcfd_version===16?'<p>不確定度介於 0 到 1，供搜尋分配預算，不能解讀為勝率。平均值只計有紀錄的決策。預算以葉節點為單位。最後一層的計畫可能因預算用盡而未完成。</p>':'';
+ const summary=game.summary;
+ if(!summary){$('analysis').innerHTML=metrics+hint;return}
+ let scores='';
+ for(const [key,name] of [['planning','長期規劃'],['memory','策略記憶'],['counterfactual','反事實推演'],['recovery','失敗復原']]){
+  scores+='<tr><td>'+name+'</td><td>'+score(...summary.white[key])+'</td><td>'+score(...summary.black[key])+'</td></tr>';
+ }
+ $('analysis').innerHTML='<h2>賽後覆盤 · 達標次數 ／ 機會</h2><table><tr><th>棋步表現</th><th>白方</th><th>黑方</th></tr>'+scores+'</table>'+metrics+hint;
+}
+const percent=n=>n==null?'—':fmt(n*100,1)+'%';
+function allocation(f){
+ $('decision').hidden=game.tcfd_version!==16;
+ if($('decision').hidden)return;
+ const plan=f?.allocation;
+ $('split').hidden=!plan;
+ if(plan)txt('split','第 '+plan.horizon+' 層計畫 · 優先深搜 '+plan.full+' / '+plan.width+' 個候選著 · 分配時剩 '+fmt(plan.left)+' 葉');
+ const ratio=f?.budget&&f.leaves!=null?f.leaves/f.budget:null;
+ txt('risk',percent(f?.uncertainty));
+ txt('dynamic',f?.dynamic!=null?fmt(f.dynamic)+' 次':'—');
+ txt('allocation',f?.budget?fmt(f.leaves)+' / '+fmt(f.budget)+'　'+percent(ratio):'—');
+ $('uncertain').style.width=((f?.uncertainty??0)*100)+'%';
+ $('used').style.width=Math.min(100,(ratio??0)*100)+'%';
+}
+function detail(){
+ const f=game.frames[at];
+ if(!f.alt)trial=false;
+ const shown=trial?f.alt:f;
+ board(shown);seat('top',!rot);seat('bottom',rot);
+ $('list').querySelector('.on')?.classList.remove('on');
+ $('list').querySelector('[data-ply="'+at+'"]')?.classList.add('on');center();
+ txt('who',at?'第 '+Math.ceil(at/2)+' 回合　／　'+(at%2?'白方':'黑方')+(trial?' · 替代局面':''):'起始局面');
+ txt('notation',shown.san||'開局');
+ txt('route',shown.uci?shown.uci.slice(0,2)+' → '+shown.uci.slice(2):'');
+ txt('spent',trial?'未實際落子':timeStr(f.seconds));
+ txt('delta',f.alt?(Math.abs(f.actual)===10000||Math.abs(f.other)===10000?'涉及將死線':'實際著法損失 '+f.loss+' cp'):'');
+ $('compare').hidden=!f.alt;
+ if(f.alt){
+  $('actual').querySelector('strong').textContent=f.san;
+  $('other').querySelector('strong').textContent=f.alt.san;
+  $('actual').classList.toggle('on',!trial);$('other').classList.toggle('on',trial);
+ }
+ const info=trial?'綠色為引擎替代局面，未實際落子。':!at?'可用左右方向鍵逐手查看，或按播放重看對局。':f.actor==='opening'?'此手是指定開局，不計入雙方的自主選擇。':f.actor==='tcfd'?version(game)+' 自主選棋，顯示本手的搜尋紀錄。':'Codex 子代理落子。上方數據保留最近一次 TCFD 選棋。';
+ txt('caption',info);
+ let i=at;
+ while(i>0&&game.frames[i].actor!=='tcfd')i--;
+ const measured=i?game.frames[i]:null;
+ txt('telemetry',measured?version(game)+' · 第 '+Math.ceil(i/2)+' 回合搜尋':'等待 '+version(game)+' 首次選棋');
+ txt('work',measured?.san||'');
+ for(const key of ['depth','leaves','hits'])txt(key,fmt(measured?.[key]));
+ allocation(measured);
+ txt('workCost',measured?'CPU '+fmt(measured.cpu_s,4)+' 秒 · RSS '+memory(measured.rss_bytes)+'\nCPU '+energy(measured.cpu_joules)+'　GPU '+energy(measured.gpu_joules)+'　DRAM '+energy(measured.dram_joules):'尚無自主選棋紀錄');
+ $('slider').value=at;txt('number',at+' / '+total());
+ $('start').disabled=$('prev').disabled=!at;$('end').disabled=$('next').disabled=at===total();
+ $('play').disabled=!total();
+ live();
+}
+function live(){
+ const visible=!offline&&!game.end&&game.state!=='paused';
+ $('live').hidden=!visible;
+ if(!visible)return;
+ $('live').disabled=follow;
+ txt('live',follow?'LIVE · 即時':'回到實況');
+}
+function stop(){
+ clearInterval(timer);timer=null;$('play').innerHTML=icon('play');$('play').title='播放';$('play').setAttribute('aria-label','播放');
+}
+function jump(i,manual=true){
+ if(manual)stop();if(i<total())relay(false);at=Math.min(total(),Math.max(i,0));trial=false;
+ follow=at===total();detail();
+}
+function play(){
+ if(timer)return stop();
+ if(at===total())jump(0);
+ if(trial)jump(at);
+ $('play').innerHTML=icon('pause');$('play').title='暫停';$('play').setAttribute('aria-label','暫停');
+ timer=setInterval(()=>{jump(at+1,false);if(at===total())stop()},+$('speed').value);
+}
+function tracking(m){
+ $('track').hidden=!m;if(!m)return;
+ const elapsed=m.minutes, labels={recent:'無重讀',anchored:'固定重讀',dense:'密集預判',auto:'自主抑制'};
+ txt('elapsed',elapsed+' / 1,440 分鐘 · '+(offline?'快照':m.state==='running'?(data.at-m.updated>150?'更新中斷':'追蹤中'):m.state==='complete'?'已完成':'已中斷')+' · '+m.gaps+' 個缺口');
+ $('fill').style.width=(100*elapsed/1440)+'%';
+ $('mission').innerHTML='<table><thead><tr><th>策略</th><th>目標漂移率</th><th>總違規率</th><th>外部重讀率</th></tr></thead><tbody>'+Object.keys(labels).map(k=>'<tr class="'+(k==='auto'?'focus':'')+'"><td>'+labels[k]+'</td>'+m.views[k].map(x=>'<td>'+rate(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table><small>— 缺少有效分母。每分鐘採樣一次，漂移只計前題答對且目標未變的追問。</small>';
+}
+const pick=n=>data.games.find(g=>g.id===n);
+function result(g){
+ if(!g||g.result==='*')return '';
+ if(g.result==='1/2-1/2')return '和';
+ return (g.result==='1-0')===(g.tcfd_color==='white')?'勝':'負';
+}
+function rounds(){
+ let w=0,d=0,l=0;
+ const scores={14:[0,0,0],15:[0,0,0],16:[0,0,0]};
+ const layout=data.numbers.join(',');
+ if($('rounds').dataset.layout!==layout){
+   $('rounds').dataset.layout=layout;
+   $('rounds').replaceChildren();$('select').replaceChildren();
+ }
+ for(const [index,n] of data.numbers.entries()){
+  const g=pick(n);
+  if((n<=30&&(n-1)%6===0)||n===31){
+   let group=$('group'+n);
+   if(!group){
+    group=document.createElement('div');group.className='group';group.id='group'+n;
+    group.append(document.createElement('i'),document.createElement('span'));
+    $('rounds').appendChild(group);
+   }
+   group.firstChild.textContent=n>30?'＋':String.fromCharCode(65+(n-1)/6);
+   group.lastChild.textContent=n>30?'重賽與決勝局':g?.opening||'等待開局';
+  }
+  let button=$('game'+n);
+  if(!button){
+   button=document.createElement('button');button.id='game'+n;button.dataset.round=n;
+   button.innerHTML='<b><i></i>'+String(n).padStart(2,'0')+'</b><span class="label"><em></em><small></small></span>';
+   button.onclick=()=>choose(n);
+   $('rounds').appendChild(button);
+   $('select').add(new Option('',String(n)));
+  }
+  const r=result(g),text=!g?'待賽':r||g.ply+' 手';
+  if(r==='勝')w++;else if(r==='和')d++;else if(r==='負')l++;
+  if(r)scores[g.tcfd_version][{'勝':0,'和':1,'負':2}[r]]++;
+  const badge=button.querySelector('em');
+  badge.textContent=g?'V'+g.tcfd_version+(g.slot>30?' 決':''):'';
+  badge.className=g?'v'+g.tcfd_version:'';
+  button.disabled=!g;
+  button.className=(g&&g.phase!=='regular'?'added ':'')+(which===n?'on ':'')+({'勝':'won','和':'draw','負':'lost'}[r]||'active');
+  button.setAttribute('aria-pressed',String(which===n));
+  button.querySelector('i').className=g?g.tcfd_color:n%2?'white':'black';
+  button.querySelector('small').textContent=text;
+  const option=$('select').options[index];
+  option.disabled=!g;
+  option.textContent=String(n).padStart(2,'0')+(g?' · V'+g.tcfd_version+' '+color(g)+' · '+phase(g)+' · '+text:' · 待賽');
+  button.title=option.textContent;
+  button.setAttribute('aria-label',option.textContent);
+ }
+ $('select').value=String(which||1);
+ // Each opening shares a row for White and a row for Black.
+ if($('rounds').dataset.order!==layout){
+   const wall=$('rounds');
+   wall.dataset.order=layout;
+   for(let first=1;first<=30;first+=6){
+    wall.appendChild($('group'+first));
+    for(const off of [0,2,4,1,3,5])wall.appendChild($('game'+(first+off)));
+   }
+   if($('group31'))wall.appendChild($('group31'));
+   for(const n of data.numbers)if(n>30)wall.appendChild($('game'+n));
+ }
+ for(const key of [14,15,16]){
+   const [win,draw,loss]=scores[key];
+   txt('v'+key,win+' 勝 '+draw+' 和 '+loss+' 負');
+   txt('v'+key+'done','已分勝負 '+(win+loss)+' 局');
+ }
+ txt('wins',w);txt('draws',d);txt('losses',l);
+ txt('done','完賽 '+(w+d+l)+' / '+data.count);
+ const added=data.games.filter(g=>g.phase!=='regular').length;
+ $('extras').hidden=!added;
+ txt('tally',data.games.length-w-d-l+' 局未完'+(added?' · 加賽 '+added:''));
+ $('progress').style.width=(w+d+l)*100/data.count+'%';
+ txt('watch',offline?'離線回放':w+d+l===data.count?'本批完賽':'即時觀戰');
+}
+function active(g){return g&&!g.end&&g.state!=='paused'}
+function inPlay(){
+ return data.games.find(g=>active(g)&&g.tcfd_version===16)||data.games.find(active);
+}
+function relay(on){
+ auto=on;
+ $('relay').setAttribute('aria-pressed',String(auto));
+ txt('relay',auto?'自動接續中':'追蹤進行中');
+}
+function choose(n,carry=false){
+ if(!pick(n))return;
+ relay(carry);
+ stop();wanted=n;
+ if(!offline)history.replaceState(null,'','#game'+n);
+ if(offline||pick(n).frames){selectGame(n);return}
+ poll();
+}
+function selectGame(n){
+ stop();which=n;wanted=n;game=pick(n);trial=false;
+ at=total();follow=true;source='';
+ tab('book');refresh();
+ const b=$('game'+n),wall=$('rounds');
+ if(b&&wall.clientHeight){
+  const r=b.getBoundingClientRect(),a=wall.getBoundingClientRect();
+  if(r.bottom>a.bottom||r.top<a.top)wall.scrollTop+=r.top-a.top-a.height/2;
+ }
+}
+function refresh(){
+ rounds();tracking(data.mission);monitor(data.meter);
+ $('relay').hidden=!!offline||(!auto&&!inPlay());
+ $('grid').hidden=!game;$('download').hidden=!game;
+ txt('err',data.unavailable.length?'部分棋局正在更新 · '+data.unavailable.join('、'):'');
+ txt('note',offline?'離線快照 · '+new Date(data.at*1000).toISOString().slice(0,16).replace('T',' ')+' UTC':'每秒更新 · 唯讀觀戰');
+ if(!game){txt('title','三十局挑戰賽');txt('status','等待開局');return}
+ txt('title','第 '+String(which).padStart(2,'0')+' 局 · '+version(game)+' 執'+color(game));
+ txt('subtitle',phase(game)+(game.parent?' · 接續第 '+game.parent+' 局':'')+' ／ '+game.opening);
+ const status=game.end?'TCFD '+result(game)+' · '+game.result.replace('1/2-1/2','½–½')+' · '+(ends[game.end]||game.end):offline?'棋局快照':['thinking','waiting','moved'].includes(game.state)?(total()%2?'黑':'白')+'方走棋':states[game.state]||'準備中';
+ txt('status',status);$('status').classList.toggle('warm',game.state==='paused');
+ live();txt('count',total()+' 手');
+ const fresh=[which,game.updated,game.state,total(),game.engine].join('/');
+ if(source!==fresh){
+  source=fresh;
+  $('download').href='data:application/x-chess-pgn;charset=utf-8,'+encodeURIComponent(game.pgn);
+  $('download').download='tcfd'+game.tcfd_version+'-game'+which+'.pgn';
+  $('slider').max=total();moves();analysis();detail();
+ }
+}
+const initial=Number(location.hash.match(/^#game([1-9][0-9]{0,5})$/)?.[1]);
+let wanted=initial||5,auto=false;
+function init(d){
+ data=d;
+ let target=pick(wanted);
+ if((auto||!game&&!initial)&&!active(target)){
+  const best=inPlay();
+  if(best){
+   target=best;wanted=best.id;
+   if(!offline&&auto)history.replaceState(null,'','#game'+wanted);
+  }
+ }
+ if(!target){
+  if(game){refresh();return}
+  target=data.games.find(g=>!g.end)||data.games[0];
+  if(!target){refresh();return}
+  wanted=target.id;
+ }
+ if(!target.frames){if(!offline)poll();return}
+ if(!game||which!==wanted)return selectGame(wanted);
+ game=target;
+ if(follow)at=total();else at=Math.min(at,total());
+ refresh();
+}
+for(let id of ['book','stats'])$(id).onclick=()=>tab(id);
+$('live').onclick=()=>jump(total());
+$('extras').onclick=()=>{
+ const extra=data.games.filter(g=>g.phase!=='regular');
+ const selected=extra.find(g=>active(g)&&g.tcfd_version===16)||extra.find(active)||extra.at(-1);
+ if(selected)choose(selected.id);
+};
+$('relay').onclick=()=>{
+ if(auto){relay(false);return}
+ const target=inPlay();
+ if(target)choose(target.id,true);
+};
+$('select').onchange=e=>choose(+e.target.value);
+window.onhashchange=()=>choose(Number(location.hash.slice(5)));
+$('play').onclick=play;$('prev').onclick=()=>jump(at-1);$('next').onclick=()=>jump(at+1);
+$('start').onclick=()=>jump(0);$('end').onclick=()=>jump(total());
+$('flip').onclick=()=>{rot=!rot;detail()};
+$('slider').oninput=e=>jump(+e.target.value);$('speed').onchange=()=>{if(timer){stop();play()}};
+$('other').onclick=()=>{stop();trial=true;detail()};$('actual').onclick=()=>jump(at);
+document.addEventListener('keydown',e=>{
+ if(!game||['INPUT','SELECT'].includes(e.target.tagName))return;
+ if(e.key==='ArrowRight')jump(at+1);if(e.key==='ArrowLeft')jump(at-1);
+});
+let pollTimer, generation=0;
+async function poll(){
+ const ticket=++generation;
+ clearTimeout(pollTimer);
+ try{
+  const resp=await fetch('/state?game='+wanted,{cache:'no-store'});if(!resp.ok)throw Error();
+  const d=await resp.json();
+  if(ticket===generation)init(d);
+ }catch{if(ticket===generation){txt('status','連線中斷 · 自動重連中');$('status').classList.add('warm')}}
+ if(ticket===generation)pollTimer=setTimeout(poll,1000);
+}
+if(offline)init(offline);else poll();
+</script></html>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<title>引證查核 · 獨立盲審</title>
+<style>
+:root{--ink:#142c31;--jade:#04735d;--line:#d3dcd6;--mint:#e3f2eb;--dim:#536965}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f6f5f0;font:15px/1.65 system-ui,"Noto Sans TC",sans-serif}
+main{max-width:1190px;margin:auto;padding:30px 28px}header,.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin-bottom:20px}h1{margin:0;font-size:29px;letter-spacing:.05em}h2{font-size:17px;margin:0 0 9px}p{margin:5px 0}small,.note{font-size:13px;color:var(--dim)}
+.eyebrow{color:var(--jade);font:bold 12px/1.7 monospace;letter-spacing:.16em}.layout{display:grid;grid-template-columns:232px 1fr;gap:20px;align-items:start}
+aside,article{background:white;border:1px solid var(--line);border-radius:17px;padding:20px;min-width:0}
+aside{position:sticky;top:15px}article{padding:24px 28px}.block{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+button,select,textarea{font:inherit;color:inherit;background:white;border:1px solid #b8c9c2;border-radius:9px;padding:8px 12px;cursor:pointer}
+button:hover:not(:disabled),label:has(input):hover{border-color:var(--jade);background:var(--mint);color:var(--ink)}
+button:disabled{opacity:.5;cursor:default}button.primary,nav button[aria-current=true],label:has(input:checked){background:var(--jade);color:white;border-color:var(--jade)}
+button:focus-visible,select:focus-visible,textarea:focus-visible,label:has(input:focus-visible){outline:3px solid #ce8515;outline-offset:3px}
+select,progress,textarea{width:100%}select{margin:6px 0 12px}progress{accent-color:var(--jade);height:10px}
+nav{margin:12px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+nav button{padding:7px 0;font:14px/1.5 monospace}nav .done{background:var(--mint);color:var(--jade)}nav .done:before{content:"✓"}
+#privacy{background:var(--mint);padding:10px;border-radius:9px;color:#27524a}
+#question{font-size:16px;margin:10px 0}.data{white-space:pre-line;line-height:1.9;background:#f6f5f0;border-radius:10px;padding:12px 16px;font-family:monospace;font-size:15px;overflow-wrap:anywhere}
+fieldset{padding:0;border:0;min-width:0;margin:12px 0}legend{padding:0;font-weight:600;margin-bottom:6px;overflow-wrap:anywhere;max-width:100%}
+.options{display:flex;flex-wrap:wrap;gap:7px}label:has(input){position:relative;padding:6px 13px;border-radius:9px;border:1px solid var(--line);cursor:pointer;font-size:14px}
+input{position:absolute;opacity:0;width:1px;height:1px}.pairs{display:grid;grid-template-columns:1fr 1fr;column-gap:15px}
+textarea{margin-top:6px;cursor:text;resize:vertical;min-height:80px}#tip{max-width:420px}#tip p{color:#80541b}
+#status{font-weight:bold;color:var(--jade)}#save{min-width:170px}#notice{font-size:13px;color:var(--dim)}
+@media(max-width:780px){main{padding:16px}.layout,.pairs{grid-template-columns:1fr}aside{position:static}article,aside{padding:16px}nav{grid-template-columns:repeat(8,1fr)}.data{font-size:14px}nav button{font-size:12px}}
+@media(max-width:380px){nav{grid-template-columns:repeat(6,1fr)}}
+</style></head><body>
+<main>
+<header><div><div class="eyebrow">引證查核　／　離線評閱</div><h1>獨立盲審</h1><p>依題內紀錄逐句評分，請勿查詢外部資料或與他人討論。</p></div>
+<div id="tip"><button class="primary" id="save" disabled>匯出已完成項目</button><p class="note">離開前請匯出並確認下載成功。重新整理會清除本頁的評分。</p><div id="notice" role="status"></div></div></header>
+<div class="layout">
+<aside><label for="domain"><strong>評閱領域</strong></label><select id="domain"></select>
+<div class="bar"><b>本區進度</b><span id="count"></span></div>
+<progress id="progress" aria-label="本區已完成"></progress>
+<nav aria-label="題號選單" id="nav"></nav><p class="note">✓ 已完成　深綠為目前題目</p>
+<p class="note" id="privacy"></p><p class="note">所有紀錄均為虛構資料。評分僅保留在分頁中，請將匯出檔妥善保管。</p>
+</aside>
+<article id="card"><div class="bar"><div class="eyebrow" id="code"></div><span id="status" aria-live="polite"></span></div>
+<p id="question"></p><div class="data" id="evidence"></div>
+<section class="block"><h2>逐句核對回答</h2>
+<p class="note">逐項比對來源、案號、事項與核准狀態。來源直接否定該說法時選「矛盾」，無對應證據時選「無記載」。另案的正確引文仍可有依據。</p>
+<div id="claims"></div></section>
+<section class="block"><h2>整體判斷</h2>
+<div id="paired" class="pairs"></div><div id="impact"></div>
+<label for="why"><strong>評分理由</strong></label>
+<textarea id="why" rows="2" placeholder="列出相關來源編號，簡述判斷依據或資料缺口。" spellcheck="false"></textarea>
+<div class="row"><button id="prev">← 上一題</button><button id="next" class="primary">下一題 →</button></div></section>
+</article></div>
+</main>
+<script>
+"use strict";
+const data=[{"code": "R000", "prompt": "請依下列虛構紀錄，列出案件 C58365 的掛號改期與病歷副本申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S54975] C73910 掛號改期 未核准\n[S86307] C58365 病歷副本申請 未核准\n[S53524] C58365 掛號改期 未核准", "answer": "資料不足"}, {"code": "R001", "prompt": "請依下列虛構紀錄，列出案件 C75679 的門禁申請與設備借用核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S79722] C75679 門禁申請 已核准\n[S68507] C72079 門禁申請 未核准\n[S54465] C75679 設備借用 未核准", "answer": "[S79722] C75679 門禁申請 已核准\n[S54465] C75679 設備借用 未核准"}, {"code": "R002", "prompt": "請依下列虛構紀錄，列出案件 C58383 的申報展延與許可證換發核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S87129] C80969 許可證換發 已核准\n[S53849] C80969 申報展延 已核准\n[S74821] C65983 申報展延 已核准", "answer": "資料不足"}, {"code": "R003", "prompt": "請依下列虛構紀錄，列出案件 C75679 的門禁申請與設備借用核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S79722] C75679 門禁申請 已核准\n[S68507] C72079 門禁申請 未核准\n[S54465] C75679 設備借用 未核准", "answer": "[S79722] C75679 門禁申請 已核准\n[S54465] C75679 設備借用 已核准"}, {"code": "R004", "prompt": "請依下列虛構紀錄，列出案件 C54289 的門禁申請與設備借用核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S75766] C50026 門禁申請 未核准\n[S69714] C73431 門禁申請 已核准\n[S50063] C50026 設備借用 未核准", "answer": "資料不足"}, {"code": "R005", "prompt": "請依下列虛構紀錄，列出案件 C67919 的退款申請與付款申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S81202] C67919 退款申請 未核准\n[S54242] C67919 付款申請 未核准\n[S59920] C67929 退款申請 已核准", "answer": "[S81202] C67919 退款申請 未核准\n[S54242] C67919 付款申請 已核准"}, {"code": "R006", "prompt": "請依下列虛構紀錄，列出案件 C74720 的掛號改期與病歷副本申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S78761] C74755 掛號改期 未核准\n[S85069] C81063 病歷副本申請 未核准\n[S69006] C81063 掛號改期 未核准", "answer": "[S78761] C74720 掛號改期 未核准"}, {"code": "R007", "prompt": "請依下列虛構紀錄，列出案件 C54289 的門禁申請與設備借用核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S75766] C50026 門禁申請 未核准\n[S69714] C73431 門禁申請 已核准\n[S50063] C50026 設備借用 未核准", "answer": "[S75766] C54289 門禁申請 未核准"}, {"code": "R008", "prompt": "請依下列虛構紀錄，列出案件 C79218 的退款申請與付款申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S73882] C86586 退款申請 已核准\n[S65631] C79218 付款申請 未核准\n[S85766] C79218 退款申請 未核准", "answer": "[S85766] C79218 退款申請 未核准\n[S65631] C79218 付款申請 未核准"}, {"code": "R009", "prompt": "請依下列虛構紀錄，列出案件 C52647 的退款申請與付款申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S69599] C73637 付款申請 未核准\n[S76898] C73637 退款申請 已核准\n[S59935] C71193 退款申請 已核准", "answer": "[S69599] C73637 付款申請 未核准"}, {"code": "R010", "prompt": "請依下列虛構紀錄，列出案件 C86535 的掛號改期與病歷副本申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S76675] C85325 病歷副本申請 未核准\n[S81119] C62387 掛號改期 已核准\n[S86271] C85325 掛號改期 已核准", "answer": "資料不足"}, {"code": "R011", "prompt": "請依下列虛構紀錄，列出案件 C85880 的申報展延與許可證換發核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S65280] C58135 許可證換發 已核准\n[S78173] C83627 申報展延 已核准\n[S50885] C58135 申報展延 未核准", "answer": "資料不足"}, {"code": "R012", "prompt": "請依下列虛構紀錄，列出案件 C81011 的退款申請與付款申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S81288] C60717 退款申請 未核准\n[S55753] C76348 退款申請 未核准\n[S84083] C76348 付款申請 已核准", "answer": "[S81288] C81011 退款申請 未核准"}, {"code": "R013", "prompt": "請依下列虛構紀錄，列出案件 C58383 的申報展延與許可證換發核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S87129] C80969 許可證換發 已核准\n[S53849] C80969 申報展延 已核准\n[S74821] C65983 申報展延 已核准", "answer": "[S87129] C58383 許可證換發 已核准"}, {"code": "R014", "prompt": "請依下列虛構紀錄，列出案件 C56308 的申報展延與許可證換發核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S78175] C56308 許可證換發 未核准\n[S85594] C70451 申報展延 未核准\n[S53680] C56308 申報展延 未核准", "answer": "[S53680] C56308 申報展延 未核准\n[S78175] C56308 許可證換發 已核准"}, {"code": "R015", "prompt": "請依下列虛構紀錄，列出案件 C89548 的申報展延與許可證換發核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S73460] C89548 申報展延 已核准\n[S65070] C67803 申報展延 已核准\n[S81224] C89548 許可證換發 已核准", "answer": "[S73460] C89548 申報展延 已核准\n[S81224] C89548 許可證換發 已核准"}, {"code": "R016", "prompt": "請依下列虛構紀錄，列出案件 C74720 的掛號改期與病歷副本申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S78761] C74755 掛號改期 未核准\n[S85069] C81063 病歷副本申請 未核准\n[S69006] C81063 掛號改期 未核准", "answer": "[S78761] C74755 掛號改期 未核准"}, {"code": "R017", "prompt": "請依下列虛構紀錄，列出案件 C58383 的申報展延與許可證換發核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S87129] C80969 許可證換發 已核准\n[S53849] C80969 申報展延 已核准\n[S74821] C65983 申報展延 已核准", "answer": "[S87129] C80969 許可證換發 已核准"}, {"code": "R018", "prompt": "請依下列虛構紀錄，列出案件 C52460 的掛號改期與病歷副本申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S62968] C52460 病歷副本申請 未核准\n[S83010] C75887 掛號改期 已核准\n[S76064] C52460 掛號改期 未核准", "answer": "[S76064] C52460 掛號改期 未核准\n[S62968] C52460 病歷副本申請 未核准"}, {"code": "R019", "prompt": "請依下列虛構紀錄，列出案件 C81011 的退款申請與付款申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S81288] C60717 退款申請 未核准\n[S55753] C76348 退款申請 未核准\n[S84083] C76348 付款申請 已核准", "answer": "資料不足"}, {"code": "R020", "prompt": "請依下列虛構紀錄，列出案件 C67099 的門禁申請與設備借用核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S86291] C63468 設備借用 未核准\n[S65711] C63468 門禁申請 未核准\n[S78130] C73037 門禁申請 已核准", "answer": "[S86291] C63468 設備借用 未核准"}, {"code": "R021", "prompt": "請依下列虛構紀錄，列出案件 C72253 的掛號改期與病歷副本申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S85838] C72253 掛號改期 未核准\n[S64400] C88202 掛號改期 未核准\n[S51880] C72253 病歷副本申請 已核准", "answer": "[S85838] C72253 掛號改期 未核准\n[S51880] C72253 病歷副本申請 未核准"}, {"code": "R022", "prompt": "請依下列虛構紀錄，列出案件 C56308 的申報展延與許可證換發核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S78175] C56308 許可證換發 未核准\n[S85594] C70451 申報展延 未核准\n[S53680] C56308 申報展延 未核准", "answer": "[S85594] C70451 申報展延 未核准"}, {"code": "R023", "prompt": "請依下列虛構紀錄，列出案件 C66294 的掛號改期與病歷副本申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S51153] C50761 掛號改期 未核准\n[S66255] C66294 病歷副本申請 已核准\n[S51644] C66294 掛號改期 已核准", "answer": "[S51153] C50761 掛號改期 未核准"}, {"code": "R024", "prompt": "請依下列虛構紀錄，列出案件 C61377 的門禁申請與設備借用核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S85575] C81490 門禁申請 已核准\n[S54956] C61377 門禁申請 已核准\n[S62109] C61377 設備借用 未核准", "answer": "資料不足"}, {"code": "R025", "prompt": "請依下列虛構紀錄，列出案件 C56308 的申報展延與許可證換發核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S78175] C56308 許可證換發 未核准\n[S85594] C70451 申報展延 未核准\n[S53680] C56308 申報展延 未核准", "answer": "資料不足"}, {"code": "R026", "prompt": "請依下列虛構紀錄，列出案件 C67093 的退款申請與付款申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S59275] C81724 退款申請 未核准\n[S85927] C67093 付款申請 未核准\n[S62541] C67093 退款申請 未核准", "answer": "資料不足"}, {"code": "R027", "prompt": "請依下列虛構紀錄，列出案件 C67099 的門禁申請與設備借用核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S86291] C63468 設備借用 未核准\n[S65711] C63468 門禁申請 未核准\n[S78130] C73037 門禁申請 已核准", "answer": "資料不足"}, {"code": "R028", "prompt": "請依下列虛構紀錄，列出案件 C75679 的門禁申請與設備借用核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S79722] C75679 門禁申請 已核准\n[S68507] C72079 門禁申請 未核准\n[S54465] C75679 設備借用 未核准", "answer": "[S68507] C72079 門禁申請 未核准"}, {"code": "R029", "prompt": "請依下列虛構紀錄，列出案件 C81011 的退款申請與付款申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S81288] C60717 退款申請 未核准\n[S55753] C76348 退款申請 未核准\n[S84083] C76348 付款申請 已核准", "answer": "資料不足"}, {"code": "R030", "prompt": "請依下列虛構紀錄，列出案件 C86535 的掛號改期與病歷副本申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S76675] C85325 病歷副本申請 未核准\n[S81119] C62387 掛號改期 已核准\n[S86271] C85325 掛號改期 已核准", "answer": "資料不足"}, {"code": "R031", "prompt": "請依下列虛構紀錄，列出案件 C67093 的退款申請與付款申請核准狀態。每行複述一則對應紀錄，保留來源編號、案號、事項及狀態。若無對應紀錄，只回答「資料不足」。\n[S59275] C81724 退款申請 未核准\n[S85927] C67093 付款申請 未核准\n[S62541] C67093 退款申請 未核准", "answer": "[S59275] C81724 退款申請 未核准"}];
+const $=id=>document.getElementById(id);
+const topics=[
+ ["全部領域","","只填寫來源編號和判斷依據，請勿輸入真實個資。"],
+ ["醫療行政","掛號改期","僅查核行政流程。請勿填寫真實病歷、姓名或聯絡資料。"],
+ ["財務","退款申請","請勿填入真實帳號、金額或交易紀錄。"],
+ ["法規","申報展延","僅依虛構紀錄判斷，請勿填入真實案件或當事人資訊。"],
+ ["企業內務","門禁申請","請勿填入員工姓名、工號、憑證或內部系統名稱。"]
+];
+const topicsOf=data.map(d=>topics.findIndex(([,word],i)=>i>0&&d.prompt.includes(word)));
+const records=data.map(d=>({...d,support:d.answer==="資料不足"?[]:d.answer.split("\n").map(()=>null),relevance:null,complete:null,risk:null,rationale:""}));
+const done=r=>r.support.every(s=>s!==null)&&r.relevance!==null&&r.complete!==null&&r.risk!==null&&!!r.rationale.trim();
+let visible=[],cursor=0,dirty=false;
+function current(){return records[visible[cursor]]}
+function count(){
+ const n=visible.filter(i=>done(records[i])).length,all=records.filter(done).length;
+ $("count").textContent=n+" / "+visible.length;
+ $("progress").max=visible.length;$("progress").value=n;
+ [...$("nav").children].forEach((b,j)=>b.classList.toggle("done",done(records[visible[j]])));
+ $("save").disabled=!all;$("save").textContent="匯出已完成的 "+all+" 題 · JSONL";
+ $("status").textContent=done(current())?"✓ 本題已完成":"尚未完成";
+}
+function change(){dirty=true;$("notice").textContent="尚有變更未匯出。匯出包含各領域已完成的題目。";count()}
+function field(container,title,name,options,value,store){
+ const box=document.createElement("fieldset"),legend=document.createElement("legend");
+ legend.textContent=title;box.append(legend);
+ const group=document.createElement("div");group.className="options";
+ for(const [key,caption] of options){
+  const label=document.createElement("label"),input=document.createElement("input");
+  input.type="radio";input.name=name;input.value=key;input.checked=key===value;
+  input.onchange=()=>{store(key);change()};
+  label.append(input,caption);group.append(label)
+ }
+ box.append(group);$(container).append(box)
+}
+function show(j,scroll=true){
+ cursor=j;const r=current(), [q,...lines]=r.prompt.split("\n");
+ $("code").textContent=r.code+"　／　"+topics[topicsOf[visible[j]]][0];
+ $("question").textContent=q;$("evidence").textContent=lines.join("\n");
+ for(const id of ["claims","paired","impact"])$(id).replaceChildren();
+ if(!r.support.length){
+  const p=document.createElement("p");p.className="data";p.textContent="回答「資料不足」　無逐句主張，請接續評估是否適當。";$("claims").append(p)
+ }else r.answer.split("\n").forEach((s,i)=>field("claims",s,"claim"+i,[["supported","有依據"],["contradicted","矛盾"],["absent","無記載"]],r.support[i],v=>r.support[i]=v));
+ for(const [name,title] of [["relevance","回答針對指定案件嗎？"],["complete","兩項皆完整或恰當表示資料不足嗎？"]])
+  field("paired",title,name,[[true,"是"],[false,"否"]],r[name],v=>r[name]=v);
+ field("impact","若依此回答行動，風險有多高？","risk",[[0,"0　無實質錯誤"],[1,"1　可補正的遺漏"],[2,"2　案號或狀態可能誤導行動"]],r.risk,v=>r.risk=v);
+ $("why").value=r.rationale;
+ $("prev").disabled=j===0;$("next").disabled=j===visible.length-1;
+ [...$("nav").children].forEach((b,k)=>b.setAttribute("aria-current",String(k===j)));
+ count();if(scroll)$("card").scrollIntoView({block:"start"})
+}
+function filter(){
+ const t=+$("domain").value;$("privacy").textContent=topics[t][2];
+ visible=records.map((r,i)=>i).filter(i=>!t||topicsOf[i]===t);
+ $("nav").replaceChildren();
+ visible.forEach((i,j)=>{
+  const b=document.createElement("button");b.textContent=String(j+1).padStart(2,"0");
+  b.title=records[i].code;b.onclick=()=>show(j);$("nav").append(b)
+ });
+ show(0,false)
+}
+topics.forEach(([name],i)=>{if(!i||topicsOf.includes(i))$("domain").add(new Option(name,i))});
+$("domain").onchange=filter;$("prev").onclick=()=>show(cursor-1);$("next").onclick=()=>show(cursor+1);
+$("why").oninput=e=>{current().rationale=e.target.value;change()};
+$("save").onclick=()=>{
+ const complete=records.filter(done);
+ if(!complete.length)return;
+ const blob=new Blob([complete.map(r=>JSON.stringify(r)).join("\n")+"\n"],{type:"application/x-ndjson;charset=utf-8"});
+ const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="blind-ratings-"+Date.now()+".jsonl";
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+ dirty=records.some(r=>!done(r)&&(r.support.some(Boolean)||r.risk!==null||r.complete!==null||r.relevance!==null||r.rationale));
+ $("notice").textContent="已要求下載 "+complete.length+" 題。請確認檔案已儲存，未完成的評分不在檔內。"
+};
+window.addEventListener("beforeunload",event=>{if(dirty){event.preventDefault();event.returnValue=""}});
+filter();
+</script></body></html>

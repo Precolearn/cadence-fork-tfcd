@@ -1,0 +1,349 @@
+{
+  "format": "tcfd14-credit-v1",
+  "before": {
+    "format": "tcfd13-loss-v1",
+    "counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "trial": {
+    "format": "tcfd13-loss-v1",
+    "counts": [
+      2,
+      1,
+      2,
+      2,
+      2,
+      0
+    ]
+  },
+  "accepted": false,
+  "next_memory": {
+    "format": "tcfd13-loss-v1",
+    "counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "events": [
+    {
+      "game": 12,
+      "captured_ply": 59,
+      "channels": [
+        4
+      ],
+      "loss": 437,
+      "window": [
+        {
+          "ply": 58,
+          "weight": 1.0
+        },
+        {
+          "ply": 56,
+          "weight": 0.5
+        },
+        {
+          "ply": 54,
+          "weight": 0.25
+        }
+      ]
+    },
+    {
+      "game": 12,
+      "captured_ply": 61,
+      "channels": [
+        3
+      ],
+      "loss": 508,
+      "window": [
+        {
+          "ply": 60,
+          "weight": 1.0
+        },
+        {
+          "ply": 58,
+          "weight": 0.5
+        },
+        {
+          "ply": 56,
+          "weight": 0.25
+        }
+      ]
+    },
+    {
+      "game": 12,
+      "captured_ply": 79,
+      "channels": [
+        2
+      ],
+      "loss": 378,
+      "window": [
+        {
+          "ply": 78,
+          "weight": 1.0
+        },
+        {
+          "ply": 76,
+          "weight": 0.5
+        },
+        {
+          "ply": 74,
+          "weight": 0.25
+        }
+      ]
+    },
+    {
+      "game": 12,
+      "captured_ply": 87,
+      "channels": [
+        3
+      ],
+      "loss": 223,
+      "window": [
+        {
+          "ply": 86,
+          "weight": 1.0
+        },
+        {
+          "ply": 84,
+          "weight": 0.5
+        },
+        {
+          "ply": 82,
+          "weight": 0.25
+        }
+      ]
+    },
+    {
+      "game": 12,
+      "captured_ply": 89,
+      "channels": [
+        0
+      ],
+      "loss": 106,
+      "window": [
+        {
+          "ply": 88,
+          "weight": 1.0
+        },
+        {
+          "ply": 86,
+          "weight": 0.5
+        },
+        {
+          "ply": 84,
+          "weight": 0.25
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "game": 12,
+      "fen": "r1bk3r/1p6/1N1q4/p6p/1p1R4/5Q2/2P3PP/5R1K b - - 0 28",
+      "ply": 56,
+      "before": {
+        "uci": "d6d4",
+        "risk": 0,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "d6d4",
+        "risk": 0,
+        "leaves": 3239
+      }
+    },
+    {
+      "game": 12,
+      "fen": "r1bk3r/1p6/1N6/p6p/1p1q4/5Q2/2P3PP/3R3K b - - 1 29",
+      "ply": 58,
+      "before": {
+        "uci": "d4d1",
+        "risk": 437,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "d4d1",
+        "risk": 437,
+        "leaves": 3239
+      }
+    }
+  ],
+  "reserve": [
+    {
+      "game": 1,
+      "fen": "r1b1k2r/1pp2ppp/p1p2n2/2b5/3NP3/2N5/PPP2PPP/R1B1K2R w KQkq - 3 9",
+      "ply": 17,
+      "before": {
+        "uci": "c1e3",
+        "risk": -93,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "c1e3",
+        "risk": -93,
+        "leaves": 3239
+      }
+    },
+    {
+      "game": 2,
+      "fen": "r1b1k1nr/2pp1pp1/p1n2q2/1pb4p/3PP3/1B3N2/PP3PPP/RNBQ1RK1 b kq - 0 9",
+      "ply": 18,
+      "before": {
+        "uci": "c6d4",
+        "risk": -106,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "c6d4",
+        "risk": -106,
+        "leaves": 3239
+      }
+    },
+    {
+      "game": 5,
+      "fen": "1r1qkb1r/pp2pppp/2npbn2/1Q6/4P3/5N2/PPP2PPP/RNB1KB1R w KQk - 7 8",
+      "ply": 15,
+      "before": {
+        "uci": "f3g5",
+        "risk": -272,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "f3g5",
+        "risk": -272,
+        "leaves": 3239
+      }
+    },
+    {
+      "game": 6,
+      "fen": "r1b1kb1r/pp2pppp/2Bp4/q1p1P3/3P4/2n2N2/PPP2PPP/R1BQ1RK1 b kq - 0 8",
+      "ply": 16,
+      "before": {
+        "uci": "b7c6",
+        "risk": -199,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "b7c6",
+        "risk": -199,
+        "leaves": 3239
+      }
+    },
+    {
+      "game": 9,
+      "fen": "rn1qkb1r/pp2pppp/2p2nb1/4Q3/3P2P1/5P2/PPP4P/RNB1KBNR w KQkq - 1 8",
+      "ply": 15,
+      "before": {
+        "uci": "g4g5",
+        "risk": -179,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "g4g5",
+        "risk": -179,
+        "leaves": 3239
+      }
+    },
+    {
+      "game": 10,
+      "fen": "rnbqkbnr/1p4p1/2p1pP2/3p2Np/p2P4/3B4/PPP2PPP/RNBQ1RK1 b kq - 0 8",
+      "ply": 16,
+      "before": {
+        "uci": "d8f6",
+        "risk": -212,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "d8f6",
+        "risk": -212,
+        "leaves": 3239
+      }
+    },
+    {
+      "game": 13,
+      "fen": "r1bq1rk1/ppp2ppp/2n2n2/3p4/3P1B2/P1PQ4/4PPPP/R3KBNR w KQ - 1 9",
+      "ply": 17,
+      "before": {
+        "uci": "f2f3",
+        "risk": -106,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "f2f3",
+        "risk": -106,
+        "leaves": 3239
+      }
+    },
+    {
+      "game": 14,
+      "fen": "rnbqk2r/ppp2ppp/4p3/8/2BP4/2b2N2/P4PPP/1RBQ1RK1 b kq - 1 9",
+      "ply": 18,
+      "before": {
+        "uci": "d8d6",
+        "risk": 0,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "d8d6",
+        "risk": 0,
+        "leaves": 3239
+      }
+    },
+    {
+      "game": 17,
+      "fen": "r2qk2r/pQpbppbp/3p1np1/8/2P1P3/2N5/PPn2PPP/R1B1KBNR w KQkq - 1 9",
+      "ply": 17,
+      "before": {
+        "uci": "e1d1",
+        "risk": 0,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "e1d1",
+        "risk": 0,
+        "leaves": 3239
+      }
+    },
+    {
+      "game": 18,
+      "fen": "rnb1k2r/pp2p1bp/3p2p1/q1pP1p2/2P5/2NB1N2/PP3PPP/R1BQK2R b KQkq - 1 9",
+      "ply": 18,
+      "before": {
+        "uci": "g7c3",
+        "risk": -13,
+        "leaves": 3239
+      },
+      "after": {
+        "uci": "g7c3",
+        "risk": -13,
+        "leaves": 3239
+      }
+    }
+  ],
+  "cpu_s": 4.410890716999999,
+  "leaves": 77736,
+  "meter": {
+    "start": {
+      "monotonic_ns": 62648721678746,
+      "energy_uj": null,
+      "max_energy_range_uj": null
+    },
+    "stop": {
+      "monotonic_ns": 62653151484598,
+      "energy_uj": null,
+      "max_energy_range_uj": null
+    }
+  },
+  "joules": null,
+  "training_openings": "even_posthoc"
+}

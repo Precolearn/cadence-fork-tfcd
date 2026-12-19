@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TCFD 15 · 西洋棋推理深度圖</title>
+<style>
+:root{color-scheme:dark;--ice:#f1f5f7;--mint:#8ce5cb;--gray:#acbacb;--border:#2d3947;--panel:#19232f}
+*{box-sizing:border-box}
+body{background:#10161e;color:var(--ice);margin:0;font:15px/1.55 "Noto Sans CJK TC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1170px;margin:auto;padding:27px 28px 44px}
+h1,h2,h3,p{margin:0}h1{font-size:31px;letter-spacing:1px;margin:8px 0 2px}h2{font-size:20px}
+small,.sub,p,footer{font-size:14px;color:var(--gray)}
+header,.between,.chips,.legend,.controls,.tag{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,.between{justify-content:space-between}
+.tag{font:600 13px/1.5 system-ui;letter-spacing:1.3px;color:var(--mint)}
+.tag i{display:inline-grid;place-items:center;background:var(--mint);color:#14293a;font-size:21px;width:32px;height:32px;border-radius:8px}
+button,select{background:#203247;border:1px solid var(--border);border-radius:8px;padding:7px 13px;font:inherit;font-size:14px;color:inherit;cursor:pointer}
+button:hover,select:hover{border-color:var(--mint)}button:disabled{opacity:.35;cursor:default}
+button[aria-pressed=true]{color:var(--mint);border-color:#5fb9a3;background:#17413e}
+button:focus-visible{outline:2px solid #fff}
+.chips{gap:5px}
+#chart{padding-bottom:16px}
+#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 14px}
+.summary,.panel{border-radius:13px;border:1px solid var(--border);background:var(--panel)}
+.summary{padding:14px 18px}.summary span{display:block;color:var(--gray);font-size:14px}
+.summary b{font-size:29px;margin-right:10px;color:var(--c)}
+b{font-weight:650}
+.panel{padding:21px 23px}
+.legend{gap:17px;font-size:13px}
+.legend span:before{content:"";display:inline-block;background:var(--c);width:10px;height:10px;border-radius:2px;margin-right:6px}
+#plot{margin:38px 12px 60px 52px;position:relative;display:flex;height:205px}
+.rule{position:absolute;left:0;right:0;border-top:1px solid #304055}
+.rule span{position:absolute;left:-54px;width:44px;text-align:right;top:-11px;font-size:12px;color:var(--gray)}
+.group{flex:1;position:relative;display:flex;justify-content:center;align-items:end;gap:4%;border-bottom:1px solid #668096;z-index:1}
+.group .bar{width:17%;max-width:41px;background:var(--c);height:var(--h);border-radius:5px 5px 0 0;position:relative}
+.bar b{position:absolute;top:-25px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--c)}
+.group button{position:absolute;bottom:-46px;width:90%;padding:6px 0;background:transparent;border-color:transparent}
+.group button.on{color:var(--mint);background:#1a3a40}
+.note{font-size:13px;color:var(--gray);border-top:1px solid var(--border);padding-top:13px}
+#gate{color:var(--mint);font-size:14px}
+#browse{display:grid;grid-template-columns:minmax(285px,440px) 1fr;gap:30px}
+#board{display:grid;grid-template-columns:repeat(8,1fr);aspect-ratio:1;border-radius:8px;overflow:hidden}
+.sq{background:#e5e8da;display:grid;place-items:center;position:relative}.dark{background:#65869a}.sq.from{background:#efd985}.sq.to{background:#8adebf}
+.sq svg{width:85%;position:absolute}.sq small{font:600 10px sans-serif;color:#243d51;position:absolute;top:2px;left:3px}
+#answers{margin:16px 0;display:grid;gap:6px}
+#answers button{display:flex;justify-content:space-between;align-items:center;text-align:left}
+#answers span{display:inline-block;min-width:5em;text-align:right}
+.ok{color:var(--mint)}.miss{color:#ffbc80}
+#seq{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0 15px}#seq button{padding:5px 9px}
+#label{font-size:14px;color:var(--mint);margin:9px 0}
+#browse .sub{margin:5px 0}
+footer{padding:16px 2px;font-size:12px}
+@media(max-width:840px){#browse{grid-template-columns:1fr}#board{max-width:460px;margin:auto;width:100%}.summary b{font-size:24px}.summary small{display:block}main{padding:16px}}
+@media(max-width:660px){#cards{grid-template-columns:repeat(2,1fr);gap:5px}.summary{padding:8px 11px}.panel{padding:14px 10px}h1{font-size:23px}.bar b{font-size:10px;top:-36px;writing-mode:vertical-rl}.legend{gap:7px;font-size:11px}#plot{margin:45px 0 60px 32px;height:185px}.rule span{left:-47px;font-size:10px}.group button{font-size:12px}.chips button{font-size:12px}.group{gap:5%}}
+#chart{padding:22px 0 16px}
+main{padding-top:0}
+header .tag i{width:34px;height:34px;border-radius:10px;color:var(--mint);background:#21433e}
+header .tag i svg{height:23px;width:23px}
+#cards{margin:18px 0 13px}
+.summary{padding:13px 17px;overflow:hidden}
+.summary h3{font-size:15px;color:var(--c);display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.summary h3:before{content:"";width:9px;height:9px;background:var(--c);border-radius:2px}
+.summary b{color:var(--ice);font:650 29px/1.25 system-ui;letter-spacing:-1px}
+.summary small{font-size:13px;white-space:nowrap}
+.summary dl{margin:9px 0 0;padding-top:8px;border-top:1px solid var(--border);display:grid;grid-template-columns:auto auto;line-height:1.75;font-size:13px}
+dt{color:var(--gray)}dd{text-align:right;margin:0}
+.summary.hot{border-color:#538f84;background:#192f32}
+#plot{margin-top:37px}
+#chart .note{display:grid;gap:6px}
+#gate{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--ice)}
+#gate b{color:var(--mint);font-size:14px}
+#gate b.fail{color:#f9cc70}
+#caption{font-size:13px}
+#browse{margin-top:7px}
+.legend i{font-style:normal;color:var(--gray)}
+button:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.bar b{font-family:system-ui}
+#answers strong{overflow-wrap:anywhere}
+@media(max-width:970px){.summary{padding:11px}.summary h3{font-size:14px}.summary small{display:block}.summary dl{font-size:12px}.bar b{font-size:11px}}
+@media(max-width:770px){#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.summary b{font-size:24px}.summary small{display:inline}.summary h3{font-size:13px}.legend{gap:8px}.bar b{font-size:10px;writing-mode:vertical-rl;top:-39px}#plot{margin-top:50px}main{padding:0 12px 22px}header{gap:8px}.summary dl{grid-template-columns:auto 1fr}.tag{font-size:12px}.summary span{font-size:12px}#gate{font-size:13px}h2{font-size:18px}}
+@media(max-width:440px){.summary small{display:block}.summary h3{font-size:12px}.summary dl{font-size:11px}.summary{padding:10px}#filters{gap:4px}#filters button{padding:6px 9px}.legend{font-size:10px}.group button{font-size:11px}.group .bar{width:19%}.group{gap:4%}select{font-size:13px}.panel{padding:13px 10px}#browse{gap:16px}}
+@media(min-width:970px){#chart{padding:16px 0 12px}#cards{margin:12px 0}
+.summary{padding:11px 16px}.summary dl{line-height:1.6;padding-top:5px;margin-top:7px}
+#chart .panel{padding:16px 21px}#plot{height:190px;margin-top:32px;margin-bottom:55px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<main>
+<div id="chart">
+<header>
+<div class="tag"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19h14M6 16h12l2-10-5 5-3-7-3 7-5-5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></i> CADENCE　/　TCFD 15</div>
+<div class="chips" id="filters" aria-label="切換試題組">
+<button data-key="all">全部</button><button data-key="ladder">首測</button><button data-key="ladder2">確認</button></div>
+</header>
+<h1>西洋棋推理深度圖</h1>
+<p>王后對王殘局　／　比較四組找出最短強制將死首著的能力。任一方走一步算一個半回合。</p>
+<div id="cards"></div>
+<section class="panel">
+<div class="between"><h2>將死距離與首著正確率</h2><div class="legend" id="legend"></div></div>
+<div id="plot" role="group" aria-label="各深度首著正確率"></div>
+<div class="note"><div id="gate"></div><div id="caption"></div></div></section>
+</div>
+<section class="panel" id="browse">
+<div><div id="board"></div><div class="between" style="margin-top:12px"><button id="back">← 上一步</button><b id="step">起點</b><button id="next">下一步 →</button></div></div>
+<div>
+<div class="between"><h2>逐題核對</h2><div class="controls"><select id="level" aria-label="最短將死步數"></select><select id="case" aria-label="局面"></select></div></div>
+<div id="label"></div>
+<p class="sub">選擇任一作答，可在棋盤上查看第一手。</p>
+<div id="answers"></div><h3>雙方最佳走法示例</h3><div id="seq"></div>
+<p>守方每次都選能拖延最久的應手。若有多條等長路線，這裡只展示其中一條。棋盤回放由完整殘局圖驗證，未用於作答。</p>
+</div></section>
+<footer>葉節點上限為每題可用的評分次數，與實際搜尋節點、處理時間各自計算。上方各項成本是所選題組的合計，未提供的數值以「未提供」標示。首著正確率只適用於本次殘局，無法量測內部思考深度。棋子圖形取自 python-chess，原作 Cburnett（CC BY-SA 3.0）。</footer>
+</main>
+<script>
+const {cases,costs,pieces,gate}={{payload}};
+const arms=['v14','matched','v15','agent'];
+const names=['TCFD 14','14 · 限額','TCFD 15','Codex 子代理'];
+const limits=['3,239','1,619','1,619',null];
+const colors=['#aabbd4','#afa3ff','#8ce5cb','#f9cc70'];
+const levels=[...new Set(cases.map(c=>c.d))].sort((x,y)=>x-y);
+let key='all',d=levels.at(-1),seq=0,current,rows;
+const $=id=>document.getElementById(id);
+const pct=(hits,total)=>+(100*hits/total).toFixed(1)+'%';
+const score=(set,k)=>set.filter(c=>c.arms[k].ok).length;
+const style=i=>'style="--c:'+colors[i]+'"';
+function cost(k,field){
+ const values=Object.keys(costs).filter(s=>key==='all'||key===s).map(s=>costs[s][k][field]);
+ if(!values.length||values.some(v=>v==null)) return '未提供';
+ const total=values.reduce((a,b)=>a+b,0);
+ if(field!=='cpu_s')return total.toLocaleString('en-US');
+ return total>0&&total<0.01?'&lt; 0.01 秒':total.toFixed(2)+' 秒'
+}
+function draw(){
+ rows=cases.filter(c=>key==='all'||c.set===key);
+ document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.key===key));
+ $('cards').innerHTML=arms.map((k,i)=>{
+  const hits=score(rows,k);
+  return '<div class="summary '+(i===2?'hot':'')+'" '+style(i)+'><h3>'+names[i]+'</h3>'+
+    '<b>'+pct(hits,rows.length)+'</b><small>'+hits+' / '+rows.length+' 題</small>'+
+    '<dl><dt>單題上限</dt><dd>'+(limits[i]||'未提供')+'</dd>'+
+    '<dt>葉節點</dt><dd>'+cost(k,'leaves')+'</dd><dt>搜尋節點</dt><dd>'+cost(k,'nodes')+'</dd>'+
+    '<dt>CPU 時間</dt><dd>'+cost(k,'cpu_s')+'</dd></dl></div>'
+ }).join('');
+ $('legend').innerHTML=names.map((n,i)=>'<span '+style(i)+'>'+n+'</span>').join('');
+ $('plot').innerHTML=[0,25,50,75,100].map(x=>'<div class="rule" style="bottom:'+x+'%"><span>'+x+'%</span></div>').join('');
+ for(const n of levels){
+   const subset=rows.filter(c=>c.d===n),g=document.createElement('div');g.className='group';
+   arms.forEach((k,i)=>{const a=score(subset,k),p=pct(a,subset.length),el=document.createElement('div');el.className='bar';
+   el.style.setProperty('--c',colors[i]);el.style.setProperty('--h',p);
+   el.setAttribute('role','img');el.title=names[i]+' · '+n+' 個半回合　'+a+'/'+subset.length;el.setAttribute('aria-label',el.title);el.innerHTML='<b>'+p+'</b>';g.append(el)});
+   const btn=document.createElement('button');btn.textContent=n+' 半回合';btn.setAttribute('aria-pressed',d===n);btn.classList.toggle('on',d===n);
+   btn.onclick=()=>{d=n;draw();$('browse').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};g.append(btn);$('plot').append(g)
+ }
+
+ const pp=+(gate.deep_lower*100).toFixed(1);
+ const badge=document.createElement('b');
+ badge.textContent='兩組合併驗收'+(gate.passed?'通過':'未通過');
+ badge.className=gate.passed?'':'fail';
+ $('gate').replaceChildren(badge,'5 與 7 半回合的配對正確率差（TCFD 15 − Codex 子代理），單側 95% 下界為 '+(pp>0?'+':'')+pp+' 個百分點。');
+ const sizes=levels.map(n=>rows.filter(c=>c.d===n).length);
+ const ntext=sizes.every(n=>n===sizes[0])?'各深度 '+sizes[0]+' 題':'各深度題數依序為 '+sizes.join('、');
+ $('caption').textContent=ntext+'。14 限額與 15 的每題上限同為 1,619 次。點選半回合數可查看局面、作答與最佳走法。';
+ $('level').innerHTML=levels.map(n=>'<option value="'+n+'">'+n+' 半回合</option>').join('');$('level').value=d;
+ const sub=rows.filter(c=>c.d===d);
+ $('case').replaceChildren(...sub.map(c=>new Option((c.set==='ladder'?'A':'B')+' · '+String(c.id).padStart(2,'0'),cases.indexOf(c))));
+ selectCase();
+}
+function board(fen,m){
+ const s=fen.split(' ')[0].replaceAll('/','').replace(/[1-8]/g,k=>'.'.repeat(+k));
+ $('board').innerHTML=Array.from(s,(c,i)=>{
+ const x=i%8,y=i>>3,file='abcdefgh'[x],rank=8-y,pos=file+rank;
+ return '<div class="sq '+((x+y)%2?'dark':'')+(m?.slice(0,2)===pos?' from':m?.slice(2)===pos?' to':'')+'">'+(pieces[c]||'')+'<small>'+(x===0?rank:y===7?file:'')+'</small></div>'}).join('')
+}
+function selectCase(){
+ current=cases[+$('case').value];
+ $('label').textContent=(current.line[0].fen.includes(' w ')?'白方':'黑方')+'先行　／　唯一最短首著　／　'+d+' 個半回合將死';
+ $('answers').replaceChildren(...arms.map((k,i)=>{
+   const a=current.arms[k],b=document.createElement('button');b.textContent=names[i];
+   const v=document.createElement('strong');v.textContent=a.move+'　'+(a.ok?'正確':a.legal?'未命中':'非法');v.className=a.ok?'ok':'miss';b.append(v);
+   b.onclick=()=>{show(0);board(a.fen,a.uci);$('step').textContent=a.legal?a.move:'非法著';b.setAttribute('aria-pressed',true)};return b
+ }));
+ $('seq').replaceChildren(...current.line.map((m,i)=>{const b=document.createElement('button');b.textContent=m.san||'起點';b.onclick=()=>show(i);return b}));
+ show(0)
+}
+function show(n){
+ seq=Math.max(0,Math.min(d,n));const f=current.line[seq]; board(f.fen,f.uci);
+ $('step').textContent=seq+' / '+d;$('back').disabled=!seq;$('next').disabled=seq===d;
+ document.querySelectorAll('#seq button').forEach((b,i)=>b.setAttribute('aria-pressed',i===seq));
+ document.querySelectorAll('#answers button').forEach(b=>b.setAttribute('aria-pressed',false))
+}
+$('back').onclick=()=>show(seq-1);$('next').onclick=()=>show(seq+1);
+$('case').onchange=selectCase;$('level').onchange=()=>{d=+$('level').value;draw()};
+document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{key=b.dataset.key;draw()});
+document.querySelectorAll('#filters button').forEach(b=>{
+ const k=b.dataset.key,n=cases.filter(c=>k==='all'||c.set===k).length;
+ b.textContent+=' '+n+' 題'
+});
+draw()
+</script></html>

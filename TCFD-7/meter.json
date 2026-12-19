@@ -1,0 +1,21 @@
+{
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "start": {
+    "monotonic_ns": 20375363278767,
+    "energy_uj": null,
+    "max_energy_range_uj": null
+  },
+  "stop": {
+    "monotonic_ns": 20375621547000,
+    "energy_uj": null,
+    "max_energy_range_uj": null
+  },
+  "package_joules": null,
+  "strict_check": "RuntimeError: no advancing Linux RAPL CPU package readings",
+  "probes": {
+    "/sys/class/powercap": false,
+    "/sys/class/hwmon": false,
+    "/sys/class/power_supply": false,
+    "/sys/bus/event_source/devices/power/events": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "machine": "x86_64",
+  "devices": {
+    "/sys/class/powercap": false,
+    "/sys/class/hwmon": false,
+    "/sys/class/power_supply": false,
+    "/sys/bus/event_source/devices/power/events": false,
+    "/dev/nvidia0": false,
+    "/sys/devices/power/events/energy-pkg": false
+  },
+  "start": {
+    "monotonic_ns": 45212523487859,
+    "energy_uj": null,
+    "max_energy_range_uj": null
+  },
+  "stop": {
+    "monotonic_ns": 45212776172925,
+    "energy_uj": null,
+    "max_energy_range_uj": null
+  },
+  "joules": null,
+  "strict": "no advancing Linux RAPL CPU package readings"
+}

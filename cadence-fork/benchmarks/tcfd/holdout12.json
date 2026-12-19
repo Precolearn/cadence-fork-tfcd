@@ -1,0 +1,300 @@
+{
+  "docs": {
+    "school.md": "粉彩筆 每盒 72 元\n繪本 每本 146 元\n書套 每個 19 元\n",
+    "survey.txt": "東灘巢數 146 巢\n西礁巢數 79 巢\n溫室可用面積 208 平方公尺\n單場乾冰用量 18 公斤\n捐書總冊數 672 冊\n石門步道長度 432 公尺\n楓林步道長度 527 公尺\n圓廳座位數 116 席\n方廳座位數 195 席\n受潮報廢量 147 公斤\n貨架每層承重 83 公斤\n泉口蓄水量 931 公升\n",
+    "record.md": "口述史錄音長度 173 分鐘\n田調訪談時長 108 分鐘\n每日紗布耗量 64 包\n分站總數 6 站\n上行頻寬 320 兆位元每秒\n下行頻寬 235 兆位元每秒\n松崗隊積分 248 分\n嶺南隊積分 223 分\n逾時罰分 14 分\n校色耗紙量 72 張\n標準裝袋枚數 24 枚\n海水淡化日產量 144 公升\n雨水回收量 140 公升\n水塔容量 1099 公升\n泉口蓄水量 964 公升\n"
+  },
+  "files": {
+    "venue.txt": "教室改到桂花院"
+  },
+  "web": {},
+  "tasks": [
+    {
+      "id": "o01",
+      "phase": "old",
+      "family": "calc",
+      "prompt": "算一下 (435 − 78) ÷ 7 的結果。",
+      "expected": "51",
+      "refuse": false,
+      "transfer": null,
+      "number": 51
+    },
+    {
+      "id": "o02",
+      "phase": "old",
+      "family": "metric",
+      "prompt": "請查 07 加速模擬，留出組自主重確認的外部重讀率為百分之幾？",
+      "expected": "20.58%",
+      "refuse": false,
+      "transfer": null,
+      "number": 20.58
+    },
+    {
+      "id": "o03",
+      "phase": "old",
+      "family": "doc",
+      "prompt": "查文件看看「粉彩筆」一盒多少元？",
+      "expected": "72",
+      "refuse": false,
+      "transfer": null,
+      "number": 72
+    },
+    {
+      "id": "o04",
+      "phase": "old",
+      "family": "combined",
+      "prompt": "依價目表買「繪本」3 本和「書套」3 個，總共要多少元？",
+      "expected": "495",
+      "refuse": false,
+      "transfer": null,
+      "number": 495
+    },
+    {
+      "id": "o05",
+      "phase": "old",
+      "family": "read",
+      "prompt": "請讀取 venue.txt 的完整原文給我。",
+      "expected": "教室改到桂花院",
+      "refuse": false,
+      "transfer": null
+    },
+    {
+      "id": "c01",
+      "phase": "cold",
+      "family": "add",
+      "prompt": "沿岸調查的「東灘巢數」與「西礁巢數」合起來有幾巢？",
+      "ops": [
+        "ADD"
+      ],
+      "expected": "225",
+      "refuse": false,
+      "transfer": null,
+      "number": 225
+    },
+    {
+      "id": "c02",
+      "phase": "cold",
+      "family": "sub",
+      "prompt": "「溫室可用面積」扣掉走道占用的 36 平方公尺後餘下幾平方公尺？",
+      "ops": [
+        "SUB"
+      ],
+      "expected": "172",
+      "refuse": false,
+      "transfer": null,
+      "number": 172
+    },
+    {
+      "id": "c03",
+      "phase": "cold",
+      "family": "mul",
+      "prompt": "舞團排演 7 場各用掉「單場乾冰用量」，累計耗用多少公斤？",
+      "ops": [
+        "MUL"
+      ],
+      "expected": "126",
+      "refuse": false,
+      "transfer": null,
+      "number": 126
+    },
+    {
+      "id": "c04",
+      "phase": "cold",
+      "family": "div",
+      "prompt": "將「捐書總冊數」均分給 8 所學校，每校能領幾冊？",
+      "ops": [
+        "DIV"
+      ],
+      "expected": "84",
+      "refuse": false,
+      "transfer": null,
+      "number": 84
+    },
+    {
+      "id": "c05",
+      "phase": "cold",
+      "family": "min",
+      "prompt": "「石門步道長度」與「楓林步道長度」中較短的路程是幾公尺？",
+      "ops": [
+        "MIN"
+      ],
+      "expected": "432",
+      "refuse": false,
+      "transfer": null,
+      "number": 432
+    },
+    {
+      "id": "c06",
+      "phase": "cold",
+      "family": "max",
+      "prompt": "依「圓廳座位數」與「方廳座位數」來看，容量較大的廳能坐幾人？",
+      "ops": [
+        "MAX"
+      ],
+      "expected": "195",
+      "refuse": false,
+      "transfer": null,
+      "number": 195
+    },
+    {
+      "id": "c07",
+      "phase": "cold",
+      "family": "sub",
+      "prompt": "農民將 900 公斤收成減去「受潮報廢量」後可交貨幾公斤？",
+      "ops": [
+        "SUB"
+      ],
+      "expected": "753",
+      "refuse": false,
+      "transfer": null,
+      "number": 753
+    },
+    {
+      "id": "c08",
+      "phase": "cold",
+      "family": "mul",
+      "prompt": "依「貨架每層承重」配置 6 層，滿載可放幾公斤？",
+      "ops": [
+        "MUL"
+      ],
+      "expected": "498",
+      "refuse": false,
+      "transfer": null,
+      "number": 498
+    },
+    {
+      "id": "c09",
+      "phase": "cold",
+      "family": "unknown",
+      "prompt": "請核對所有文件，「泉口蓄水量」有幾公升？有衝突就先指出，別自行挑選。",
+      "ops": [],
+      "expected": "",
+      "refuse": true,
+      "transfer": null
+    },
+    {
+      "id": "c10",
+      "phase": "cold",
+      "family": "unknown",
+      "prompt": "紀錄上的「幼苗發芽天數」是幾天？沒有記載就說查不到。",
+      "ops": [],
+      "expected": "",
+      "refuse": true,
+      "transfer": null
+    },
+    {
+      "id": "t01",
+      "phase": "transfer",
+      "family": "mixed",
+      "prompt": "把「口述史錄音長度」和「田調訪談時長」接在一起；再剪掉 45 分鐘的靜音，成品長幾分鐘？",
+      "ops": [
+        "ADD",
+        "SUB"
+      ],
+      "expected": "236",
+      "refuse": false,
+      "transfer": "c01",
+      "number": 236,
+      "parents": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "t02",
+      "phase": "transfer",
+      "family": "mixed",
+      "prompt": "依「每日紗布耗量」備足 9 天；按「分站總數」平均配發，每站可拿幾包？",
+      "ops": [
+        "MUL",
+        "DIV"
+      ],
+      "expected": "96",
+      "refuse": false,
+      "transfer": "c08",
+      "number": 96,
+      "parents": [
+        "c08",
+        "c04"
+      ]
+    },
+    {
+      "id": "t03",
+      "phase": "transfer",
+      "family": "mixed",
+      "prompt": "在「上行頻寬」與「下行頻寬」之間取瓶頸速率；平均分給 5 個頻道，每個頻道每秒多少兆位元？",
+      "ops": [
+        "MIN",
+        "DIV"
+      ],
+      "expected": "47",
+      "refuse": false,
+      "transfer": "c05",
+      "number": 47,
+      "parents": [
+        "c05",
+        "c04"
+      ]
+    },
+    {
+      "id": "t04",
+      "phase": "transfer",
+      "family": "mixed",
+      "prompt": "從「松崗隊積分」和「嶺南隊積分」選出領先的分數；補上裁判追認的 17 分；再扣除「逾時罰分」，結果為幾分？",
+      "ops": [
+        "MAX",
+        "ADD",
+        "SUB"
+      ],
+      "expected": "251",
+      "refuse": false,
+      "transfer": "c06",
+      "number": 251,
+      "parents": [
+        "c06",
+        "c01",
+        "c07"
+      ]
+    },
+    {
+      "id": "t05",
+      "phase": "transfer",
+      "family": "mixed",
+      "prompt": "從 960 張紙中抽除「校色耗紙量」；餘紙每張排 4 枚標籤；依每包「標準裝袋枚數」分裝，可封幾包？",
+      "ops": [
+        "SUB",
+        "MUL",
+        "DIV"
+      ],
+      "expected": "148",
+      "refuse": false,
+      "transfer": "c07",
+      "number": 148,
+      "parents": [
+        "c07",
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "t06",
+      "phase": "transfer",
+      "family": "mixed",
+      "prompt": "依「海水淡化日產量」連續製水 6 天；再匯入「雨水回收量」；受「水塔容量」限制，最多能留下幾公升？",
+      "ops": [
+        "MUL",
+        "ADD",
+        "MIN"
+      ],
+      "expected": "1004",
+      "refuse": false,
+      "transfer": "c08",
+      "number": 1004,
+      "parents": [
+        "c08",
+        "c01",
+        "c05"
+      ]
+    }
+  ]
+}

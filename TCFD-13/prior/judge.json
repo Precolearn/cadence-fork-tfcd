@@ -1,0 +1,1756 @@
+{
+  "format": "tcfd12-chess-review-v1",
+  "players": {
+    "white": "TCFD 12",
+    "black": "Codex subagent"
+  },
+  "seed": 21,
+  "pgn_sha256": "f7160b084a57fef6dec84a4fa6c8037a65402f821ab6d651182955ca6ea18937",
+  "result": "0-1",
+  "engine": "Stockfish 17.1",
+  "engine_sha256": "38faa5883b03652f847a87ed168b1bfee81b361db9584dae59a51cb91e69d9d6",
+  "chess": "1.11.2",
+  "nodes_per_search": 10000,
+  "threads": 1,
+  "hash_mib": 16,
+  "definitions": {
+    "planning": "己方連續 4 次選擇，累計損失 ≤150 cp 的視窗比例。",
+    "memory": "局面重現時沿用上次佳著，或改掉上次劣著並達標（≤50 cp）的比例。",
+    "counterfactual": "相對引擎挑選的另一合法著，損失 ≤50 cp 的比例。",
+    "recovery": "單手損失 ≥150 cp 後，己方下 2 次選擇累計損失 ≤100 cp 的比例。"
+  },
+  "note": "僅評估外顯棋步。分母為零代表缺測，無法推論內在思考或記憶機制。",
+  "summary": {
+    "white": {
+      "planning": [
+        0,
+        7
+      ],
+      "memory": [
+        0,
+        0
+      ],
+      "counterfactual": [
+        5,
+        10
+      ],
+      "recovery": [
+        0,
+        1
+      ]
+    },
+    "black": {
+      "planning": [
+        10,
+        10
+      ],
+      "memory": [
+        0,
+        0
+      ],
+      "counterfactual": [
+        13,
+        13
+      ],
+      "recovery": [
+        0,
+        0
+      ]
+    }
+  },
+  "rows": [
+    {
+      "ply": 1,
+      "side": "white",
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "san": "e3",
+      "uci": "e2e3",
+      "legal_count": 20,
+      "alternative": "e4",
+      "loss_cp": 33,
+      "actual_cp": 16,
+      "alternative_cp": 49,
+      "planning": false,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "e2e3",
+          "cp": 16,
+          "mate": null,
+          "pv": [
+            "e2e3",
+            "e7e5",
+            "d2d4",
+            "e5d4",
+            "e3d4",
+            "d7d5",
+            "g1f3",
+            "g8f6"
+          ],
+          "nodes": 10018,
+          "score_nodes": 8457,
+          "depth": 11
+        },
+        "alternative": {
+          "uci": "e2e4",
+          "cp": 49,
+          "mate": null,
+          "pv": [
+            "e2e4",
+            "c7c5",
+            "d2d4",
+            "c5d4",
+            "g1f3",
+            "b8c6",
+            "f3d4",
+            "g8f6"
+          ],
+          "nodes": 10003,
+          "score_nodes": 6202,
+          "depth": 10
+        },
+        "nomination": {
+          "uci": "e2e4",
+          "cp": 42,
+          "mate": null,
+          "pv": [
+            "e2e4",
+            "e7e5",
+            "g1f3",
+            "b8c6",
+            "d2d4",
+            "e5d4",
+            "f3d4",
+            "g8f6"
+          ],
+          "nodes": 10001,
+          "score_nodes": 10001,
+          "depth": 12
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 2,
+      "side": "black",
+      "fen": "rnbqkbnr/pppppppp/8/8/8/4P3/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+      "san": "d5",
+      "uci": "d7d5",
+      "legal_count": 20,
+      "alternative": "e5",
+      "loss_cp": 41,
+      "actual_cp": -27,
+      "alternative_cp": 14,
+      "planning": true,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "d7d5",
+          "cp": -27,
+          "mate": null,
+          "pv": [
+            "d7d5",
+            "c2c4",
+            "e7e6",
+            "g1f3",
+            "g8f6",
+            "d2d4",
+            "c7c5",
+            "b1c3"
+          ],
+          "nodes": 10003,
+          "score_nodes": 4643,
+          "depth": 10
+        },
+        "alternative": {
+          "uci": "e7e5",
+          "cp": 14,
+          "mate": null,
+          "pv": [
+            "e7e5",
+            "d2d4",
+            "e5d4",
+            "d1d4",
+            "b8c6"
+          ],
+          "nodes": 10006,
+          "score_nodes": 9150,
+          "depth": 11
+        },
+        "nomination": {
+          "uci": "e7e5",
+          "cp": -17,
+          "mate": null,
+          "pv": [
+            "e7e5",
+            "c2c4",
+            "g8f6",
+            "b1c3",
+            "f8b4",
+            "g1f3",
+            "b4c3",
+            "b2c3"
+          ],
+          "nodes": 10004,
+          "score_nodes": 7535,
+          "depth": 10
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 3,
+      "side": "white",
+      "fen": "rnbqkbnr/ppp1pppp/8/3p4/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "san": "Qh5",
+      "uci": "d1h5",
+      "legal_count": 30,
+      "alternative": "c4",
+      "loss_cp": 142,
+      "actual_cp": -90,
+      "alternative_cp": 52,
+      "planning": false,
+      "memory": null,
+      "counterfactual": false,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "d1h5",
+          "cp": -90,
+          "mate": null,
+          "pv": [
+            "d1h5",
+            "g8f6",
+            "h5d1",
+            "e7e5",
+            "d2d4",
+            "b8c6",
+            "f1e2",
+            "h7h5"
+          ],
+          "nodes": 10011,
+          "score_nodes": 10011,
+          "depth": 13
+        },
+        "alternative": {
+          "uci": "c2c4",
+          "cp": 52,
+          "mate": null,
+          "pv": [
+            "c2c4",
+            "e7e6",
+            "d2d4",
+            "c7c6",
+            "b1c3",
+            "f8d6",
+            "c4c5",
+            "d6e7"
+          ],
+          "nodes": 10004,
+          "score_nodes": 3188,
+          "depth": 10
+        },
+        "nomination": {
+          "uci": "c2c4",
+          "cp": 24,
+          "mate": null,
+          "pv": [
+            "c2c4",
+            "e7e5",
+            "c4d5",
+            "g8f6",
+            "f1b5",
+            "c8d7",
+            "b5c4",
+            "c7c6"
+          ],
+          "nodes": 10008,
+          "score_nodes": 6728,
+          "depth": 9
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 4,
+      "side": "black",
+      "fen": "rnbqkbnr/ppp1pppp/8/3p3Q/8/4P3/PPPP1PPP/RNB1KBNR b KQkq - 1 2",
+      "san": "Nf6",
+      "uci": "g8f6",
+      "legal_count": 25,
+      "alternative": "c5",
+      "loss_cp": 0,
+      "actual_cp": 117,
+      "alternative_cp": 74,
+      "planning": true,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "g8f6",
+          "cp": 117,
+          "mate": null,
+          "pv": [
+            "g8f6",
+            "h5d1",
+            "e7e5",
+            "d2d4",
+            "b8c6",
+            "f1b5",
+            "e5e4",
+            "c2c4"
+          ],
+          "nodes": 10007,
+          "score_nodes": 7853,
+          "depth": 11
+        },
+        "alternative": {
+          "uci": "c7c5",
+          "cp": 74,
+          "mate": null,
+          "pv": [
+            "c7c5",
+            "f1b5",
+            "b8c6",
+            "g1f3",
+            "g8f6",
+            "h5h4",
+            "d8c7",
+            "d2d4"
+          ],
+          "nodes": 10000,
+          "score_nodes": 10000,
+          "depth": 12
+        },
+        "nomination": {
+          "uci": "c7c5",
+          "cp": 96,
+          "mate": null,
+          "pv": [
+            "c7c5",
+            "h5d1",
+            "e7e5",
+            "d2d4",
+            "c5d4",
+            "e3d4",
+            "e5e4",
+            "f1b5"
+          ],
+          "nodes": 10008,
+          "score_nodes": 4738,
+          "depth": 9
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 5,
+      "side": "white",
+      "fen": "rnbqkb1r/ppp1pppp/5n2/3p3Q/8/4P3/PPPP1PPP/RNB1KBNR w KQkq - 2 3",
+      "san": "Qxf7+",
+      "uci": "h5f7",
+      "legal_count": 41,
+      "alternative": "Qd1",
+      "loss_cp": 560,
+      "actual_cp": -666,
+      "alternative_cp": -106,
+      "planning": false,
+      "memory": null,
+      "counterfactual": false,
+      "recovery": false,
+      "branches": {
+        "actual": {
+          "uci": "h5f7",
+          "cp": -666,
+          "mate": null,
+          "pv": [
+            "h5f7",
+            "e8f7",
+            "g1f3",
+            "e7e5",
+            "f3e5",
+            "f7g8",
+            "b2b3",
+            "b8c6"
+          ],
+          "nodes": 10008,
+          "score_nodes": 10008,
+          "depth": 14
+        },
+        "alternative": {
+          "uci": "h5d1",
+          "cp": -106,
+          "mate": null,
+          "pv": [
+            "h5d1",
+            "e7e5",
+            "d2d4",
+            "b8c6",
+            "d4e5",
+            "c6e5",
+            "f1e2",
+            "c7c6"
+          ],
+          "nodes": 10000,
+          "score_nodes": 6636,
+          "depth": 11
+        },
+        "nomination": {
+          "uci": "h5d1",
+          "cp": -96,
+          "mate": null,
+          "pv": [
+            "h5d1",
+            "e7e5",
+            "d2d4",
+            "b8c6",
+            "f1b5",
+            "c8g4",
+            "g1e2",
+            "f8d6"
+          ],
+          "nodes": 10004,
+          "score_nodes": 7099,
+          "depth": 10
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 6,
+      "side": "black",
+      "fen": "rnbqkb1r/ppp1pQpp/5n2/3p4/8/4P3/PPPP1PPP/RNB1KBNR b KQkq - 0 3",
+      "san": "Kxf7",
+      "uci": "e8f7",
+      "legal_count": 2,
+      "alternative": "Kd7",
+      "loss_cp": 0,
+      "actual_cp": 694,
+      "alternative_cp": -230,
+      "planning": true,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "e8f7",
+          "cp": 694,
+          "mate": null,
+          "pv": [
+            "e8f7",
+            "b2b4",
+            "b8c6",
+            "g1f3",
+            "f7g8",
+            "c1a3",
+            "e7e5",
+            "b4b5"
+          ],
+          "nodes": 10001,
+          "score_nodes": 10001,
+          "depth": 15
+        },
+        "alternative": {
+          "uci": "e8d7",
+          "cp": -230,
+          "mate": null,
+          "pv": [
+            "e8d7",
+            "b2b3",
+            "b8c6",
+            "c1b2",
+            "c6b4",
+            "b1a3",
+            "d8e8",
+            "f7e8"
+          ],
+          "nodes": 10018,
+          "score_nodes": 10018,
+          "depth": 13
+        },
+        "nomination": {
+          "uci": "e8d7",
+          "cp": -230,
+          "mate": null,
+          "pv": [
+            "e8d7",
+            "b2b3",
+            "b8c6",
+            "c1b2",
+            "c6b4",
+            "b1a3",
+            "d8e8",
+            "f7e8"
+          ],
+          "nodes": 10018,
+          "score_nodes": 10018,
+          "depth": 13
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 7,
+      "side": "white",
+      "fen": "rnbq1b1r/ppp1pkpp/5n2/3p4/8/4P3/PPPP1PPP/RNB1KBNR w KQ - 0 4",
+      "san": "Nf3",
+      "uci": "g1f3",
+      "legal_count": 27,
+      "alternative": "b4",
+      "loss_cp": 7,
+      "actual_cp": -709,
+      "alternative_cp": -702,
+      "planning": false,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "g1f3",
+          "cp": -709,
+          "mate": null,
+          "pv": [
+            "g1f3",
+            "f7g8",
+            "b2b3",
+            "h7h5",
+            "c1b2",
+            "b8c6",
+            "f1d3",
+            "e7e5"
+          ],
+          "nodes": 10000,
+          "score_nodes": 10000,
+          "depth": 14
+        },
+        "alternative": {
+          "uci": "b2b4",
+          "cp": -702,
+          "mate": null,
+          "pv": [
+            "b2b4",
+            "b8c6",
+            "c1a3",
+            "e7e5",
+            "g1f3",
+            "f7g8",
+            "b4b5",
+            "c6a5"
+          ],
+          "nodes": 10011,
+          "score_nodes": 10011,
+          "depth": 15
+        },
+        "nomination": {
+          "uci": "b2b4",
+          "cp": -689,
+          "mate": null,
+          "pv": [
+            "b2b4",
+            "f7g8",
+            "g1f3",
+            "h7h5",
+            "c1b2",
+            "b8c6",
+            "b4b5",
+            "c6a5"
+          ],
+          "nodes": 10003,
+          "score_nodes": 10003,
+          "depth": 15
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 8,
+      "side": "black",
+      "fen": "rnbq1b1r/ppp1pkpp/5n2/3p4/8/4PN2/PPPP1PPP/RNB1KB1R b KQ - 1 4",
+      "san": "Nc6",
+      "uci": "b8c6",
+      "legal_count": 35,
+      "alternative": "e5",
+      "loss_cp": 0,
+      "actual_cp": 695,
+      "alternative_cp": 672,
+      "planning": true,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "b8c6",
+          "cp": 695,
+          "mate": null,
+          "pv": [
+            "b8c6",
+            "c2c4",
+            "e7e6",
+            "b2b3",
+            "f7g8",
+            "c1b2",
+            "a8b8",
+            "b1c3"
+          ],
+          "nodes": 10009,
+          "score_nodes": 10009,
+          "depth": 15
+        },
+        "alternative": {
+          "uci": "e7e5",
+          "cp": 672,
+          "mate": null,
+          "pv": [
+            "e7e5",
+            "f3e5",
+            "f7g8",
+            "b2b3",
+            "b8c6",
+            "e5c6",
+            "b7c6",
+            "f1d3"
+          ],
+          "nodes": 10008,
+          "score_nodes": 10008,
+          "depth": 14
+        },
+        "nomination": {
+          "uci": "e7e5",
+          "cp": 642,
+          "mate": null,
+          "pv": [
+            "e7e5",
+            "b1c3",
+            "e5e4",
+            "c3d5",
+            "f6d5",
+            "f1c4",
+            "e4f3",
+            "g2f3"
+          ],
+          "nodes": 10001,
+          "score_nodes": 10001,
+          "depth": 15
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 9,
+      "side": "white",
+      "fen": "r1bq1b1r/ppp1pkpp/2n2n2/3p4/8/4PN2/PPPP1PPP/RNB1KB1R w KQ - 2 5",
+      "san": "Ne5+",
+      "uci": "f3e5",
+      "legal_count": 28,
+      "alternative": "c4",
+      "loss_cp": 105,
+      "actual_cp": -802,
+      "alternative_cp": -697,
+      "planning": false,
+      "memory": null,
+      "counterfactual": false,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "f3e5",
+          "cp": -802,
+          "mate": null,
+          "pv": [
+            "f3e5",
+            "c6e5",
+            "b2b3",
+            "e5g6",
+            "c1b2",
+            "e7e5",
+            "f2f3",
+            "e5e4"
+          ],
+          "nodes": 10006,
+          "score_nodes": 10006,
+          "depth": 15
+        },
+        "alternative": {
+          "uci": "c2c4",
+          "cp": -697,
+          "mate": null,
+          "pv": [
+            "c2c4",
+            "e7e6",
+            "b1c3",
+            "f7g8",
+            "f1d3",
+            "a8b8",
+            "c4d5",
+            "e6d5"
+          ],
+          "nodes": 10001,
+          "score_nodes": 10001,
+          "depth": 16
+        },
+        "nomination": {
+          "uci": "c2c4",
+          "cp": -701,
+          "mate": null,
+          "pv": [
+            "c2c4",
+            "d5d4",
+            "c4c5",
+            "f7g8",
+            "f3d4",
+            "c6d4",
+            "e3d4",
+            "d8d4"
+          ],
+          "nodes": 10012,
+          "score_nodes": 10012,
+          "depth": 15
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 10,
+      "side": "black",
+      "fen": "r1bq1b1r/ppp1pkpp/2n2n2/3pN3/8/4P3/PPPP1PPP/RNB1KB1R b KQ - 3 5",
+      "san": "Nxe5",
+      "uci": "c6e5",
+      "legal_count": 4,
+      "alternative": "Kg8",
+      "loss_cp": 0,
+      "actual_cp": 811,
+      "alternative_cp": 724,
+      "planning": true,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "c6e5",
+          "cp": 811,
+          "mate": null,
+          "pv": [
+            "c6e5",
+            "d2d4",
+            "e5g4",
+            "f2f4",
+            "g4h6",
+            "f1d3",
+            "g7g6",
+            "a2a3"
+          ],
+          "nodes": 10012,
+          "score_nodes": 10012,
+          "depth": 15
+        },
+        "alternative": {
+          "uci": "f7g8",
+          "cp": 724,
+          "mate": null,
+          "pv": [
+            "f7g8",
+            "e5c6",
+            "b7c6",
+            "f2f4",
+            "d8e8",
+            "b2b3",
+            "h7h5",
+            "c1b2"
+          ],
+          "nodes": 10008,
+          "score_nodes": 10008,
+          "depth": 15
+        },
+        "nomination": {
+          "uci": "f7g8",
+          "cp": 736,
+          "mate": null,
+          "pv": [
+            "f7g8",
+            "d2d4",
+            "d8e8",
+            "b1d2",
+            "h7h5",
+            "f1d3",
+            "c6e5",
+            "d4e5"
+          ],
+          "nodes": 10000,
+          "score_nodes": 10000,
+          "depth": 15
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 11,
+      "side": "white",
+      "fen": "r1bq1b1r/ppp1pkpp/5n2/3pn3/8/4P3/PPPP1PPP/RNB1KB1R w KQ - 0 6",
+      "san": "Ba6",
+      "uci": "f1a6",
+      "legal_count": 25,
+      "alternative": "h3",
+      "loss_cp": 98,
+      "actual_cp": -937,
+      "alternative_cp": -839,
+      "planning": false,
+      "memory": null,
+      "counterfactual": false,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "f1a6",
+          "cp": -937,
+          "mate": null,
+          "pv": [
+            "f1a6",
+            "b7a6",
+            "b2b3",
+            "e5c6",
+            "c1b2",
+            "d8d7",
+            "h1f1",
+            "a8b8"
+          ],
+          "nodes": 10002,
+          "score_nodes": 10002,
+          "depth": 15
+        },
+        "alternative": {
+          "uci": "h2h3",
+          "cp": -839,
+          "mate": null,
+          "pv": [
+            "h2h3",
+            "e5c6",
+            "b1c3",
+            "e7e5",
+            "b2b3",
+            "g7g6",
+            "c1b2",
+            "g6g5"
+          ],
+          "nodes": 10006,
+          "score_nodes": 10006,
+          "depth": 15
+        },
+        "nomination": {
+          "uci": "h2h3",
+          "cp": -831,
+          "mate": null,
+          "pv": [
+            "h2h3",
+            "g7g5",
+            "b1c3",
+            "e5c6",
+            "e3e4",
+            "c6d4"
+          ],
+          "nodes": 10005,
+          "score_nodes": 10005,
+          "depth": 15
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 12,
+      "side": "black",
+      "fen": "r1bq1b1r/ppp1pkpp/B4n2/3pn3/8/4P3/PPPP1PPP/RNB1K2R b KQ - 1 6",
+      "san": "bxa6",
+      "uci": "b7a6",
+      "legal_count": 38,
+      "alternative": "Nc6",
+      "loss_cp": 0,
+      "actual_cp": 940,
+      "alternative_cp": 886,
+      "planning": true,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "b7a6",
+          "cp": 940,
+          "mate": null,
+          "pv": [
+            "b7a6",
+            "b2b3",
+            "h8g8",
+            "c1b2",
+            "e5g6",
+            "b2f6",
+            "g7f6",
+            "f2f4"
+          ],
+          "nodes": 10005,
+          "score_nodes": 10005,
+          "depth": 15
+        },
+        "alternative": {
+          "uci": "e5c6",
+          "cp": 886,
+          "mate": null,
+          "pv": [
+            "e5c6",
+            "a6b5",
+            "e7e5",
+            "b1c3",
+            "g7g5",
+            "b5c6",
+            "b7c6",
+            "c3e4"
+          ],
+          "nodes": 10001,
+          "score_nodes": 10001,
+          "depth": 15
+        },
+        "nomination": {
+          "uci": "e5c6",
+          "cp": 934,
+          "mate": null,
+          "pv": [
+            "e5c6",
+            "a6b7",
+            "c8b7",
+            "f2f4",
+            "d8c8",
+            "a2a3",
+            "e7e5",
+            "f4e5"
+          ],
+          "nodes": 10007,
+          "score_nodes": 10007,
+          "depth": 15
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 13,
+      "side": "white",
+      "fen": "r1bq1b1r/p1p1pkpp/p4n2/3pn3/8/4P3/PPPP1PPP/RNB1K2R w KQ - 0 7",
+      "san": "Na3",
+      "uci": "b1a3",
+      "legal_count": 23,
+      "alternative": "f4",
+      "loss_cp": 36,
+      "actual_cp": -1023,
+      "alternative_cp": -987,
+      "planning": false,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "b1a3",
+          "cp": -1023,
+          "mate": null,
+          "pv": [
+            "b1a3",
+            "f7g8",
+            "h1f1",
+            "h7h5",
+            "d2d4",
+            "e5f7",
+            "e3e4"
+          ],
+          "nodes": 10007,
+          "score_nodes": 10007,
+          "depth": 15
+        },
+        "alternative": {
+          "uci": "f2f4",
+          "cp": -987,
+          "mate": null,
+          "pv": [
+            "f2f4",
+            "e5c6",
+            "h1f1",
+            "f7g8",
+            "b2b3",
+            "a8b8",
+            "c1b2",
+            "d8e8"
+          ],
+          "nodes": 10013,
+          "score_nodes": 10013,
+          "depth": 15
+        },
+        "nomination": {
+          "uci": "f2f4",
+          "cp": -952,
+          "mate": null,
+          "pv": [
+            "f2f4",
+            "e5g4",
+            "b2b3",
+            "a8b8",
+            "c1b2",
+            "f7g8",
+            "b2f6",
+            "g7f6"
+          ],
+          "nodes": 10002,
+          "score_nodes": 10002,
+          "depth": 16
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 14,
+      "side": "black",
+      "fen": "r1bq1b1r/p1p1pkpp/p4n2/3pn3/8/N3P3/PPPP1PPP/R1B1K2R b KQ - 1 7",
+      "san": "e6",
+      "uci": "e7e6",
+      "legal_count": 37,
+      "alternative": "Nd3+",
+      "loss_cp": 0,
+      "actual_cp": 960,
+      "alternative_cp": 923,
+      "planning": true,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "e7e6",
+          "cp": 960,
+          "mate": null,
+          "pv": [
+            "e7e6",
+            "b2b3",
+            "e5c6",
+            "c1b2",
+            "f8e7",
+            "b2f6",
+            "e7f6",
+            "f2f4"
+          ],
+          "nodes": 10005,
+          "score_nodes": 10005,
+          "depth": 16
+        },
+        "alternative": {
+          "uci": "e5d3",
+          "cp": 923,
+          "mate": null,
+          "pv": [
+            "e5d3",
+            "c2d3",
+            "e7e5",
+            "b2b3",
+            "h8g8",
+            "c1b2",
+            "f7e6",
+            "b2e5"
+          ],
+          "nodes": 10002,
+          "score_nodes": 10002,
+          "depth": 16
+        },
+        "nomination": {
+          "uci": "e5d3",
+          "cp": 901,
+          "mate": null,
+          "pv": [
+            "e5d3",
+            "c2d3",
+            "h8g8",
+            "g2g4",
+            "c8g4",
+            "f2f3",
+            "g4f3",
+            "h1g1"
+          ],
+          "nodes": 10005,
+          "score_nodes": 10005,
+          "depth": 16
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 15,
+      "side": "white",
+      "fen": "r1bq1b1r/p1p2kpp/p3pn2/3pn3/8/N3P3/PPPP1PPP/R1B1K2R w KQ - 0 8",
+      "san": "Nb1",
+      "uci": "a3b1",
+      "legal_count": 23,
+      "alternative": "b3",
+      "loss_cp": 0,
+      "actual_cp": -1001,
+      "alternative_cp": -1003,
+      "planning": null,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "a3b1",
+          "cp": -1001,
+          "mate": null,
+          "pv": [
+            "a3b1",
+            "e5c6",
+            "b2b3",
+            "e6e5",
+            "f2f4",
+            "e5f4",
+            "e3f4"
+          ],
+          "nodes": 10006,
+          "score_nodes": 10006,
+          "depth": 16
+        },
+        "alternative": {
+          "uci": "b2b3",
+          "cp": -1003,
+          "mate": null,
+          "pv": [
+            "b2b3",
+            "f8d6",
+            "c1b2",
+            "f7e7",
+            "f2f4",
+            "e5c6",
+            "h1f1",
+            "d8g8"
+          ],
+          "nodes": 10002,
+          "score_nodes": 10002,
+          "depth": 15
+        },
+        "nomination": {
+          "uci": "b2b3",
+          "cp": -995,
+          "mate": null,
+          "pv": [
+            "b2b3",
+            "e5c6",
+            "f2f4",
+            "f8e7",
+            "c1b2",
+            "h7h5",
+            "b2f6",
+            "e7f6"
+          ],
+          "nodes": 10012,
+          "score_nodes": 10012,
+          "depth": 15
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 16,
+      "side": "black",
+      "fen": "r1bq1b1r/p1p2kpp/p3pn2/3pn3/8/4P3/PPPP1PPP/RNB1K2R b KQ - 1 8",
+      "san": "Ne4",
+      "uci": "f6e4",
+      "legal_count": 38,
+      "alternative": "Nd3+",
+      "loss_cp": 0,
+      "actual_cp": 956,
+      "alternative_cp": 915,
+      "planning": true,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "f6e4",
+          "cp": 956,
+          "mate": null,
+          "pv": [
+            "f6e4",
+            "b1c3",
+            "e4f6",
+            "f2f4",
+            "e5c6",
+            "h1f1",
+            "f8e7",
+            "b2b3"
+          ],
+          "nodes": 10008,
+          "score_nodes": 10008,
+          "depth": 16
+        },
+        "alternative": {
+          "uci": "e5d3",
+          "cp": 915,
+          "mate": null,
+          "pv": [
+            "e5d3",
+            "c2d3",
+            "e6e5",
+            "b1c3",
+            "f8d6",
+            "b2b3",
+            "h8f8",
+            "h1f1"
+          ],
+          "nodes": 10006,
+          "score_nodes": 10006,
+          "depth": 15
+        },
+        "nomination": {
+          "uci": "e5d3",
+          "cp": 936,
+          "mate": null,
+          "pv": [
+            "e5d3",
+            "c2d3",
+            "f8d6",
+            "b1c3",
+            "d8d7",
+            "b2b3",
+            "h8f8",
+            "c1b2"
+          ],
+          "nodes": 10006,
+          "score_nodes": 10006,
+          "depth": 16
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 17,
+      "side": "white",
+      "fen": "r1bq1b1r/p1p2kpp/p3p3/3pn3/4n3/4P3/PPPP1PPP/RNB1K2R w KQ - 2 9",
+      "san": "g3",
+      "uci": "g2g3",
+      "legal_count": 22,
+      "alternative": "b3",
+      "loss_cp": 40,
+      "actual_cp": -996,
+      "alternative_cp": -956,
+      "planning": null,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "g2g3",
+          "cp": -996,
+          "mate": null,
+          "pv": [
+            "g2g3",
+            "e4f6",
+            "f2f4",
+            "e5c6",
+            "d2d3",
+            "a8b8",
+            "b1d2",
+            "f7g8"
+          ],
+          "nodes": 10007,
+          "score_nodes": 10007,
+          "depth": 15
+        },
+        "alternative": {
+          "uci": "b2b3",
+          "cp": -956,
+          "mate": null,
+          "pv": [
+            "b2b3",
+            "f7e7",
+            "c1b2",
+            "e5g6",
+            "b1c3",
+            "e4c3",
+            "b2c3",
+            "e7d7"
+          ],
+          "nodes": 10000,
+          "score_nodes": 10000,
+          "depth": 15
+        },
+        "nomination": {
+          "uci": "b2b3",
+          "cp": -963,
+          "mate": null,
+          "pv": [
+            "b2b3",
+            "f8e7",
+            "c1b2",
+            "e5c6",
+            "h1f1",
+            "h8g8",
+            "f2f3",
+            "e4f6"
+          ],
+          "nodes": 10008,
+          "score_nodes": 10008,
+          "depth": 15
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 18,
+      "side": "black",
+      "fen": "r1bq1b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP1P1P/RNB1K2R b KQ - 0 9",
+      "san": "Qf6",
+      "uci": "d8f6",
+      "legal_count": 44,
+      "alternative": "Nf3+",
+      "loss_cp": 38,
+      "actual_cp": 963,
+      "alternative_cp": 1001,
+      "planning": true,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "d8f6",
+          "cp": 963,
+          "mate": null,
+          "pv": [
+            "d8f6",
+            "f2f4",
+            "e5c6",
+            "h1f1",
+            "h7h5",
+            "d2d3",
+            "e4d6",
+            "a2a3"
+          ],
+          "nodes": 10000,
+          "score_nodes": 10000,
+          "depth": 16
+        },
+        "alternative": {
+          "uci": "e5f3",
+          "cp": 1001,
+          "mate": null,
+          "pv": [
+            "e5f3",
+            "e1e2",
+            "e4f6",
+            "d2d3",
+            "e6e5",
+            "b1d2",
+            "f3d2",
+            "f2f4"
+          ],
+          "nodes": 10005,
+          "score_nodes": 10005,
+          "depth": 15
+        },
+        "nomination": {
+          "uci": "e5f3",
+          "cp": 996,
+          "mate": null,
+          "pv": [
+            "e5f3",
+            "e1d1",
+            "f3e5",
+            "d2d4",
+            "e5c6",
+            "c1d2",
+            "e4f6",
+            "d1c1"
+          ],
+          "nodes": 10005,
+          "score_nodes": 10005,
+          "depth": 15
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 19,
+      "side": "white",
+      "fen": "r1b2b1r/p1p2kpp/p3pq2/3pn3/4n3/4P1P1/PPPP1P1P/RNB1K2R w KQ - 1 10",
+      "san": "Rg1",
+      "uci": "h1g1",
+      "legal_count": 21,
+      "alternative": "f4",
+      "loss_cp": 9013,
+      "actual_cp": -10000,
+      "alternative_cp": -987,
+      "planning": null,
+      "memory": null,
+      "counterfactual": false,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "h1g1",
+          "cp": -10000,
+          "mate": -4,
+          "pv": [
+            "h1g1",
+            "f6f2",
+            "e1d1",
+            "f2g1",
+            "d1e2",
+            "g1f2",
+            "e2d1",
+            "f2f1"
+          ],
+          "nodes": 8811,
+          "score_nodes": 8811,
+          "depth": 28
+        },
+        "alternative": {
+          "uci": "f2f4",
+          "cp": -987,
+          "mate": null,
+          "pv": [
+            "f2f4",
+            "e5f3",
+            "e1e2",
+            "e6e5",
+            "e2f3",
+            "f8e7",
+            "f3e2",
+            "c8g4"
+          ],
+          "nodes": 10005,
+          "score_nodes": 10005,
+          "depth": 14
+        },
+        "nomination": {
+          "uci": "f2f4",
+          "cp": -1011,
+          "mate": null,
+          "pv": [
+            "f2f4",
+            "e5f3",
+            "e1e2",
+            "f3h2",
+            "d2d4",
+            "f6g6",
+            "h1h2",
+            "c7c5"
+          ],
+          "nodes": 10009,
+          "score_nodes": 10009,
+          "depth": 14
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 20,
+      "side": "black",
+      "fen": "r1b2b1r/p1p2kpp/p3pq2/3pn3/4n3/4P1P1/PPPP1P1P/RNB1K1R1 b Q - 2 10",
+      "san": "Qxf2+",
+      "uci": "f6f2",
+      "legal_count": 45,
+      "alternative": "Nf3+",
+      "loss_cp": 0,
+      "actual_cp": 10000,
+      "alternative_cp": 1106,
+      "planning": true,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "f6f2",
+          "cp": 10000,
+          "mate": 4,
+          "pv": [
+            "f6f2",
+            "e1d1",
+            "f2g1",
+            "d1e2",
+            "g1f2",
+            "e2d1",
+            "f2f1"
+          ],
+          "nodes": 10003,
+          "score_nodes": 10003,
+          "depth": 31
+        },
+        "alternative": {
+          "uci": "e5f3",
+          "cp": 1106,
+          "mate": null,
+          "pv": [
+            "e5f3",
+            "e1d1",
+            "f3g1",
+            "f2f4",
+            "f6f5",
+            "d1e1",
+            "f5h5",
+            "g3g4"
+          ],
+          "nodes": 10013,
+          "score_nodes": 10013,
+          "depth": 15
+        },
+        "nomination": {
+          "uci": "e5f3",
+          "cp": 1053,
+          "mate": null,
+          "pv": [
+            "e5f3",
+            "e1d1",
+            "e6e5",
+            "g1f1",
+            "e4c5",
+            "h2h3",
+            "f3h2",
+            "f1h1"
+          ],
+          "nodes": 10000,
+          "score_nodes": 10000,
+          "depth": 13
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 21,
+      "side": "white",
+      "fen": "r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP1q1P/RNB1K1R1 w Q - 0 11",
+      "san": "Kd1",
+      "uci": "e1d1",
+      "legal_count": 1,
+      "alternative": null,
+      "loss_cp": null,
+      "actual_cp": null,
+      "alternative_cp": null,
+      "planning": null,
+      "memory": null,
+      "counterfactual": null,
+      "recovery": null
+    },
+    {
+      "ply": 22,
+      "side": "black",
+      "fen": "r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP1q1P/RNBK2R1 b - - 1 11",
+      "san": "Qxg1+",
+      "uci": "f2g1",
+      "legal_count": 49,
+      "alternative": "Qf3+",
+      "loss_cp": 0,
+      "actual_cp": 10000,
+      "alternative_cp": 10000,
+      "planning": null,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "f2g1",
+          "cp": 10000,
+          "mate": 3,
+          "pv": [
+            "f2g1",
+            "d1e2",
+            "g1f2",
+            "e2d1",
+            "f2f1"
+          ],
+          "nodes": 10001,
+          "score_nodes": 10001,
+          "depth": 145
+        },
+        "alternative": {
+          "uci": "f2f3",
+          "cp": 10000,
+          "mate": 5,
+          "pv": [
+            "f2f3",
+            "d1e1",
+            "f3f2",
+            "e1d1",
+            "f2g1",
+            "d1e2",
+            "g1f2",
+            "e2d1"
+          ],
+          "nodes": 10004,
+          "score_nodes": 10004,
+          "depth": 21
+        },
+        "nomination": {
+          "uci": "f2f3",
+          "cp": 10000,
+          "mate": 5,
+          "pv": [
+            "f2f3",
+            "d1e1",
+            "f3f2",
+            "e1d1",
+            "f2g1",
+            "d1e2",
+            "g1f2",
+            "e2d1"
+          ],
+          "nodes": 10010,
+          "score_nodes": 10010,
+          "depth": 20
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 23,
+      "side": "white",
+      "fen": "r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP3P/RNBK2q1 w - - 0 12",
+      "san": "Ke2",
+      "uci": "d1e2",
+      "legal_count": 1,
+      "alternative": null,
+      "loss_cp": null,
+      "actual_cp": null,
+      "alternative_cp": null,
+      "planning": null,
+      "memory": null,
+      "counterfactual": null,
+      "recovery": null
+    },
+    {
+      "ply": 24,
+      "side": "black",
+      "fen": "r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPPK2P/RNB3q1 b - - 1 12",
+      "san": "Qf2+",
+      "uci": "g1f2",
+      "legal_count": 47,
+      "alternative": "Qxh2+",
+      "loss_cp": 0,
+      "actual_cp": 10000,
+      "alternative_cp": 10000,
+      "planning": null,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "g1f2",
+          "cp": 10000,
+          "mate": 2,
+          "pv": [
+            "g1f2",
+            "e2d1",
+            "f2f1"
+          ],
+          "nodes": 744,
+          "score_nodes": 744,
+          "depth": 245
+        },
+        "alternative": {
+          "uci": "g1h2",
+          "cp": 10000,
+          "mate": 3,
+          "pv": [
+            "g1h2",
+            "e2d1",
+            "h2g1",
+            "d1e2",
+            "e4g3"
+          ],
+          "nodes": 10005,
+          "score_nodes": 10005,
+          "depth": 136
+        },
+        "nomination": {
+          "uci": "g1h2",
+          "cp": 10000,
+          "mate": 3,
+          "pv": [
+            "g1h2",
+            "e2d1",
+            "h2g1",
+            "d1e2",
+            "e4g3"
+          ],
+          "nodes": 10006,
+          "score_nodes": 10006,
+          "depth": 30
+        }
+      },
+      "previous_ply": null
+    },
+    {
+      "ply": 25,
+      "side": "white",
+      "fen": "r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPPKq1P/RNB5 w - - 2 13",
+      "san": "Kd1",
+      "uci": "e2d1",
+      "legal_count": 1,
+      "alternative": null,
+      "loss_cp": null,
+      "actual_cp": null,
+      "alternative_cp": null,
+      "planning": null,
+      "memory": null,
+      "counterfactual": null,
+      "recovery": null
+    },
+    {
+      "ply": 26,
+      "side": "black",
+      "fen": "r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP1q1P/RNBK4 b - - 3 13",
+      "san": "Qf1#",
+      "uci": "f2f1",
+      "legal_count": 49,
+      "alternative": "Nc3+",
+      "loss_cp": 0,
+      "actual_cp": 10000,
+      "alternative_cp": 10000,
+      "planning": null,
+      "memory": null,
+      "counterfactual": true,
+      "recovery": null,
+      "branches": {
+        "actual": {
+          "uci": "f2f1",
+          "cp": 10000,
+          "mate": 1,
+          "pv": [
+            "f2f1"
+          ],
+          "nodes": 0,
+          "depth": 0,
+          "score_nodes": 0,
+          "terminal": "checkmate"
+        },
+        "alternative": {
+          "uci": "e4c3",
+          "cp": 10000,
+          "mate": 3,
+          "pv": [
+            "e4c3",
+            "d2c3",
+            "f2f1",
+            "d1d2",
+            "e5f3"
+          ],
+          "nodes": 10006,
+          "score_nodes": 10006,
+          "depth": 156
+        },
+        "nomination": {
+          "uci": "e4c3",
+          "cp": 10000,
+          "mate": 3,
+          "pv": [
+            "e4c3",
+            "d2c3",
+            "f2f1",
+            "d1d2",
+            "e5f3"
+          ],
+          "nodes": 10000,
+          "score_nodes": 10000,
+          "depth": 28
+        }
+      },
+      "previous_ply": null
+    }
+  ]
+}

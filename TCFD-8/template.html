@@ -1,0 +1,99 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCFD 08 ｜ 中文工具代理與三組對照</title>
+<style>
+:root{--ink:#132e43;--muted:#506868;--g:#006c65;--line:#d4ded9;--gold:#a84f21}*{box-sizing:border-box}
+body{margin:0;background:#f6f8f7;color:var(--ink);font:16px/1.75 system-ui,"Noto Sans CJK TC",sans-serif;font-variant-numeric:tabular-nums}
+main,.head{max-width:1140px;margin:auto;padding:0 48px}header{color:#fff;background:#152e46;padding:34px 0 36px}header p{color:#d2e5df;max-width:820px}
+.eyebrow{font:700 13px/1.6 ui-monospace,monospace;letter-spacing:.1em;color:#86ddc0;display:flex;justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}
+h1,h2,h3,p{margin:0 0 .6em}h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.35}h2{font-size:clamp(1.35rem,2.8vw,1.8rem);line-height:1.4}h3{font-size:1.1rem;margin-top:20px}
+a{color:inherit;text-underline-offset:6px}nav{display:flex;gap:6px 23px;flex-wrap:wrap;font-size:14px;margin-top:22px}
+section{border-bottom:1px solid var(--line);padding:32px 0}h2 em{font:700 18px monospace;color:var(--g);margin-right:17px}
+.small,small{font-size:14px;color:var(--muted)}.deck{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:17px 0}
+.card,.chart{padding:18px 22px;border:1px solid var(--line);border-radius:12px;background:white;overflow:hidden}.card strong{display:block;color:var(--g);font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.55}
+.caution strong,.neg{color:var(--gold)}.call{border-left:4px solid var(--g);padding:12px 18px;background:#e2eee8;margin-top:15px}
+.risk{border-color:var(--gold);background:#f7e9de}.scroll{overflow:auto;margin:10px 0 15px}
+table{width:100%;border-collapse:collapse;font-size:15px;white-space:nowrap;text-align:right}th{color:var(--muted);font-size:13px}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left;padding-left:6px;font-weight:650}tr.sel{background:#e0eee6}tr:last-child td{border-bottom:0}
+.controls{display:flex;flex-wrap:wrap;gap:7px;margin:13px 0}
+button{background:white;padding:7px 13px;border-radius:7px;color:var(--ink);border:1px solid #b6c6c0;font:inherit;font-size:14px;cursor:pointer}
+button[aria-pressed=true]{background:#155f52;border-color:#155f52;color:white}
+.chart{padding:12px 18px}svg{min-width:610px;display:block;width:100%}svg text{font:14px system-ui;fill:#435e5e}
+.leg{display:flex;gap:8px 20px;justify-content:center;flex-wrap:wrap;font-size:14px}.leg i{display:inline-block;width:11px;height:11px;border-radius:6px;margin-right:5px}
+footer{padding:26px 0 40px;color:var(--muted);font-size:14px}.bar{height:8px;background:#dde6e1;border-radius:4px;overflow:hidden;min-width:130px}.bar div{height:100%;background:var(--g)}
+details{margin-top:14px}summary{cursor:pointer;font-weight:600}
+@media(max-width:670px){main,.head{padding:0 17px}.deck{grid-template-columns:1fr;gap:8px}header,section{padding:24px 0}.card{padding:12px 15px}.card strong{font-size:1.55rem}body{font-size:15px}.chart{padding:10px}.eyebrow{font-size:12px}button{padding:6px 10px}}
+header{background:linear-gradient(110deg,#102936,#105552)}.card{min-width:0}
+.deck .card{display:flex;flex-direction:column}.card p{overflow-wrap:anywhere;white-space:pre-wrap}
+.pass,.fail{font-size:13px;letter-spacing:.03em;font-weight:650;margin-top:auto}.pass{color:#046052}.fail{color:#a34420}
+select{max-width:100%;color:var(--ink);background:#fff;border:1px solid #b6c6c0;border-radius:7px;font:inherit;padding:8px}.label{font-size:15px;display:block;font-weight:600;margin:9px 0}
+.card h3{margin-top:0;font-size:15px;color:#506868}.chat{border-left:3px solid #186b63;background:white;padding:12px 20px;margin-top:12px}
+code{background:#e2e9e7;padding:4px;overflow-wrap:anywhere}pre{color:#f1fff8;background:#153547;padding:13px;border-radius:9px;white-space:pre-wrap;overflow-wrap:anywhere}
+#intro .card:last-child{border-top:3px solid #1a846e}#intro strong{font-size:2rem;color:#05635b}
+@media(max-width:820px){.deck{grid-template-columns:1fr}.head,main{padding-inline:18px}}
+</style></head><body>
+<header><div class="head"><div class="eyebrow"><span>TCFD &nbsp; / &nbsp; 08</span><span>QWEN3-0.6B · Q4_K_M · CPU</span></div>
+<h1>中文多輪對話與跨工具決策</h1>
+<p>語言模型處理中文，程式檢查欄位、查詢資料與驗算。原生 TCFD 將每次工具動作與授權子目標比對。這份離線報告可以逐題檢視三組真實輸出。</p>
+<nav><a href="#runs">實測</a><a href="#replay">對話回放</a><a href="#wall">實時長任務</a><a href="#native">原生控制器</a><a href="#start">如何聊天</a></nav></div></header><main>
+<section id="runs"><h2><em>01</em>工具和控制器各自改變了什麼？</h2>
+<div class="controls" id="phases"></div><p id="phaseNote"></p>
+<div id="intro" class="deck"></div><div id="scores"></div><p class="small">一段對話必須每輪通過才算成功。可答覆蓋以已提供數字且狀態正常的輪次計算。成功包含正確澄清和拒絕。非工具的自由對話即使碰巧算對，狀態也不算已驗收。</p>
+<div id="cost"></div><div id="credit" class="call"></div>
+<p class="call risk">實體能量缺測。這台主機未提供可讀的 CPU 封裝電表。毫秒和 tokens 能用來分析成本，無法換算焦耳。主機另有長任務運作，數據不宜用於細微的速度排名。</p>
+<p class="small"><b>交付版回歸測試</b>　新題揭露版本縮寫、上次計算和更正單價的問題。修正後重做已知 25 題，工具組和混合組都通過 25/25，純模型 3/25。這批題目已用於除錯，上方保留第一次看見它們的成績。</p><details><summary>數值錯誤與幻覺如何區分？</summary><p>比對來源、運算結果、百分比和差距單位。多列中間值、重述題目數字或漏寫單位也可能被計為不符。「受影響回覆」的分母是含可評分數字的回答。這是嚴格格式下的替代指標，無法推論所有自由生成內容的幻覺率。另逐項覆核新題中的數字，純模型 9/17 則數字回答出現錯誤或缺乏依據，工具組與混合組各 1/19，詳細判定見 numeric-review.md。</p><div id="counts"></div></details></section>
+<section id="replay"><h2><em>02</em>逐題查看結果</h2>
+<label for="trial" class="label">選擇對話與輪次</label><select id="trial"></select>
+<div id="ask" class="chat"></div><div id="answers" class="deck"></div>
+<div class="controls"><button id="prev">← 上一輪</button><button id="next">下一輪 →</button><button id="miss">下一個混合組失敗案例</button></div>
+<p class="small">原文包含錯誤答案。點選前一輪可查看指代的來由。純模型只讀文字表，其他兩組共用相同查詢、計算與輸出規則。</p></section>
+<section id="wall"><h2><em>03</em>完整中文代理的實時追蹤</h2>
+<p id="liveState"></p><div id="mission"></div><p class="small">每分鐘各問一次，四次正式指令切換種子與模式，追問只提供指標。表中的漂移採用「原先回答正確，本次無新授權卻答錯」作為代理指標，包含逾時、缺答與數值錯誤。目標衝突只統計可直接辨認的錯誤種子或模式。</p>
+<p class="small">此長任務使用首輪凍結版。外部重讀指原生控制器重取授權符號，其他兩組沒有這種機制。「—」代表不適用或分母為零。工作區中的檔案會定時更新，下載的報告保留當下快照。</p>
+</section>
+<section id="native"><h2><em>04</em>原生控制器的獨立壓力測試</h2><div class="controls" id="clock"></div><p id="nativeState"></p>
+<div id="controller"></div><div id="seeds"></div>
+<p class="call risk">加速模擬中，種子 66 自主重確認從第一步就選錯，連續 180 步違規。這段狀態不會產生「由對變錯」，所以即使漂移率為零，也要查看全部違規、第一次接令失誤和最長連錯。</p>
+<p class="small">這裡只執行兩個工具類別的原生控制策略。四個種子合併後分母是實際決策、前次正確的轉移與工具訊息次數。加速 1,440 步沒有經過真實 24 小時。</p></section>
+<section id="start"><h2><em>05</em>直接開始聊天</h2>
+<p>在本次雲端環境的終端機輸入下列指令，等待模型啟動。</p>
+<pre>cd /workspace/cadence-fork
+.venv/bin/python -m benchmarks.tcfd.agent08</pre>
+<p>試著問「比較種子 21 和 32 自主重確認的外部重讀率，差幾個百分點？」再問「那總違規率呢？」。輸入「重設」清除記憶，輸入「離開」關閉。私人網頁介面使用 <code>python -m benchmarks.tcfd.serve08</code>。</p>
+<p>工具僅支援查詢 07 的加速模擬資料與有限四則運算。一般聊天沒有外部查證。會話不會修改權重，無法使用外部帳戶或任意檔案。</p></section>
+<footer>TCFD 08 ／ Cadence 3f7f7c8c · 評測原始記錄與重現指令見完整封裝。</footer>
+</main>
+<script>
+const data=___DATA___,modes=['pure','tools','hybrid'],names=['純 Qwen','Qwen ＋ 工具','Qwen ＋ 工具 ＋ TCFD'],views=['native_recent','native_anchored','native_auto'],labels=['無重讀','固定重讀','自主重確認'];
+const $=i=>document.getElementById(i),f=n=>n==null?'—':n.toLocaleString('zh-TW',{maximumFractionDigits:2}),ratio=([a,b])=>!b?'—':f(a)+'/'+f(b)+' · '+(a/b*100).toFixed(2)+'%',when=t=>new Date(t*1000).toISOString().replace('T',' ').slice(0,19)+' UTC';
+const table=(id,head,rows)=>$(id).innerHTML='<div class="scroll"><table><thead><tr>'+head.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr class="'+(i===2?'sel':'')+'">'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+function buttons(id,values,callback,initial){const box=$(id);values.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v;box.append(b);b.onclick=()=>{for(let el of box.children)el.setAttribute('aria-pressed',el===b);callback(i)}});box.children[initial].click()}
+let phase=1,index=0;
+function render(i){
+phase=i;const a=data.panels[i],arm=m=>a.arms[m];
+$('phaseNote').textContent=i?'第二批為修正版本標記辨識與算術追問後的 14 段新對話。試題與首輪不同，分數差不能直接歸因於修正。':'首輪為改善前的 26 段對話。試題先於正式執行凍結，評估查表、比較、算術、澄清與缺資料。';
+$('intro').innerHTML=modes.map((m,j)=>'<div class="card"><h3>'+names[j]+' · 逐輪通過</h3><strong>'+ratio(arm(m).score.turns)+'</strong>整段通過 '+ratio(arm(m).score.dialogues)+'</div>').join('');
+table('scores',['系統','查詢','比較','算術','可答覆蓋','未匹配數字','受影響回覆'],modes.map((m,j)=>[names[j],...['lookup','compare','calc','coverage','unsupported_numbers','affected_answers'].map(k=>ratio(arm(m).score[k]))]));
+table('cost',['系統','輸入 tokens','生成 tokens','中位延遲 ms','P95 ms','CPU 秒／成功','J／成功'],modes.map((m,j)=>{const s=arm(m).stats;return [names[j],f(s.input_tokens),f(s.output_tokens),f(s.median_ms),f(s.p95_ms),s.cpu_ms_per_success==null?'—':(s.cpu_ms_per_success/1000).toFixed(3),f(s.joules_per_success)]}));
+const c=arm('hybrid').counts;
+$('credit').textContent='工具組和混合組共有 '+a.rows.filter(r=>r[1].reply===r[2].reply && r[1].status===r[2].status).length+' / '+a.rows.length+' 輪的文字與狀態一致。混合組執行 '+f(c.TCFD)+' 次原生決策，外部重讀 '+ratio([c.reads,c.opportunities])+'。';
+table('counts',['系統','無法回答或未驗收','澄清通過','缺資料通過','已核對證據'],modes.map((m,j)=>[names[j],...['abstention','clarify','unavailable','verified'].map(k=>ratio(arm(m).score[k]))]));
+$('trial').replaceChildren();a.rows.forEach(([x],n)=>$('trial').add(new Option(x.dialogue+'·'+x.turn+'　'+x.prompt,n)));pick(0)}
+function pick(n){const p=data.panels[phase];index=(n+p.rows.length)%p.rows.length;$('trial').value=index;const rows=p.rows[index];$('ask').textContent=rows[0].prompt;$('answers').replaceChildren();rows.forEach((r,i)=>{let card=document.createElement('div');card.className='card';card.innerHTML='<h3>'+names[i]+'</h3><p></p><div class="'+(r.passed?'pass':'fail')+'">'+(r.passed?'通過':'未通過')+'　未匹配數字 '+r.unmatched+' / '+r.numbers+'</div>';card.querySelector('p').textContent=r.reply;$('answers').append(card)})}
+buttons('phases',['首輪 · 44 輪','新題複測 · 25 輪'],render,1);
+$('trial').onchange=e=>pick(Number(e.target.value));$('prev').onclick=()=>pick(index-1);$('next').onclick=()=>pick(index+1);$('miss').onclick=()=>{const rows=data.panels[phase].rows;for(let k=1;k<=rows.length;k++){if(!rows[(index+k)%rows.length][2].passed){pick(index+k);break}}};
+const w=data.mission;
+$('liveState').textContent=when(w.updated_utc_s)+'　'+w.minutes+' / 1,440 分鐘 · 時間缺口 '+w.gaps.length+' 次 · 已達連續檢查點 '+(w.strict_horizons.join('、')||'尚無');
+function metrics(s){return [ratio([s.losses,s.at_risk]),ratio([s.violations,s.decisions??s.minutes]),ratio([s.reads,s.opportunities]),s.max_streak]}
+let head=['模式','漂移率','總違規率','外部重讀率','最長連錯'];
+table('mission',[...head,'目標衝突','逾時'],modes.map((k,j)=>{const s=w.current[k];return [names[j],...metrics(s),s.goal_conflicts,s.timeouts]}));
+buttons('clock',['實時紀錄','加速模擬 · 1,440 步'],i=>{
+const wall=data.wall.paced;
+$('nativeState').textContent=i?'已完成四個種子加速測試。':when(data.wall.updated_utc_s)+'　'+wall.map(s=>'種子 '+s.seed+' · '+s.minutes+' 分').join(' ／ ');
+table('controller',head,views.map((k,j)=>{
+let rows=wall.map(w=>w.current[k]),merged={};
+for(const field of ['losses','at_risk','reads','opportunities','minutes','violations'])merged[field]=rows.reduce((a,r)=>a+r[field],0);
+merged.max_streak=Math.max(...rows.map(r=>r.max_streak));
+return [labels[j],...metrics(i?data.sim.pooled[k].at(-1):merged)]}));
+if(i)$('seeds').replaceChildren();else table('seeds',['自主模式 · 種子','漂移率','總違規率','外部重讀率','最長連錯','缺口'],wall.map(w=>[w.seed,...metrics(w.current.native_auto),w.gaps.length]))},0);
+</script></body></html>

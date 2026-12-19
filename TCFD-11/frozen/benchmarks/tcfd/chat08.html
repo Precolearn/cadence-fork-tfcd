@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>TCFD 08 · 本機對話</title>
+<link rel="icon" href="data:,">
+<style nonce="{{nonce}}">
+:root {
+  --ink:#142e36; --sub:#526a70; --line:#d7e1df; --green:#006859; --bg:#f7f9f7;
+  --mint:#e1f2ea; --copper:#995122; --cream:#fdf0dc;
+}
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+body {
+  margin:0; color:var(--ink); background:var(--bg);
+  font:16px/1.7 system-ui,"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;
+  display:flex; flex-direction:column; height:100vh; height:100dvh
+}
+h1,h2,p { margin:0 }
+button,textarea { color:inherit; font:inherit }
+button { padding:0; background:none; border:none; cursor:pointer }
+button:focus-visible,summary:focus-visible { outline:3px solid #23937c; outline-offset:3px }
+button:disabled { opacity:.5; cursor:default }
+svg { display:block; flex:none; fill:none; stroke:currentColor; stroke-width:1.7;
+  stroke-linecap:round; stroke-linejoin:round }
+header,.brand,.right,.reset,.state,.cards,.tag,.actions,.bar,.send,h2,.dots {
+  display:flex; align-items:center
+}
+header { padding:18px clamp(18px,4vw,72px); border-bottom:1px solid var(--line);
+  gap:16px; justify-content:space-between }
+.brand { font-size:20px; font-weight:700; gap:10px; white-space:nowrap; letter-spacing:.02em }
+.brand svg { stroke:white; background:var(--ink); border-radius:11px; padding:6px }
+.brand span { color:var(--green); padding:0 7px; border:1px solid #bbd6ce; border-radius:6px;
+  font:600 14px/1.55 ui-monospace,monospace }
+.right { gap:24px; font-size:14px; color:var(--sub); min-width:0 }
+.reset { gap:7px; flex-shrink:0 }
+.reset:hover { color:var(--green); text-decoration:underline }
+.state { min-width:0; padding-right:24px; border-right:1px solid #c9d4d2; gap:9px; font-size:13px }
+.state::before { content:""; display:block; width:7px; height:7px; border-radius:50%;
+  background:#788783; flex-shrink:0 }
+.ready::before { background:#00816b; box-shadow:0 0 0 4px #e2f2eb }
+.limited::before { background:#a8612e; box-shadow:0 0 0 4px #f7eedc }
+#model { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:45vw }
+main { flex:1; overflow:auto; overscroll-behavior:contain; min-height:0 }
+.wrap { width:min(830px,100% - 38px); margin:auto }
+main .wrap { display:flex; flex-direction:column; min-height:100%; padding:28px 0 24px }
+#welcome { margin:auto 0; text-align:center }
+.hero { margin:0 auto 10px; color:var(--green); max-width:100% }
+h1 { font:700 clamp(29px,4vw,41px)/1.4 "Noto Serif CJK TC","Songti TC",serif; letter-spacing:.025em }
+#intro { color:var(--sub); font-size:15px; margin:12px auto 30px }
+.cards { gap:14px; align-items:stretch }
+.card { display:flex; flex-direction:column; width:100%; text-align:left; background:white; border:1px solid var(--line);
+  box-shadow:0 2px 4px #172f3004; border-radius:18px; padding:20px 22px; font-size:16px }
+.card:hover,.actions button:hover { border-color:#84b9ae; box-shadow:0 3px 12px #1b493d0a }
+.tag { color:var(--green); gap:10px; margin-bottom:12px; font-size:14px; font-weight:650 }
+.tag.alt { color:var(--copper) }
+.tag svg:first-child { padding:8px; border-radius:10px; background:var(--mint) }
+.alt svg:first-child { background:var(--cream) }
+.tag svg:last-child { margin-left:auto; color:var(--sub) }
+.turn { margin:0 0 24px; overflow-wrap:anywhere; white-space:normal }
+.turn:last-child { margin-bottom:0 }
+.turn p { white-space:pre-wrap; line-height:1.8 }
+.user { width:fit-content; max-width:86%; margin-left:auto; color:white;
+  background:#15544f; padding:10px 18px; border-radius:18px 18px 5px 18px }
+h2 { gap:9px; margin-bottom:7px; font-size:14px }
+h2::before { content:""; display:block; width:10px; height:10px; box-sizing:border-box;
+  border:2px solid var(--green); border-radius:0 50% 50% 50%; transform:rotate(45deg) }
+.badge { font-size:12px; font-weight:500; color:var(--green); background:var(--mint);
+  padding:1px 8px; border-radius:6px }
+.caution { color:#8a441d; background:var(--cream) }
+.error { font-size:14px;color:#95371e }
+details { width:fit-content; max-width:100%; margin-top:11px; border:1px solid var(--line);
+  border-radius:12px; background:white; font-size:14px }
+details[open] { width:100% }
+summary { padding:7px 13px; cursor:pointer; color:var(--sub); font-size:13px }
+summary:hover { color:var(--green) }
+ol { padding:0 15px 0 38px; margin:5px 0 12px; max-height:260px; overflow-y:auto }
+li { margin-top:8px; line-height:1.65 }
+li::marker { color:var(--green); font-weight:600 }
+li b { margin-right:10px; color:var(--green); font-size:13px }
+.source { font-size:13px; color:var(--sub); margin-top:8px }
+#pending { font-size:14px; color:var(--sub); display:flex; gap:10px; align-items:center }
+.dots { gap:4px }
+.dots i { height:6px; width:6px; background:var(--green); border-radius:50%;
+  animation:waiting 1s ease-in-out infinite alternate }
+.dots i:nth-child(2) { animation-delay:.16s }
+.dots i:last-child { animation-delay:.32s }
+@keyframes waiting { from { opacity:.25 } to { opacity:1; transform:translateY(-3px) } }
+@media (prefers-reduced-motion:reduce) { .dots i { animation:none } }
+footer { padding:12px 0 max(16px, env(safe-area-inset-bottom)) }
+.actions { gap:8px; flex-wrap:wrap; margin-bottom:12px }
+.actions button { font-size:13px; color:var(--sub); background:white; border:1px solid var(--line);
+  border-radius:18px; padding:5px 12px }
+form { padding:16px 15px 13px 20px; border:1px solid #bdceca; border-radius:23px;
+  background:white; box-shadow:0 8px 24px #102d2a0a }
+form:focus-within { border-color:var(--green); box-shadow:0 0 0 3px #00685912 }
+textarea { width:100%; display:block; line-height:1.55; resize:none; outline:none; border:none;
+  padding:0; background:none }
+textarea::placeholder { color:#687b7c }
+.bar { gap:12px; justify-content:space-between; font-size:12px; color:var(--sub); margin-top:10px }
+.send { font-weight:550; font-size:15px; gap:7px; background:var(--green); color:white;
+  border-radius:12px; padding:8px 15px }
+.send:enabled:hover { background:#054e44 }
+#notice { color:var(--sub); text-align:center; font-size:12px; margin-top:10px }
+@media(max-width:690px) {
+  header { padding:13px 16px; flex-wrap:wrap; position:relative; gap:7px }
+  .brand { gap:8px; font-size:18px }
+  .brand svg { width:30px; height:30px }
+  .right { width:100%; padding-left:4px }
+  .state { border:none; font-size:12px; padding:0 }
+  #model { max-width:82vw }
+  .reset { position:absolute; right:16px; top:16px }
+  .wrap { width:calc(100% - 30px) }
+  main .wrap { padding:16px 0 }
+  .hero { width:138px; height:auto }
+  #intro { font-size:14px; margin:9px auto 20px }
+  .cards { flex-direction:column; gap:10px }
+  .card { padding:13px 15px; font-size:15px }
+  .tag { margin-bottom:7px; font-size:13px }
+  .tag svg:first-child { width:30px; height:30px; padding:6px }
+  .turn { margin-bottom:20px }
+  .actions { margin-bottom:9px }
+  .actions button { padding:4px 10px }
+  .keys { display:none }
+  footer { padding-top:7px }
+  .bar { margin-top:6px }
+  form { padding:12px 12px 10px 15px; border-radius:18px }
+  #notice { margin-top:8px; line-height:1.5 }
+}
+@media(max-height:600px) {
+  header { padding-block:7px }
+  .reset { top:10px }
+  .hero,#notice { display:none }
+  .actions { gap:5px; margin-bottom:6px }
+  .actions button { font-size:12px; padding:4px 6px }
+  textarea { height:32px }
+  footer { padding-block:6px }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg width="35" height="35" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M5 6 Q10 6 10 11 T18 18M5 18Q10 18 10 13T18 6"/>
+      <circle cx="5" cy="6" r="2.5" fill="#142e36"/><circle cx="5" cy="18" r="2.5" fill="#142e36"/>
+      <circle cx="18" cy="6" r="2.5" fill="#f3c581" stroke="#f3c581"/>
+      <circle cx="18" cy="18" r="2.5" fill="#142e36"/>
+    </svg>
+    TCFD <span>08</span>
+  </div>
+  <div class="right">
+    <div id="state" class="state"><span id="model">正在連接本機服務…</span></div>
+    <button id="reset" class="reset" disabled>
+      <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 10a8.5 8.5 0 1 1 1 7M4 5v6h6"/>
+      </svg>重設對話
+    </button>
+  </div>
+</header>
+<main id="scroll">
+  <div class="wrap">
+    <section id="welcome">
+      <svg class="hero" width="182" height="85" viewBox="0 0 182 85" aria-hidden="true">
+        <path stroke="#c6d8d2" d="M13 43h29q14 0 14-14t14-14h40q14 0 14 14t14 14h31M13 43h29q14 0 14 14t14 14h40q14 0 14-14t14-14h31"/>
+        <path d="M13 43h156"/>
+        <circle cx="13" cy="43" r="6" fill="#d3f0df"/>
+        <circle cx="169" cy="43" r="6" fill="#006859"/>
+        <circle cx="110" cy="71" r="5" fill="#fff" stroke="#9d5925"/>
+        <circle cx="70" cy="15" r="5" fill="#f5c47d" stroke="#9d5925"/>
+        <path d="M71 34q0-10 10-10h20q10 0 10 10v15q0 10-10 10h-7l-13 8v-8q-10 0-10-10z" fill="#e1f2ea"/>
+        <path d="m83 42 6 6 10-12" stroke-width="3"/>
+      </svg>
+      <h1>今天想聊點什麼？</h1>
+      <p id="intro">可以先比較兩組實驗數據，再追問計算細節。</p>
+      <div class="cards">
+        <button id="benchmark" class="card" disabled>
+          <span class="tag">
+            <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 4v16h18M8 16v-4m5 4V5m5 11V9"/>
+            </svg>
+            比較 07 加速模擬
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 19 18 6M5 6h13v13"/>
+            </svg>
+          </span>
+          <span class="prompt">比較種子 21 和 32 自主重確認的外部重讀率，差幾個百分點？</span>
+        </button>
+        <button id="calculator" class="card" disabled>
+          <span class="tag alt">
+            <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="3"/>
+              <path d="M8 6h8M8 11h.1m4 0h.1m4 0h.1M8 15h.1m4 0h.1M8 18h.1m4 0h.1m4-3v3"/>
+            </svg>
+            解生活算題
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 19 18 6M5 6h13v13"/>
+            </svg>
+          </span>
+          <span class="prompt">幫我算 18 箱，每箱 24 瓶，一共有多少瓶？</span>
+        </button>
+      </div>
+    </section>
+    <div id="messages" role="log" aria-label="對話紀錄" aria-live="polite"></div>
+    <div id="pending" role="status" hidden>
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span id="pendingText"></span>
+    </div>
+  </div>
+</main>
+<footer class="wrap">
+  <div id="options" class="actions" hidden>
+    <button id="follow" hidden>那總違規率呢？</button>
+    <button data-example="benchmark">比較重讀率</button>
+    <button data-example="calculator">解生活算題</button>
+  </div>
+  <form id="form">
+    <textarea rows="2" id="text" maxlength="1024" aria-label="輸入問題" required
+      placeholder="輸入問題，或接著上一句問…" autocomplete="off" spellcheck="false"></textarea>
+    <div class="bar">
+      <span>
+        <span id="count">0 / 1024</span>
+        <span class="keys">　Enter 送出　Shift + Enter 換行</span>
+      </span>
+      <button type="submit" id="send" class="send" disabled>送出
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12 12 5l7 7m-7-7v15"/>
+        </svg>
+      </button>
+    </div>
+  </form>
+  <p id="notice">每個分頁獨立。閒置 30 分鐘或超過四個對話後，最久未用的脈絡會清除。</p>
+</footer>
+<script nonce="{{nonce}}">
+'use strict';
+const $ = id => document.getElementById(id);
+const box = $('text');
+let session = null, busy = false, ready = false;
+function node(tag, text, type) {
+  const el = document.createElement(tag);
+  if (type) el.className = type;
+  if (text !== undefined) el.textContent = text;
+  return el;
+}
+function refresh() {
+  for (const button of document.querySelectorAll('button')) button.disabled = busy || !ready;
+  $('reset').disabled = busy || $('messages').childElementCount === 0;
+  $('send').disabled = busy || !ready || !box.value.trim();
+  $('count').textContent = box.value.length + ' / ' + box.maxLength;
+  box.readOnly = busy;
+}
+function show(text, type, result) {
+  const turn = node('article', undefined, 'turn ' + type);
+  if (result) {
+    const heading = node('h2','TCFD 08');
+    const labels = {
+      ok:'工具結果已核對', verified:'已核對', clarify:'需要補充', refused:'超出範圍',
+      unsupported:'缺少依據', chat:'未查證 · 模型回覆', error:'未完成'
+    };
+    if (Object.hasOwn(labels,result.status)) {
+      heading.append(node('span',labels[result.status],
+        ['ok','verified'].includes(result.status) ? 'badge' : 'badge caution'));
+    }
+    turn.append(heading);
+  }
+  turn.append(node('p',text));
+  if (result?.sources.length) {
+    turn.append(node('div','資料來源　' + result.sources.join('、'),'source'));
+  }
+  if (result?.trace.length) {
+    const steps = node('details');
+    steps.append(node('summary','查看處理紀錄 · ' + result.trace.length + ' 步'));
+    const list = node('ol');
+    for (const step of result.trace) {
+      const item = node('li');
+      if (step.tool) item.append(node('b',step.tool));
+      item.append(node('span',step.detail || '已記錄'));
+      list.append(item);
+    }
+    steps.append(list);
+    turn.append(steps);
+  }
+  $('messages').append(turn);
+  return turn;
+}
+function clear() {
+  session = null;
+  $('messages').replaceChildren();
+  $('options').hidden = true;
+  $('welcome').hidden = false;
+  box.value = '';
+}
+async function send(text, reset=false) {
+  if (busy || !ready || (!text && !reset)) return;
+  if (reset && !session) { clear(); refresh(); return; }
+  busy = true;
+  refresh();
+  $('pendingText').textContent = reset ? '正在清除對話…' :
+    session ? '正在處理問題…' : '正在啟動本機代理，首次執行可能需要一分鐘…';
+  $('pending').hidden = false;
+  $('welcome').hidden = true;
+  if (!reset) show(text,'user');
+  $('scroll').scrollTop = $('scroll').scrollHeight;
+  try {
+    const data = reset ? {session} : session ? {text,session} : {text};
+    const response = await fetch(reset ? '/api/reset' : '/api/chat',{
+      method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)
+    });
+    if (response.status === 410 && reset) { clear(); return; }
+    if (!response.ok) {
+      if ([410,500].includes(response.status)) session = null;
+      const reason = {
+        410:'先前脈絡已失效。下一則會開啟新對話，請在問題中補上所需條件。',
+        429:'本機模型正在處理另一個請求，請稍後再試。',
+        500:'本次處理失敗，已停止使用原有脈絡。請補上任務條件再試一次。'
+      };
+      show(reason[response.status] || '無法處理這次輸入。請確認服務及問題長度。','error');
+      return;
+    }
+    const result = await response.json();
+    if (reset || result.status === 'reset') { clear(); return; }
+    session = result.session;
+    $('options').hidden = false;
+    $('follow').hidden = !(/種子|重讀率|違規率|留出組/.test(result.reply));
+    show(result.reply,'assistant',result);
+    box.value = '';
+  } catch {
+    show('與本機服務的連線中斷。請確認服務仍在執行。','error');
+  } finally {
+    $('pending').hidden = true;
+    busy = false;
+    refresh();
+    box.focus({preventScroll:true});
+    $('scroll').scrollTop = $('scroll').scrollHeight;
+  }
+}
+$('form').onsubmit = event => { event.preventDefault(); send(box.value.trim()); };
+box.oninput = refresh;
+box.onkeydown = event => {
+  if (event.key === 'Enter' && !event.shiftKey && !event.isComposing && event.keyCode !== 229) {
+    event.preventDefault();
+    if (!busy) $('form').requestSubmit();
+  }
+};
+const example = id => $(id).querySelector('.prompt').textContent;
+for (const el of document.querySelectorAll('.card')) el.onclick = () => send(example(el.id));
+for (const el of document.querySelectorAll('[data-example]')) {
+  el.onclick = () => send(example(el.dataset.example));
+}
+$('follow').onclick = () => send($('follow').textContent);
+$('reset').onclick = () => send('',true);
+async function connect() {
+  try {
+    const response = await fetch('/api/status');
+    if (!response.ok) throw new Error();
+    const data = await response.json();
+    box.maxLength = data.max_chars;
+    const label = data.model ? '本機模型 · ' + data.model : '本機規則 · 未載入語言模型';
+    $('model').textContent = label;
+    $('model').title = label;
+    $('state').classList.add(data.model ? 'ready' : 'limited');
+    if (!data.model) {
+      $('intro').textContent = '目前僅支援指定的查詢與運算。可試試下方範例。';
+      $('calculator').querySelector('.prompt').textContent = '幫我算 18 × 24 是多少？';
+    }
+    ready = true;
+    refresh();
+  } catch {
+    $('model').textContent = '無法連接本機服務，請重新載入';
+  }
+}
+connect();
+</script>
+</body>
+</html>

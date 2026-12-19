@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCFD 12 · 西洋棋觀戰室</title>
+<style>
+:root{color-scheme:dark;--bg:#10161e;--line:#2d3947;--panel:#19232f;--ink:#f1f5f7;--gray:#acbacb;--mint:#8ce5cb;--slate:#23313e;--yellow:#f9cc70;--size:min(552px,max(410px,calc(100vh - 262px)))}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}
+button,select,a{color:inherit;font:inherit;transition:background .15s;cursor:pointer}button,select{background:transparent;border:0;border-radius:7px;padding:7px 12px}
+button:hover:not(:disabled),a:hover{background:#314050}button:disabled{opacity:.38;cursor:default}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+a{display:inline-flex;align-items:center;gap:6px;border:1px solid #3b495a;border-radius:8px;text-decoration:none;padding:7px 12px;font-size:13px}
+[hidden]{display:none!important}h1,h2,h3,p{margin:0}h1{font-size:18px;letter-spacing:1px}h2{font-size:16px}b{font-weight:650}
+.row,header>div,.seat,.tools,.bar,.tabbar,nav,.cardhead,.pair,.key,.brand,.tabs,.badges{display:flex;align-items:center;gap:10px}
+.between,header>div,.seat,.tools,.bar,.cardhead,.tabbar{justify-content:space-between}
+header{background:#151e28;border-bottom:1px solid var(--line)}
+header>div,main,footer{width:min(calc(var(--size) + 482px),94%);margin:auto}
+header>div{height:68px}.brand{font-size:18px;font-weight:750;letter-spacing:.6px}.brand span{font-size:13px;letter-spacing:1.5px;font-weight:500;color:var(--gray);border-left:1px solid #415060;padding-left:13px;margin-left:3px}
+.brand svg{background:var(--mint);color:#12292c;padding:5px;border-radius:9px;width:33px;height:33px}
+nav{background:#101720;padding:4px;border-radius:10px;gap:3px}nav button{padding:6px 17px;color:var(--gray)}nav button.on{color:#e6fff9;background:#29463f;font-weight:600}
+small,.sub{font-size:12px;color:var(--gray)}.dot{display:inline-block;height:7px;width:7px;border-radius:8px;background:currentColor;margin-right:7px}
+.bar{padding:17px 0 14px;flex-wrap:wrap}.bar .row{gap:14px}.tag{padding:4px 9px;display:inline-flex;align-items:center;border-radius:6px;font-size:12px;background:#233b39;color:var(--mint);white-space:nowrap;font-weight:600}.tag.warm{background:#413627;color:var(--yellow)}
+.grid{display:grid;grid-template-columns:var(--size) 1fr;gap:26px;align-items:stretch}
+.left{min-width:0}.seat{height:45px}.seat .row{gap:9px}.seat strong{font-size:16px}.seat.active strong{color:var(--mint)}.seat.active .badge{outline:2px solid var(--mint);outline-offset:2px}
+.badge{width:28px;height:28px;display:grid;place-items:center;background:#eff1ee;border-radius:6px}.badge.black{background:#71889f}.badge svg{height:25px;width:25px}
+.money{color:var(--gray);font-size:12px}.turn{font-size:12px;color:var(--mint)}
+.board{display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);width:100%;aspect-ratio:1;border-radius:8px;overflow:hidden;box-shadow:0 8px 24px #090f1738}
+.square{position:relative;display:grid;place-items:center;background:#e9e7d8;color:#526e7b;isolation:isolate}.square.deep{background:#63879a;color:#e3efef}
+.square.last{background:#f4db84;color:#73552d}.square.deep.last{background:#beaf58;color:#493917}.square.warn{background:radial-gradient(circle,#ff4e4e 0,#e98769 70%)}.square.alt{background:#91e1bd;color:#07503e}.square.deep.alt{background:#35ae91}
+.square svg{width:83%;height:83%;position:absolute;filter:drop-shadow(0 1px 1px #10192631)}.square i,.square span{position:absolute;font:700 clamp(9px,1.1vw,12px) system-ui}.square i{left:4%;top:1%}.square span{bottom:1%;right:5%}
+.tools{margin-top:4px;border:1px solid var(--line);background:var(--panel);padding:8px 10px;border-radius:10px;gap:6px}.tools button{display:grid;place-items:center;min-width:28px;padding:5px}.tools .key{gap:5px}
+svg.ico{height:19px;width:19px;display:block;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+.tools #play{background:var(--mint);border-radius:50%;width:32px;height:32px;color:#102820}.tools #play:hover{background:#c7ffed}
+.tools #play svg{fill:currentColor;stroke-width:1}.tools select{appearance:auto;padding:5px 1px;color:#d8e8ef;font-size:13px}option{background:var(--bg)}
+.tools input{min-width:36px;width:60%;height:4px;accent-color:var(--mint);cursor:pointer}.tools output{min-width:52px;font-size:12px;text-align:center}
+.side{min-width:0;display:flex;flex-direction:column;gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.record{flex:1;position:relative;min-height:260px}.inner{position:absolute;inset:0;display:flex;flex-direction:column}
+.cardhead,.tabbar{padding:14px 18px}.tabbar{border-bottom:1px solid var(--line);padding-block:0}.tabs{gap:20px}.tabs button{padding:14px 1px 12px;border-bottom:2px solid transparent;border-radius:0;color:var(--gray);font-weight:600;font-size:15px}.tabs button.on{color:var(--mint);border-color:currentColor}
+#list,#analysis{overflow:auto;scrollbar-width:thin;scrollbar-color:#3a4b5d transparent}.moves{display:grid;grid-template-columns:38px 1fr 1fr;gap:6px;padding:3px 10px;align-items:center}
+.moves span,.moves small{text-align:center;color:var(--gray);font-size:12px}.moves button{text-align:left;display:flex;align-items:center;justify-content:space-between;padding:5px 10px;font-size:15px;font-weight:600}.moves button.on{color:#112a2d;background:var(--mint)}.moves button.on small{color:#22423f}.moves:nth-child(even){background:#ffffff03}
+#columns{padding:9px 10px;background:#202c39;color:#cbd6e2;font-size:12px}#columns b{margin-left:10px;font-weight:500}
+#detail{padding:17px 19px}.heading{color:var(--mint);font-size:12px;font-weight:600;letter-spacing:1px}
+#notation{font-size:27px;line-height:1.4;letter-spacing:.5px}#route{font-size:13px;margin-left:12px;color:var(--gray)}
+#detail .pair{display:grid;grid-template-columns:1fr 1fr;margin:13px 0 10px}.pick{font-size:12px;border:1px solid #425367;background:var(--slate);text-align:left;color:#c2d1df;padding:8px 11px}
+.pick strong{display:block;color:var(--ink);font-size:18px;margin-top:2px}
+.pick.on{background:#214039;border-color:#7bceb3;color:var(--mint)}.pick.on strong{color:var(--mint)}
+#caption{line-height:1.7;font-size:13px;color:#c3d0dd}#delta{font-size:13px;color:var(--yellow);font-weight:600}
+#analysis,#guide{padding:16px 19px}#guide{overflow:auto}#guide p{color:var(--gray);font-size:13px;margin:7px 0 12px}#guide code{color:var(--mint);overflow-wrap:anywhere}ol{padding-left:19px;font-size:13px;margin:10px 0}li{padding:3px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;text-align:right}td,th{padding:9px 5px;border-bottom:1px solid var(--line)}th{color:var(--gray);font-size:12px;font-weight:500}td:first-child,th:first-child{text-align:left}#analysis p{font-size:12px;color:var(--gray);margin:9px 0}#analysis table td:nth-child(2){color:var(--mint)}
+#caption{min-height:44px}.track{margin:22px 0 10px}.meter{width:100%;height:4px;background:#2f3d4d}.meter div{height:100%;background:var(--mint)}
+#mission{padding:6px 16px 16px}.track .cardhead{flex-wrap:wrap}.track td:nth-child(n+2){font-family:ui-monospace,monospace}.track .focus td{color:var(--mint)}
+footer{color:#97aabc;font-size:11px;padding:10px 0 35px}
+@media(max-width:960px){:root{--size:min(50vw,518px)}.grid{gap:16px}.moves small{font-size:10px}.tools .key{gap:0}.bar h1{font-size:16px}.bar .row{gap:8px}.tabs{gap:14px}.cardhead,.tabbar{padding-inline:14px}}
+@media(max-width:780px){:root{--size:100%}header>div,main,footer{width:min(94%,536px)}.grid{display:block}.brand span{display:none}.brand{font-size:15px;gap:6px}.brand svg{width:29px;height:29px}.side{margin-top:14px}.record{height:340px;order:2}header>div{height:56px}nav button{font-size:13px;padding:6px 9px}.bar{padding:12px 0 5px;gap:6px}.bar .row{flex-wrap:wrap}.bar h1{font-size:15px;letter-spacing:0}.bar a{font-size:12px;padding:6px 8px}.bar .tag{font-size:11px;padding:4px 7px}.seat strong{font-size:14px}.tools{padding:8px 5px}.tools .key{gap:0}.tools output{min-width:43px}.tools button{min-width:23px;padding:2px}.tools{gap:4px}.tools svg.ico{width:16px}.track th,.track td{font-size:11px;padding:8px 2px}#mission{padding:6px 8px 14px}.track .cardhead{gap:5px}#caption{font-size:12px}#detail{padding:13px 15px}.track h2{font-size:14px}.tools select{width:49px}#mission td small{display:block;font-size:10px}#guide{padding:12px}.money{font-size:11px}.moves small{font-size:12px}}
+#live{font-size:12px;color:var(--mint);padding:4px 9px;border:1px solid #416b65}
+#live:disabled{opacity:1;cursor:default;border-color:transparent}
+#live:disabled::before{content:"";width:7px;height:7px;display:inline-block;border-radius:50%;background:var(--mint);margin-right:6px}
+@media(max-width:520px){.bar .row{width:100%;justify-content:space-between}.bar [hidden]+a{margin-left:auto}.bar:has(#live[hidden]) .row{width:auto}}
+</style>
+<header><div>
+ <div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 19V5h6M15 19h6V5M3 12h18M12 3v18"/><circle cx="12" cy="12" r="5"/></svg>TCFD 12 <span>西洋棋觀戰室</span></div>
+ <nav><button id="real" hidden>實戰</button><button id="local" hidden>本機回放</button></nav>
+</div></header>
+<main>
+ <div class="bar"><div class="row"><h1 id="title">讀取棋局中</h1><span class="tag" id="status" role="status"></span></div><button hidden id="live">LIVE</button><a id="download" download="game.pgn">↓ 棋譜 PGN</a></div>
+ <div class="grid">
+ <section class="left">
+  <div id="top" class="seat"></div>
+  <div id="board" class="board" role="img" aria-label="西洋棋盤"></div>
+  <div id="bottom" class="seat"></div>
+  <div class="tools">
+   <div class="key"><button id="start" title="開局" aria-label="開局"></button><button id="prev" title="上一手" aria-label="上一手"></button><button id="play" title="播放" aria-label="播放"></button><button id="next" title="下一手" aria-label="下一手"></button><button id="end" title="最新一手" aria-label="最新一手"></button></div>
+   <input type="range" id="slider" min="0" value="0" aria-label="棋局進度"><output id="number"></output>
+   <select id="speed" aria-label="播放速度"><option value="1600">0.5×</option><option value="800" selected>1×</option><option value="400">2×</option><option value="200">4×</option></select>
+   <button id="flip" title="翻轉棋盤" aria-label="翻轉棋盤"></button>
+  </div>
+ </section>
+ <aside class="side">
+  <div class="card record"><div class="inner">
+   <div class="tabbar"><div class="tabs"><button id="book" class="on">棋譜</button><button id="stats">雙方評估</button><button id="config">連線</button></div><small id="count"></small></div>
+   <div id="columns" class="moves"><span>回合</span><b>○　白方</b><b>●　黑方</b></div>
+   <div id="list"></div>
+   <div id="analysis" hidden></div>
+   <div id="guide" hidden>
+    <h2>自動對弈設定</h2>
+    <ol>
+     <li>在雲端設定的個人密鑰填入 <code>XAI_API_KEY</code>，允許 <code>api.x.ai</code>，並套用至此聊天。</li>
+     <li>啟動對局時選一個可用的 Grok 文字模型，設定本局請求上限。xAI 可能收費。</li>
+     <li>雙方自動輪流下棋，每手存檔。達到上限或連線中斷時暫停，能從原局續下。</li>
+    </ol>
+    <p id="guideNote"></p><p>這是唯讀棋盤。開啟或重新整理頁面不會呼叫 xAI。請勿將金鑰傳入聊天或棋盤。</p>
+   </div>
+  </div></div>
+  <div class="card" id="detail">
+   <div class="row between"><span id="who" class="heading"></span><span id="delta"></span></div>
+   <div class="row between"><div><b id="notation"></b><span id="route"></span></div><small id="spent"></small></div>
+   <div class="pair" id="compare"><button class="pick on" id="actual">實際著法<strong></strong></button><button class="pick" id="other">引擎替代著<strong></strong></button></div>
+   <p id="caption"></p>
+  </div>
+ </aside></div>
+ <section class="card track" id="track" hidden>
+  <div class="cardhead"><h2>24 小時追蹤　<small>中文任務 · 與棋局獨立</small></h2><small id="elapsed"></small></div>
+  <div class="meter"><div id="fill"></div></div><div id="mission"></div>
+ </section>
+</main>
+<footer>TCFD 12 · Cadence　／　棋規與棋子圖形由 python-chess 提供，棋子原作 Cburnett（CC BY-SA 3.0）。<span id="note"></span></footer>
+<script>
+const offline={"match":{"opponent":"agent","model":null,"state":"over","reason":null,"updated":1797694278.428695,"cap":0,"calls":0,"pgn":"[Event \"TCFD 12\"]\n[Site \"Local\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"TCFD 12\"]\n[Black \"Codex subagent\"]\n[Result \"0-1\"]\n[TCFDTermination \"checkmate\"]\n[TCFDSeed \"21\"]\n\n1. e3 d5 2. Qh5 Nf6 3. Qxf7+ Kxf7 4. Nf3 Nc6 5. Ne5+ Nxe5 6. Ba6 bxa6 7. Na3 e6 8. Nb1 Ne4 9. g3 Qf6 10. Rg1 Qxf2+ 11. Kd1 Qxg1+ 12. Ke2 Qf2+ 13. Kd1 Qf1# 0-1\n","result":"0-1","end":"checkmate","frames":[{"fen":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","check":null},{"san":"e3","uci":"e2e3","seconds":0.0302,"leaves":400,"pv":["e5","d4","exd4","exd4"],"alt":{"san":"e4","uci":"e2e4","pv":["c5","d4","cxd4","Nf3"],"fen":"rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1","check":null},"loss":33,"actual":16,"other":49,"fen":"rnbqkbnr/pppppppp/8/8/8/4P3/PPPP1PPP/RNBQKBNR b KQkq - 0 1","check":null},{"san":"d5","uci":"d7d5","seconds":4.02908,"leaves":null,"pv":["c4","e6","Nf3","Nf6"],"alt":{"san":"e5","uci":"e7e5","pv":["d4","exd4","Qxd4","Nc6"],"fen":"rnbqkbnr/pppp1ppp/8/4p3/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2","check":null},"loss":41,"actual":-27,"other":14,"fen":"rnbqkbnr/ppp1pppp/8/3p4/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2","check":null},{"san":"Qh5","uci":"d1h5","seconds":0.05023,"leaves":812,"pv":["Nf6","Qd1","e5","d4"],"alt":{"san":"c4","uci":"c2c4","pv":["e6","d4","c6","Nc3"],"fen":"rnbqkbnr/ppp1pppp/8/3p4/2P5/4P3/PP1P1PPP/RNBQKBNR b KQkq - 0 2","check":null},"loss":142,"actual":-90,"other":52,"fen":"rnbqkbnr/ppp1pppp/8/3p3Q/8/4P3/PPPP1PPP/RNB1KBNR b KQkq - 1 2","check":null},{"san":"Nf6","uci":"g8f6","seconds":3.02162,"leaves":null,"pv":["Qd1","e5","d4","Nc6"],"alt":{"san":"c5","uci":"c7c5","pv":["Bb5+","Nc6","Nf3","Nf6"],"fen":"rnbqkbnr/pp2pppp/8/2pp3Q/8/4P3/PPPP1PPP/RNB1KBNR w KQkq - 0 3","check":null},"loss":0,"actual":117,"other":74,"fen":"rnbqkb1r/ppp1pppp/5n2/3p3Q/8/4P3/PPPP1PPP/RNB1KBNR w KQkq - 2 3","check":null},{"san":"Qxf7+","uci":"h5f7","seconds":0.05904,"leaves":1143,"pv":["Kxf7","Nf3","e5","Nxe5+"],"alt":{"san":"Qd1","uci":"h5d1","pv":["e5","d4","Nc6","dxe5"],"fen":"rnbqkb1r/ppp1pppp/5n2/3p4/8/4P3/PPPP1PPP/RNBQKBNR b KQkq - 3 3","check":null},"loss":560,"actual":-666,"other":-106,"fen":"rnbqkb1r/ppp1pQpp/5n2/3p4/8/4P3/PPPP1PPP/RNB1KBNR b KQkq - 0 3","check":"e8"},{"san":"Kxf7","uci":"e8f7","seconds":2.80789,"leaves":null,"pv":["b4","Nc6","Nf3","Kg8"],"alt":{"san":"Kd7","uci":"e8d7","pv":["b3","Nc6","Bb2","Nb4"],"fen":"rnbq1b1r/pppkpQpp/5n2/3p4/8/4P3/PPPP1PPP/RNB1KBNR w KQ - 1 4","check":null},"loss":0,"actual":694,"other":-230,"fen":"rnbq1b1r/ppp1pkpp/5n2/3p4/8/4P3/PPPP1PPP/RNB1KBNR w KQ - 0 4","check":null},{"san":"Nf3","uci":"g1f3","seconds":0.05192,"leaves":941,"pv":["Kg8","b3","h5","Bb2"],"alt":{"san":"b4","uci":"b2b4","pv":["Nc6","Ba3","e5","Nf3"],"fen":"rnbq1b1r/ppp1pkpp/5n2/3p4/1P6/4P3/P1PP1PPP/RNB1KBNR b KQ - 0 4","check":null},"loss":7,"actual":-709,"other":-702,"fen":"rnbq1b1r/ppp1pkpp/5n2/3p4/8/4PN2/PPPP1PPP/RNB1KB1R b KQ - 1 4","check":null},{"san":"Nc6","uci":"b8c6","seconds":4.71295,"leaves":null,"pv":["c4","e6","b3","Kg8"],"alt":{"san":"e5","uci":"e7e5","pv":["Nxe5+","Kg8","b3","Nc6"],"fen":"rnbq1b1r/ppp2kpp/5n2/3pp3/8/4PN2/PPPP1PPP/RNB1KB1R w KQ - 0 5","check":null},"loss":0,"actual":695,"other":672,"fen":"r1bq1b1r/ppp1pkpp/2n2n2/3p4/8/4PN2/PPPP1PPP/RNB1KB1R w KQ - 2 5","check":null},{"san":"Ne5+","uci":"f3e5","seconds":0.05864,"leaves":937,"pv":["Nxe5","b3","Ng6","Bb2"],"alt":{"san":"c4","uci":"c2c4","pv":["e6","Nc3","Kg8","Bd3"],"fen":"r1bq1b1r/ppp1pkpp/2n2n2/3p4/2P5/4PN2/PP1P1PPP/RNB1KB1R b KQ - 0 5","check":null},"loss":105,"actual":-802,"other":-697,"fen":"r1bq1b1r/ppp1pkpp/2n2n2/3pN3/8/4P3/PPPP1PPP/RNB1KB1R b KQ - 3 5","check":"f7"},{"san":"Nxe5","uci":"c6e5","seconds":2.91215,"leaves":null,"pv":["d4","Neg4","f4","Nh6"],"alt":{"san":"Kg8","uci":"f7g8","pv":["Nxc6","bxc6","f4","Qe8"],"fen":"r1bq1bkr/ppp1p1pp/2n2n2/3pN3/8/4P3/PPPP1PPP/RNB1KB1R w KQ - 4 6","check":null},"loss":0,"actual":811,"other":724,"fen":"r1bq1b1r/ppp1pkpp/5n2/3pn3/8/4P3/PPPP1PPP/RNB1KB1R w KQ - 0 6","check":null},{"san":"Ba6","uci":"f1a6","seconds":0.07806,"leaves":971,"pv":["bxa6","b3","Nc6","Bb2"],"alt":{"san":"h3","uci":"h2h3","pv":["Nc6","Nc3","e5","b3"],"fen":"r1bq1b1r/ppp1pkpp/5n2/3pn3/8/4P2P/PPPP1PP1/RNB1KB1R b KQ - 0 6","check":null},"loss":98,"actual":-937,"other":-839,"fen":"r1bq1b1r/ppp1pkpp/B4n2/3pn3/8/4P3/PPPP1PPP/RNB1K2R b KQ - 1 6","check":null},{"san":"bxa6","uci":"b7a6","seconds":2.70791,"leaves":null,"pv":["b3","Rg8","Bb2","Ng6"],"alt":{"san":"Nc6","uci":"e5c6","pv":["Bb5","e5","Nc3","g5"],"fen":"r1bq1b1r/ppp1pkpp/B1n2n2/3p4/8/4P3/PPPP1PPP/RNB1K2R w KQ - 2 7","check":null},"loss":0,"actual":940,"other":886,"fen":"r1bq1b1r/p1p1pkpp/p4n2/3pn3/8/4P3/PPPP1PPP/RNB1K2R w KQ - 0 7","check":null},{"san":"Na3","uci":"b1a3","seconds":0.04431,"leaves":851,"pv":["Kg8","Rf1","h5","d4"],"alt":{"san":"f4","uci":"f2f4","pv":["Nc6","Rf1","Kg8","b3"],"fen":"r1bq1b1r/p1p1pkpp/p4n2/3pn3/5P2/4P3/PPPP2PP/RNB1K2R b KQ - 0 7","check":null},"loss":36,"actual":-1023,"other":-987,"fen":"r1bq1b1r/p1p1pkpp/p4n2/3pn3/8/N3P3/PPPP1PPP/R1B1K2R b KQ - 1 7","check":null},{"san":"e6","uci":"e7e6","seconds":5.1155,"leaves":null,"pv":["b3","Nc6","Bb2","Be7"],"alt":{"san":"Nd3+","uci":"e5d3","pv":["cxd3","e5","b3","Rg8"],"fen":"r1bq1b1r/p1p1pkpp/p4n2/3p4/8/N2nP3/PPPP1PPP/R1B1K2R w KQ - 2 8","check":"e1"},"loss":0,"actual":960,"other":923,"fen":"r1bq1b1r/p1p2kpp/p3pn2/3pn3/8/N3P3/PPPP1PPP/R1B1K2R w KQ - 0 8","check":null},{"san":"Nb1","uci":"a3b1","seconds":0.03778,"leaves":876,"pv":["Nc6","b3","e5","f4"],"alt":{"san":"b3","uci":"b2b3","pv":["Bd6","Bb2","Ke7","f4"],"fen":"r1bq1b1r/p1p2kpp/p3pn2/3pn3/8/NP2P3/P1PP1PPP/R1B1K2R b KQ - 0 8","check":null},"loss":0,"actual":-1001,"other":-1003,"fen":"r1bq1b1r/p1p2kpp/p3pn2/3pn3/8/4P3/PPPP1PPP/RNB1K2R b KQ - 1 8","check":null},{"san":"Ne4","uci":"f6e4","seconds":3.31838,"leaves":null,"pv":["Nc3","Nf6","f4","Nc6"],"alt":{"san":"Nd3+","uci":"e5d3","pv":["cxd3","e5","Nc3","Bd6"],"fen":"r1bq1b1r/p1p2kpp/p3pn2/3p4/8/3nP3/PPPP1PPP/RNB1K2R w KQ - 2 9","check":"e1"},"loss":0,"actual":956,"other":915,"fen":"r1bq1b1r/p1p2kpp/p3p3/3pn3/4n3/4P3/PPPP1PPP/RNB1K2R w KQ - 2 9","check":null},{"san":"g3","uci":"g2g3","seconds":0.08365,"leaves":967,"pv":["Nf6","f4","Nc6","d3"],"alt":{"san":"b3","uci":"b2b3","pv":["Ke7","Bb2","Ng6","Nc3"],"fen":"r1bq1b1r/p1p2kpp/p3p3/3pn3/4n3/1P2P3/P1PP1PPP/RNB1K2R b KQ - 0 9","check":null},"loss":40,"actual":-996,"other":-956,"fen":"r1bq1b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP1P1P/RNB1K2R b KQ - 0 9","check":null},{"san":"Qf6","uci":"d8f6","seconds":3.82494,"leaves":null,"pv":["f4","Nc6","Rf1","h5"],"alt":{"san":"Nf3+","uci":"e5f3","pv":["Ke2","Nf6","d3","e5"],"fen":"r1bq1b1r/p1p2kpp/p3p3/3p4/4n3/4PnP1/PPPP1P1P/RNB1K2R w KQ - 1 10","check":"e1"},"loss":38,"actual":963,"other":1001,"fen":"r1b2b1r/p1p2kpp/p3pq2/3pn3/4n3/4P1P1/PPPP1P1P/RNB1K2R w KQ - 1 10","check":null},{"san":"Rg1","uci":"h1g1","seconds":0.05963,"leaves":940,"pv":["Qxf2+","Kd1","Qxg1+","Ke2"],"alt":{"san":"f4","uci":"f2f4","pv":["Nf3+","Ke2","e5","Kxf3"],"fen":"r1b2b1r/p1p2kpp/p3pq2/3pn3/4nP2/4P1P1/PPPP3P/RNB1K2R b KQ - 0 10","check":null},"loss":9013,"actual":-10000,"other":-987,"fen":"r1b2b1r/p1p2kpp/p3pq2/3pn3/4n3/4P1P1/PPPP1P1P/RNB1K1R1 b Q - 2 10","check":null},{"san":"Qxf2+","uci":"f6f2","seconds":6.72467,"leaves":null,"pv":["Kd1","Qxg1+","Ke2","Qf2+"],"alt":{"san":"Nf3+","uci":"e5f3","pv":["Kd1","Nxg1","f4","Qf5"],"fen":"r1b2b1r/p1p2kpp/p3pq2/3p4/4n3/4PnP1/PPPP1P1P/RNB1K1R1 w Q - 3 11","check":"e1"},"loss":0,"actual":10000,"other":1106,"fen":"r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP1q1P/RNB1K1R1 w Q - 0 11","check":"e1"},{"san":"Kd1","uci":"e1d1","seconds":0.00322,"leaves":49,"fen":"r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP1q1P/RNBK2R1 b - - 1 11","check":null},{"san":"Qxg1+","uci":"f2g1","seconds":4.21513,"leaves":null,"pv":["Ke2","Qf2+","Kd1","Qf1#"],"alt":{"san":"Qf3+","uci":"f2f3","pv":["Ke1","Qf2+","Kd1","Qxg1+"],"fen":"r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4PqP1/PPPP3P/RNBK2R1 w - - 2 12","check":"d1"},"loss":0,"actual":10000,"other":10000,"fen":"r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP3P/RNBK2q1 w - - 0 12","check":"d1"},{"san":"Ke2","uci":"d1e2","seconds":0.00377,"leaves":47,"fen":"r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPPK2P/RNB3q1 b - - 1 12","check":null},{"san":"Qf2+","uci":"g1f2","seconds":5.82043,"leaves":null,"pv":["Kd1","Qf1#"],"alt":{"san":"Qxh2+","uci":"g1h2","pv":["Kd1","Qg1+","Ke2","Nxg3#"],"fen":"r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPPK2q/RNB5 w - - 0 13","check":"e2"},"loss":0,"actual":10000,"other":10000,"fen":"r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPPKq1P/RNB5 w - - 2 13","check":"e2"},{"san":"Kd1","uci":"e2d1","seconds":0.00353,"leaves":48,"fen":"r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP1q1P/RNBK4 b - - 3 13","check":null},{"san":"Qf1#","uci":"f2f1","seconds":3.31286,"leaves":null,"pv":[],"alt":{"san":"Nc3+","uci":"e4c3","pv":["dxc3","Qf1+","Kd2","Nf3#"],"fen":"r1b2b1r/p1p2kpp/p3p3/3pn3/8/2n1P1P1/PPPP1q1P/RNBK4 w - - 4 14","check":"d1"},"loss":0,"actual":10000,"other":10000,"fen":"r1b2b1r/p1p2kpp/p3p3/3pn3/4n3/4P1P1/PPPP3P/RNBK1q2 w - - 4 14","check":"d1"}],"engine":"Stockfish 17.1","summary":{"white":{"planning":[0,7],"memory":[0,0],"counterfactual":[5,10],"recovery":[0,1]},"black":{"planning":[10,10],"memory":[0,0],"counterfactual":[13,13],"recovery":[0,0]}}},"demo":null,"mission":{"views":{"recent":[[0,0],[213,213],[0,2]],"anchored":[[0,211],[0,213],[213,213]],"auto":[[0,211],[0,213],[27,213]],"dense":[[0,211],[0,213],[213,213]]},"minutes":213,"updated":1797694502.1490042,"gaps":0,"state":"running"},"at":1797694510}, pieces={"K":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"white-king\" class=\"white king\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cpath d=\"M22.5 11.63V6M20 8h5\" stroke-linejoin=\"miter\" />\u003cpath d=\"M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5\" fill=\"#fff\" stroke-linecap=\"butt\" stroke-linejoin=\"miter\" />\u003cpath d=\"M11.5 37c5.5 3.5 15.5 3.5 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10V37z\" fill=\"#fff\" />\u003cpath d=\"M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0\" />\u003c/g>\u003c/svg>","Q":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"white-queen\" class=\"white queen\" fill=\"#fff\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cpath d=\"M8 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM24.5 7.5a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM41 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM16 8.5a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM33 9a2 2 0 1 1-4 0 2 2 0 1 1 4 0z\" />\u003cpath d=\"M9 26c8.5-1.5 21-1.5 27 0l2-12-7 11V11l-5.5 13.5-3-15-3 15-5.5-14V25L7 14l2 12zM9 26c0 2 1.5 2 2.5 4 1 1.5 1 1 .5 3.5-1.5 1-1.5 2.5-1.5 2.5-1.5 1.5.5 2.5.5 2.5 6.5 1 16.5 1 23 0 0 0 1.5-1 0-2.5 0 0 .5-1.5-1-2.5-.5-2.5-.5-2 .5-3.5 1-2 2.5-2 2.5-4-8.5-1.5-18.5-1.5-27 0z\" stroke-linecap=\"butt\" />\u003cpath d=\"M11.5 30c3.5-1 18.5-1 22 0M12 33.5c6-1 15-1 21 0\" fill=\"none\" />\u003c/g>\u003c/svg>","R":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"white-rook\" class=\"white rook\" fill=\"#fff\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cpath d=\"M9 39h27v-3H9v3zM12 36v-4h21v4H12zM11 14V9h4v2h5V9h5v2h5V9h4v5\" stroke-linecap=\"butt\" />\u003cpath d=\"M34 14l-3 3H14l-3-3\" />\u003cpath d=\"M31 17v12.5H14V17\" stroke-linecap=\"butt\" stroke-linejoin=\"miter\" />\u003cpath d=\"M31 29.5l1.5 2.5h-20l1.5-2.5\" />\u003cpath d=\"M11 14h23\" fill=\"none\" stroke-linejoin=\"miter\" />\u003c/g>\u003c/svg>","B":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"white-bishop\" class=\"white bishop\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cg fill=\"#fff\" stroke-linecap=\"butt\">\u003cpath d=\"M9 36c3.39-.97 10.11.43 13.5-2 3.39 2.43 10.11 1.03 13.5 2 0 0 1.65.54 3 2-.68.97-1.65.99-3 .5-3.39-.97-10.11.46-13.5-1-3.39 1.46-10.11.03-13.5 1-1.354.49-2.323.47-3-.5 1.354-1.94 3-2 3-2zM15 32c2.5 2.5 12.5 2.5 15 0 .5-1.5 0-2 0-2 0-2.5-2.5-4-2.5-4 5.5-1.5 6-11.5-5-15.5-11 4-10.5 14-5 15.5 0 0-2.5 1.5-2.5 4 0 0-.5.5 0 2zM25 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0z\" />\u003c/g>\u003cpath d=\"M17.5 26h10M15 30h15m-7.5-14.5v5M20 18h5\" stroke-linejoin=\"miter\" />\u003c/g>\u003c/svg>","N":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"white-knight\" class=\"white knight\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cpath d=\"M 22,10 C 32.5,11 38.5,18 38,39 L 15,39 C 15,30 25,32.5 23,18\" style=\"fill:#ffffff; stroke:#000000;\" />\u003cpath d=\"M 24,18 C 24.38,20.91 18.45,25.37 16,27 C 13,29 13.18,31.34 11,31 C 9.958,30.06 12.41,27.96 11,28 C 10,28 11.19,29.23 10,30 C 9,30 5.997,31 6,26 C 6,24 12,14 12,14 C 12,14 13.89,12.1 14,10.5 C 13.27,9.506 13.5,8.5 13.5,7.5 C 14.5,6.5 16.5,10 16.5,10 L 18.5,10 C 18.5,10 19.28,8.008 21,7 C 22,7 22,10 22,10\" style=\"fill:#ffffff; stroke:#000000;\" />\u003cpath d=\"M 9.5 25.5 A 0.5 0.5 0 1 1 8.5,25.5 A 0.5 0.5 0 1 1 9.5 25.5 z\" style=\"fill:#000000; stroke:#000000;\" />\u003cpath d=\"M 15 15.5 A 0.5 1.5 0 1 1 14,15.5 A 0.5 1.5 0 1 1 15 15.5 z\" transform=\"matrix(0.866,0.5,-0.5,0.866,9.693,-5.173)\" style=\"fill:#000000; stroke:#000000;\" />\u003c/g>\u003c/svg>","P":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"white-pawn\" class=\"white pawn\">\u003cpath d=\"M22.5 9c-2.21 0-4 1.79-4 4 0 .89.29 1.71.78 2.38C17.33 16.5 16 18.59 16 21c0 2.03.94 3.84 2.41 5.03-3 1.06-7.41 5.55-7.41 13.47h23c0-7.92-4.41-12.41-7.41-13.47 1.47-1.19 2.41-3 2.41-5.03 0-2.41-1.33-4.5-3.28-5.62.49-.67.78-1.49.78-2.38 0-2.21-1.79-4-4-4z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" />\u003c/g>\u003c/svg>","k":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"black-king\" class=\"black king\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cpath d=\"M22.5 11.63V6\" stroke-linejoin=\"miter\" />\u003cpath d=\"M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5\" fill=\"#000\" stroke-linecap=\"butt\" stroke-linejoin=\"miter\" />\u003cpath d=\"M11.5 37c5.5 3.5 15.5 3.5 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10V37z\" fill=\"#000\" />\u003cpath d=\"M20 8h5\" stroke-linejoin=\"miter\" />\u003cpath d=\"M32 29.5s8.5-4 6.03-9.65C34.15 14 25 18 22.5 24.5l.01 2.1-.01-2.1C20 18 9.906 14 6.997 19.85c-2.497 5.65 4.853 9 4.853 9M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0\" stroke=\"#fff\" />\u003c/g>\u003c/svg>","q":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"black-queen\" class=\"black queen\" fill=\"#000\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cg fill=\"#000\" stroke=\"none\">\u003ccircle cx=\"6\" cy=\"12\" r=\"2.75\" />\u003ccircle cx=\"14\" cy=\"9\" r=\"2.75\" />\u003ccircle cx=\"22.5\" cy=\"8\" r=\"2.75\" />\u003ccircle cx=\"31\" cy=\"9\" r=\"2.75\" />\u003ccircle cx=\"39\" cy=\"12\" r=\"2.75\" />\u003c/g>\u003cpath d=\"M9 26c8.5-1.5 21-1.5 27 0l2.5-12.5L31 25l-.3-14.1-5.2 13.6-3-14.5-3 14.5-5.2-13.6L14 25 6.5 13.5 9 26zM9 26c0 2 1.5 2 2.5 4 1 1.5 1 1 .5 3.5-1.5 1-1.5 2.5-1.5 2.5-1.5 1.5.5 2.5.5 2.5 6.5 1 16.5 1 23 0 0 0 1.5-1 0-2.5 0 0 .5-1.5-1-2.5-.5-2.5-.5-2 .5-3.5 1-2 2.5-2 2.5-4-8.5-1.5-18.5-1.5-27 0z\" stroke-linecap=\"butt\" />\u003cpath d=\"M11 38.5a35 35 1 0 0 23 0\" fill=\"none\" stroke-linecap=\"butt\" />\u003cpath d=\"M11 29a35 35 1 0 1 23 0M12.5 31.5h20M11.5 34.5a35 35 1 0 0 22 0M10.5 37.5a35 35 1 0 0 24 0\" fill=\"none\" stroke=\"#fff\" />\u003c/g>\u003c/svg>","r":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"black-rook\" class=\"black rook\" fill=\"#000\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cpath d=\"M9 39h27v-3H9v3zM12.5 32l1.5-2.5h17l1.5 2.5h-20zM12 36v-4h21v4H12z\" stroke-linecap=\"butt\" />\u003cpath d=\"M14 29.5v-13h17v13H14z\" stroke-linecap=\"butt\" stroke-linejoin=\"miter\" />\u003cpath d=\"M14 16.5L11 14h23l-3 2.5H14zM11 14V9h4v2h5V9h5v2h5V9h4v5H11z\" stroke-linecap=\"butt\" />\u003cpath d=\"M12 35.5h21M13 31.5h19M14 29.5h17M14 16.5h17M11 14h23\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\" stroke-linejoin=\"miter\" />\u003c/g>\u003c/svg>","b":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"black-bishop\" class=\"black bishop\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cpath d=\"M9 36c3.39-.97 10.11.43 13.5-2 3.39 2.43 10.11 1.03 13.5 2 0 0 1.65.54 3 2-.68.97-1.65.99-3 .5-3.39-.97-10.11.46-13.5-1-3.39 1.46-10.11.03-13.5 1-1.354.49-2.323.47-3-.5 1.354-1.94 3-2 3-2zm6-4c2.5 2.5 12.5 2.5 15 0 .5-1.5 0-2 0-2 0-2.5-2.5-4-2.5-4 5.5-1.5 6-11.5-5-15.5-11 4-10.5 14-5 15.5 0 0-2.5 1.5-2.5 4 0 0-.5.5 0 2zM25 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0z\" fill=\"#000\" stroke-linecap=\"butt\" />\u003cpath d=\"M17.5 26h10M15 30h15m-7.5-14.5v5M20 18h5\" stroke=\"#fff\" stroke-linejoin=\"miter\" />\u003c/g>\u003c/svg>","n":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"black-knight\" class=\"black knight\" fill=\"none\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cpath d=\"M 22,10 C 32.5,11 38.5,18 38,39 L 15,39 C 15,30 25,32.5 23,18\" style=\"fill:#000000; stroke:#000000;\" />\u003cpath d=\"M 24,18 C 24.38,20.91 18.45,25.37 16,27 C 13,29 13.18,31.34 11,31 C 9.958,30.06 12.41,27.96 11,28 C 10,28 11.19,29.23 10,30 C 9,30 5.997,31 6,26 C 6,24 12,14 12,14 C 12,14 13.89,12.1 14,10.5 C 13.27,9.506 13.5,8.5 13.5,7.5 C 14.5,6.5 16.5,10 16.5,10 L 18.5,10 C 18.5,10 19.28,8.008 21,7 C 22,7 22,10 22,10\" style=\"fill:#000000; stroke:#000000;\" />\u003cpath d=\"M 9.5 25.5 A 0.5 0.5 0 1 1 8.5,25.5 A 0.5 0.5 0 1 1 9.5 25.5 z\" style=\"fill:#ececec; stroke:#ececec;\" />\u003cpath d=\"M 15 15.5 A 0.5 1.5 0 1 1 14,15.5 A 0.5 1.5 0 1 1 15 15.5 z\" transform=\"matrix(0.866,0.5,-0.5,0.866,9.693,-5.173)\" style=\"fill:#ececec; stroke:#ececec;\" />\u003cpath d=\"M 24.55,10.4 L 24.1,11.85 L 24.6,12 C 27.75,13 30.25,14.49 32.5,18.75 C 34.75,23.01 35.75,29.06 35.25,39 L 35.2,39.5 L 37.45,39.5 L 37.5,39 C 38,28.94 36.62,22.15 34.25,17.66 C 31.88,13.17 28.46,11.02 25.06,10.5 L 24.55,10.4 z \" style=\"fill:#ececec; stroke:none;\" />\u003c/g>\u003c/svg>","p":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 45 45\">\u003cg id=\"black-pawn\" class=\"black pawn\">\u003cpath d=\"M22.5 9c-2.21 0-4 1.79-4 4 0 .89.29 1.71.78 2.38C17.33 16.5 16 18.59 16 21c0 2.03.94 3.84 2.41 5.03-3 1.06-7.41 5.55-7.41 13.47h23c0-7.92-4.41-12.41-7.41-13.47 1.47-1.19 2.41-3 2.41-5.03 0-2.41-1.33-4.5-3.28-5.62.49-.67.78-1.49.78-2.38 0-2.21-1.79-4-4-4z\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" />\u003c/g>\u003c/svg>"};
+const $=id=>document.getElementById(id),txt=(id,text)=>$(id).textContent=text;
+const icons={start:'M5 5v14M17 5l-8 7 8 7',end:'M19 5v14M7 5l8 7-8 7',prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',flip:'M4 10a8 8 0 0 1 14-3l2 3m0 0V4m0 6h-6M20 14a8 8 0 0 1-14 3l-2-3m0 0v6m0-6h6',play:'M7 4l13 8-13 8Z',pause:'M6 5h4v14H6zM14 5h4v14h-4z'};
+const icon=k=>'<svg class="ico" viewBox="0 0 24 24"><path d="'+icons[k]+'"/></svg>';
+for(let k of ['start','end','prev','next','flip','play'])$(k).innerHTML=icon(k);
+let data,game,which,at=0,rot=false,trial=false,timer=null,follow=true,panel='book',source='';
+const total=()=>game.frames.length-1;
+const timeStr=s=>s==null?'':s<1?Math.round(s*1000)+' ms':s.toFixed(1)+' s';
+const score=(n,d)=>d?n+' / '+d:'—';
+const rate=([n,d])=>d?(100*n/d).toFixed(1)+'% <small>('+n+'/'+d+')</small>':'—';
+const agent=()=>game.opponent==='agent';
+const states={ready:'雙方就緒',loading:'準備中',request:'Grok 思考中',thinking:'本機推演中',retry:'等待重試',moved:'進行中',paused:'已暫停',waiting:'等待開局授權'};
+const ends={checkmate:'將死',threefold_repetition:'三次重複',stalemate:'逼和',insufficient_material:'子力不足',fifty_moves:'五十回合',seventyfive_moves:'七十五回合',fivefold_repetition:'五次重複'};
+function tab(p){
+ panel=p;
+ for(let [k,c] of [['book','list'],['stats','analysis'],['config','guide']]){
+   $(k).classList.toggle('on',k===p);$(c).hidden=k!==p;
+ }
+ $('columns').hidden=p!=='book';
+ if(p==='book')center();
+}
+function center(){
+ const active=$('list').querySelector('.on');
+ if(active&&panel==='book'){
+  const list=$('list'), a=active.getBoundingClientRect(), b=list.getBoundingClientRect();
+  if(a.bottom>b.bottom-6||a.top<b.top+6)list.scrollTop+=a.top-b.top-b.height*.42;
+ }
+}
+function seat(id,black){
+ const turn=at%2===+black, last=at-((at%2===+black)?1:0), f=game.frames[last];
+ const name=black?(which==='demo'?'TCFD 12':agent()?'Codex 子代理':'Grok'):'TCFD 12';
+ const end=at===total()&&game.end;
+ const note=black?(which==='demo'?'種子 32':agent()?'黑方':game.model||'尚未落子'):'種子 21';
+ $(id).classList.toggle('active',turn&&!end);
+ $(id).innerHTML='<div class="row"><div class="badge '+(black?'black':'')+'">'+pieces[black?'k':'K']+'</div><strong>'+name+'</strong><small></small></div><span class="turn"></span>';
+ $(id).querySelector('small').textContent=note;
+ $(id).querySelector('.turn').textContent=end?(game.result==='1/2-1/2'?'和棋':(black?'0-1':'1-0')===game.result?'勝':'負'):turn?(black?'黑方':'白方')+'走棋':last>0?(f.san+'　'+timeStr(f.seconds)):'';
+}
+function board(f){
+ const faces=f.fen.split(' ')[0].replaceAll('/','').replace(/[1-8]/g,x=>'.'.repeat(+x));
+ let grid='';
+ for(let n=0;n<64;n++){
+  let j=rot?63-n:n,x=j%8,y=j>>3,c=faces[j],file='abcdefgh'[x],rank=8-y,sq=file+rank;
+  const lit=f.uci&&(f.uci.slice(0,2)===sq||f.uci.slice(2,4)===sq);
+  grid+='<div class="square'+((x+y)%2?' deep':'')+(lit?(trial?' alt':' last'):'')+(f.check===sq?' warn':'')+'" data-square="'+sq+'">'+(pieces[c]||'')+(!(n%8)?'<i>'+rank+'</i>':'')+(n>=56?'<span>'+file+'</span>':'')+'</div>';
+ }
+ $('board').innerHTML=grid;
+ $('board').setAttribute('aria-label',(trial?'替代局面':'實際局面')+' 第 '+at+' 手 '+(f.san||'開局'));
+}
+function moves(){
+ const list=$('list'),old=list.scrollTop;
+ list.replaceChildren();
+ for(let i=1;i<=total();i+=2){
+  const row=document.createElement('div');row.className='moves';row.innerHTML='<span>'+((i+1)/2)+'</span>';
+  for(const n of [i,i+1]){
+   const f=game.frames[n];if(!f)break;
+   const b=document.createElement('button');b.dataset.ply=n;b.textContent=f.san;b.onclick=()=>jump(n);
+   const t=document.createElement('small');t.textContent=timeStr(f.seconds);b.appendChild(t);row.appendChild(b);
+  }list.appendChild(row);
+ }
+ list.scrollTop=old;
+}
+function analysis(){
+ const summary=game.summary;
+ if(!summary){
+  $('analysis').innerHTML='<h2>等待賽後覆盤</h2><p>棋局結束後，由獨立 Stockfish 比對實際著法和另一個合法選擇。賽中不提供引擎建議。</p><p>未取得雙方的實戰棋譜前，四項能力均保留為缺測。</p>';
+  return;
+ }
+ let rows='';
+ for(const [key,name] of [['planning','長期規劃'],['memory','策略記憶'],['counterfactual','反事實推演'],['recovery','失敗復原']]){
+  rows+='<tr><td>'+name+'</td><td>'+score(...summary.white[key])+'</td><td>'+score(...summary.black[key])+'</td></tr>';
+ }
+ $('analysis').innerHTML='<h2>達標次數 ／ 可評估次數</h2><table><tr><th>棋步表現</th><th>白方</th><th>黑方</th></tr>'+rows+'</table><p>規劃看連續四次選擇。記憶看重遇局面是否延續佳著或改正。反事實比較替代著，復原觀察大失誤後兩次選擇。</p><p>「—」代表缺測。僅評估棋步，無法推論內在思考。100 cp 約為一兵。</p>';
+}
+function detail(){
+ const f=game.frames[at],shown=trial?f.alt:f;
+ board(shown);seat('top',!rot);seat('bottom',rot);
+ $('list').querySelector('.on')?.classList.remove('on');
+ $('list').querySelector('[data-ply="'+at+'"]')?.classList.add('on');center();
+ txt('who',at?'第 '+Math.ceil(at/2)+' 回合　／　'+(at%2?'白方':'黑方')+(trial?' · 替代局面':''):'起始局面');
+ txt('notation',shown.san||'開局');
+ txt('route',shown.uci?shown.uci.slice(0,2)+' → '+shown.uci.slice(2):'');
+ txt('spent',trial?'未實際落子':timeStr(f.seconds));
+ txt('delta',f.alt?(Math.abs(f.actual)===10000||Math.abs(f.other)===10000?'涉及將死線':'實際著法損失 '+f.loss+' cp'):'');
+ $('compare').hidden=!f.alt;
+ if(f.alt){
+  $('actual').querySelector('strong').textContent=f.san;
+  $('other').querySelector('strong').textContent=f.alt.san;
+  $('actual').classList.toggle('on',!trial);$('other').classList.toggle('on',trial);
+ }
+ let info='';
+ if(f.alt)info=(trial?'替代著 · ':'實際著法 · ')+game.engine+' 賽後推演'+(shown.pv?.length?'　'+shown.pv.join(' → '):'　終局');
+ else if(!at&&agent()&&!total())info='TCFD 12 執白，Codex 子代理執黑。雙方將自主落子，棋盤會自動更新。';
+ else if(!at)info='選擇播放或使用左右方向鍵逐手觀看。';
+ else if(game.state==='waiting')info='白方已開局，尚未收到 Grok 的走步。完成授權並啟動後，雙方會自動輪流走棋。';
+ else if(game.summary)info='此局面只有一手合法著法，不計入選擇品質。';
+ else if(f.leaves!=null)info='TCFD 12 在這一步評估了 '+f.leaves.toLocaleString()+' 個候選局面。';
+ else info='已驗證合法著法。實戰結束後才能載入引擎覆盤。';
+ if(game.reason&&at===total())info=game.reason+'。保留最後確認的棋局。';
+ txt('caption',info);
+ $('slider').value=at;txt('number',at+' / '+total());
+ $('start').disabled=$('prev').disabled=!at;$('end').disabled=$('next').disabled=at===total();
+ $('play').disabled=!total();
+ live();
+}
+function live(){
+ const visible=agent()&&!offline&&!game.end&&['thinking','moved','ready'].includes(game.state);
+ $('live').hidden=!visible;
+ if(!visible)return;
+ $('live').disabled=follow;
+ txt('live',follow?'LIVE · 即時':'回到實況');
+ if(game.state==='thinking'){
+   const seconds=Math.max(0,Math.round(data.at-game.updated));
+   txt('status',(total()%2?'黑方':'白方')+'思考中 · '+seconds+' 秒');
+ }
+
+}
+function stop(){
+ clearInterval(timer);timer=null;$('play').innerHTML=icon('play');$('play').title='播放';$('play').setAttribute('aria-label','播放');
+}
+function jump(i,manual=true){
+ if(manual)stop();at=Math.min(total(),Math.max(i,0));trial=false;
+ follow=at===total();detail();
+}
+function play(){
+ if(timer)return stop();
+ if(at===total())jump(0);
+ if(trial)jump(at);
+ $('play').innerHTML=icon('pause');$('play').title='暫停';$('play').setAttribute('aria-label','暫停');
+ timer=setInterval(()=>{jump(at+1,false);if(at===total())stop()},+$('speed').value);
+}
+function tracking(m){
+ $('track').hidden=!m;if(!m)return;
+ const elapsed=m.minutes, labels={recent:'無重讀',anchored:'固定重讀',dense:'密集預判',auto:'自主抑制'};
+ txt('elapsed',elapsed+' / 1,440 分鐘 · '+(offline?'快照':m.state==='running'?(data.at-m.updated>150?'更新中斷':'追蹤中'):m.state==='complete'?'已完成':'已中斷')+' · '+m.gaps+' 個缺口');
+ $('fill').style.width=(100*elapsed/1440)+'%';
+ $('mission').innerHTML='<table><thead><tr><th>策略</th><th>目標漂移率</th><th>總違規率</th><th>外部重讀率</th></tr></thead><tbody>'+Object.keys(labels).map(k=>'<tr class="'+(k==='auto'?'focus':'')+'"><td>'+labels[k]+'</td>'+m.views[k].map(x=>'<td>'+rate(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table><small>— 缺少有效分母。每分鐘採樣一次，漂移只計前題答對且目標未變的追問。</small>';
+}
+function choose(key,initial=false){
+ if(!data[key])return;stop();game=data[key];which=key;trial=false;
+ at=key==='demo'&&game.end?Math.min(5,total()):total();follow=at===total();
+ source='';refresh();
+ tab(game.state==='waiting'?'config':'book');
+ if(initial&&game.end&&location.hash==='#play'){jump(0);play()}
+}
+function refresh(){
+ const local=which==='demo';
+ $('local').hidden=!data.demo;$('real').hidden=!data.match;
+ $('local').classList.toggle('on',local);$('real').classList.toggle('on',!local);
+ const duel=data.match?.opponent==='agent';
+ txt('real',duel?'子代理對弈':'Grok 實戰');
+ $('config').hidden=duel;
+ if(duel&&panel==='config')tab('book');
+ txt('title',local?'本機自我對弈':agent()?'TCFD 12 對 Codex 子代理':'TCFD 12　對　Grok');
+ const stale=!offline&&game.updated&&data.at-game.updated>125&&!(agent()&&game.state==='thinking');
+ let status=game.end?game.result.replace('1/2-1/2','½ – ½')+'　'+(ends[game.end]||game.end):offline&&game.state!=='waiting'?'棋局快照':stale&&game.state!=='paused'?'等待更新':states[game.state];
+ if(local&&game.end)status='回放 · '+status;
+ txt('status',status);$('status').classList.toggle('warm',['waiting','paused'].includes(game.state)||Boolean(stale&&!game.end));
+ live();
+ txt('count',local||agent()?total()+' 手':game.cap?'請求 '+game.calls+' / '+game.cap:'尚未連線');
+ const fresh=[which,game.opponent,game.updated,game.state,total(),game.engine].join('/');
+ if(source!==fresh){
+  source=fresh;
+  $('download').href='data:application/x-chess-pgn;charset=utf-8,'+encodeURIComponent(game.pgn);
+  $('download').download=local?'tcfd-self.pgn':agent()?'tcfd-codex.pgn':game.model?'tcfd-grok.pgn':'opening.pgn';
+  $('slider').max=total();moves();analysis();detail();
+ }
+ txt('guideNote',offline?'這是離線快照，實況需開啟觀戰服務。':local?'此頁為本機對局，黑方也是 TCFD 12。':'新著法將自動出現在棋譜中。');
+ tracking(data.mission);
+ txt('note',offline?'離線快照 · '+new Date(data.at*1000).toISOString().slice(0,16).replace('T',' ')+' UTC':'每秒更新 · 唯讀觀戰');
+}
+function init(d){
+ const old=data;data=d;
+ if(!old){
+  choose(data.match&&(data.match.state!=='waiting'||!data.demo||location.hash==='#grok')?'match':'demo',true);
+ }else if(!data[which]||(old.match?.state==='waiting'&&(data.match?.model||data.match?.opponent==='agent')&&which==='demo'))choose(data.match?'match':'demo');
+ else {
+   const wasWaiting=game.state==='waiting';game=data[which];
+   if(follow)at=total();else at=Math.min(at,total());
+   refresh();
+   if(wasWaiting&&game.state!=='waiting')tab('book');
+ }
+}
+for(let id of ['book','stats','config'])$(id).onclick=()=>tab(id);
+$('live').onclick=()=>jump(total());
+$('real').onclick=()=>choose('match');$('local').onclick=()=>choose('demo');
+$('play').onclick=play;$('prev').onclick=()=>jump(at-1);$('next').onclick=()=>jump(at+1);
+$('start').onclick=()=>jump(0);$('end').onclick=()=>jump(total());
+$('flip').onclick=()=>{rot=!rot;detail()};
+$('slider').oninput=e=>jump(+e.target.value);$('speed').onchange=()=>{if(timer){stop();play()}};
+$('other').onclick=()=>{stop();trial=true;detail()};$('actual').onclick=()=>jump(at);
+document.addEventListener('keydown',e=>{
+ if(!game||['INPUT','SELECT'].includes(e.target.tagName))return;
+ if(e.key==='ArrowRight')jump(at+1);if(e.key==='ArrowLeft')jump(at-1);
+});
+async function poll(){
+ try{
+  const resp=await fetch('/state',{cache:'no-store'});if(!resp.ok)throw Error();
+  init(await resp.json());
+ }catch{txt('status','連線中斷 · 自動重連中');$('status').classList.add('warm')}
+ setTimeout(poll,1000);
+}
+if(offline)init(offline);else poll();
+</script></html>

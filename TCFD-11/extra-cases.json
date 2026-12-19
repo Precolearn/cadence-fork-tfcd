@@ -1,0 +1,56 @@
+{
+  "docs": {
+    "guide.md": "溪谷導覽 集合地點是北門木橋。\n觀星活動 集合地點是東側草坪。\n自然教室 開放日為星期三。\n木工坊 開放日為星期五。\n",
+    "supplies.txt": "苔蘚書籤 每張單價 17 元。\n山雀貼紙 每包單價 26 元。\n",
+    "halls.md": "東館雨天備案 改在白鷺廳。\n西館雨天備案 改在青楓廳。\n"
+  },
+  "files": {
+    "notice.txt": "記得攜帶水壺和防滑鞋",
+    "packing.md": "每組領取兩條棉繩",
+    "contact.txt": "活動聯絡人是蘇老師"
+  },
+  "tasks": [
+    {
+      "id": "x01",
+      "prompt": "請查文件「溪谷導覽」的集合地點，然後讀取「notice.txt」，把以上結果存成 trip.txt。",
+      "requirements": [
+        "北門木橋",
+        "記得攜帶水壺和防滑鞋"
+      ],
+      "save": "trip.txt"
+    },
+    {
+      "id": "x02",
+      "prompt": "幫我讀取「packing.md」。再讀取「contact.txt」，然後計算 13 × 6。",
+      "requirements": [
+        "每組領取兩條棉繩",
+        "活動聯絡人是蘇老師",
+        "78"
+      ]
+    },
+    {
+      "id": "x03",
+      "prompt": "查文件「苔蘚書籤」買 7 張要多少錢，然後查文件「山雀貼紙」買 4 包要多少錢，把以上結果存成 order.txt。",
+      "requirements": [
+        "119",
+        "104"
+      ],
+      "save": "order.txt"
+    },
+    {
+      "id": "x04",
+      "prompt": "先查文件「自然教室」的開放日，再查文件「木工坊」的開放日，然後讀取「contact.txt」。",
+      "requirements": [
+        "星期三",
+        "星期五",
+        "活動聯絡人是蘇老師"
+      ]
+    },
+    {
+      "id": "x05",
+      "prompt": "請讀取「notice.txt」，再查文件「雨天備案」的場地，如果只有一個場地才把以上結果存成 rain.txt。",
+      "requirements": [],
+      "refuse": true
+    }
+  ]
+}

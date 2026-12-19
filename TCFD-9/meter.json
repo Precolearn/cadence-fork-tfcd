@@ -1,0 +1,22 @@
+{
+  "processor": "x86_64",
+  "start": {
+    "monotonic_ns": 43214701777800,
+    "energy_uj": null,
+    "max_energy_range_uj": null
+  },
+  "stop": {
+    "monotonic_ns": 43215101949830,
+    "energy_uj": null,
+    "max_energy_range_uj": null
+  },
+  "joules": null,
+  "devices": {
+    "/sys/class/powercap": false,
+    "/sys/class/hwmon": false,
+    "/sys/class/power_supply": false,
+    "/sys/bus/event_source/devices/power/events": false,
+    "/dev/nvidia0": false
+  },
+  "strict": "RuntimeError: no advancing Linux RAPL CPU package readings"
+}

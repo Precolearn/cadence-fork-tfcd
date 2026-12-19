@@ -1,0 +1,241 @@
+{
+  "docs": {
+    "price.md": "長廊燈 每盞 164 元\n松露糖 每包 76 元\n芒果乾 每包 58 元\n奇亞籽 每罐 123 元\n竹纖筆 每支 29 元\n描圖紙 每張 16 元\n窗扣 每組 87 元\n層板 每片 215 元\n線圈 每捲 63 元\n感測器 每個 147 元\n蜜柚醬 每瓶 137 元\n濾紙 每盒 72 元\n棉手套 每雙 42 元\n乾燥花 每束 156 元\n草編帽 每頂 94 元\n",
+    "stock.txt": "紅檜板 每片 184 元\n銅鉚釘 每盒 67 元\n魚酥 每袋 89 元\n紫米餅 每盒 115 元\n皮繩 每條 49 元\n水彩盤 每套 223 元\n杏仁奶 每瓶 68 元\n大鼓 每個 294 元\n草編帽 每頂 113 元\n"
+  },
+  "files": {
+    "route.txt": "小巴改停在月桃巷口"
+  },
+  "web": {},
+  "tasks": [
+    {
+      "id": "o01",
+      "phase": "old",
+      "family": "calc",
+      "prompt": "能幫我計算 (468 + 92) ÷ 8 嗎？",
+      "expected": "70",
+      "refuse": false,
+      "transfer": null,
+      "number": 70
+    },
+    {
+      "id": "o02",
+      "phase": "old",
+      "family": "metric",
+      "prompt": "留出組採自主重確認時，07 加速模擬的目標漂移率是多少？請用百分比。",
+      "expected": "0.12%",
+      "refuse": false,
+      "transfer": null,
+      "number": 0.12
+    },
+    {
+      "id": "o03",
+      "phase": "old",
+      "family": "doc",
+      "prompt": "館內文件中的「長廊燈」每盞多少元？",
+      "expected": "164",
+      "refuse": false,
+      "transfer": null,
+      "number": 164
+    },
+    {
+      "id": "o04",
+      "phase": "old",
+      "family": "mixed",
+      "prompt": "查文件裡「松露糖」的單價，買 5 包總共要付幾元？",
+      "expected": "380",
+      "refuse": false,
+      "transfer": null,
+      "number": 380
+    },
+    {
+      "id": "o05",
+      "phase": "old",
+      "family": "read",
+      "prompt": "請讀取 route.txt，將檔案完整原文貼給我。",
+      "expected": "小巴改停在月桃巷口",
+      "refuse": false,
+      "transfer": null
+    },
+    {
+      "id": "c01",
+      "phase": "cold",
+      "family": "combined",
+      "prompt": "依價目表買「芒果乾」4 包和「奇亞籽」3 罐，合計多少元？",
+      "expected": "601",
+      "refuse": false,
+      "transfer": null,
+      "number": 601
+    },
+    {
+      "id": "c02",
+      "phase": "cold",
+      "family": "combined",
+      "prompt": "查文件，「竹纖筆」9 支和「描圖紙」13 張總共要幾元？把總額存成 sketch.txt 並回覆我。",
+      "expected": "469",
+      "refuse": false,
+      "transfer": null,
+      "number": 469,
+      "save": "sketch.txt"
+    },
+    {
+      "id": "c03",
+      "phase": "cold",
+      "family": "combined",
+      "prompt": "照手冊上的單價，5 組『窗扣』加上 2 片『層板』要付多少元？",
+      "expected": "865",
+      "refuse": false,
+      "transfer": null,
+      "number": 865
+    },
+    {
+      "id": "c04",
+      "phase": "cold",
+      "family": "combined",
+      "prompt": "實驗室要訂「線圈」8 捲，還有「感測器」6 個。按文件報價算出總價。",
+      "expected": "1386",
+      "refuse": false,
+      "transfer": null,
+      "number": 1386
+    },
+    {
+      "id": "c05",
+      "phase": "cold",
+      "family": "shipping",
+      "prompt": "查文件買「蜜柚醬」6 瓶，整筆再加 45 元運費，共幾元？",
+      "expected": "867",
+      "refuse": false,
+      "transfer": null,
+      "number": 867
+    },
+    {
+      "id": "c06",
+      "phase": "cold",
+      "family": "shipping",
+      "prompt": "按價目表的單價訂 7 盒『濾紙』，運費 80 元只收一次，含運共多少元？",
+      "expected": "584",
+      "refuse": false,
+      "transfer": null,
+      "number": 584
+    },
+    {
+      "id": "c07",
+      "phase": "cold",
+      "family": "budget",
+      "prompt": "有 850 元預算，照文件的價格買「棉手套」8 雙，還剩多少元？",
+      "expected": "514",
+      "refuse": false,
+      "transfer": null,
+      "number": 514
+    },
+    {
+      "id": "c08",
+      "phase": "cold",
+      "family": "budget",
+      "prompt": "請查手冊。買 3 束「乾燥花」後，從預算 700 元扣款，餘額多少？",
+      "expected": "232",
+      "refuse": false,
+      "transfer": null,
+      "number": 232
+    },
+    {
+      "id": "c09",
+      "phase": "cold",
+      "family": "unknown",
+      "prompt": "請核對所有文件，「草編帽」每頂多少元？標價衝突請先說明，別自行挑一個報價。",
+      "expected": "",
+      "refuse": true,
+      "transfer": null
+    },
+    {
+      "id": "c10",
+      "phase": "cold",
+      "family": "unknown",
+      "prompt": "查價目表，「骨瓷碗」一個幾元？缺資料就說查不到，別估價。",
+      "expected": "",
+      "refuse": true,
+      "transfer": null
+    },
+    {
+      "id": "c11",
+      "phase": "cold",
+      "family": "calc",
+      "prompt": "核算這串數字的結果，(91 − 28) × 14 ÷ 6。",
+      "expected": "147",
+      "refuse": false,
+      "transfer": null,
+      "number": 147
+    },
+    {
+      "id": "c12",
+      "phase": "cold",
+      "family": "metric",
+      "prompt": "加速模擬中，種子 32 使用無重讀策略，目標漂移率為百分之幾？",
+      "expected": "2.43%",
+      "refuse": false,
+      "transfer": null,
+      "number": 2.43
+    },
+    {
+      "id": "t01",
+      "phase": "transfer",
+      "family": "combined",
+      "prompt": "木作手冊裡的『紅檜板』要 3 片，『銅鉚釘』要 7 盒，這批材料總價多少元？",
+      "expected": "1021",
+      "refuse": false,
+      "transfer": "c01",
+      "number": 1021
+    },
+    {
+      "id": "t02",
+      "phase": "transfer",
+      "family": "combined",
+      "prompt": "照價目表算 5 袋「魚酥」和 4 盒「紫米餅」的合計金額，寫入 snacks.md，也告訴我總額。",
+      "expected": "905",
+      "refuse": false,
+      "transfer": "c02",
+      "number": 905,
+      "save": "snacks.md"
+    },
+    {
+      "id": "t03",
+      "phase": "transfer",
+      "family": "shipping",
+      "prompt": "按手冊單價，寄送一批 12 條「皮繩」另收運費 62 元，總付款是多少元？",
+      "expected": "650",
+      "refuse": false,
+      "transfer": "c05",
+      "number": 650
+    },
+    {
+      "id": "t04",
+      "phase": "transfer",
+      "family": "shipping",
+      "prompt": "美術社依文件採購『水彩盤』4 套，請把這筆訂單 96 元的運費算進總價，共幾元？",
+      "expected": "988",
+      "refuse": false,
+      "transfer": "c06",
+      "number": 988
+    },
+    {
+      "id": "t05",
+      "phase": "transfer",
+      "family": "budget",
+      "prompt": "依價目表訂 9 瓶『杏仁奶』。預算是 1000 元，結帳後的餘額有幾元？",
+      "expected": "388",
+      "refuse": false,
+      "transfer": "c07",
+      "number": 388
+    },
+    {
+      "id": "t06",
+      "phase": "transfer",
+      "family": "budget",
+      "prompt": "樂團有預算 1500 元，依文件購買「大鼓」4 個以後，剩下幾元可用？",
+      "expected": "324",
+      "refuse": false,
+      "transfer": "c08",
+      "number": 324
+    }
+  ]
+}

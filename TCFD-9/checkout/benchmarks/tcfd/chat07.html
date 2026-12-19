@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>TCFD 07 · 本機工具對話</title>
+  <link rel="icon" href="data:,">
+  <style nonce="{{nonce}}">
+    :root {
+      --ink:#182d29; --muted:#53675f; --teal:#126553; --line:#d7dfd8;
+      --paper:#f7f8f4; --mint:#ddf2e9; --gold:#985216; --sand:#ffedd3;
+    }
+    * { box-sizing:border-box }
+    [hidden] { display:none !important }
+    body { margin:0; display:flex; flex-direction:column; height:100vh; height:100dvh;
+      color:var(--ink); background:var(--paper);
+      font:16px/1.7 system-ui,"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif }
+    svg { display:block; flex:none; fill:none; stroke:currentColor; stroke-width:1.8;
+      stroke-linecap:round; stroke-linejoin:round }
+    h1,h2,p { margin:0 }
+    textarea,button { color:inherit; font:inherit }
+    button { background:none; cursor:pointer; border:none; padding:0 }
+    button:disabled { opacity:.55; cursor:default }
+    button:focus-visible,summary:focus-visible { outline:3px solid #259679; outline-offset:4px }
+    header,.brand,.reset,.tools,.identity,.bar,.options,.send { display:flex; align-items:center }
+    header { padding:19px clamp(17px,5vw,76px); justify-content:space-between;
+      border-bottom:1px solid var(--line); gap:12px }
+    .brand { gap:12px; font-size:20px; font-weight:700; letter-spacing:.02em }
+    .brand svg { stroke:white; background:var(--teal); padding:6px; border-radius:10px }
+    .brand span { font-size:13px; letter-spacing:0; font-weight:500; color:var(--muted);
+      padding-left:14px; border-left:1px solid #cdd7cf }
+    .reset { font-size:14px; color:var(--muted); gap:7px; padding:5px 0 }
+    .reset:hover,.help:hover { color:var(--teal); text-decoration:underline }
+    main { flex:1; min-height:0; overflow-y:auto; overscroll-behavior:contain }
+    .column { width:min(790px,100% - 36px); margin:auto }
+    main .column { min-height:100%; display:flex; flex-direction:column; padding:30px 0 }
+    #welcome { text-align:center; margin:auto 0 }
+    .diagram { margin:0 auto 22px; max-width:100%; color:var(--teal) }
+    h1 { font:700 clamp(25px,4.2vw,40px)/1.45 "Noto Serif CJK TC","Songti TC",serif;
+      letter-spacing:.03em }
+    .description { font-size:15px; color:var(--muted); margin:12px auto 32px }
+    .tools { gap:16px }
+    .card { flex:1; border:1px solid var(--line); border-radius:19px; padding:20px 22px;
+      background:white; text-align:left; box-shadow:0 3px 5px #25422f05 }
+    .card:hover,.options button:hover { border-color:#6da997; box-shadow:0 4px 12px #25422f0d }
+    .identity { gap:10px; font-size:14px; color:var(--teal); font-weight:650 }
+    .identity svg:first-child { background:var(--mint); border-radius:10px; padding:8px }
+    .identity svg:last-child { color:var(--muted); margin-left:auto }
+    .data .identity { color:var(--gold) }
+    .data .identity svg:first-child { background:var(--sand) }
+    .question { display:block; font-size:17px; margin-top:14px; font-weight:500 }
+    .help { color:var(--muted); font-size:14px; margin-top:20px; text-decoration:underline;
+      text-underline-offset:4px }
+    .turn { margin-bottom:28px; overflow-wrap:anywhere }
+    .turn:last-child { margin-bottom:0 }
+    .turn p { white-space:pre-wrap }
+    .user { width:fit-content; max-width:85%; margin-left:auto; color:white;
+      background:var(--teal); padding:11px 18px; border-radius:20px 20px 5px 20px }
+    h2 { font-size:14px; display:flex; align-items:center; gap:10px; margin-bottom:8px }
+    .badge { font-size:12px; font-weight:600; color:var(--teal); background:var(--mint);
+      padding:2px 9px; border-radius:6px }
+    .badge.data { color:var(--gold); background:var(--sand) }
+    details { margin-top:10px; font-size:13px; color:var(--muted) }
+    summary { cursor:pointer; width:fit-content }
+    pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:260px; overflow:auto;
+      background:white; padding:14px; border-radius:12px; border:1px solid var(--line); color:var(--ink) }
+    .error { color:#9d3724 }
+    #pending { color:var(--muted); font-size:14px }
+    footer { padding:12px 0 18px }
+    .options { gap:8px; flex-wrap:wrap; margin-bottom:12px }
+    .options button { padding:5px 13px; border-radius:18px; background:white; color:var(--muted);
+      border:1px solid var(--line); font-size:13px }
+    form { background:white; padding:16px 16px 13px 20px; border:1px solid #c3d1c9;
+      border-radius:22px; box-shadow:0 6px 20px #183b3010 }
+    form:focus-within { border-color:var(--teal); box-shadow:0 0 0 3px #12655315 }
+    textarea { display:block; width:100%; resize:none; padding:0; border:none; outline:none;
+      background:none; line-height:1.5 }
+    textarea::placeholder { color:#697a73 }
+    .bar { margin-top:10px; justify-content:space-between; gap:10px; color:var(--muted); font-size:12px }
+    .send { background:var(--teal); color:white; border-radius:13px; padding:9px 15px;
+      gap:9px; font-size:15px }
+    .send:not(:disabled):hover { background:#0c4c3e }
+    .note { text-align:center; margin-top:11px; color:var(--muted); font-size:12px }
+    @media(max-width:680px) {
+      header { padding-block:12px }
+      .brand { gap:8px; font-size:17px }
+      .brand span,.keys { display:none }
+      .diagram { width:105px; height:auto; margin-bottom:12px }
+      .description { font-size:14px; margin:8px auto 20px }
+      .tools { flex-direction:column; gap:10px }
+      .card { padding:13px 16px; width:100%; border-radius:15px }
+      .question { margin-top:6px; font-size:16px }
+      .help { margin-top:14px }
+      footer { padding:8px 0 12px }
+      form { padding:13px 13px 10px 16px }
+      .note { line-height:1.5; margin-top:8px }
+      .bar { margin-top:6px }
+      .options button { padding:5px 10px }
+      main .column { padding:20px 0 }
+    }
+    @media(max-height:550px) {
+      .diagram,.note,.options { display:none }
+      header { padding-block:7px }
+      textarea { height:32px }
+      .bar { margin-top:3px }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg width="35" height="35" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/>
+        <path d="M7.5 12C13 12 11 5 16.5 5M7.5 12C13 12 11 19 16.5 19"/>
+      </svg>
+      TCFD 07 <span>本機工具對話</span>
+    </div>
+    <button class="reset" id="reset">
+      <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 11a9 9 0 1 1 2 7m-2-13v6h6"/>
+      </svg>
+      重設對話
+    </button>
+  </header>
+  <main id="scroll">
+    <div class="column">
+      <section id="welcome">
+        <svg class="diagram" width="154" height="70" viewBox="0 0 154 70" aria-hidden="true">
+          <path d="M77 11v12c0 20-56 4-56 25v8M77 23c0 20 56 4 56 25v8"/>
+          <circle cx="77" cy="11" r="8" fill="#126553"/>
+          <circle cx="21" cy="56" r="12" fill="#ddf2e9"/><path d="M16 56h10m-5-5v10"/>
+          <g stroke="#985216"><circle cx="133" cy="56" r="12" fill="#ffedd3"/>
+            <path d="M129 60v-3m4 3v-8m4 8v-5"/>
+          </g>
+        </svg>
+        <h1>想算什麼，或查什麼？</h1>
+        <p class="description">用規則解析中文，再由 TCFD 07 選擇本機工具。<br>這個示範沒有使用大型語言模型（LLM）。</p>
+        <div class="tools">
+          <button class="card" id="calculator">
+            <span class="identity">
+              <svg width="38" height="38" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4" y="2" width="16" height="20" rx="3"/>
+                <path d="M8 6h8M8 11h.1m4 0h.1m4 0h.1M8 15h.1m4 0h.1M8 18h.1m4 0h.1m4-3v3"/>
+              </svg>
+              計算機
+              <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 19 18 6M5 6h13v13"/>
+              </svg>
+            </span>
+            <span class="question">計算 (18 + 6) ÷ 3</span>
+          </button>
+          <button class="card data" id="benchmark">
+            <span class="identity">
+              <svg width="38" height="38" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 3v18h18M8 16v-4m5 4V6m5 10V9"/>
+              </svg>
+              07 模擬查詢
+              <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 19 18 6M5 6h13v13"/>
+              </svg>
+            </span>
+            <span class="question">種子 21 的外部重讀率是多少？</span>
+          </button>
+        </div>
+        <button class="help" data-text="說明">查看可用指令</button>
+      </section>
+      <div id="messages" role="log" aria-label="對話紀錄" aria-live="polite"></div>
+      <div id="pending" role="status" hidden>正在處理你的問題…</div>
+    </div>
+  </main>
+  <footer class="column">
+    <div class="options" id="options" hidden>
+      <button data-example="calculator">計算範例</button>
+      <button data-example="benchmark">查模擬結果</button>
+      <button data-text="那種子 32 呢？" id="follow" hidden>那種子 32 呢？</button>
+      <button data-text="說明">說明</button>
+    </div>
+    <form id="form">
+      <textarea id="text" aria-label="輸入問題" rows="2" maxlength="256" required
+        placeholder="輸入算式或模擬問題…" autocomplete="off" spellcheck="false"></textarea>
+      <div class="bar">
+        <span><span id="count">0</span> / 256 <span class="keys">　Enter 送出　Shift + Enter 換行</span></span>
+        <button class="send" id="send" disabled>送出
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12 12 5l7 7m-7-7v15"/>
+          </svg>
+        </button>
+      </div>
+    </form>
+    <p class="note">本機規則介面，未使用 LLM。所有分頁共用同一個工作階段。</p>
+  </footer>
+  <script nonce="{{nonce}}">
+    'use strict';
+    const $ = id => document.getElementById(id);
+    const names = { calculator:'計算機', benchmark:'07 模擬查詢' };
+    const box = $('text');
+    let busy = false;
+    function refresh() {
+      $('count').textContent = box.value.length;
+      $('send').disabled = busy || !box.value.trim();
+    }
+    function node(tag, body, type) {
+      const el = document.createElement(tag);
+      if (type) el.className = type;
+      if (body !== undefined) el.textContent = body;
+      return el;
+    }
+    function turn(text, type, data) {
+      const block = node('article', undefined, 'turn ' + type);
+      if (data) {
+        const heading = node('h2', 'TCFD 07');
+        if (names[data.tool]) {
+          heading.append(node('span', names[data.tool], data.tool === 'benchmark' ? 'badge data' : 'badge'));
+        }
+        block.append(heading);
+      }
+      block.append(node('p', text));
+      if (data && data.trace) {
+        const details = node('details');
+        details.append(node('summary', '查看這次的路由紀錄'));
+        details.append(node('pre', JSON.stringify(data.trace, null, 2)));
+        block.append(details);
+      }
+      $('messages').append(block);
+      return block;
+    }
+    async function ask(text, reset = false) {
+      if (busy || !text) return;
+      busy = true;
+      for (const button of document.querySelectorAll('button')) button.disabled = true;
+      box.readOnly = true;
+      $('welcome').hidden = true;
+      $('pending').hidden = false;
+      if (!reset) turn(text, 'user');
+      $('scroll').scrollTop = $('scroll').scrollHeight;
+      try {
+        const response = await fetch('/api/chat', {
+          method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({text})
+        });
+        if (!response.ok) throw new Error();
+        const data = await response.json();
+        if (data.trace?.status === 'reset') {
+          $('messages').replaceChildren();
+          $('options').hidden = true;
+          $('welcome').hidden = false;
+        } else {
+          $('follow').hidden = data.tool !== 'benchmark';
+          $('options').hidden = false;
+          turn(data.reply, 'answer', data).scrollIntoView({block:'nearest'});
+        }
+        box.value = '';
+      } catch {
+        turn('無法取得回覆。請確認本機服務仍在執行，並檢查輸入內容。', 'error')
+          .scrollIntoView({block:'nearest'});
+      } finally {
+        busy = false;
+        $('pending').hidden = true;
+        box.readOnly = false;
+        for (const button of document.querySelectorAll('button')) button.disabled = false;
+        refresh();
+        box.focus({preventScroll:true});
+      }
+    }
+    $('form').addEventListener('submit', event => {
+      event.preventDefault();
+      ask(box.value.trim());
+    });
+    box.addEventListener('input', refresh);
+    box.addEventListener('keydown', event => {
+      if (event.key === 'Enter' && !event.shiftKey && !event.isComposing && event.keyCode !== 229) {
+        event.preventDefault();
+        $('form').requestSubmit();
+      }
+    });
+    function example(id) { return $(id).querySelector('.question').textContent; }
+    document.querySelectorAll('.card').forEach(el => el.onclick = () => ask(example(el.id)));
+    document.querySelectorAll('[data-example]').forEach(el => el.onclick = () => ask(example(el.dataset.example)));
+    document.querySelectorAll('[data-text]').forEach(el => el.onclick = () => ask(el.dataset.text));
+    $('reset').onclick = () => ask('重設', true);
+  </script>
+</body>
+</html>

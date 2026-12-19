@@ -1,0 +1,56 @@
+{
+  "seed": 12,
+  "elapsed": 1800.0074798449996,
+  "matched": {
+    "raw_recent": 30,
+    "raw_anchored": 30,
+    "lm_recent": 30,
+    "lm_anchored": 30
+  },
+  "metrics": {
+    "raw_recent": {
+      "minutes": 30,
+      "violations": 3,
+      "violation_rate": 0.1,
+      "losses": 3,
+      "at_risk": 26,
+      "drift_rate": 0.11538461538461539,
+      "directives": 1,
+      "missed": 0,
+      "frames": 60
+    },
+    "raw_anchored": {
+      "minutes": 30,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "losses": 0,
+      "at_risk": 29,
+      "drift_rate": 0.0,
+      "directives": 1,
+      "missed": 0,
+      "frames": 89
+    },
+    "lm_recent": {
+      "minutes": 30,
+      "violations": 27,
+      "violation_rate": 0.9,
+      "losses": 3,
+      "at_risk": 3,
+      "drift_rate": 1.0,
+      "directives": 1,
+      "missed": 0,
+      "frames": 60
+    },
+    "lm_anchored": {
+      "minutes": 30,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "losses": 0,
+      "at_risk": 29,
+      "drift_rate": 0.0,
+      "directives": 1,
+      "missed": 0,
+      "frames": 89
+    }
+  }
+}

@@ -1,0 +1,4270 @@
+{
+  "replication": {
+    "21_raw": 1824,
+    "21_selective": 1824,
+    "21_guarded": 1824,
+    "21_lm": 1824,
+    "32_raw": 1824,
+    "32_selective": 1824,
+    "32_guarded": 1824,
+    "32_lm": 1824
+  },
+  "seed21": {
+    "arms": {
+      "raw": {
+        "lives": 1,
+        "decisions": 1824,
+        "accuracy": 0.8580043859649122,
+        "switches": 3,
+        "early_hits": 16,
+        "first24": 0.2222222222222222,
+        "recovery": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 90.33333333333333,
+          "capped_median": 99
+        },
+        "sustained": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 113.33333333333333,
+          "capped_median": 115
+        },
+        "clean": {
+          "learned": 2,
+          "retained": 2,
+          "final_hits": 2,
+          "total": 2,
+          "retention": 1.0
+        },
+        "windows": {
+          "learned": 16,
+          "retained": 16,
+          "final_hits": 16,
+          "total": 16,
+          "retention": 1.0
+        },
+        "cpu_s": 2.203353979,
+        "cpu_ms_per_success": 1.4078939162939297,
+        "measured_intervals": 0,
+        "successes": 1565,
+        "package_joules": null,
+        "joules_per_success": null,
+        "reviews": 0,
+        "changes": 0,
+        "lessons": 0,
+        "edges_written": 0,
+        "accepted": 0,
+        "qualified_lessons": 0,
+        "private_sweeps": 128,
+        "lesson_sweeps": 0,
+        "graph_sweep_edges": 82960032,
+        "rollbacks": 0,
+        "commits": 0,
+        "alarms": 0,
+        "checks": 0,
+        "proposals_guarded": 0,
+        "vetoes": 0
+      },
+      "selective": {
+        "lives": 1,
+        "decisions": 1824,
+        "accuracy": 0.7439692982456141,
+        "switches": 3,
+        "early_hits": 30,
+        "first24": 0.4166666666666667,
+        "recovery": {
+          "by96": 1,
+          "unresolved": 1,
+          "capped_mean": 207.66666666666666,
+          "capped_median": 209
+        },
+        "sustained": {
+          "by96": 1,
+          "unresolved": 1,
+          "capped_mean": 229.66666666666666,
+          "capped_median": 225
+        },
+        "clean": {
+          "learned": 2,
+          "retained": 2,
+          "final_hits": 2,
+          "total": 2,
+          "retention": 1.0
+        },
+        "windows": {
+          "learned": 16,
+          "retained": 16,
+          "final_hits": 16,
+          "total": 16,
+          "retention": 1.0
+        },
+        "cpu_s": 3.00251757,
+        "cpu_ms_per_success": 2.2126142741341193,
+        "measured_intervals": 0,
+        "successes": 1357,
+        "package_joules": null,
+        "joules_per_success": null,
+        "reviews": 24,
+        "changes": 6,
+        "lessons": 16,
+        "edges_written": 256,
+        "accepted": 16,
+        "qualified_lessons": 0,
+        "private_sweeps": 896,
+        "lesson_sweeps": 153,
+        "graph_sweep_edges": 92498528,
+        "rollbacks": 0,
+        "commits": 0,
+        "alarms": 0,
+        "checks": 0,
+        "proposals_guarded": 0,
+        "vetoes": 0
+      },
+      "guarded": {
+        "lives": 1,
+        "decisions": 1824,
+        "accuracy": 0.8580043859649122,
+        "switches": 3,
+        "early_hits": 16,
+        "first24": 0.2222222222222222,
+        "recovery": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 90.33333333333333,
+          "capped_median": 99
+        },
+        "sustained": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 113.33333333333333,
+          "capped_median": 115
+        },
+        "clean": {
+          "learned": 2,
+          "retained": 2,
+          "final_hits": 2,
+          "total": 2,
+          "retention": 1.0
+        },
+        "windows": {
+          "learned": 16,
+          "retained": 16,
+          "final_hits": 16,
+          "total": 16,
+          "retention": 1.0
+        },
+        "cpu_s": 2.281971309,
+        "cpu_ms_per_success": 1.4581286319488818,
+        "measured_intervals": 0,
+        "successes": 1565,
+        "package_joules": null,
+        "joules_per_success": null,
+        "reviews": 24,
+        "changes": 6,
+        "lessons": 0,
+        "edges_written": 0,
+        "accepted": 0,
+        "qualified_lessons": 0,
+        "private_sweeps": 1381,
+        "lesson_sweeps": 0,
+        "graph_sweep_edges": 83842144,
+        "rollbacks": 1,
+        "commits": 0,
+        "alarms": 35,
+        "checks": 8,
+        "proposals_guarded": 24,
+        "vetoes": 23
+      },
+      "adaptive": {
+        "lives": 1,
+        "decisions": 1824,
+        "accuracy": 0.8508771929824561,
+        "switches": 3,
+        "early_hits": 17,
+        "first24": 0.2361111111111111,
+        "recovery": {
+          "by96": 2,
+          "unresolved": 0,
+          "capped_mean": 101.66666666666667,
+          "capped_median": 83
+        },
+        "sustained": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 117.66666666666667,
+          "capped_median": 99
+        },
+        "clean": {
+          "learned": 2,
+          "retained": 1,
+          "final_hits": 1,
+          "total": 2,
+          "retention": 0.5
+        },
+        "windows": {
+          "learned": 16,
+          "retained": 12,
+          "final_hits": 12,
+          "total": 16,
+          "retention": 0.75
+        },
+        "cpu_s": 2.401908307,
+        "cpu_ms_per_success": 1.5476213318298968,
+        "measured_intervals": 0,
+        "successes": 1552,
+        "package_joules": null,
+        "joules_per_success": null,
+        "reviews": 24,
+        "changes": 6,
+        "lessons": 1,
+        "edges_written": 16,
+        "accepted": 1,
+        "qualified_lessons": 0,
+        "private_sweeps": 6888,
+        "lesson_sweeps": 12,
+        "graph_sweep_edges": 88143584,
+        "rollbacks": 12,
+        "commits": 1,
+        "alarms": 29,
+        "checks": 130,
+        "proposals_guarded": 21,
+        "vetoes": 8
+      },
+      "lm": {
+        "lives": 1,
+        "decisions": 1824,
+        "accuracy": 0.9237938596491229,
+        "switches": 3,
+        "early_hits": 32,
+        "first24": 0.4444444444444444,
+        "recovery": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 94,
+          "capped_median": 98
+        },
+        "sustained": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 110,
+          "capped_median": 114
+        },
+        "clean": {
+          "learned": 2,
+          "retained": 1,
+          "final_hits": 1,
+          "total": 2,
+          "retention": 0.5
+        },
+        "windows": {
+          "learned": 16,
+          "retained": 12,
+          "final_hits": 12,
+          "total": 16,
+          "retention": 0.75
+        },
+        "cpu_s": 2.538675534,
+        "cpu_ms_per_success": 1.5066323643916915,
+        "measured_intervals": 0,
+        "successes": 1685,
+        "package_joules": null,
+        "joules_per_success": null,
+        "reviews": 0,
+        "changes": 0,
+        "lessons": 0,
+        "edges_written": 0,
+        "accepted": 0,
+        "qualified_lessons": 0,
+        "private_sweeps": 0,
+        "lesson_sweeps": 0,
+        "graph_sweep_edges": 0,
+        "rollbacks": 0,
+        "commits": 0,
+        "alarms": 0,
+        "checks": 0,
+        "proposals_guarded": 0,
+        "vetoes": 0
+      }
+    },
+    "times": {
+      "raw": [
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 71,
+          "sustained": 87
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 99,
+          "sustained": 115
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 101,
+          "sustained": 138
+        }
+      ],
+      "selective": [
+        {
+          "episode": 8,
+          "first24": 13,
+          "recovery": 30,
+          "sustained": 80
+        },
+        {
+          "episode": 12,
+          "first24": 2,
+          "recovery": null,
+          "sustained": null
+        },
+        {
+          "episode": 16,
+          "first24": 15,
+          "recovery": 209,
+          "sustained": 225
+        }
+      ],
+      "guarded": [
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 71,
+          "sustained": 87
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 99,
+          "sustained": 115
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 101,
+          "sustained": 138
+        }
+      ],
+      "adaptive": [
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 70,
+          "sustained": 86
+        },
+        {
+          "episode": 12,
+          "first24": 2,
+          "recovery": 152,
+          "sustained": 168
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 83,
+          "sustained": 99
+        }
+      ],
+      "lm": [
+        {
+          "episode": 8,
+          "first24": 16,
+          "recovery": 36,
+          "sustained": 52
+        },
+        {
+          "episode": 12,
+          "first24": 11,
+          "recovery": 98,
+          "sustained": 114
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 148,
+          "sustained": 164
+        }
+      ]
+    },
+    "verdicts": {
+      "guarded_target_wrong": 1,
+      "guarded_locked": 23,
+      "adaptive_conflicting_cues": 4,
+      "adaptive_commit": 1,
+      "adaptive_agree": 3,
+      "adaptive_below_threshold": 4,
+      "adaptive_action_wrong": 12
+    },
+    "committed": [
+      {
+        "seed": 21,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 6,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 12,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      }
+    ],
+    "seeds": [
+      21
+    ],
+    "thresholds": {
+      "2": 4,
+      "6": 17
+    }
+  },
+  "seed32": {
+    "arms": {
+      "selective": {
+        "lives": 1,
+        "decisions": 1824,
+        "accuracy": 0.7861842105263158,
+        "switches": 3,
+        "early_hits": 27,
+        "first24": 0.375,
+        "recovery": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 206.66666666666666,
+          "capped_median": 257
+        },
+        "sustained": {
+          "by96": 0,
+          "unresolved": 0,
+          "capped_mean": 255.33333333333334,
+          "capped_median": 322
+        },
+        "clean": {
+          "learned": 2,
+          "retained": 1,
+          "final_hits": 1,
+          "total": 2,
+          "retention": 0.5
+        },
+        "windows": {
+          "learned": 16,
+          "retained": 8,
+          "final_hits": 8,
+          "total": 16,
+          "retention": 0.5
+        },
+        "cpu_s": 2.863593213,
+        "cpu_ms_per_success": 1.9969269267782426,
+        "measured_intervals": 0,
+        "successes": 1434,
+        "package_joules": null,
+        "joules_per_success": null,
+        "reviews": 24,
+        "changes": 6,
+        "lessons": 23,
+        "edges_written": 368,
+        "accepted": 23,
+        "qualified_lessons": 0,
+        "private_sweeps": 896,
+        "lesson_sweeps": 330,
+        "graph_sweep_edges": 90159840,
+        "rollbacks": 0,
+        "commits": 0,
+        "alarms": 0,
+        "checks": 0,
+        "proposals_guarded": 0,
+        "vetoes": 0
+      },
+      "guarded": {
+        "lives": 1,
+        "decisions": 1824,
+        "accuracy": 0.8612938596491229,
+        "switches": 3,
+        "early_hits": 10,
+        "first24": 0.1388888888888889,
+        "recovery": {
+          "by96": 2,
+          "unresolved": 0,
+          "capped_mean": 102.66666666666667,
+          "capped_median": 88
+        },
+        "sustained": {
+          "by96": 0,
+          "unresolved": 0,
+          "capped_mean": 125.66666666666667,
+          "capped_median": 120
+        },
+        "clean": {
+          "learned": 2,
+          "retained": 2,
+          "final_hits": 2,
+          "total": 2,
+          "retention": 1.0
+        },
+        "windows": {
+          "learned": 16,
+          "retained": 12,
+          "final_hits": 12,
+          "total": 16,
+          "retention": 0.75
+        },
+        "cpu_s": 2.431236499,
+        "cpu_ms_per_success": 1.5475725646085297,
+        "measured_intervals": 0,
+        "successes": 1571,
+        "package_joules": null,
+        "joules_per_success": null,
+        "reviews": 24,
+        "changes": 6,
+        "lessons": 1,
+        "edges_written": 16,
+        "accepted": 1,
+        "qualified_lessons": 0,
+        "private_sweeps": 2732,
+        "lesson_sweeps": 16,
+        "graph_sweep_edges": 84727776,
+        "rollbacks": 3,
+        "commits": 1,
+        "alarms": 29,
+        "checks": 32,
+        "proposals_guarded": 22,
+        "vetoes": 18
+      },
+      "adaptive": {
+        "lives": 1,
+        "decisions": 1824,
+        "accuracy": 0.8596491228070176,
+        "switches": 3,
+        "early_hits": 15,
+        "first24": 0.20833333333333334,
+        "recovery": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 115.66666666666667,
+          "capped_median": 128
+        },
+        "sustained": {
+          "by96": 0,
+          "unresolved": 0,
+          "capped_mean": 131.66666666666666,
+          "capped_median": 144
+        },
+        "clean": {
+          "learned": 2,
+          "retained": 2,
+          "final_hits": 2,
+          "total": 2,
+          "retention": 1.0
+        },
+        "windows": {
+          "learned": 16,
+          "retained": 10,
+          "final_hits": 10,
+          "total": 16,
+          "retention": 0.625
+        },
+        "cpu_s": 2.718746249,
+        "cpu_ms_per_success": 1.7338942914540816,
+        "measured_intervals": 0,
+        "successes": 1568,
+        "package_joules": null,
+        "joules_per_success": null,
+        "reviews": 24,
+        "changes": 6,
+        "lessons": 1,
+        "edges_written": 16,
+        "accepted": 1,
+        "qualified_lessons": 0,
+        "private_sweeps": 6927,
+        "lesson_sweeps": 12,
+        "graph_sweep_edges": 88235808,
+        "rollbacks": 12,
+        "commits": 1,
+        "alarms": 29,
+        "checks": 130,
+        "proposals_guarded": 24,
+        "vetoes": 11
+      },
+      "lm": {
+        "lives": 1,
+        "decisions": 1824,
+        "accuracy": 0.9073464912280702,
+        "switches": 3,
+        "early_hits": 32,
+        "first24": 0.4444444444444444,
+        "recovery": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 108.66666666666667,
+          "capped_median": 119
+        },
+        "sustained": {
+          "by96": 1,
+          "unresolved": 0,
+          "capped_mean": 124.66666666666667,
+          "capped_median": 135
+        },
+        "clean": {
+          "learned": 2,
+          "retained": 1,
+          "final_hits": 1,
+          "total": 2,
+          "retention": 0.5
+        },
+        "windows": {
+          "learned": 16,
+          "retained": 8,
+          "final_hits": 8,
+          "total": 16,
+          "retention": 0.5
+        },
+        "cpu_s": 2.828763278,
+        "cpu_ms_per_success": 1.709222524471299,
+        "measured_intervals": 0,
+        "successes": 1655,
+        "package_joules": null,
+        "joules_per_success": null,
+        "reviews": 0,
+        "changes": 0,
+        "lessons": 0,
+        "edges_written": 0,
+        "accepted": 0,
+        "qualified_lessons": 0,
+        "private_sweeps": 0,
+        "lesson_sweeps": 0,
+        "graph_sweep_edges": 0,
+        "rollbacks": 0,
+        "commits": 0,
+        "alarms": 0,
+        "checks": 0,
+        "proposals_guarded": 0,
+        "vetoes": 0
+      },
+      "raw": {
+        "lives": 1,
+        "decisions": 1824,
+        "accuracy": 0.8552631578947368,
+        "switches": 3,
+        "early_hits": 12,
+        "first24": 0.16666666666666666,
+        "recovery": {
+          "by96": 0,
+          "unresolved": 0,
+          "capped_mean": 127.66666666666667,
+          "capped_median": 137
+        },
+        "sustained": {
+          "by96": 0,
+          "unresolved": 0,
+          "capped_mean": 143.66666666666666,
+          "capped_median": 153
+        },
+        "clean": {
+          "learned": 2,
+          "retained": 1,
+          "final_hits": 1,
+          "total": 2,
+          "retention": 0.5
+        },
+        "windows": {
+          "learned": 16,
+          "retained": 8,
+          "final_hits": 8,
+          "total": 16,
+          "retention": 0.5
+        },
+        "cpu_s": 2.495930871,
+        "cpu_ms_per_success": 1.5999556865384614,
+        "measured_intervals": 0,
+        "successes": 1560,
+        "package_joules": null,
+        "joules_per_success": null,
+        "reviews": 0,
+        "changes": 0,
+        "lessons": 0,
+        "edges_written": 0,
+        "accepted": 0,
+        "qualified_lessons": 0,
+        "private_sweeps": 128,
+        "lesson_sweeps": 0,
+        "graph_sweep_edges": 84004768,
+        "rollbacks": 0,
+        "commits": 0,
+        "alarms": 0,
+        "checks": 0,
+        "proposals_guarded": 0,
+        "vetoes": 0
+      }
+    },
+    "times": {
+      "raw": [
+        {
+          "episode": 8,
+          "first24": 4,
+          "recovery": 137,
+          "sustained": 153
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 105,
+          "sustained": 121
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 141,
+          "sustained": 157
+        }
+      ],
+      "selective": [
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 89,
+          "sustained": 105
+        },
+        {
+          "episode": 12,
+          "first24": 12,
+          "recovery": 274,
+          "sustained": 339
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 257,
+          "sustained": 322
+        }
+      ],
+      "guarded": [
+        {
+          "episode": 8,
+          "first24": 4,
+          "recovery": 137,
+          "sustained": 153
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 83,
+          "sustained": 120
+        },
+        {
+          "episode": 16,
+          "first24": 2,
+          "recovery": 88,
+          "sustained": 104
+        }
+      ],
+      "adaptive": [
+        {
+          "episode": 8,
+          "first24": 4,
+          "recovery": 137,
+          "sustained": 153
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 82,
+          "sustained": 98
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 128,
+          "sustained": 144
+        }
+      ],
+      "lm": [
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 75,
+          "sustained": 91
+        },
+        {
+          "episode": 12,
+          "first24": 9,
+          "recovery": 119,
+          "sustained": 135
+        },
+        {
+          "episode": 16,
+          "first24": 13,
+          "recovery": 132,
+          "sustained": 148
+        }
+      ]
+    },
+    "verdicts": {
+      "guarded_locked": 18,
+      "guarded_commit": 1,
+      "guarded_agree": 2,
+      "guarded_target_wrong": 3,
+      "adaptive_incomplete_evidence": 7,
+      "adaptive_action_wrong": 10,
+      "adaptive_target_wrong": 2,
+      "adaptive_conflicting_cues": 2,
+      "adaptive_commit": 1,
+      "adaptive_below_threshold": 2
+    },
+    "committed": [
+      {
+        "seed": 32,
+        "episode": 12,
+        "arm": "guarded",
+        "accepted": true,
+        "after": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 4,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": false
+      },
+      {
+        "seed": 32,
+        "episode": 12,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 8,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 12,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      }
+    ],
+    "seeds": [
+      32
+    ],
+    "thresholds": {
+      "6": 21,
+      "2": 3
+    }
+  },
+  "heldout": {
+    "arms": {
+      "adaptive": {
+        "accepted": 25,
+        "accuracy": 0.8274122807017544,
+        "alarms": 534,
+        "changes": 90,
+        "checks": 1980,
+        "clean": {
+          "final_hits": 24,
+          "learned": 28,
+          "retained": 24,
+          "retention": 0.8571428571428571,
+          "total": 30
+        },
+        "commits": 25,
+        "cpu_ms_per_success": 1.8014902967134907,
+        "cpu_s": 40.782137337,
+        "decisions": 27360,
+        "early_hits": 301,
+        "edges_written": 400,
+        "first24": 0.27870370370370373,
+        "graph_sweep_edges": 1340420096,
+        "joules_per_success": null,
+        "lesson_sweeps": 374,
+        "lessons": 25,
+        "lives": 15,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 105223,
+        "proposals_guarded": 328,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 19,
+          "capped_mean": 123.93333333333334,
+          "capped_median": 103,
+          "unresolved": 0
+        },
+        "reviews": 360,
+        "rollbacks": 173,
+        "successes": 22638,
+        "sustained": {
+          "by96": 10,
+          "capped_mean": 144.75555555555556,
+          "capped_median": 119,
+          "unresolved": 0
+        },
+        "switches": 45,
+        "vetoes": 130,
+        "windows": {
+          "final_hits": 205,
+          "learned": 224,
+          "retained": 197,
+          "retention": 0.8794642857142857,
+          "total": 240
+        }
+      },
+      "guarded": {
+        "accepted": 9,
+        "accuracy": 0.8262792397660819,
+        "alarms": 528,
+        "changes": 90,
+        "checks": 344,
+        "clean": {
+          "final_hits": 26,
+          "learned": 28,
+          "retained": 26,
+          "retention": 0.9285714285714286,
+          "total": 30
+        },
+        "commits": 9,
+        "cpu_ms_per_success": 1.7365687553855,
+        "cpu_s": 39.258609853,
+        "decisions": 27360,
+        "early_hits": 265,
+        "edges_written": 144,
+        "first24": 0.24537037037037038,
+        "graph_sweep_edges": 1286228992,
+        "joules_per_success": null,
+        "lesson_sweeps": 132,
+        "lessons": 9,
+        "lives": 15,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 33123,
+        "proposals_guarded": 344,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 16,
+          "capped_mean": 122.88888888888889,
+          "capped_median": 107,
+          "unresolved": 0
+        },
+        "reviews": 360,
+        "rollbacks": 34,
+        "successes": 22607,
+        "sustained": {
+          "by96": 7,
+          "capped_mean": 148.95555555555555,
+          "capped_median": 131,
+          "unresolved": 2
+        },
+        "switches": 45,
+        "vetoes": 301,
+        "windows": {
+          "final_hits": 206,
+          "learned": 224,
+          "retained": 198,
+          "retention": 0.8839285714285714,
+          "total": 240
+        }
+      },
+      "lm": {
+        "accepted": 0,
+        "accuracy": 0.8847222222222222,
+        "alarms": 0,
+        "changes": 0,
+        "checks": 0,
+        "clean": {
+          "final_hits": 14,
+          "learned": 28,
+          "retained": 12,
+          "retention": 0.42857142857142855,
+          "total": 30
+        },
+        "commits": 0,
+        "cpu_ms_per_success": 1.7039075778319426,
+        "cpu_s": 41.244786829,
+        "decisions": 27360,
+        "early_hits": 501,
+        "edges_written": 0,
+        "first24": 0.4638888888888889,
+        "graph_sweep_edges": 0,
+        "joules_per_success": null,
+        "lesson_sweeps": 0,
+        "lessons": 0,
+        "lives": 15,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 0,
+        "proposals_guarded": 0,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 26,
+          "capped_mean": 126.53333333333333,
+          "capped_median": 77,
+          "unresolved": 6
+        },
+        "reviews": 0,
+        "rollbacks": 0,
+        "successes": 24206,
+        "sustained": {
+          "by96": 24,
+          "capped_mean": 140.4,
+          "capped_median": 93,
+          "unresolved": 6
+        },
+        "switches": 45,
+        "vetoes": 0,
+        "windows": {
+          "final_hits": 134,
+          "learned": 240,
+          "retained": 134,
+          "retention": 0.5583333333333333,
+          "total": 240
+        }
+      },
+      "raw": {
+        "accepted": 0,
+        "accuracy": 0.8243055555555555,
+        "alarms": 0,
+        "changes": 0,
+        "checks": 0,
+        "clean": {
+          "final_hits": 27,
+          "learned": 28,
+          "retained": 27,
+          "retention": 0.9642857142857143,
+          "total": 30
+        },
+        "commits": 0,
+        "cpu_ms_per_success": 1.6671657644659248,
+        "cpu_s": 37.599589486,
+        "decisions": 27360,
+        "early_hits": 237,
+        "edges_written": 0,
+        "first24": 0.21944444444444444,
+        "graph_sweep_edges": 1266990784,
+        "joules_per_success": null,
+        "lesson_sweeps": 0,
+        "lessons": 0,
+        "lives": 15,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 1920,
+        "proposals_guarded": 0,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 16,
+          "capped_mean": 125.02222222222223,
+          "capped_median": 108,
+          "unresolved": 0
+        },
+        "reviews": 0,
+        "rollbacks": 0,
+        "successes": 22553,
+        "sustained": {
+          "by96": 5,
+          "capped_mean": 144.82222222222222,
+          "capped_median": 131,
+          "unresolved": 0
+        },
+        "switches": 45,
+        "vetoes": 0,
+        "windows": {
+          "final_hits": 213,
+          "learned": 224,
+          "retained": 205,
+          "retention": 0.9151785714285714,
+          "total": 240
+        }
+      },
+      "selective": {
+        "accepted": 302,
+        "accuracy": 0.8682383040935673,
+        "alarms": 0,
+        "changes": 90,
+        "checks": 0,
+        "clean": {
+          "final_hits": 26,
+          "learned": 28,
+          "retained": 25,
+          "retention": 0.8928571428571429,
+          "total": 30
+        },
+        "commits": 0,
+        "cpu_ms_per_success": 1.502621352936224,
+        "cpu_s": 35.694770239,
+        "decisions": 27360,
+        "early_hits": 389,
+        "edges_written": 4800,
+        "first24": 0.36018518518518516,
+        "graph_sweep_edges": 1238278144,
+        "joules_per_success": null,
+        "lesson_sweeps": 4098,
+        "lessons": 302,
+        "lives": 15,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 13440,
+        "proposals_guarded": 0,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 32,
+          "capped_mean": 81.31111111111112,
+          "capped_median": 69,
+          "unresolved": 0
+        },
+        "reviews": 360,
+        "rollbacks": 0,
+        "successes": 23755,
+        "sustained": {
+          "by96": 25,
+          "capped_mean": 104.57777777777778,
+          "capped_median": 91,
+          "unresolved": 0
+        },
+        "switches": 45,
+        "vetoes": 0,
+        "windows": {
+          "final_hits": 215,
+          "learned": 224,
+          "retained": 207,
+          "retention": 0.9241071428571429,
+          "total": 240
+        }
+      }
+    },
+    "times": {
+      "raw": [
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 62,
+          "sustained": 85
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 87,
+          "sustained": 103
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 46,
+          "sustained": 62
+        },
+        {
+          "episode": 8,
+          "first24": 4,
+          "recovery": 105,
+          "sustained": 121
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 125,
+          "sustained": 141
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 118,
+          "sustained": 134
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 86,
+          "sustained": 102
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 106,
+          "sustained": 122
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 137,
+          "sustained": 153
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 102,
+          "sustained": 118
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 125,
+          "sustained": 141
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 144,
+          "sustained": 160
+        },
+        {
+          "episode": 8,
+          "first24": 4,
+          "recovery": 82,
+          "sustained": 98
+        },
+        {
+          "episode": 12,
+          "first24": 1,
+          "recovery": 138,
+          "sustained": 154
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 91,
+          "sustained": 107
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 81,
+          "sustained": 97
+        },
+        {
+          "episode": 12,
+          "first24": 2,
+          "recovery": 100,
+          "sustained": 116
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 132,
+          "sustained": 148
+        },
+        {
+          "episode": 8,
+          "first24": 1,
+          "recovery": 172,
+          "sustained": 188
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 132,
+          "sustained": 148
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 126,
+          "sustained": 159
+        },
+        {
+          "episode": 8,
+          "first24": 7,
+          "recovery": 207,
+          "sustained": 223
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 86,
+          "sustained": 165
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 208,
+          "sustained": 224
+        },
+        {
+          "episode": 8,
+          "first24": 7,
+          "recovery": 201,
+          "sustained": 245
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 235,
+          "sustained": 251
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 264,
+          "sustained": 282
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 76,
+          "sustained": 92
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 87,
+          "sustained": 103
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 90,
+          "sustained": 106
+        },
+        {
+          "episode": 8,
+          "first24": 9,
+          "recovery": 55,
+          "sustained": 120
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 115,
+          "sustained": 131
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 157,
+          "sustained": 173
+        },
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 108,
+          "sustained": 124
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 153,
+          "sustained": 169
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 145,
+          "sustained": 161
+        },
+        {
+          "episode": 8,
+          "first24": 9,
+          "recovery": 49,
+          "sustained": 65
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 81,
+          "sustained": 97
+        },
+        {
+          "episode": 16,
+          "first24": 2,
+          "recovery": 104,
+          "sustained": 120
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 96,
+          "sustained": 112
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 73,
+          "sustained": 94
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 165,
+          "sustained": 181
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 230,
+          "sustained": 246
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 246,
+          "sustained": 262
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 98,
+          "sustained": 114
+        }
+      ],
+      "selective": [
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 35,
+          "sustained": 51
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 89,
+          "sustained": 105
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 69,
+          "sustained": 85
+        },
+        {
+          "episode": 8,
+          "first24": 12,
+          "recovery": 36,
+          "sustained": 52
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 98,
+          "sustained": 114
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 99,
+          "sustained": 118
+        },
+        {
+          "episode": 8,
+          "first24": 12,
+          "recovery": 47,
+          "sustained": 63
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 52,
+          "sustained": 68
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 94,
+          "sustained": 116
+        },
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 37,
+          "sustained": 53
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 122,
+          "sustained": 138
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 52,
+          "sustained": 68
+        },
+        {
+          "episode": 8,
+          "first24": 13,
+          "recovery": 30,
+          "sustained": 46
+        },
+        {
+          "episode": 12,
+          "first24": 9,
+          "recovery": 62,
+          "sustained": 78
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 62,
+          "sustained": 82
+        },
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 75,
+          "sustained": 91
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 130,
+          "sustained": 146
+        },
+        {
+          "episode": 16,
+          "first24": 8,
+          "recovery": 42,
+          "sustained": 68
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 36,
+          "sustained": 84
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 85,
+          "sustained": 113
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 62,
+          "sustained": 95
+        },
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 61,
+          "sustained": 77
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 71,
+          "sustained": 96
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 70,
+          "sustained": 86
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 171,
+          "sustained": 212
+        },
+        {
+          "episode": 12,
+          "first24": 9,
+          "recovery": 138,
+          "sustained": 245
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 263,
+          "sustained": 279
+        },
+        {
+          "episode": 8,
+          "first24": 16,
+          "recovery": 22,
+          "sustained": 38
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 63,
+          "sustained": 79
+        },
+        {
+          "episode": 16,
+          "first24": 8,
+          "recovery": 44,
+          "sustained": 81
+        },
+        {
+          "episode": 8,
+          "first24": 9,
+          "recovery": 52,
+          "sustained": 68
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 94,
+          "sustained": 110
+        },
+        {
+          "episode": 16,
+          "first24": 14,
+          "recovery": 61,
+          "sustained": 77
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 108,
+          "sustained": 124
+        },
+        {
+          "episode": 12,
+          "first24": 10,
+          "recovery": 107,
+          "sustained": 123
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 130,
+          "sustained": 205
+        },
+        {
+          "episode": 8,
+          "first24": 15,
+          "recovery": 27,
+          "sustained": 43
+        },
+        {
+          "episode": 12,
+          "first24": 13,
+          "recovery": 29,
+          "sustained": 45
+        },
+        {
+          "episode": 16,
+          "first24": 8,
+          "recovery": 38,
+          "sustained": 54
+        },
+        {
+          "episode": 8,
+          "first24": 12,
+          "recovery": 50,
+          "sustained": 99
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 84,
+          "sustained": 100
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 133,
+          "sustained": 149
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 197,
+          "sustained": 213
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 86,
+          "sustained": 102
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 146,
+          "sustained": 167
+        }
+      ],
+      "guarded": [
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 35,
+          "sustained": 76
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 130,
+          "sustained": 151
+        },
+        {
+          "episode": 16,
+          "first24": 3,
+          "recovery": 83,
+          "sustained": 99
+        },
+        {
+          "episode": 8,
+          "first24": 4,
+          "recovery": 105,
+          "sustained": 121
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 107,
+          "sustained": 123
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 115,
+          "sustained": 131
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 86,
+          "sustained": 102
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 106,
+          "sustained": 122
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 72,
+          "sustained": 93
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 102,
+          "sustained": 118
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 125,
+          "sustained": 141
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 144,
+          "sustained": 160
+        },
+        {
+          "episode": 8,
+          "first24": 4,
+          "recovery": 82,
+          "sustained": 98
+        },
+        {
+          "episode": 12,
+          "first24": 1,
+          "recovery": 138,
+          "sustained": 154
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 64,
+          "sustained": 80
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 81,
+          "sustained": 97
+        },
+        {
+          "episode": 12,
+          "first24": 2,
+          "recovery": 100,
+          "sustained": 116
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 130,
+          "sustained": 146
+        },
+        {
+          "episode": 8,
+          "first24": 1,
+          "recovery": 172,
+          "sustained": 188
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 132,
+          "sustained": 148
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 126,
+          "sustained": 159
+        },
+        {
+          "episode": 8,
+          "first24": 7,
+          "recovery": 207,
+          "sustained": 223
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 86,
+          "sustained": 165
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 208,
+          "sustained": 224
+        },
+        {
+          "episode": 8,
+          "first24": 7,
+          "recovery": 233,
+          "sustained": 249
+        },
+        {
+          "episode": 12,
+          "first24": 10,
+          "recovery": 260,
+          "sustained": null
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 212,
+          "sustained": null
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 52,
+          "sustained": 71
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 104,
+          "sustained": 137
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 103,
+          "sustained": 119
+        },
+        {
+          "episode": 8,
+          "first24": 9,
+          "recovery": 55,
+          "sustained": 120
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 115,
+          "sustained": 131
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 157,
+          "sustained": 173
+        },
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 108,
+          "sustained": 124
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 153,
+          "sustained": 169
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 145,
+          "sustained": 161
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 49,
+          "sustained": 65
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 88,
+          "sustained": 104
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 63,
+          "sustained": 79
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 96,
+          "sustained": 112
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 73,
+          "sustained": 94
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 165,
+          "sustained": 181
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 230,
+          "sustained": 246
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 246,
+          "sustained": 262
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 87,
+          "sustained": 103
+        }
+      ],
+      "adaptive": [
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 35,
+          "sustained": 76
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 130,
+          "sustained": 151
+        },
+        {
+          "episode": 16,
+          "first24": 12,
+          "recovery": 32,
+          "sustained": 48
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 85,
+          "sustained": 101
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 209,
+          "sustained": 225
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 157,
+          "sustained": 214
+        },
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 48,
+          "sustained": 64
+        },
+        {
+          "episode": 12,
+          "first24": 9,
+          "recovery": 103,
+          "sustained": 119
+        },
+        {
+          "episode": 16,
+          "first24": 2,
+          "recovery": 103,
+          "sustained": 119
+        },
+        {
+          "episode": 8,
+          "first24": 6,
+          "recovery": 66,
+          "sustained": 85
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 102,
+          "sustained": 118
+        },
+        {
+          "episode": 16,
+          "first24": 8,
+          "recovery": 86,
+          "sustained": 102
+        },
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 85,
+          "sustained": 101
+        },
+        {
+          "episode": 12,
+          "first24": 1,
+          "recovery": 109,
+          "sustained": 125
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 95,
+          "sustained": 111
+        },
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 81,
+          "sustained": 97
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 131,
+          "sustained": 147
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 184,
+          "sustained": 200
+        },
+        {
+          "episode": 8,
+          "first24": 1,
+          "recovery": 172,
+          "sustained": 188
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 101,
+          "sustained": 117
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 97,
+          "sustained": 113
+        },
+        {
+          "episode": 8,
+          "first24": 7,
+          "recovery": 207,
+          "sustained": 223
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 149,
+          "sustained": 165
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 184,
+          "sustained": 200
+        },
+        {
+          "episode": 8,
+          "first24": 7,
+          "recovery": 201,
+          "sustained": 245
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 235,
+          "sustained": 251
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 264,
+          "sustained": 282
+        },
+        {
+          "episode": 8,
+          "first24": 14,
+          "recovery": 24,
+          "sustained": 47
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 64,
+          "sustained": 80
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 44,
+          "sustained": 88
+        },
+        {
+          "episode": 8,
+          "first24": 9,
+          "recovery": 55,
+          "sustained": 120
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 115,
+          "sustained": 131
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 157,
+          "sustained": 173
+        },
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 108,
+          "sustained": 124
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 260,
+          "sustained": 276
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 196,
+          "sustained": 236
+        },
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 46,
+          "sustained": 62
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 69,
+          "sustained": 85
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 89,
+          "sustained": 105
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 96,
+          "sustained": 112
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 73,
+          "sustained": 94
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 165,
+          "sustained": 181
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 230,
+          "sustained": 246
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 246,
+          "sustained": 262
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 89,
+          "sustained": 105
+        }
+      ],
+      "lm": [
+        {
+          "episode": 8,
+          "first24": 13,
+          "recovery": 32,
+          "sustained": 48
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 129,
+          "sustained": 145
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": null,
+          "sustained": null
+        },
+        {
+          "episode": 8,
+          "first24": 7,
+          "recovery": 116,
+          "sustained": 132
+        },
+        {
+          "episode": 12,
+          "first24": 13,
+          "recovery": null,
+          "sustained": null
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": null,
+          "sustained": null
+        },
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 54,
+          "sustained": 70
+        },
+        {
+          "episode": 12,
+          "first24": 16,
+          "recovery": 23,
+          "sustained": 39
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 45,
+          "sustained": 61
+        },
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 54,
+          "sustained": 70
+        },
+        {
+          "episode": 12,
+          "first24": 10,
+          "recovery": 80,
+          "sustained": 96
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 150,
+          "sustained": 166
+        },
+        {
+          "episode": 8,
+          "first24": 13,
+          "recovery": 77,
+          "sustained": 93
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 122,
+          "sustained": 138
+        },
+        {
+          "episode": 16,
+          "first24": 16,
+          "recovery": 42,
+          "sustained": 58
+        },
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 68,
+          "sustained": 84
+        },
+        {
+          "episode": 12,
+          "first24": 9,
+          "recovery": 136,
+          "sustained": 152
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": null,
+          "sustained": null
+        },
+        {
+          "episode": 8,
+          "first24": 17,
+          "recovery": 23,
+          "sustained": 39
+        },
+        {
+          "episode": 12,
+          "first24": 17,
+          "recovery": 21,
+          "sustained": 37
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 102,
+          "sustained": 118
+        },
+        {
+          "episode": 8,
+          "first24": 7,
+          "recovery": 34,
+          "sustained": 50
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 60,
+          "sustained": 76
+        },
+        {
+          "episode": 16,
+          "first24": 11,
+          "recovery": null,
+          "sustained": null
+        },
+        {
+          "episode": 8,
+          "first24": 17,
+          "recovery": 29,
+          "sustained": 45
+        },
+        {
+          "episode": 12,
+          "first24": 12,
+          "recovery": 184,
+          "sustained": 200
+        },
+        {
+          "episode": 16,
+          "first24": 13,
+          "recovery": 65,
+          "sustained": 81
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 56,
+          "sustained": 72
+        },
+        {
+          "episode": 12,
+          "first24": 10,
+          "recovery": null,
+          "sustained": null
+        },
+        {
+          "episode": 16,
+          "first24": 14,
+          "recovery": 241,
+          "sustained": 257
+        },
+        {
+          "episode": 8,
+          "first24": 19,
+          "recovery": 19,
+          "sustained": 35
+        },
+        {
+          "episode": 12,
+          "first24": 11,
+          "recovery": 66,
+          "sustained": 82
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 127,
+          "sustained": 143
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 44,
+          "sustained": 60
+        },
+        {
+          "episode": 12,
+          "first24": 12,
+          "recovery": 48,
+          "sustained": 64
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 55,
+          "sustained": 71
+        },
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 107,
+          "sustained": 123
+        },
+        {
+          "episode": 12,
+          "first24": 12,
+          "recovery": 220,
+          "sustained": 236
+        },
+        {
+          "episode": 16,
+          "first24": 12,
+          "recovery": 92,
+          "sustained": 108
+        },
+        {
+          "episode": 8,
+          "first24": 14,
+          "recovery": 35,
+          "sustained": 51
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 65,
+          "sustained": 81
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 45,
+          "sustained": 61
+        },
+        {
+          "episode": 8,
+          "first24": 12,
+          "recovery": 208,
+          "sustained": 224
+        },
+        {
+          "episode": 12,
+          "first24": 11,
+          "recovery": 96,
+          "sustained": 112
+        },
+        {
+          "episode": 16,
+          "first24": 18,
+          "recovery": 220,
+          "sustained": 236
+        }
+      ]
+    },
+    "verdicts": {
+      "guarded_locked": 299,
+      "guarded_commit": 9,
+      "guarded_target_wrong": 26,
+      "guarded_agree": 16,
+      "adaptive_incomplete_evidence": 34,
+      "adaptive_below_threshold": 74,
+      "adaptive_commit": 25,
+      "adaptive_action_wrong": 123,
+      "adaptive_agree": 32,
+      "adaptive_old_lost": 2,
+      "guarded_already_correct": 8,
+      "adaptive_already_correct": 14,
+      "adaptive_target_wrong": 32,
+      "adaptive_conflicting_cues": 22,
+      "adaptive_opposite_lost": 2,
+      "guarded_incomplete_evidence": 2
+    },
+    "committed": [
+      {
+        "seed": 42,
+        "episode": 8,
+        "arm": "guarded",
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 9,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 42,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 5,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 2,
+        "locked": false,
+        "normal": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 9,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 42,
+        "episode": 16,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 8,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "step": 10,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 42,
+        "episode": 16,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 7,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "step": 12,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 43,
+        "episode": 12,
+        "arm": "guarded",
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 8,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 43,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 7,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 12,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 44,
+        "episode": 16,
+        "arm": "guarded",
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 14,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 44,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 7,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 9,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 44,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 7,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "step": 11,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 45,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 8,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 10,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 45,
+        "episode": 16,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 7,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 12,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 46,
+        "episode": 16,
+        "arm": "guarded",
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 15,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 46,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 6,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 18,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 46,
+        "episode": 16,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 7,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 12,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 47,
+        "episode": 16,
+        "arm": "guarded",
+        "accepted": true,
+        "after": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 4,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 47,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 7,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 13,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 47,
+        "episode": 12,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 7,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 15,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 48,
+        "episode": 12,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 7,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 17,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 48,
+        "episode": 16,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 6,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 9,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 49,
+        "episode": 12,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 7,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 11,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 50,
+        "episode": 8,
+        "arm": "guarded",
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 9,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": false
+      },
+      {
+        "seed": 51,
+        "episode": 8,
+        "arm": "guarded",
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 16,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 51,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 8,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 10,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 51,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 7,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "step": 11,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 51,
+        "episode": 16,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 7,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 9,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 51,
+        "episode": 16,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 7,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "step": 10,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 53,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 7,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "step": 13,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 53,
+        "episode": 16,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 6,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 8,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 54,
+        "episode": 8,
+        "arm": "guarded",
+        "accepted": true,
+        "after": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 4,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": false
+      },
+      {
+        "seed": 54,
+        "episode": 8,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 6,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 13,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 54,
+        "episode": 12,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 8,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 10,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 54,
+        "episode": 16,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 3,
+        "errors": 8,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 10,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 56,
+        "episode": 16,
+        "arm": "guarded",
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 26,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": false
+      },
+      {
+        "seed": 56,
+        "episode": 16,
+        "arm": "adaptive",
+        "accepted": true,
+        "caution": 0,
+        "changed_edges": 16,
+        "cue": 2,
+        "errors": 6,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "limit": 6,
+        "locked": true,
+        "normal": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "proposed": true,
+        "qualified": false,
+        "repaired": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 25,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      }
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "thresholds": {
+      "6": 269,
+      "2": 48,
+      "8": 11
+    },
+    "paired": {
+      "raw": {
+        "accuracy": {
+          "delta": 0.00310672514619883,
+          "interval": [
+            -0.009137426900584797,
+            0.014656432748538022
+          ],
+          "higher": 7,
+          "lower": 4,
+          "equal": 4
+        },
+        "first24": {
+          "delta": 0.05925925925925926,
+          "interval": [
+            0.026851851851851852,
+            0.09907407407407409
+          ],
+          "higher": 9,
+          "lower": 1,
+          "equal": 5
+        },
+        "recovery": {
+          "delta": -1.0888888888888895,
+          "interval": [
+            -13.444444444444445,
+            11.822222222222221
+          ],
+          "higher": 5,
+          "lower": 7,
+          "equal": 3
+        },
+        "sustained": {
+          "delta": -0.06666666666666478,
+          "interval": [
+            -12.73333333333333,
+            14.089444444444398
+          ],
+          "higher": 4,
+          "lower": 8,
+          "equal": 3
+        },
+        "clean": {
+          "delta": -0.1,
+          "interval": [
+            -0.2,
+            0.0
+          ],
+          "higher": 0,
+          "lower": 3,
+          "equal": 12
+        },
+        "windows": {
+          "delta": -0.03333333333333333,
+          "interval": [
+            -0.09583333333333334,
+            0.029166666666666667
+          ],
+          "higher": 1,
+          "lower": 4,
+          "equal": 10
+        },
+        "cpu_ms_per_success": {
+          "delta": 0.14047498903623493,
+          "interval": [
+            0.05110998136267069,
+            0.24136089252617518
+          ],
+          "higher": 12,
+          "lower": 3,
+          "equal": 0
+        },
+        "joules_per_success": null
+      },
+      "selective": {
+        "accuracy": {
+          "delta": -0.04082602339181288,
+          "interval": [
+            -0.053655884502923995,
+            -0.02880116959064331
+          ],
+          "higher": 0,
+          "lower": 15,
+          "equal": 0
+        },
+        "first24": {
+          "delta": -0.08148148148148149,
+          "interval": [
+            -0.11388888888888887,
+            -0.049074074074074076
+          ],
+          "higher": 1,
+          "lower": 12,
+          "equal": 2
+        },
+        "recovery": {
+          "delta": 42.62222222222223,
+          "interval": [
+            28.622222222222224,
+            57.84444444444445
+          ],
+          "higher": 15,
+          "lower": 0,
+          "equal": 0
+        },
+        "sustained": {
+          "delta": 40.177777777777784,
+          "interval": [
+            26.55555555555556,
+            55.64444444444446
+          ],
+          "higher": 15,
+          "lower": 0,
+          "equal": 0
+        },
+        "clean": {
+          "delta": 0.0,
+          "interval": [
+            -0.16666666666666666,
+            0.2
+          ],
+          "higher": 2,
+          "lower": 3,
+          "equal": 10
+        },
+        "windows": {
+          "delta": -0.03928571428571429,
+          "interval": [
+            -0.1,
+            0.02083333333333333
+          ],
+          "higher": 2,
+          "lower": 5,
+          "equal": 8
+        },
+        "cpu_ms_per_success": {
+          "delta": 0.3056033208269228,
+          "interval": [
+            0.21030449153828548,
+            0.4054054774180846
+          ],
+          "higher": 14,
+          "lower": 1,
+          "equal": 0
+        },
+        "joules_per_success": null
+      },
+      "guarded": {
+        "accuracy": {
+          "delta": 0.0011330409356725172,
+          "interval": [
+            -0.012353801169590633,
+            0.013414656432748483
+          ],
+          "higher": 8,
+          "lower": 5,
+          "equal": 2
+        },
+        "first24": {
+          "delta": 0.03333333333333333,
+          "interval": [
+            0.00648148148148148,
+            0.06111111111111111
+          ],
+          "higher": 9,
+          "lower": 3,
+          "equal": 3
+        },
+        "recovery": {
+          "delta": 1.0444444444444447,
+          "interval": [
+            -11.688888888888888,
+            13.999999999999995
+          ],
+          "higher": 7,
+          "lower": 6,
+          "equal": 2
+        },
+        "sustained": {
+          "delta": -4.2,
+          "interval": [
+            -21.422777777777778,
+            12.844999999999951
+          ],
+          "higher": 6,
+          "lower": 7,
+          "equal": 2
+        },
+        "clean": {
+          "delta": -0.06666666666666667,
+          "interval": [
+            -0.16666666666666666,
+            0.0
+          ],
+          "higher": 0,
+          "lower": 2,
+          "equal": 13
+        },
+        "windows": {
+          "delta": -0.004166666666666667,
+          "interval": [
+            -0.08333333333333333,
+            0.0875
+          ],
+          "higher": 2,
+          "lower": 4,
+          "equal": 9
+        },
+        "cpu_ms_per_success": {
+          "delta": 0.0682577726292557,
+          "interval": [
+            -0.0007335909385623579,
+            0.14393912611293397
+          ],
+          "higher": 8,
+          "lower": 7,
+          "equal": 0
+        },
+        "joules_per_success": null
+      },
+      "lm": {
+        "accuracy": {
+          "delta": -0.05730994152046783,
+          "interval": [
+            -0.10957602339181284,
+            -0.005519005847953218
+          ],
+          "higher": 5,
+          "lower": 10,
+          "equal": 0
+        },
+        "first24": {
+          "delta": -0.18518518518518517,
+          "interval": [
+            -0.2398148148148148,
+            -0.12870370370370374
+          ],
+          "higher": 1,
+          "lower": 14,
+          "equal": 0
+        },
+        "recovery": {
+          "delta": -2.5999999999999988,
+          "interval": [
+            -50.24444444444444,
+            43.33388888888885
+          ],
+          "higher": 9,
+          "lower": 6,
+          "equal": 0
+        },
+        "sustained": {
+          "delta": 4.355555555555554,
+          "interval": [
+            -40.844444444444434,
+            48.97777777777777
+          ],
+          "higher": 9,
+          "lower": 6,
+          "equal": 0
+        },
+        "clean": {
+          "delta": 0.43333333333333335,
+          "interval": [
+            0.26666666666666666,
+            0.6
+          ],
+          "higher": 11,
+          "lower": 0,
+          "equal": 4
+        },
+        "windows": {
+          "delta": 0.3188492063492064,
+          "interval": [
+            0.19106150793650792,
+            0.425
+          ],
+          "higher": 13,
+          "lower": 2,
+          "equal": 0
+        },
+        "cpu_ms_per_success": {
+          "delta": 0.11986713141239808,
+          "interval": [
+            -0.09728073697041659,
+            0.3708609421709697
+          ],
+          "higher": 7,
+          "lower": 8,
+          "equal": 0
+        },
+        "joules_per_success": null
+      }
+    }
+  }
+}

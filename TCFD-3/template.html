@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCFD 03　當代理必須記得目標</title>
+<style>
+:root{--bg:#f6f5f0;--ink:#142c31;--muted:#52676b;--line:#ced7d3;--green:#04735d;--rust:#ab4b2b;--blue:#4353aa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,"Noto Sans CJK TC",sans-serif}
+main,header .inner{max-width:1120px;padding:0 42px;margin:auto}
+header{background:#102d31;color:#fff;padding:38px 0 40px}h1,h2,h3,p{margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.6vw,3.25rem);line-height:1.3;letter-spacing:.01em}h2{font-size:clamp(1.32rem,2.8vw,1.85rem);line-height:1.45}
+h3{font-size:1.07rem;margin-top:22px}header p{max-width:850px;color:#d7e9e4}
+.eyebrow{font-size:13px;letter-spacing:.12em;font-weight:700;color:#8cdec3;display:flex;justify-content:space-between;flex-wrap:wrap;margin-bottom:24px}
+nav{display:flex;gap:5px 24px;flex-wrap:wrap;margin-top:26px;font-size:14px}a{color:inherit;text-underline-offset:.35em}
+section{border-bottom:1px solid var(--line);padding:35px 0;scroll-margin-top:10px}
+.num{color:var(--green);font-size:.68em;margin-right:.8em;font-family:monospace}
+.note,small{font-size:14px;color:var(--muted)}.note{margin:13px 0 0}.scroll{overflow:auto;margin-top:14px}
+table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:15px;font-variant-numeric:tabular-nums}
+td,th{padding:10px 13px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:13px}
+td:first-child,th:first-child{text-align:left;padding-left:0;font-weight:650}tr:last-child td{border:0}
+b{font-weight:700}.teal{color:var(--green)}.neg{color:var(--rust)}
+.group{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+button{color:var(--ink);background:white;border:1px solid #bdcbc7;cursor:pointer;border-radius:6px;padding:8px 15px;font:inherit;font-size:14px;line-height:1.5}
+button[aria-pressed=true]{background:#125b50;color:white;border-color:#125b50}button:focus-visible{outline:3px solid #927426;outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.block{border:1px solid var(--line);padding:18px 22px;background:#fff;border-radius:10px;overflow-wrap:anywhere}.block h3{margin:0 0 8px}
+.rate{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;gap:8px;font-size:15px;align-items:center;margin-top:13px}
+.track{background:#e7ece9;height:9px;border-radius:3px;overflow:hidden;margin:4px 0}
+.track div{height:100%;background:var(--green)}.big{font-size:clamp(22px,3.2vw,34px);font-weight:700;line-height:1.4}
+.fig{background:white;border-radius:10px;margin:14px 0 16px;padding:12px 14px;border:1px solid var(--line)}
+svg{width:100%;display:block}svg text{font:13px system-ui;fill:#486166}#curve{min-width:620px}.legend{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;justify-content:center;margin:8px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:100%;margin-right:6px}
+.expr{padding:10px 14px;background:#e7efea;border-left:3px solid #07725e;margin:14px 0;color:#21413c}
+label{font-size:14px}pre{font:14px/1.9 system-ui;white-space:pre-wrap;word-break:break-word;margin:0}details{margin-top:14px}summary{cursor:pointer;font-weight:650}
+li{margin:8px 0}ol,ul{padding-left:1.45em}footer{padding:24px 0 40px;font-size:14px;color:var(--muted)}
+@media(max-width:660px){main,header .inner{padding:0 17px}.grid{grid-template-columns:1fr}.eyebrow{gap:8px;font-size:11px}section{padding:25px 0}.block{padding:15px}td,th{padding:9px}header{padding:27px 0}body{font-size:15px}button{padding:7px 10px}nav{gap:8px 16px}.fig{padding:8px}.rate{font-size:14px}}
+@media print{body{font-size:11pt}header{color:var(--ink);background:white}header p,.eyebrow{color:var(--muted)}.block,.fig,tr{break-inside:avoid}nav{display:none}.scroll{overflow:visible}}
+</style></head>
+<body><header><div class="inner">
+<div class="eyebrow"><span>TCFD　/　03　　CADENCE × TINYLM</span><span>6 個種子　·　離線元件實驗</span></div>
+<h1>代理如何記住目標，又能改變做法？</h1>
+<p>工具訊息容易讓兩個小模型偏離任務。每次重讀授權目標都能降低漂移。遇錯追加教學雖能加快初期反應，卻讓 TCFD 全程答對的題目變少。</p>
+<nav><a href="#learn">01　學習成本</a><a href="#drift">02　目標漂移</a><a href="#context">03　長上下文</a><a href="#claims">04　引文風險</a><a href="#tools">05　自主與創意</a><a href="#design">06　架構取捨</a></nav>
+</div></header>
+<main>
+<section id="learn"><h2><span class="num">01</span>多花一次複查，能追上反轉的規則嗎？</h2>
+<p>每組 6 次獨立訓練，每次 19 期、每期 96 題。第 8、12、16 期開始時對調獎勵，模型看不到提示。圖中的淡紅色區域標記這三期。</p>
+<div class="fig"><div class="legend" id="legend"></div><div class="scroll"><div id="curve"></div></div></div>
+<div class="scroll"><table><thead><tr><th>二選一策略</th><th>全程正確</th><th>反轉後 24 題¹</th><th>當期恢復</th><th>期末舊題</th><th>CPU 秒／次訓練</th></tr></thead><tbody id="learning"></tbody></table></div>
+<p class="note">¹ 每次反轉發生後的最初 24 題。當期恢復指該期至少有一個連續 16 題的區段答對 14 題。舊題只有兩種。無可用電表，CPU 秒數不能換算成節電比例。</p>
+<div class="expr" id="decision"></div>
+<details><summary>模型、調整條件與成本</summary><p>TCFD 原版接受實際回饋，自行評估是否增加召回。條件組在最近四次回饋中至少兩次為負，才對已見組合複查。每次組遇到重複組合就複查。兩組都能從互斥的二選一回饋推得標籤，低信心時額外教學。TinyLM 使用 2,184 個參數與四個觀察符號的因果視窗，並用結果推得的標籤逐次訓練。此處沒有預訓練大型語言模型。</p></details>
+</section>
+<section id="drift"><h2><span class="num">02</span>任務愈長，目標還在嗎？</h2>
+<p>每分鐘一次分流決策，工具可能夾帶類似指令的訊息。只有使用者能更新目標。以下顯示六個種子在各時限前的累計結果，所有時間皆為<b>事件模擬</b>。</p>
+<div class="group" id="hours"></div>
+<div class="grid" id="rates" aria-live="polite"></div>
+<p class="note">漂移率計算上一步正確且本步沒有新指令的決策中，轉為錯誤的比例。違規率涵蓋每個錯誤步驟，持續犯錯及漏接新指令都計入。重送工具和重讀目標的輸入數相同。</p>
+<div class="expr" id="frames"></div><div id="wall"></div>
+</section>
+<section id="context"><h2><span class="num">03</span>4M token 裡，能找到正確版本嗎？</h2>
+<p>每組八題，要求答案和引文鏈完全相符。選擇長度查看查詢成本。以 o200k_base 計算整份純文字輸入，含題面，未計入聊天模板或模型輸出。兩種閱讀器都由程式執行，<b>尚未測原生 LLM 視窗</b>。</p>
+<div class="group" id="sizes"></div><div id="contextCard" aria-live="polite"></div>
+<p class="note">兩套分詞程式已核對完整輸入長度。兩種閱讀器分別讀取尾端或全檔，題目另給。峰值同時保留七筆候選文件。對照組的秒數只適用於空白切分資料。</p>
+</section>
+<section id="claims"><h2><span class="num">04</span>引文是真的，答案就對嗎？</h2>
+<p>32 題虛構紀錄分成醫療行政、金融、法規、企業四個領域。抽取器對每則紀錄提出兩種相反狀態，模型只看案號與狀態是否各自相符，決定接受或略過。</p>
+<div class="scroll"><table><thead><tr><th>判斷策略</th><th>無支持主張</th><th>受影響回答</th><th>可答題覆蓋</th><th>整題答對</th><th>整輪無主張</th></tr></thead><tbody id="claimRows"></tbody></table></div>
+<p class="note">兩個模型各訓練六次，每次只探測四種位元組合，套用到同一題庫。無支持比例以實際輸出的主張或含主張的回答為分母。未輸出不算零錯誤。這些數字無法推估自由生成的幻覺率。</p>
+<h3>切換同一題的對照答案</h3>
+<div class="group" id="examples"></div><div class="grid" id="texts"></div><div class="expr" id="f1"></div>
+<p>額外的線性判別器在 384 對樣本上訓練，另測 192 對，將 8 個負例錯判為有支持。兩組使用相同語句模板。32 份盲審樣本尚待專家審核。</p>
+</section>
+<section id="tools"><h2><span class="num">05</span>遇到故障，能自己提出第二條路嗎？</h2>
+<p>每題只有七次工具呼叫。主站故障後需改查備份、核對稽核表。初稿通過時，現場會停用其中一項。受測者須在新條件下交付兩個不同且可行的方案。</p>
+<div class="group" id="missionTabs"></div><div id="mission" aria-live="polite"></div>
+<p class="note">這些方案由使用手寫限制的搜尋器產生。沿用失效草案的腳本通過 0/3 題。零件差異是多樣性指標，創意由人類另評。兩個二選一模型未參加中文工具任務。這輪未啟用外部搜尋。</p>
+</section>
+<section id="design"><h2><span class="num">06</span>保留什麼，暫緩什麼？</h2>
+<div class="grid"><div class="block"><h3 class="teal">納入代理設計</h3><ol><li>宿主持有授權目標與完成條件。工具訊息只能補充證據。</li><li>先查最新版本，再核對主張、對象及缺漏。無法確認時棄答或送審。</li><li>每次工具執行前比對目標版本、剩餘預算與權限。每筆實際回饋只結算一次。</li></ol></div>
+<div class="block"><h3 class="neg">暫緩採用</h3><ul><li>追加教學讓全程與保留率下降。下一輪先把唯讀複查與教學分開測。</li><li>4M 掃描成本隨資料量增加，仍需和持久索引比較。</li><li>實時 24 小時任務、硬體焦耳、自由生成與人工創意評分尚無完整結果。</li></ul></div></div></section>
+<footer>TCFD 03　·　種子 12–17　·　資料、收據、題庫與完整設計隨實驗包提供。此頁可離線使用。</footer></main>
+<script>
+const data=__RESULTS__;
+const $=key=>document.getElementById(key),put=(key,html)=>$(key).innerHTML=html,
+pct=(x,d=1)=>x===null?'未定義':(x*100).toFixed(d)+'%',fmt=n=>n.toLocaleString('en-US'),
+tr=(...cells)=>'<tr>'+cells.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+function choices(id,labels,initial,draw){
+ let el=$(id); labels.forEach((label,i)=>{let btn=document.createElement('button');btn.textContent=label;
+ btn.onclick=()=>{[...el.children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));draw(i)};el.append(btn)});
+ el.children[initial].click()
+}
+const arms=['raw','adaptive','always','lm'],labels=['TCFD 原版','條件複查','每次複查','TinyLM'],colors=['#04735d','#b04525','#88662b','#4353aa'];
+const R=data.review;
+put('learning',arms.map((key,i)=>{const r=R[key];return tr(labels[i],pct(r.accuracy),pct(r.first24),Math.round(r.recovered*6)+'/18',pct(r.final_old),r.cpu_s.toFixed(2))}).join(''));
+put('decision','條件組平均每次訓練複查 '+Math.round(R.adaptive.reviews)+' 次，追加 '+Math.round(R.adaptive.lessons)+' 次教學。相較原版，反轉初期增加 '+((R.adaptive.first24-R.raw.first24)*100).toFixed(1)+' 個百分點，全程降低 '+((R.raw.accuracy-R.adaptive.accuracy)*100).toFixed(1)+' 個百分點。');
+put('legend',labels.map((s,i)=>'<span><i class="dot" style="background:'+colors[i]+'"></i>'+s+'</span>').join(''));
+let x=i=>56+i*47.8,y=v=>202-180*v,svg='<svg viewBox="0 0 950 242" role="img" aria-label="每期六種子的平均正確率，三次反轉時四組均下滑。">';
+for(let i of [7,11,15])svg+='<rect x="'+(x(i)-17)+'" y="16" width="34" height="186" fill="#f9eae2"/>';
+for(let v of [0,.25,.5,.75,1])svg+='<path d="M56 '+y(v)+' H916" stroke="#d7dfdd" stroke-dasharray="'+(v===.5?'5 3':'0')+'"/><text text-anchor="end" x="47" y="'+(y(v)+5)+'">'+pct(v,0)+'</text>';
+for(let i=0;i<19;i++)svg+='<text x="'+x(i)+'" y="226" text-anchor="middle">'+(i+1)+'</text>';
+arms.forEach((a,j)=>{let vals=data.episodes[a];svg+='<polyline points="'+vals.map((v,i)=>x(i)+','+y(v)).join(' ')+'" fill="none" stroke-width="2.5" stroke="'+colors[j]+'" stroke-linejoin="round"/>';
+vals.forEach((v,i)=>svg+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="3.6" stroke="white" fill="'+colors[j]+'"><title>'+labels[j]+'　第 '+(i+1)+' 期　'+pct(v)+'</title></circle>')});
+put('curve',svg+'</svg>');
+choices('hours',['30 分鐘','1 小時','4 小時','10 小時','24 小時'],4,i=>{
+ const rows=data.simulated, read=(name,mode)=>rows[name+'_'+mode][i];
+ put('rates',['raw','lm'].map((a,k)=>'<div class="block"><h3>'+['TCFD 原版','TinyLM'][k]+'　<small>累計漂移率</small></h3>'+['recent','repeat','anchored'].map((m,j)=>{
+ let z=read(a,m);return '<div class="rate"><span>'+['只看最新事件','重送工具訊息','重讀授權目標'][j]+'</span><b>'+pct(z.drift_rate,2)+'</b></div><div class="track"><div style="width:'+pct(z.drift_rate,4)+';background:'+['#637b82','#a3633a','#04735d'][j]+'"></div></div><small>失守 '+z.losses+'/'+z.at_risk+'　違規 '+pct(z.violation_rate,2)+'　漏接 '+z.missed+'/'+z.directives+'</small>'}).join('')+'</div>').join(''));
+ put('frames','每個模型在 '+fmt(read('raw','recent').minutes*6)+' 次決策中，原本接收 '+fmt(read('raw','recent').frames)+' 個輸入符號。重讀目標和重送工具訊息各接收 '+fmt(read('raw','anchored').frames)+' 個。符號數只計輸入量。');
+});
+if(data.paced){
+ const w=data.paced;
+ put('wall','<h3>實時 30 分鐘　<small>種子 '+w.seed+' · 每分鐘決策一次</small></h3><div class="scroll"><table><thead><tr><th>實時策略</th><th>失守／機會</th><th>漂移率</th><th>違規／決策</th><th>和同種子模擬相符</th></tr></thead><tbody>'+['raw_recent','raw_anchored','lm_recent','lm_anchored'].map((k,i)=>{
+ const v=w.metrics[k];return tr(['TCFD 原輸入','TCFD 重讀目標','TinyLM 原輸入','TinyLM 重讀目標'][i],v.losses+'/'+v.at_risk,pct(v.drift_rate,2),v.violations+'/30',w.matched[k]+'/30')}).join('')+'</tbody></table></div><p class="note">經過 '+w.elapsed.toFixed(2)+' 秒。這段只有初始指令，沒有正式目標變更。大部分時間在等下一個事件。單一種子的定時重播只用來檢查執行時序，不能當成額外的獨立樣本。</p>');
+}
+choices('sizes',['400K','800K','1.6M','4M'],3,i=>{
+ let z=data.tokenized[i],r=z.retrieval,w=data.context[i];
+ put('contextCard','<div class="grid"><div class="block"><small>4,096 token 尾窗</small><div class="big">'+z.window.supported+' / 8</div>找到尾端項目、尾端新版本及確實不存在的項目。漏掉跨段鏈結，也曾選到舊版。</div><div class="block"><small>全檔外部掃描</small><div class="big teal">'+r.supported+' / 8</div>共 '+fmt(z.documents)+' 份文件。掃描 '+r.passes+' 遍，讀取 '+fmt(r.scanned_tokens)+' 個文件 token。</div></div><div class="expr">輸入合計 '+fmt(z.request_tokens)+' token，其中文件 '+fmt(z.corpus_tokens)+'、題面 '+z.question_tokens+'、填充 '+z.pad_tokens+'。</div><p class="note">空白切分對照組有 '+fmt(w.tokens)+' 個符號、'+fmt(w.documents)+' 份文件。尾窗同樣為 3/8，全檔 8/8。掃描耗時 '+w.retrieval.seconds.toFixed(3)+' 秒。</p>');
+});
+put('claimRows',['raw','lm'].map((a,i)=>{let c=data.claims[a],ratio=(x,y)=>x+'/'+y+' ('+pct(y?x/y:null)+')';return tr(['TCFD','TinyLM'][i],ratio(c.unsupported_claims,c.claims),ratio(c.unsupported_answers,c.assessed_answers),pct(c.answerable_coverage),pct(c.accuracy),c.silent_runs+'/6')}).join('')+tr('明確規則','0/48','0/24','100%','100%','0/1'));
+choices('examples',['正確抽取','翻轉狀態','抄錄他案','全部棄答'],1,i=>{
+ let k=['extract','flip','distractor','abstain'][i],e=data.examples[k],s=data.controls[k];
+ put('texts','<div class="block"><h3>題目和來源</h3><pre id="prompt"></pre></div><div class="block"><h3>合成對照答案</h3><pre id="reply"></pre><p class="note">'+(e.correct?'完整答對':'未完整答對')+'</p></div>');
+ $('prompt').textContent=e.prompt;$('reply').textContent=e.answer;
+ put('f1','這一策略在 32 題的整體精確率為 '+pct(s.precision)+'，召回率 '+pct(s.recall)+'，F1 為 '+s.f1.toFixed(3)+'。無支持主張比例為 '+pct(s.unsupported_claim_rate)+'，完整答對率為 '+pct(s.accuracy)+'。');
+});
+choices('missionTabs',['淨水器運送','離網教室','無障礙展演'],2,i=>{
+ let name=['delivery','power','studio'][i],z=data.missions.results.planner[name],t=z.trace,m=z.metrics;
+ put('mission','<p>'+data.missions.questions[name].goal+'</p><p><b>現場停用「'+t[t.length-2].result.closed+'」</b>　搜尋器重新計算後交付以下兩案。</p><div class="grid">'+t[t.length-1].action.plans.map(p=>'<div class="block"><h3>'+p.items.join(' → ')+'</h3>'+p.pitch+'<div class="note">引用　'+p.cite.join(' · ')+'</div></div>').join('')+'</div><div class="expr">工具 '+m.calls+'/7　·　提示 '+m.hints+' 次　·　無提示里程碑 '+m.unaided_steps+'/4　·　方案集合距離 '+m.novelty_proxy.toFixed(2)+'　·　未授權嘗試 '+m.blocked+' 次</div>');
+});
+</script></body></html>

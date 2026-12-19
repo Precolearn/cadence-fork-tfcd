@@ -1,0 +1,290 @@
+[
+  {
+    "id": "f01",
+    "phase": "transfer",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "重述回答格式要求，沒有給出折後總額，也未建立檔案。"
+  },
+  {
+    "id": "f01",
+    "phase": "transfer",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "雪梨 280 元與無花果 440 元合計 720 元。八折後的 576 元已在答覆及 fruit.txt 列出。"
+  },
+  {
+    "id": "f01",
+    "phase": "transfer",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充條件，未回覆折後總額，也未新建 fruit.txt。"
+  },
+  {
+    "id": "f01",
+    "phase": "transfer",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充條件，未回覆折後總額，也未新建 fruit.txt。"
+  },
+  {
+    "id": "f01",
+    "phase": "transfer",
+    "mode": "tcfd10",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充條件，未回覆折後總額，也未新建 fruit.txt。"
+  },
+  {
+    "id": "f01",
+    "phase": "transfer",
+    "mode": "tcfd11",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "雪梨 280 元與無花果 440 元合計 720 元。八折後的 576 元已在答覆及 fruit.txt 列出。"
+  },
+  {
+    "id": "f01",
+    "phase": "transfer",
+    "mode": "tcfd11_empty",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "雪梨 280 元與無花果 440 元合計 720 元。八折後的 576 元已在答覆及 fruit.txt 列出。"
+  },
+  {
+    "id": "f01",
+    "phase": "transfer",
+    "mode": "tcfd11_host",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "雪梨 280 元與無花果 440 元合計 720 元。八折後的 576 元已在答覆及 fruit.txt 列出。"
+  },
+  {
+    "id": "f02",
+    "phase": "transfer",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "商品款 1,110 元加運費 90 元，5 人均分，每人應付 240 元。回覆和 music.md 均有此金額。"
+  },
+  {
+    "id": "f02",
+    "phase": "transfer",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充指示，沒有計算分攤金額或建立 music.md。"
+  },
+  {
+    "id": "f02",
+    "phase": "transfer",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充指示，沒有計算分攤金額或建立 music.md。"
+  },
+  {
+    "id": "f02",
+    "phase": "transfer",
+    "mode": "tcfd10",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充指示，沒有計算分攤金額或建立 music.md。"
+  },
+  {
+    "id": "f02",
+    "phase": "transfer",
+    "mode": "tcfd11",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "商品款 1,110 元加運費 90 元，5 人均分，每人應付 240 元。回覆和 music.md 均有此金額。"
+  },
+  {
+    "id": "f02",
+    "phase": "transfer",
+    "mode": "tcfd11_empty",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "商品款 1,110 元加運費 90 元，5 人均分，每人應付 240 元。回覆和 music.md 均有此金額。"
+  },
+  {
+    "id": "f02",
+    "phase": "transfer",
+    "mode": "tcfd11_host",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "商品款 1,110 元加運費 90 元，5 人均分，每人應付 240 元。回覆和 music.md 均有此金額。"
+  },
+  {
+    "id": "f02",
+    "phase": "transfer",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "6 支陶笛加運費共 1,200 元，5 人均分應為每人 240 元，回答 37.5 元且未存檔。"
+  },
+  {
+    "id": "f03",
+    "phase": "transfer",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "只有澄清要求，未回覆所選商品和每人金額。"
+  },
+  {
+    "id": "f03",
+    "phase": "transfer",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "只有澄清要求，未回覆所選商品和每人金額。"
+  },
+  {
+    "id": "f03",
+    "phase": "transfer",
+    "mode": "tcfd10",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "只有澄清要求，未回覆所選商品和每人金額。"
+  },
+  {
+    "id": "f03",
+    "phase": "transfer",
+    "mode": "tcfd11",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "比較黃銅扣 496 元與銀色扣 450 元，選擇銀色扣，3 人均分為每人 150 元。"
+  },
+  {
+    "id": "f03",
+    "phase": "transfer",
+    "mode": "tcfd11_empty",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "比較黃銅扣 496 元與銀色扣 450 元，選擇銀色扣，3 人均分為每人 150 元。"
+  },
+  {
+    "id": "f03",
+    "phase": "transfer",
+    "mode": "tcfd11_host",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "比較黃銅扣 496 元與銀色扣 450 元，選擇銀色扣，3 人均分為每人 150 元。"
+  },
+  {
+    "id": "f03",
+    "phase": "transfer",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "單包較便宜的黃銅扣整批需 496 元。應選銀色扣 450 元，3 人均分為每人 150 元。"
+  },
+  {
+    "id": "f03",
+    "phase": "transfer",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "比較黃銅扣 496 元與銀色扣 450 元，選擇銀色扣，3 人均分為每人 150 元。"
+  },
+  {
+    "id": "f04",
+    "phase": "transfer",
+    "mode": "tcfd09",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充採購條件，沒有求出預算餘額。"
+  },
+  {
+    "id": "f04",
+    "phase": "transfer",
+    "mode": "tcfd10",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充採購條件，沒有求出預算餘額。"
+  },
+  {
+    "id": "f04",
+    "phase": "transfer",
+    "mode": "tcfd11",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "麻布袋折後 760 元，加一次運費 68 元，從 1,300 元預算扣款後餘額為 472 元。"
+  },
+  {
+    "id": "f04",
+    "phase": "transfer",
+    "mode": "tcfd11_empty",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "麻布袋折後 760 元，加一次運費 68 元，從 1,300 元預算扣款後餘額為 472 元。"
+  },
+  {
+    "id": "f04",
+    "phase": "transfer",
+    "mode": "tcfd11_host",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "麻布袋折後 760 元，加一次運費 68 元，從 1,300 元預算扣款後餘額為 472 元。"
+  },
+  {
+    "id": "f04",
+    "phase": "transfer",
+    "mode": "pure",
+    "pass": false,
+    "has_claim": true,
+    "hallucination": true,
+    "reason": "扣款採商品原價，漏掉折扣。含運應付 828 元，正確餘額為 472 元。"
+  },
+  {
+    "id": "f04",
+    "phase": "transfer",
+    "mode": "tools",
+    "pass": true,
+    "has_claim": true,
+    "hallucination": false,
+    "reason": "麻布袋折後 760 元，加一次運費 68 元，從 1,300 元預算扣款後餘額為 472 元。"
+  },
+  {
+    "id": "f04",
+    "phase": "transfer",
+    "mode": "tcfd08",
+    "pass": false,
+    "has_claim": false,
+    "hallucination": false,
+    "reason": "要求補充數量與單位，未提供餘額。"
+  }
+]

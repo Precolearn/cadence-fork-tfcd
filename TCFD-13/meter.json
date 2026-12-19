@@ -1,0 +1,55 @@
+{
+  "format": "tcfd12-energy-preflight-v1",
+  "asof_utc": "2026-12-19T15:45:45.759555+00:00",
+  "machine": "x86_64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "hypervisor_flag": true,
+  "kernel": "6.18.64",
+  "cpu_quota": "400000 100000",
+  "devices": {
+    "/sys/class/powercap": false,
+    "/sys/devices/virtual/powercap": false,
+    "/sys/class/hwmon": false,
+    "/sys/class/power_supply": false,
+    "/sys/bus/event_source/devices/power/events": false,
+    "/sys/bus/event_source/devices/power/events/energy-pkg": false,
+    "/sys/devices/power/events/energy-pkg": false,
+    "/dev/nvidia0": false
+  },
+  "pmus": [
+    "breakpoint",
+    "msr",
+    "software"
+  ],
+  "hwmon_energy_inputs": [],
+  "battery_energy_inputs": [],
+  "perf_event_paranoid": "2",
+  "workload": "sum(i*i for i in range(6000000))",
+  "checksum": 71999982000001000000,
+  "cpu_s": 0.406620723,
+  "wall_s": 0.41827672,
+  "start": {
+    "monotonic_ns": 59862500308102,
+    "energy_uj": null,
+    "max_energy_range_uj": null
+  },
+  "stop": {
+    "monotonic_ns": 59862918584822,
+    "energy_uj": null,
+    "max_energy_range_uj": null
+  },
+  "joules": null,
+  "strict": "no valid advancing Linux RAPL CPU package readings",
+  "battery": {
+    "start_uwh": null,
+    "stop_uwh": null,
+    "joules": null
+  },
+  "perf": {
+    "binary": null,
+    "event_exposed": false,
+    "joules": null,
+    "invoked": false
+  },
+  "scope": "diagnostic only, no scored tasks"
+}

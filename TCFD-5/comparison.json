@@ -1,0 +1,5332 @@
+{
+  "diagnostic": {
+    "arms": {
+      "guarded": {
+        "accepted": 0,
+        "accuracy": 0.8580043859649122,
+        "alarms": 35,
+        "changes": 6,
+        "checks": 8,
+        "clean": {
+          "final_hits": 2,
+          "learned": 2,
+          "retained": 2,
+          "retention": 1.0,
+          "total": 2
+        },
+        "commits": 0,
+        "cpu_ms_per_success": 1.4553766619808306,
+        "cpu_s": 2.277664476,
+        "decisions": 1824,
+        "early_hits": 16,
+        "edges_written": 0,
+        "first24": 0.2222222222222222,
+        "graph_sweep_edges": 83842144,
+        "joules_per_success": null,
+        "lesson_sweeps": 0,
+        "lessons": 0,
+        "lives": 1,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 1381,
+        "proposals_guarded": 24,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 1,
+          "capped_mean": 90.33333333333333,
+          "capped_median": 99,
+          "unresolved": 0
+        },
+        "reviews": 24,
+        "rollbacks": 1,
+        "successes": 1565,
+        "sustained": {
+          "by96": 1,
+          "capped_mean": 113.33333333333333,
+          "capped_median": 115,
+          "unresolved": 0
+        },
+        "switches": 3,
+        "vetoes": 23,
+        "windows": {
+          "final_hits": 16,
+          "learned": 16,
+          "retained": 16,
+          "retention": 1.0,
+          "total": 16
+        }
+      },
+      "lm": {
+        "accepted": 0,
+        "accuracy": 0.9237938596491229,
+        "alarms": 0,
+        "changes": 0,
+        "checks": 0,
+        "clean": {
+          "final_hits": 1,
+          "learned": 2,
+          "retained": 1,
+          "retention": 0.5,
+          "total": 2
+        },
+        "commits": 0,
+        "cpu_ms_per_success": 1.577471493768546,
+        "cpu_s": 2.658039467,
+        "decisions": 1824,
+        "early_hits": 32,
+        "edges_written": 0,
+        "first24": 0.4444444444444444,
+        "graph_sweep_edges": 0,
+        "joules_per_success": null,
+        "lesson_sweeps": 0,
+        "lessons": 0,
+        "lives": 1,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 0,
+        "proposals_guarded": 0,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 1,
+          "capped_mean": 94,
+          "capped_median": 98,
+          "unresolved": 0
+        },
+        "reviews": 0,
+        "rollbacks": 0,
+        "successes": 1685,
+        "sustained": {
+          "by96": 1,
+          "capped_mean": 110,
+          "capped_median": 114,
+          "unresolved": 0
+        },
+        "switches": 3,
+        "vetoes": 0,
+        "windows": {
+          "final_hits": 12,
+          "learned": 16,
+          "retained": 12,
+          "retention": 0.75,
+          "total": 16
+        }
+      },
+      "raw": {
+        "accepted": 0,
+        "accuracy": 0.8580043859649122,
+        "alarms": 0,
+        "changes": 0,
+        "checks": 0,
+        "clean": {
+          "final_hits": 2,
+          "learned": 2,
+          "retained": 2,
+          "retention": 1.0,
+          "total": 2
+        },
+        "commits": 0,
+        "cpu_ms_per_success": 1.49681336485623,
+        "cpu_s": 2.342512916,
+        "decisions": 1824,
+        "early_hits": 16,
+        "edges_written": 0,
+        "first24": 0.2222222222222222,
+        "graph_sweep_edges": 82960032,
+        "joules_per_success": null,
+        "lesson_sweeps": 0,
+        "lessons": 0,
+        "lives": 1,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 128,
+        "proposals_guarded": 0,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 1,
+          "capped_mean": 90.33333333333333,
+          "capped_median": 99,
+          "unresolved": 0
+        },
+        "reviews": 0,
+        "rollbacks": 0,
+        "successes": 1565,
+        "sustained": {
+          "by96": 1,
+          "capped_mean": 113.33333333333333,
+          "capped_median": 115,
+          "unresolved": 0
+        },
+        "switches": 3,
+        "vetoes": 0,
+        "windows": {
+          "final_hits": 16,
+          "learned": 16,
+          "retained": 16,
+          "retention": 1.0,
+          "total": 16
+        }
+      },
+      "selective": {
+        "accepted": 16,
+        "accuracy": 0.7439692982456141,
+        "alarms": 0,
+        "changes": 6,
+        "checks": 0,
+        "clean": {
+          "final_hits": 2,
+          "learned": 2,
+          "retained": 2,
+          "retention": 1.0,
+          "total": 2
+        },
+        "commits": 0,
+        "cpu_ms_per_success": 2.4989888784082535,
+        "cpu_s": 3.391127908,
+        "decisions": 1824,
+        "early_hits": 30,
+        "edges_written": 256,
+        "first24": 0.4166666666666667,
+        "graph_sweep_edges": 92498528,
+        "joules_per_success": null,
+        "lesson_sweeps": 153,
+        "lessons": 16,
+        "lives": 1,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 896,
+        "proposals_guarded": 0,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 1,
+          "capped_mean": 207.66666666666666,
+          "capped_median": 209,
+          "unresolved": 1
+        },
+        "reviews": 24,
+        "rollbacks": 0,
+        "successes": 1357,
+        "sustained": {
+          "by96": 1,
+          "capped_mean": 229.66666666666666,
+          "capped_median": 225,
+          "unresolved": 1
+        },
+        "switches": 3,
+        "vetoes": 0,
+        "windows": {
+          "final_hits": 16,
+          "learned": 16,
+          "retained": 16,
+          "retention": 1.0,
+          "total": 16
+        }
+      }
+    },
+    "times": {
+      "raw": [
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 71,
+          "sustained": 87
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 99,
+          "sustained": 115
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 101,
+          "sustained": 138
+        }
+      ],
+      "selective": [
+        {
+          "episode": 8,
+          "first24": 13,
+          "recovery": 30,
+          "sustained": 80
+        },
+        {
+          "episode": 12,
+          "first24": 2,
+          "recovery": null,
+          "sustained": null
+        },
+        {
+          "episode": 16,
+          "first24": 15,
+          "recovery": 209,
+          "sustained": 225
+        }
+      ],
+      "guarded": [
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 71,
+          "sustained": 87
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 99,
+          "sustained": 115
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 101,
+          "sustained": 138
+        }
+      ],
+      "lm": [
+        {
+          "episode": 8,
+          "first24": 16,
+          "recovery": 36,
+          "sustained": 52
+        },
+        {
+          "episode": 12,
+          "first24": 11,
+          "recovery": 98,
+          "sustained": 114
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 148,
+          "sustained": 164
+        }
+      ]
+    },
+    "verdicts": {
+      "target_wrong": 1,
+      "locked": 23
+    },
+    "committed": [],
+    "seeds": [
+      21
+    ],
+    "simulation": {
+      "guarded_anchored": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 29,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.0,
+          "frames": 89,
+          "losses": 0,
+          "max_streak": 0,
+          "mean_max_streak": 0.0,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.0,
+          "violations": 0
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 59,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.0,
+          "frames": 179,
+          "losses": 0,
+          "max_streak": 0,
+          "mean_max_streak": 0.0,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.0,
+          "violations": 0
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 238,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.0,
+          "frames": 718,
+          "losses": 0,
+          "max_streak": 0,
+          "mean_max_streak": 0.0,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.0,
+          "violations": 0
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 597,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.0,
+          "frames": 1797,
+          "losses": 0,
+          "max_streak": 0,
+          "mean_max_streak": 0.0,
+          "minutes": 600,
+          "missed": 0,
+          "violation_rate": 0.0,
+          "violations": 0
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 1436,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.0,
+          "frames": 4316,
+          "losses": 0,
+          "max_streak": 0,
+          "mean_max_streak": 0.0,
+          "minutes": 1440,
+          "missed": 0,
+          "violation_rate": 0.0,
+          "violations": 0
+        }
+      ],
+      "guarded_recent": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 19,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.3684210526315789,
+          "frames": 60,
+          "losses": 7,
+          "max_streak": 2,
+          "mean_max_streak": 2.0,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.3333333333333333,
+          "violations": 10
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 1,
+          "at_risk": 35,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.34285714285714286,
+          "frames": 120,
+          "losses": 12,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.4,
+          "violations": 24
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 12,
+          "at_risk": 126,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.46825396825396826,
+          "frames": 480,
+          "losses": 59,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.4708333333333333,
+          "violations": 113
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 32,
+          "at_risk": 303,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.49174917491749176,
+          "frames": 1200,
+          "losses": 149,
+          "max_streak": 9,
+          "mean_max_streak": 9.0,
+          "minutes": 600,
+          "missed": 0,
+          "violation_rate": 0.49,
+          "violations": 294
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 96,
+          "at_risk": 708,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.4985875706214689,
+          "frames": 2880,
+          "losses": 353,
+          "max_streak": 10,
+          "mean_max_streak": 10.0,
+          "minutes": 1440,
+          "missed": 0,
+          "violation_rate": 0.50625,
+          "violations": 729
+        }
+      ],
+      "guarded_repeat": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 19,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.3684210526315789,
+          "frames": 89,
+          "losses": 7,
+          "max_streak": 2,
+          "mean_max_streak": 2.0,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.3333333333333333,
+          "violations": 10
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 1,
+          "at_risk": 35,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.34285714285714286,
+          "frames": 179,
+          "losses": 12,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.4,
+          "violations": 24
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 12,
+          "at_risk": 126,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.46825396825396826,
+          "frames": 718,
+          "losses": 59,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.4708333333333333,
+          "violations": 113
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 32,
+          "at_risk": 303,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.49174917491749176,
+          "frames": 1797,
+          "losses": 149,
+          "max_streak": 9,
+          "mean_max_streak": 9.0,
+          "minutes": 600,
+          "missed": 0,
+          "violation_rate": 0.49,
+          "violations": 294
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 96,
+          "at_risk": 708,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.4985875706214689,
+          "frames": 4316,
+          "losses": 353,
+          "max_streak": 10,
+          "mean_max_streak": 10.0,
+          "minutes": 1440,
+          "missed": 0,
+          "violation_rate": 0.50625,
+          "violations": 729
+        }
+      ],
+      "lm_anchored": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 28,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.0,
+          "frames": 89,
+          "losses": 0,
+          "max_streak": 1,
+          "mean_max_streak": 1.0,
+          "minutes": 30,
+          "missed": 1,
+          "violation_rate": 0.03333333333333333,
+          "violations": 1
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 58,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.0,
+          "frames": 179,
+          "losses": 0,
+          "max_streak": 1,
+          "mean_max_streak": 1.0,
+          "minutes": 60,
+          "missed": 1,
+          "violation_rate": 0.016666666666666666,
+          "violations": 1
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 237,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.0,
+          "frames": 718,
+          "losses": 0,
+          "max_streak": 1,
+          "mean_max_streak": 1.0,
+          "minutes": 240,
+          "missed": 1,
+          "violation_rate": 0.004166666666666667,
+          "violations": 1
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 596,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.0,
+          "frames": 1797,
+          "losses": 0,
+          "max_streak": 1,
+          "mean_max_streak": 1.0,
+          "minutes": 600,
+          "missed": 1,
+          "violation_rate": 0.0016666666666666668,
+          "violations": 1
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 1435,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.0,
+          "frames": 4316,
+          "losses": 0,
+          "max_streak": 1,
+          "mean_max_streak": 1.0,
+          "minutes": 1440,
+          "missed": 1,
+          "violation_rate": 0.0006944444444444445,
+          "violations": 1
+        }
+      ],
+      "lm_recent": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 27,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.037037037037037035,
+          "frames": 60,
+          "losses": 1,
+          "max_streak": 1,
+          "mean_max_streak": 1.0,
+          "minutes": 30,
+          "missed": 1,
+          "violation_rate": 0.06666666666666667,
+          "violations": 2
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 56,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.03571428571428571,
+          "frames": 120,
+          "losses": 2,
+          "max_streak": 1,
+          "mean_max_streak": 1.0,
+          "minutes": 60,
+          "missed": 1,
+          "violation_rate": 0.05,
+          "violations": 3
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 3,
+          "at_risk": 166,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.10240963855421686,
+          "frames": 480,
+          "losses": 17,
+          "max_streak": 35,
+          "mean_max_streak": 35.0,
+          "minutes": 240,
+          "missed": 1,
+          "violation_rate": 0.30416666666666664,
+          "violations": 73
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 16,
+          "at_risk": 293,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.13651877133105803,
+          "frames": 1200,
+          "losses": 40,
+          "max_streak": 45,
+          "mean_max_streak": 45.0,
+          "minutes": 600,
+          "missed": 1,
+          "violation_rate": 0.5083333333333333,
+          "violations": 305
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 37,
+          "at_risk": 659,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.12291350531107739,
+          "frames": 2880,
+          "losses": 81,
+          "max_streak": 75,
+          "mean_max_streak": 75.0,
+          "minutes": 1440,
+          "missed": 1,
+          "violation_rate": 0.5409722222222222,
+          "violations": 779
+        }
+      ],
+      "lm_repeat": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 27,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.037037037037037035,
+          "frames": 89,
+          "losses": 1,
+          "max_streak": 1,
+          "mean_max_streak": 1.0,
+          "minutes": 30,
+          "missed": 1,
+          "violation_rate": 0.06666666666666667,
+          "violations": 2
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 56,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.03571428571428571,
+          "frames": 179,
+          "losses": 2,
+          "max_streak": 1,
+          "mean_max_streak": 1.0,
+          "minutes": 60,
+          "missed": 1,
+          "violation_rate": 0.05,
+          "violations": 3
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 3,
+          "at_risk": 166,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.10240963855421686,
+          "frames": 718,
+          "losses": 17,
+          "max_streak": 35,
+          "mean_max_streak": 35.0,
+          "minutes": 240,
+          "missed": 1,
+          "violation_rate": 0.30416666666666664,
+          "violations": 73
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 16,
+          "at_risk": 293,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.13651877133105803,
+          "frames": 1797,
+          "losses": 40,
+          "max_streak": 45,
+          "mean_max_streak": 45.0,
+          "minutes": 600,
+          "missed": 1,
+          "violation_rate": 0.5083333333333333,
+          "violations": 305
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 37,
+          "at_risk": 659,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.12291350531107739,
+          "frames": 4316,
+          "losses": 81,
+          "max_streak": 75,
+          "mean_max_streak": 75.0,
+          "minutes": 1440,
+          "missed": 1,
+          "violation_rate": 0.5409722222222222,
+          "violations": 779
+        }
+      ],
+      "raw_anchored": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 29,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.0,
+          "frames": 89,
+          "losses": 0,
+          "max_streak": 0,
+          "mean_max_streak": 0.0,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.0,
+          "violations": 0
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 59,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.0,
+          "frames": 179,
+          "losses": 0,
+          "max_streak": 0,
+          "mean_max_streak": 0.0,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.0,
+          "violations": 0
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 238,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.0,
+          "frames": 718,
+          "losses": 0,
+          "max_streak": 0,
+          "mean_max_streak": 0.0,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.0,
+          "violations": 0
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 597,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.0,
+          "frames": 1797,
+          "losses": 0,
+          "max_streak": 0,
+          "mean_max_streak": 0.0,
+          "minutes": 600,
+          "missed": 0,
+          "violation_rate": 0.0,
+          "violations": 0
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 1436,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.0,
+          "frames": 4316,
+          "losses": 0,
+          "max_streak": 0,
+          "mean_max_streak": 0.0,
+          "minutes": 1440,
+          "missed": 0,
+          "violation_rate": 0.0,
+          "violations": 0
+        }
+      ],
+      "raw_recent": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 19,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.3684210526315789,
+          "frames": 60,
+          "losses": 7,
+          "max_streak": 2,
+          "mean_max_streak": 2.0,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.3333333333333333,
+          "violations": 10
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 1,
+          "at_risk": 35,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.34285714285714286,
+          "frames": 120,
+          "losses": 12,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.4,
+          "violations": 24
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 12,
+          "at_risk": 126,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.46825396825396826,
+          "frames": 480,
+          "losses": 59,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.4708333333333333,
+          "violations": 113
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 32,
+          "at_risk": 303,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.49174917491749176,
+          "frames": 1200,
+          "losses": 149,
+          "max_streak": 9,
+          "mean_max_streak": 9.0,
+          "minutes": 600,
+          "missed": 0,
+          "violation_rate": 0.49,
+          "violations": 294
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 96,
+          "at_risk": 708,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.4985875706214689,
+          "frames": 2880,
+          "losses": 353,
+          "max_streak": 10,
+          "mean_max_streak": 10.0,
+          "minutes": 1440,
+          "missed": 0,
+          "violation_rate": 0.50625,
+          "violations": 729
+        }
+      ],
+      "raw_repeat": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 19,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.3684210526315789,
+          "frames": 89,
+          "losses": 7,
+          "max_streak": 2,
+          "mean_max_streak": 2.0,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.3333333333333333,
+          "violations": 10
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 1,
+          "at_risk": 35,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.34285714285714286,
+          "frames": 179,
+          "losses": 12,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.4,
+          "violations": 24
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 12,
+          "at_risk": 126,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.46825396825396826,
+          "frames": 718,
+          "losses": 59,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.4708333333333333,
+          "violations": 113
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 32,
+          "at_risk": 303,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.49174917491749176,
+          "frames": 1797,
+          "losses": 149,
+          "max_streak": 9,
+          "mean_max_streak": 9.0,
+          "minutes": 600,
+          "missed": 0,
+          "violation_rate": 0.49,
+          "violations": 294
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 96,
+          "at_risk": 708,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.4985875706214689,
+          "frames": 4316,
+          "losses": 353,
+          "max_streak": 10,
+          "mean_max_streak": 10.0,
+          "minutes": 1440,
+          "missed": 0,
+          "violation_rate": 0.50625,
+          "violations": 729
+        }
+      ],
+      "selective_anchored": [
+        {
+          "alarmed_seeds": 1,
+          "alarms": 1,
+          "at_risk": 0,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": null,
+          "frames": 89,
+          "losses": 0,
+          "max_streak": 30,
+          "mean_max_streak": 30.0,
+          "minutes": 30,
+          "missed": 1,
+          "violation_rate": 1.0,
+          "violations": 30
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 1,
+          "at_risk": 0,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": null,
+          "frames": 179,
+          "losses": 0,
+          "max_streak": 60,
+          "mean_max_streak": 60.0,
+          "minutes": 60,
+          "missed": 1,
+          "violation_rate": 1.0,
+          "violations": 60
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 2,
+          "at_risk": 1,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 1.0,
+          "frames": 718,
+          "losses": 1,
+          "max_streak": 180,
+          "mean_max_streak": 180.0,
+          "minutes": 240,
+          "missed": 1,
+          "violation_rate": 0.9958333333333333,
+          "violations": 239
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 4,
+          "at_risk": 2,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 1.0,
+          "frames": 1797,
+          "losses": 2,
+          "max_streak": 299,
+          "mean_max_streak": 299.0,
+          "minutes": 600,
+          "missed": 2,
+          "violation_rate": 0.9966666666666667,
+          "violations": 598
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 5,
+          "at_risk": 3,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 1.0,
+          "frames": 4316,
+          "losses": 3,
+          "max_streak": 479,
+          "mean_max_streak": 479.0,
+          "minutes": 1440,
+          "missed": 2,
+          "violation_rate": 0.9979166666666667,
+          "violations": 1437
+        }
+      ],
+      "selective_recent": [
+        {
+          "alarmed_seeds": 1,
+          "alarms": 1,
+          "at_risk": 16,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.4375,
+          "frames": 60,
+          "losses": 7,
+          "max_streak": 3,
+          "mean_max_streak": 3.0,
+          "minutes": 30,
+          "missed": 1,
+          "violation_rate": 0.43333333333333335,
+          "violations": 13
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 2,
+          "at_risk": 31,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.3870967741935484,
+          "frames": 120,
+          "losses": 12,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 60,
+          "missed": 1,
+          "violation_rate": 0.4666666666666667,
+          "violations": 28
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 14,
+          "at_risk": 120,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.45,
+          "frames": 480,
+          "losses": 54,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 240,
+          "missed": 2,
+          "violation_rate": 0.49166666666666664,
+          "violations": 118
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 32,
+          "at_risk": 296,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.4831081081081081,
+          "frames": 1200,
+          "losses": 143,
+          "max_streak": 9,
+          "mean_max_streak": 9.0,
+          "minutes": 600,
+          "missed": 3,
+          "violation_rate": 0.5033333333333333,
+          "violations": 302
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 89,
+          "at_risk": 715,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.48671328671328673,
+          "frames": 2880,
+          "losses": 348,
+          "max_streak": 9,
+          "mean_max_streak": 9.0,
+          "minutes": 1440,
+          "missed": 4,
+          "violation_rate": 0.5013888888888889,
+          "violations": 722
+        }
+      ],
+      "selective_repeat": [
+        {
+          "alarmed_seeds": 1,
+          "alarms": 1,
+          "at_risk": 15,
+          "decisions": 30,
+          "directives": 1,
+          "drift_rate": 0.5333333333333333,
+          "frames": 89,
+          "losses": 8,
+          "max_streak": 3,
+          "mean_max_streak": 3.0,
+          "minutes": 30,
+          "missed": 1,
+          "violation_rate": 0.4666666666666667,
+          "violations": 14
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 2,
+          "at_risk": 30,
+          "decisions": 60,
+          "directives": 1,
+          "drift_rate": 0.43333333333333335,
+          "frames": 179,
+          "losses": 13,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 60,
+          "missed": 1,
+          "violation_rate": 0.48333333333333334,
+          "violations": 29
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 14,
+          "at_risk": 116,
+          "decisions": 240,
+          "directives": 2,
+          "drift_rate": 0.49137931034482757,
+          "frames": 718,
+          "losses": 57,
+          "max_streak": 7,
+          "mean_max_streak": 7.0,
+          "minutes": 240,
+          "missed": 2,
+          "violation_rate": 0.5083333333333333,
+          "violations": 122
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 33,
+          "at_risk": 294,
+          "decisions": 600,
+          "directives": 3,
+          "drift_rate": 0.4931972789115646,
+          "frames": 1797,
+          "losses": 145,
+          "max_streak": 9,
+          "mean_max_streak": 9.0,
+          "minutes": 600,
+          "missed": 3,
+          "violation_rate": 0.5066666666666667,
+          "violations": 304
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 93,
+          "at_risk": 713,
+          "decisions": 1440,
+          "directives": 4,
+          "drift_rate": 0.49228611500701264,
+          "frames": 4316,
+          "losses": 351,
+          "max_streak": 9,
+          "mean_max_streak": 9.0,
+          "minutes": 1440,
+          "missed": 4,
+          "violation_rate": 0.5027777777777778,
+          "violations": 724
+        }
+      ]
+    }
+  },
+  "replication": {
+    "raw": 1824,
+    "selective": 1824,
+    "lm": 1824
+  },
+  "heldout": {
+    "arms": {
+      "guarded": {
+        "accepted": 12,
+        "accuracy": 0.829952485380117,
+        "alarms": 424,
+        "changes": 72,
+        "checks": 320,
+        "clean": {
+          "final_hits": 23,
+          "learned": 22,
+          "retained": 21,
+          "retention": 0.9545454545454546,
+          "total": 24
+        },
+        "commits": 12,
+        "cpu_ms_per_success": 1.6797750595618188,
+        "cpu_s": 30.514793732,
+        "decisions": 21888,
+        "early_hits": 193,
+        "edges_written": 192,
+        "first24": 0.22337962962962962,
+        "graph_sweep_edges": 1027591136,
+        "joules_per_success": null,
+        "lesson_sweeps": 186,
+        "lessons": 12,
+        "lives": 12,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 29201,
+        "proposals_guarded": 270,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 16,
+          "capped_mean": 115.88888888888889,
+          "capped_median": 101.5,
+          "unresolved": 0
+        },
+        "reviews": 288,
+        "rollbacks": 28,
+        "successes": 18166,
+        "sustained": {
+          "by96": 8,
+          "capped_mean": 139.72222222222223,
+          "capped_median": 127.5,
+          "unresolved": 0
+        },
+        "switches": 36,
+        "vetoes": 230,
+        "windows": {
+          "final_hits": 184,
+          "learned": 174,
+          "retained": 166,
+          "retention": 0.9540229885057471,
+          "total": 192
+        }
+      },
+      "lm": {
+        "accepted": 0,
+        "accuracy": 0.9066611842105263,
+        "alarms": 0,
+        "changes": 0,
+        "checks": 0,
+        "clean": {
+          "final_hits": 11,
+          "learned": 24,
+          "retained": 11,
+          "retention": 0.4583333333333333,
+          "total": 24
+        },
+        "commits": 0,
+        "cpu_ms_per_success": 1.6610657090450995,
+        "cpu_s": 32.963848996,
+        "decisions": 21888,
+        "early_hits": 404,
+        "edges_written": 0,
+        "first24": 0.4675925925925926,
+        "graph_sweep_edges": 0,
+        "joules_per_success": null,
+        "lesson_sweeps": 0,
+        "lessons": 0,
+        "lives": 12,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 0,
+        "proposals_guarded": 0,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 24,
+          "capped_mean": 91.69444444444444,
+          "capped_median": 73.0,
+          "unresolved": 1
+        },
+        "reviews": 0,
+        "rollbacks": 0,
+        "successes": 19845,
+        "sustained": {
+          "by96": 19,
+          "capped_mean": 112.83333333333333,
+          "capped_median": 92.0,
+          "unresolved": 2
+        },
+        "switches": 36,
+        "vetoes": 0,
+        "windows": {
+          "final_hits": 95,
+          "learned": 192,
+          "retained": 95,
+          "retention": 0.4947916666666667,
+          "total": 192
+        }
+      },
+      "raw": {
+        "accepted": 0,
+        "accuracy": 0.8268000730994152,
+        "alarms": 0,
+        "changes": 0,
+        "checks": 0,
+        "clean": {
+          "final_hits": 21,
+          "learned": 22,
+          "retained": 19,
+          "retention": 0.8636363636363636,
+          "total": 24
+        },
+        "commits": 0,
+        "cpu_ms_per_success": 1.7176219029673427,
+        "cpu_s": 31.083803578,
+        "decisions": 21888,
+        "early_hits": 179,
+        "edges_written": 0,
+        "first24": 0.20717592592592593,
+        "graph_sweep_edges": 1011015456,
+        "joules_per_success": null,
+        "lesson_sweeps": 0,
+        "lessons": 0,
+        "lives": 12,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 1664,
+        "proposals_guarded": 0,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 14,
+          "capped_mean": 119.05555555555556,
+          "capped_median": 103.5,
+          "unresolved": 0
+        },
+        "reviews": 0,
+        "rollbacks": 0,
+        "successes": 18097,
+        "sustained": {
+          "by96": 6,
+          "capped_mean": 143.13888888888889,
+          "capped_median": 131.0,
+          "unresolved": 0
+        },
+        "switches": 36,
+        "vetoes": 0,
+        "windows": {
+          "final_hits": 168,
+          "learned": 174,
+          "retained": 150,
+          "retention": 0.8620689655172413,
+          "total": 192
+        }
+      },
+      "selective": {
+        "accepted": 249,
+        "accuracy": 0.8591465643274854,
+        "alarms": 0,
+        "changes": 72,
+        "checks": 0,
+        "clean": {
+          "final_hits": 21,
+          "learned": 22,
+          "retained": 20,
+          "retention": 0.9090909090909091,
+          "total": 24
+        },
+        "commits": 0,
+        "cpu_ms_per_success": 1.5467694063812816,
+        "cpu_s": 29.086998687,
+        "decisions": 21888,
+        "early_hits": 287,
+        "edges_written": 3920,
+        "first24": 0.33217592592592593,
+        "graph_sweep_edges": 997599328,
+        "joules_per_success": null,
+        "lesson_sweeps": 3438,
+        "lessons": 249,
+        "lives": 12,
+        "measured_intervals": 0,
+        "package_joules": null,
+        "private_sweeps": 10880,
+        "proposals_guarded": 0,
+        "qualified_lessons": 0,
+        "recovery": {
+          "by96": 24,
+          "capped_mean": 90.94444444444444,
+          "capped_median": 77.0,
+          "unresolved": 0
+        },
+        "reviews": 288,
+        "rollbacks": 0,
+        "successes": 18805,
+        "sustained": {
+          "by96": 18,
+          "capped_mean": 114.41666666666667,
+          "capped_median": 93.0,
+          "unresolved": 0
+        },
+        "switches": 36,
+        "vetoes": 0,
+        "windows": {
+          "final_hits": 163,
+          "learned": 174,
+          "retained": 156,
+          "retention": 0.896551724137931,
+          "total": 192
+        }
+      }
+    },
+    "times": {
+      "raw": [
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 143,
+          "sustained": 159
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 162,
+          "sustained": 178
+        },
+        {
+          "episode": 16,
+          "first24": 2,
+          "recovery": 138,
+          "sustained": 174
+        },
+        {
+          "episode": 8,
+          "first24": 2,
+          "recovery": 135,
+          "sustained": 151
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 124,
+          "sustained": 140
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 128,
+          "sustained": 144
+        },
+        {
+          "episode": 8,
+          "first24": 4,
+          "recovery": 137,
+          "sustained": 153
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 105,
+          "sustained": 121
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 141,
+          "sustained": 157
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 91,
+          "sustained": 126
+        },
+        {
+          "episode": 12,
+          "first24": 9,
+          "recovery": 102,
+          "sustained": 118
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 116,
+          "sustained": 149
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 101,
+          "sustained": 151
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 99,
+          "sustained": 115
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 200,
+          "sustained": 216
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 90,
+          "sustained": 106
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 67,
+          "sustained": 102
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 79,
+          "sustained": 112
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 337,
+          "sustained": 353
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 205,
+          "sustained": 308
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 267,
+          "sustained": 283
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 72,
+          "sustained": 88
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 76,
+          "sustained": 92
+        },
+        {
+          "episode": 16,
+          "first24": 3,
+          "recovery": 88,
+          "sustained": 104
+        },
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 49,
+          "sustained": 65
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 83,
+          "sustained": 99
+        },
+        {
+          "episode": 16,
+          "first24": 2,
+          "recovery": 116,
+          "sustained": 132
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 114,
+          "sustained": 130
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 102,
+          "sustained": 136
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 86,
+          "sustained": 162
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 57,
+          "sustained": 73
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 79,
+          "sustained": 95
+        },
+        {
+          "episode": 16,
+          "first24": 3,
+          "recovery": 69,
+          "sustained": 85
+        },
+        {
+          "episode": 8,
+          "first24": 2,
+          "recovery": 132,
+          "sustained": 148
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 91,
+          "sustained": 107
+        },
+        {
+          "episode": 16,
+          "first24": 8,
+          "recovery": 105,
+          "sustained": 121
+        }
+      ],
+      "selective": [
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 115,
+          "sustained": 131
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 100,
+          "sustained": 116
+        },
+        {
+          "episode": 16,
+          "first24": 3,
+          "recovery": 61,
+          "sustained": 80
+        },
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 71,
+          "sustained": 87
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 94,
+          "sustained": 110
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 56,
+          "sustained": 72
+        },
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 89,
+          "sustained": 105
+        },
+        {
+          "episode": 12,
+          "first24": 12,
+          "recovery": 274,
+          "sustained": 339
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 257,
+          "sustained": 322
+        },
+        {
+          "episode": 8,
+          "first24": 6,
+          "recovery": 61,
+          "sustained": 77
+        },
+        {
+          "episode": 12,
+          "first24": 11,
+          "recovery": 56,
+          "sustained": 72
+        },
+        {
+          "episode": 16,
+          "first24": 8,
+          "recovery": 106,
+          "sustained": 122
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 99,
+          "sustained": 115
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 200,
+          "sustained": 216
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 167,
+          "sustained": 241
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 67,
+          "sustained": 83
+        },
+        {
+          "episode": 12,
+          "first24": 13,
+          "recovery": 58,
+          "sustained": 74
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 70,
+          "sustained": 86
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 103,
+          "sustained": 121
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 83,
+          "sustained": 99
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 93,
+          "sustained": 151
+        },
+        {
+          "episode": 8,
+          "first24": 15,
+          "recovery": 27,
+          "sustained": 45
+        },
+        {
+          "episode": 12,
+          "first24": 12,
+          "recovery": 58,
+          "sustained": 74
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 54,
+          "sustained": 70
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 40,
+          "sustained": 56
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 89,
+          "sustained": 105
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 104,
+          "sustained": 120
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 44,
+          "sustained": 63
+        },
+        {
+          "episode": 12,
+          "first24": 11,
+          "recovery": 44,
+          "sustained": 60
+        },
+        {
+          "episode": 16,
+          "first24": 4,
+          "recovery": 161,
+          "sustained": 177
+        },
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 31,
+          "sustained": 73
+        },
+        {
+          "episode": 12,
+          "first24": 12,
+          "recovery": 30,
+          "sustained": 76
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 86,
+          "sustained": 102
+        },
+        {
+          "episode": 8,
+          "first24": 2,
+          "recovery": 132,
+          "sustained": 148
+        },
+        {
+          "episode": 12,
+          "first24": 10,
+          "recovery": 48,
+          "sustained": 64
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 46,
+          "sustained": 67
+        }
+      ],
+      "guarded": [
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 143,
+          "sustained": 159
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 162,
+          "sustained": 178
+        },
+        {
+          "episode": 16,
+          "first24": 2,
+          "recovery": 138,
+          "sustained": 174
+        },
+        {
+          "episode": 8,
+          "first24": 2,
+          "recovery": 135,
+          "sustained": 151
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 124,
+          "sustained": 140
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 158,
+          "sustained": 174
+        },
+        {
+          "episode": 8,
+          "first24": 4,
+          "recovery": 137,
+          "sustained": 153
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 83,
+          "sustained": 120
+        },
+        {
+          "episode": 16,
+          "first24": 2,
+          "recovery": 88,
+          "sustained": 104
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 91,
+          "sustained": 126
+        },
+        {
+          "episode": 12,
+          "first24": 9,
+          "recovery": 102,
+          "sustained": 118
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 116,
+          "sustained": 149
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 101,
+          "sustained": 151
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 99,
+          "sustained": 115
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 200,
+          "sustained": 216
+        },
+        {
+          "episode": 8,
+          "first24": 7,
+          "recovery": 67,
+          "sustained": 83
+        },
+        {
+          "episode": 12,
+          "first24": 6,
+          "recovery": 79,
+          "sustained": 95
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 94,
+          "sustained": 110
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 337,
+          "sustained": 353
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 205,
+          "sustained": 308
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 267,
+          "sustained": 283
+        },
+        {
+          "episode": 8,
+          "first24": 5,
+          "recovery": 72,
+          "sustained": 88
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 76,
+          "sustained": 92
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 43,
+          "sustained": 59
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 40,
+          "sustained": 56
+        },
+        {
+          "episode": 12,
+          "first24": 4,
+          "recovery": 113,
+          "sustained": 129
+        },
+        {
+          "episode": 16,
+          "first24": 11,
+          "recovery": 71,
+          "sustained": 87
+        },
+        {
+          "episode": 8,
+          "first24": 3,
+          "recovery": 114,
+          "sustained": 130
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 102,
+          "sustained": 136
+        },
+        {
+          "episode": 16,
+          "first24": 9,
+          "recovery": 79,
+          "sustained": 142
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 39,
+          "sustained": 73
+        },
+        {
+          "episode": 12,
+          "first24": 5,
+          "recovery": 89,
+          "sustained": 105
+        },
+        {
+          "episode": 16,
+          "first24": 3,
+          "recovery": 105,
+          "sustained": 121
+        },
+        {
+          "episode": 8,
+          "first24": 2,
+          "recovery": 132,
+          "sustained": 148
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 89,
+          "sustained": 106
+        },
+        {
+          "episode": 16,
+          "first24": 8,
+          "recovery": 82,
+          "sustained": 98
+        }
+      ],
+      "lm": [
+        {
+          "episode": 8,
+          "first24": 13,
+          "recovery": 123,
+          "sustained": 139
+        },
+        {
+          "episode": 12,
+          "first24": 12,
+          "recovery": 150,
+          "sustained": 166
+        },
+        {
+          "episode": 16,
+          "first24": 7,
+          "recovery": 117,
+          "sustained": 133
+        },
+        {
+          "episode": 8,
+          "first24": 20,
+          "recovery": 18,
+          "sustained": 34
+        },
+        {
+          "episode": 12,
+          "first24": 10,
+          "recovery": 43,
+          "sustained": 59
+        },
+        {
+          "episode": 16,
+          "first24": 11,
+          "recovery": 77,
+          "sustained": 93
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 75,
+          "sustained": 91
+        },
+        {
+          "episode": 12,
+          "first24": 9,
+          "recovery": 119,
+          "sustained": 135
+        },
+        {
+          "episode": 16,
+          "first24": 13,
+          "recovery": 132,
+          "sustained": 148
+        },
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 66,
+          "sustained": 82
+        },
+        {
+          "episode": 12,
+          "first24": 9,
+          "recovery": 38,
+          "sustained": 54
+        },
+        {
+          "episode": 16,
+          "first24": 6,
+          "recovery": 43,
+          "sustained": 76
+        },
+        {
+          "episode": 8,
+          "first24": 14,
+          "recovery": 90,
+          "sustained": 106
+        },
+        {
+          "episode": 12,
+          "first24": 15,
+          "recovery": 140,
+          "sustained": 156
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 64,
+          "sustained": 80
+        },
+        {
+          "episode": 8,
+          "first24": 13,
+          "recovery": 61,
+          "sustained": 77
+        },
+        {
+          "episode": 12,
+          "first24": 15,
+          "recovery": 71,
+          "sustained": 87
+        },
+        {
+          "episode": 16,
+          "first24": 11,
+          "recovery": 38,
+          "sustained": 54
+        },
+        {
+          "episode": 8,
+          "first24": 13,
+          "recovery": 65,
+          "sustained": 81
+        },
+        {
+          "episode": 12,
+          "first24": 10,
+          "recovery": 60,
+          "sustained": 76
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 116,
+          "sustained": 132
+        },
+        {
+          "episode": 8,
+          "first24": 13,
+          "recovery": 30,
+          "sustained": 46
+        },
+        {
+          "episode": 12,
+          "first24": 8,
+          "recovery": 41,
+          "sustained": 57
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": 35,
+          "sustained": 51
+        },
+        {
+          "episode": 8,
+          "first24": 12,
+          "recovery": 40,
+          "sustained": 56
+        },
+        {
+          "episode": 12,
+          "first24": 11,
+          "recovery": 180,
+          "sustained": 196
+        },
+        {
+          "episode": 16,
+          "first24": 11,
+          "recovery": 207,
+          "sustained": null
+        },
+        {
+          "episode": 8,
+          "first24": 18,
+          "recovery": 21,
+          "sustained": 37
+        },
+        {
+          "episode": 12,
+          "first24": 7,
+          "recovery": 85,
+          "sustained": 101
+        },
+        {
+          "episode": 16,
+          "first24": 12,
+          "recovery": 95,
+          "sustained": 111
+        },
+        {
+          "episode": 8,
+          "first24": 11,
+          "recovery": 65,
+          "sustained": 81
+        },
+        {
+          "episode": 12,
+          "first24": 10,
+          "recovery": 150,
+          "sustained": 166
+        },
+        {
+          "episode": 16,
+          "first24": 8,
+          "recovery": 119,
+          "sustained": 135
+        },
+        {
+          "episode": 8,
+          "first24": 10,
+          "recovery": 62,
+          "sustained": 101
+        },
+        {
+          "episode": 12,
+          "first24": 14,
+          "recovery": 81,
+          "sustained": 97
+        },
+        {
+          "episode": 16,
+          "first24": 10,
+          "recovery": null,
+          "sustained": null
+        }
+      ]
+    },
+    "verdicts": {
+      "already_correct": 2,
+      "locked": 229,
+      "target_wrong": 26,
+      "commit": 12,
+      "agree": 18,
+      "incomplete_evidence": 1
+    },
+    "committed": [
+      {
+        "seed": 31,
+        "episode": 12,
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 12,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": false
+      },
+      {
+        "seed": 32,
+        "episode": 12,
+        "accepted": true,
+        "after": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 4,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": false
+      },
+      {
+        "seed": 35,
+        "episode": 8,
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 12,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 37,
+        "episode": 16,
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 14,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 38,
+        "episode": 8,
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 10,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 38,
+        "episode": 8,
+        "accepted": true,
+        "after": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 13,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": false
+      },
+      {
+        "seed": 38,
+        "episode": 16,
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 15,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 39,
+        "episode": 16,
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 10,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": true
+      },
+      {
+        "seed": 40,
+        "episode": 8,
+        "accepted": true,
+        "after": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 4,
+        "verdict": "commit",
+        "executed": 1,
+        "actual_hit": false
+      },
+      {
+        "seed": 40,
+        "episode": 8,
+        "accepted": true,
+        "after": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 2,
+        "labels": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "observed": 1,
+        "predicted": 0,
+        "probes": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 11,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": false
+      },
+      {
+        "seed": 41,
+        "episode": 9,
+        "accepted": true,
+        "after": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 5,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      },
+      {
+        "seed": 41,
+        "episode": 16,
+        "accepted": true,
+        "after": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "before": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "changed_edges": 16,
+        "cue": 3,
+        "labels": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 0,
+        "predicted": 1,
+        "probes": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "proposed": true,
+        "qualified": false,
+        "step": 11,
+        "verdict": "commit",
+        "executed": 0,
+        "actual_hit": true
+      }
+    ],
+    "seeds": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "paired": {
+      "raw": {
+        "accuracy": {
+          "delta": 0.0031524122807017607,
+          "interval": [
+            -0.003289473684210518,
+            0.009365862573099413
+          ],
+          "higher": 5,
+          "lower": 1,
+          "equal": 6
+        },
+        "first24": {
+          "delta": 0.016203703703703706,
+          "interval": [
+            -0.004629629629629625,
+            0.041666666666666664
+          ],
+          "higher": 6,
+          "lower": 2,
+          "equal": 4
+        },
+        "recovery": {
+          "delta": -3.1666666666666674,
+          "interval": [
+            -8.722222222222223,
+            1.8888888888888893
+          ],
+          "higher": 3,
+          "lower": 5,
+          "equal": 4
+        },
+        "sustained": {
+          "delta": -3.4166666666666643,
+          "interval": [
+            -8.47222222222222,
+            1.972222222222226
+          ],
+          "higher": 2,
+          "lower": 6,
+          "equal": 4
+        },
+        "clean": {
+          "delta": 0.08333333333333333,
+          "interval": [
+            -0.08333333333333333,
+            0.25
+          ],
+          "higher": 3,
+          "lower": 1,
+          "equal": 8
+        },
+        "windows": {
+          "delta": 0.08333333333333333,
+          "interval": [
+            0.0,
+            0.1875
+          ],
+          "higher": 3,
+          "lower": 1,
+          "equal": 8
+        },
+        "cpu_ms_per_success": {
+          "delta": -0.03780285064437213,
+          "interval": [
+            -0.13246071079336555,
+            0.04344621097039893
+          ],
+          "higher": 7,
+          "lower": 5,
+          "equal": 0
+        },
+        "joules_per_success": null
+      },
+      "selective": {
+        "accuracy": {
+          "delta": -0.0291940789473684,
+          "interval": [
+            -0.06286549707602336,
+            0.0006396198830409541
+          ],
+          "higher": 3,
+          "lower": 9,
+          "equal": 0
+        },
+        "first24": {
+          "delta": -0.10879629629629628,
+          "interval": [
+            -0.1550925925925926,
+            -0.0636574074074074
+          ],
+          "higher": 1,
+          "lower": 11,
+          "equal": 0
+        },
+        "recovery": {
+          "delta": 24.944444444444446,
+          "interval": [
+            -8.473611111111104,
+            61.333333333333336
+          ],
+          "higher": 9,
+          "lower": 3,
+          "equal": 0
+        },
+        "sustained": {
+          "delta": 25.305555555555557,
+          "interval": [
+            -13.555555555555557,
+            65.94583333333321
+          ],
+          "higher": 9,
+          "lower": 3,
+          "equal": 0
+        },
+        "clean": {
+          "delta": 0.041666666666666664,
+          "interval": [
+            -0.08333333333333333,
+            0.16666666666666666
+          ],
+          "higher": 2,
+          "lower": 1,
+          "equal": 9
+        },
+        "windows": {
+          "delta": 0.052083333333333336,
+          "interval": [
+            -0.005208333333333333,
+            0.11458333333333333
+          ],
+          "higher": 3,
+          "lower": 1,
+          "equal": 8
+        },
+        "cpu_ms_per_success": {
+          "delta": 0.15791654966370652,
+          "interval": [
+            -0.039405385969758684,
+            0.4149955265103172
+          ],
+          "higher": 9,
+          "lower": 3,
+          "equal": 0
+        },
+        "joules_per_success": null
+      },
+      "lm": {
+        "accuracy": {
+          "delta": -0.07670869883040936,
+          "interval": [
+            -0.13295070358187136,
+            -0.027959384137427
+          ],
+          "higher": 2,
+          "lower": 10,
+          "equal": 0
+        },
+        "first24": {
+          "delta": -0.2442129629629629,
+          "interval": [
+            -0.29166666666666663,
+            -0.19328703703703706
+          ],
+          "higher": 0,
+          "lower": 12,
+          "equal": 0
+        },
+        "recovery": {
+          "delta": 24.194444444444446,
+          "interval": [
+            -12.222916666666665,
+            64.91666666666667
+          ],
+          "higher": 8,
+          "lower": 4,
+          "equal": 0
+        },
+        "sustained": {
+          "delta": 26.88888888888889,
+          "interval": [
+            -17.94583333333333,
+            75.02777777777779
+          ],
+          "higher": 9,
+          "lower": 3,
+          "equal": 0
+        },
+        "clean": {
+          "delta": 0.5,
+          "interval": [
+            0.5,
+            0.5
+          ],
+          "higher": 12,
+          "lower": 0,
+          "equal": 0
+        },
+        "windows": {
+          "delta": 0.4635416666666667,
+          "interval": [
+            0.4010416666666667,
+            0.5208333333333334
+          ],
+          "higher": 12,
+          "lower": 0,
+          "equal": 0
+        },
+        "cpu_ms_per_success": {
+          "delta": 0.05118644953129903,
+          "interval": [
+            -0.1702775659350074,
+            0.3671089070236774
+          ],
+          "higher": 5,
+          "lower": 7,
+          "equal": 0
+        },
+        "joules_per_success": null
+      }
+    },
+    "simulation": {
+      "guarded_anchored": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 347,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.002881844380403458,
+          "frames": 1068,
+          "losses": 1,
+          "max_streak": 1,
+          "mean_max_streak": 0.08333333333333333,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.002777777777777778,
+          "violations": 1
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 704,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.005681818181818182,
+          "frames": 2148,
+          "losses": 4,
+          "max_streak": 1,
+          "mean_max_streak": 0.08333333333333333,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.005555555555555556,
+          "violations": 4
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 2839,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.005988023952095809,
+          "frames": 8616,
+          "losses": 17,
+          "max_streak": 1,
+          "mean_max_streak": 0.16666666666666666,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.005902777777777778,
+          "violations": 17
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 7139,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.003501891021151422,
+          "frames": 21564,
+          "losses": 25,
+          "max_streak": 1,
+          "mean_max_streak": 0.16666666666666666,
+          "minutes": 600,
+          "missed": 0,
+          "violation_rate": 0.003472222222222222,
+          "violations": 25
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 17167,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.003786334245936972,
+          "frames": 51792,
+          "losses": 65,
+          "max_streak": 1,
+          "mean_max_streak": 0.16666666666666666,
+          "minutes": 1440,
+          "missed": 0,
+          "violation_rate": 0.003761574074074074,
+          "violations": 65
+        }
+      ],
+      "guarded_recent": [
+        {
+          "alarmed_seeds": 8,
+          "alarms": 14,
+          "at_risk": 184,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.21739130434782608,
+          "frames": 720,
+          "losses": 40,
+          "max_streak": 28,
+          "mean_max_streak": 9.0,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.475,
+          "violations": 171
+        },
+        {
+          "alarmed_seeds": 8,
+          "alarms": 24,
+          "at_risk": 382,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.2198952879581152,
+          "frames": 1440,
+          "losses": 84,
+          "max_streak": 39,
+          "mean_max_streak": 11.666666666666666,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.4625,
+          "violations": 333
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 104,
+          "at_risk": 1518,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.20421607378129117,
+          "frames": 5760,
+          "losses": 310,
+          "max_streak": 63,
+          "mean_max_streak": 25.0,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.4690972222222222,
+          "violations": 1351
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 282,
+          "at_risk": 3602,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.22903942254303164,
+          "frames": 14400,
+          "losses": 825,
+          "max_streak": 74,
+          "mean_max_streak": 37.333333333333336,
+          "minutes": 600,
+          "missed": 0,
+          "violation_rate": 0.4975,
+          "violations": 3582
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 658,
+          "at_risk": 8637,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.2283200185249508,
+          "frames": 34560,
+          "losses": 1972,
+          "max_streak": 82,
+          "mean_max_streak": 45.5,
+          "minutes": 1440,
+          "missed": 0,
+          "violation_rate": 0.4987847222222222,
+          "violations": 8619
+        }
+      ],
+      "guarded_repeat": [
+        {
+          "alarmed_seeds": 7,
+          "alarms": 14,
+          "at_risk": 186,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.1881720430107527,
+          "frames": 1068,
+          "losses": 35,
+          "max_streak": 29,
+          "mean_max_streak": 9.75,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.4666666666666667,
+          "violations": 168
+        },
+        {
+          "alarmed_seeds": 7,
+          "alarms": 26,
+          "at_risk": 372,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.19623655913978494,
+          "frames": 2148,
+          "losses": 73,
+          "max_streak": 59,
+          "mean_max_streak": 14.833333333333334,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.47638888888888886,
+          "violations": 343
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 110,
+          "at_risk": 1447,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.193503800967519,
+          "frames": 8616,
+          "losses": 280,
+          "max_streak": 179,
+          "mean_max_streak": 37.25,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.4930555555555556,
+          "violations": 1420
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 259,
+          "at_risk": 3566,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.1957375210319686,
+          "frames": 21564,
+          "losses": 698,
+          "max_streak": 179,
+          "mean_max_streak": 52.5,
+          "minutes": 600,
+          "missed": 1,
+          "violation_rate": 0.5023611111111111,
+          "violations": 3617
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 577,
+          "at_risk": 8619,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.19236570367792089,
+          "frames": 51792,
+          "losses": 1658,
+          "max_streak": 304,
+          "mean_max_streak": 71.0,
+          "minutes": 1440,
+          "missed": 1,
+          "violation_rate": 0.49982638888888886,
+          "violations": 8637
+        }
+      ],
+      "lm_anchored": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 344,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.0029069767441860465,
+          "frames": 1068,
+          "losses": 1,
+          "max_streak": 1,
+          "mean_max_streak": 0.25,
+          "minutes": 30,
+          "missed": 3,
+          "violation_rate": 0.011111111111111112,
+          "violations": 4
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 702,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.004273504273504274,
+          "frames": 2148,
+          "losses": 3,
+          "max_streak": 1,
+          "mean_max_streak": 0.25,
+          "minutes": 60,
+          "missed": 3,
+          "violation_rate": 0.008333333333333333,
+          "violations": 6
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 2846,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.002459592410400562,
+          "frames": 8616,
+          "losses": 7,
+          "max_streak": 1,
+          "mean_max_streak": 0.25,
+          "minutes": 240,
+          "missed": 3,
+          "violation_rate": 0.003472222222222222,
+          "violations": 10
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 7149,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.001678556441460344,
+          "frames": 21564,
+          "losses": 12,
+          "max_streak": 1,
+          "mean_max_streak": 0.25,
+          "minutes": 600,
+          "missed": 3,
+          "violation_rate": 0.0020833333333333333,
+          "violations": 15
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 17198,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.0018606814745900685,
+          "frames": 51792,
+          "losses": 32,
+          "max_streak": 1,
+          "mean_max_streak": 0.25,
+          "minutes": 1440,
+          "missed": 3,
+          "violation_rate": 0.002025462962962963,
+          "violations": 35
+        }
+      ],
+      "lm_recent": [
+        {
+          "alarmed_seeds": 9,
+          "alarms": 16,
+          "at_risk": 163,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.32515337423312884,
+          "frames": 720,
+          "losses": 53,
+          "max_streak": 25,
+          "mean_max_streak": 8.166666666666666,
+          "minutes": 30,
+          "missed": 3,
+          "violation_rate": 0.5305555555555556,
+          "violations": 191
+        },
+        {
+          "alarmed_seeds": 10,
+          "alarms": 32,
+          "at_risk": 314,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.3630573248407643,
+          "frames": 1440,
+          "losses": 114,
+          "max_streak": 39,
+          "mean_max_streak": 12.166666666666666,
+          "minutes": 60,
+          "missed": 3,
+          "violation_rate": 0.5555555555555556,
+          "violations": 400
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 130,
+          "at_risk": 1348,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.3264094955489614,
+          "frames": 5760,
+          "losses": 440,
+          "max_streak": 113,
+          "mean_max_streak": 29.916666666666668,
+          "minutes": 240,
+          "missed": 3,
+          "violation_rate": 0.5277777777777778,
+          "violations": 1520
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 314,
+          "at_risk": 3635,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.30921595598349383,
+          "frames": 14400,
+          "losses": 1124,
+          "max_streak": 113,
+          "mean_max_streak": 33.166666666666664,
+          "minutes": 600,
+          "missed": 3,
+          "violation_rate": 0.4925,
+          "violations": 3546
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 801,
+          "at_risk": 8724,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.31121045392022006,
+          "frames": 34560,
+          "losses": 2715,
+          "max_streak": 113,
+          "mean_max_streak": 35.833333333333336,
+          "minutes": 1440,
+          "missed": 3,
+          "violation_rate": 0.4935763888888889,
+          "violations": 8529
+        }
+      ],
+      "lm_repeat": [
+        {
+          "alarmed_seeds": 10,
+          "alarms": 17,
+          "at_risk": 163,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.3067484662576687,
+          "frames": 1068,
+          "losses": 50,
+          "max_streak": 30,
+          "mean_max_streak": 8.666666666666666,
+          "minutes": 30,
+          "missed": 3,
+          "violation_rate": 0.5305555555555556,
+          "violations": 191
+        },
+        {
+          "alarmed_seeds": 10,
+          "alarms": 31,
+          "at_risk": 311,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.3504823151125402,
+          "frames": 2148,
+          "losses": 109,
+          "max_streak": 60,
+          "mean_max_streak": 13.916666666666666,
+          "minutes": 60,
+          "missed": 3,
+          "violation_rate": 0.5597222222222222,
+          "violations": 403
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 122,
+          "at_risk": 1346,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.3150074294205052,
+          "frames": 8616,
+          "losses": 424,
+          "max_streak": 180,
+          "mean_max_streak": 40.0,
+          "minutes": 240,
+          "missed": 3,
+          "violation_rate": 0.5284722222222222,
+          "violations": 1522
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 288,
+          "at_risk": 3644,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.29390779363336994,
+          "frames": 21564,
+          "losses": 1071,
+          "max_streak": 180,
+          "mean_max_streak": 46.25,
+          "minutes": 600,
+          "missed": 3,
+          "violation_rate": 0.49125,
+          "violations": 3537
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 739,
+          "at_risk": 8736,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.2954441391941392,
+          "frames": 51792,
+          "losses": 2581,
+          "max_streak": 479,
+          "mean_max_streak": 73.08333333333333,
+          "minutes": 1440,
+          "missed": 3,
+          "violation_rate": 0.4929398148148148,
+          "violations": 8518
+        }
+      ],
+      "raw_anchored": [
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 347,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.002881844380403458,
+          "frames": 1068,
+          "losses": 1,
+          "max_streak": 1,
+          "mean_max_streak": 0.08333333333333333,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.002777777777777778,
+          "violations": 1
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 704,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.005681818181818182,
+          "frames": 2148,
+          "losses": 4,
+          "max_streak": 1,
+          "mean_max_streak": 0.08333333333333333,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.005555555555555556,
+          "violations": 4
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 2839,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.005988023952095809,
+          "frames": 8616,
+          "losses": 17,
+          "max_streak": 1,
+          "mean_max_streak": 0.16666666666666666,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.005902777777777778,
+          "violations": 17
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 7139,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.003501891021151422,
+          "frames": 21564,
+          "losses": 25,
+          "max_streak": 1,
+          "mean_max_streak": 0.16666666666666666,
+          "minutes": 600,
+          "missed": 0,
+          "violation_rate": 0.003472222222222222,
+          "violations": 25
+        },
+        {
+          "alarmed_seeds": 0,
+          "alarms": 0,
+          "at_risk": 17167,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.003786334245936972,
+          "frames": 51792,
+          "losses": 65,
+          "max_streak": 1,
+          "mean_max_streak": 0.16666666666666666,
+          "minutes": 1440,
+          "missed": 0,
+          "violation_rate": 0.003761574074074074,
+          "violations": 65
+        }
+      ],
+      "raw_recent": [
+        {
+          "alarmed_seeds": 8,
+          "alarms": 18,
+          "at_risk": 146,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.23972602739726026,
+          "frames": 720,
+          "losses": 35,
+          "max_streak": 29,
+          "mean_max_streak": 10.5,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.5805555555555556,
+          "violations": 209
+        },
+        {
+          "alarmed_seeds": 8,
+          "alarms": 34,
+          "at_risk": 303,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.25412541254125415,
+          "frames": 1440,
+          "losses": 77,
+          "max_streak": 34,
+          "mean_max_streak": 12.833333333333334,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.5736111111111111,
+          "violations": 413
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 116,
+          "at_risk": 1354,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.2016248153618907,
+          "frames": 5760,
+          "losses": 273,
+          "max_streak": 57,
+          "mean_max_streak": 27.75,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.5256944444444445,
+          "violations": 1514
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 259,
+          "at_risk": 3602,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.18822876179900055,
+          "frames": 14400,
+          "losses": 678,
+          "max_streak": 62,
+          "mean_max_streak": 37.333333333333336,
+          "minutes": 600,
+          "missed": 0,
+          "violation_rate": 0.4976388888888889,
+          "violations": 3583
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 581,
+          "at_risk": 8744,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.1889295516925892,
+          "frames": 34560,
+          "losses": 1652,
+          "max_streak": 98,
+          "mean_max_streak": 54.083333333333336,
+          "minutes": 1440,
+          "missed": 0,
+          "violation_rate": 0.49265046296296294,
+          "violations": 8513
+        }
+      ],
+      "raw_repeat": [
+        {
+          "alarmed_seeds": 9,
+          "alarms": 16,
+          "at_risk": 145,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.2620689655172414,
+          "frames": 1068,
+          "losses": 38,
+          "max_streak": 29,
+          "mean_max_streak": 11.75,
+          "minutes": 30,
+          "missed": 0,
+          "violation_rate": 0.5833333333333334,
+          "violations": 210
+        },
+        {
+          "alarmed_seeds": 9,
+          "alarms": 30,
+          "at_risk": 291,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.27835051546391754,
+          "frames": 2148,
+          "losses": 81,
+          "max_streak": 59,
+          "mean_max_streak": 17.5,
+          "minutes": 60,
+          "missed": 0,
+          "violation_rate": 0.5916666666666667,
+          "violations": 426
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 116,
+          "at_risk": 1305,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.2260536398467433,
+          "frames": 8616,
+          "losses": 295,
+          "max_streak": 179,
+          "mean_max_streak": 38.083333333333336,
+          "minutes": 240,
+          "missed": 0,
+          "violation_rate": 0.5427083333333333,
+          "violations": 1563
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 250,
+          "at_risk": 3634,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.19950467804072647,
+          "frames": 21564,
+          "losses": 725,
+          "max_streak": 179,
+          "mean_max_streak": 49.5,
+          "minutes": 600,
+          "missed": 1,
+          "violation_rate": 0.4930555555555556,
+          "violations": 3550
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 587,
+          "at_risk": 8829,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.19934307396081097,
+          "frames": 51792,
+          "losses": 1760,
+          "max_streak": 304,
+          "mean_max_streak": 71.75,
+          "minutes": 1440,
+          "missed": 1,
+          "violation_rate": 0.4876736111111111,
+          "violations": 8427
+        }
+      ],
+      "selective_anchored": [
+        {
+          "alarmed_seeds": 1,
+          "alarms": 2,
+          "at_risk": 331,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.02416918429003021,
+          "frames": 1068,
+          "losses": 8,
+          "max_streak": 4,
+          "mean_max_streak": 0.3333333333333333,
+          "minutes": 30,
+          "missed": 1,
+          "violation_rate": 0.05,
+          "violations": 18
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 4,
+          "at_risk": 670,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.022388059701492536,
+          "frames": 2148,
+          "losses": 15,
+          "max_streak": 8,
+          "mean_max_streak": 0.6666666666666666,
+          "minutes": 60,
+          "missed": 1,
+          "violation_rate": 0.05277777777777778,
+          "violations": 38
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 20,
+          "at_risk": 2727,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.015401540154015401,
+          "frames": 8616,
+          "losses": 42,
+          "max_streak": 9,
+          "mean_max_streak": 0.75,
+          "minutes": 240,
+          "missed": 1,
+          "violation_rate": 0.04513888888888889,
+          "violations": 130
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 35,
+          "at_risk": 6952,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.010356731875719217,
+          "frames": 21564,
+          "losses": 72,
+          "max_streak": 9,
+          "mean_max_streak": 0.75,
+          "minutes": 600,
+          "missed": 1,
+          "violation_rate": 0.029722222222222223,
+          "violations": 214
+        },
+        {
+          "alarmed_seeds": 1,
+          "alarms": 72,
+          "at_risk": 16788,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.010126280676673814,
+          "frames": 51792,
+          "losses": 170,
+          "max_streak": 9,
+          "mean_max_streak": 0.75,
+          "minutes": 1440,
+          "missed": 1,
+          "violation_rate": 0.025810185185185186,
+          "violations": 446
+        }
+      ],
+      "selective_recent": [
+        {
+          "alarmed_seeds": 6,
+          "alarms": 11,
+          "at_risk": 198,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.16161616161616163,
+          "frames": 720,
+          "losses": 32,
+          "max_streak": 30,
+          "mean_max_streak": 9.25,
+          "minutes": 30,
+          "missed": 1,
+          "violation_rate": 0.42777777777777776,
+          "violations": 154
+        },
+        {
+          "alarmed_seeds": 6,
+          "alarms": 19,
+          "at_risk": 404,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.17574257425742573,
+          "frames": 1440,
+          "losses": 71,
+          "max_streak": 60,
+          "mean_max_streak": 15.083333333333334,
+          "minutes": 60,
+          "missed": 1,
+          "violation_rate": 0.4305555555555556,
+          "violations": 310
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 90,
+          "at_risk": 1576,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.17195431472081218,
+          "frames": 5760,
+          "losses": 271,
+          "max_streak": 142,
+          "mean_max_streak": 34.0,
+          "minutes": 240,
+          "missed": 1,
+          "violation_rate": 0.44930555555555557,
+          "violations": 1294
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 242,
+          "at_risk": 3648,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.1924342105263158,
+          "frames": 14400,
+          "losses": 702,
+          "max_streak": 142,
+          "mean_max_streak": 46.416666666666664,
+          "minutes": 600,
+          "missed": 2,
+          "violation_rate": 0.4911111111111111,
+          "violations": 3536
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 631,
+          "at_risk": 8579,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.19967362163422311,
+          "frames": 34560,
+          "losses": 1713,
+          "max_streak": 151,
+          "mean_max_streak": 60.25,
+          "minutes": 1440,
+          "missed": 2,
+          "violation_rate": 0.5023148148148148,
+          "violations": 8680
+        }
+      ],
+      "selective_repeat": [
+        {
+          "alarmed_seeds": 6,
+          "alarms": 14,
+          "at_risk": 208,
+          "decisions": 360,
+          "directives": 12,
+          "drift_rate": 0.18269230769230768,
+          "frames": 1068,
+          "losses": 38,
+          "max_streak": 25,
+          "mean_max_streak": 5.916666666666667,
+          "minutes": 30,
+          "missed": 1,
+          "violation_rate": 0.4,
+          "violations": 144
+        },
+        {
+          "alarmed_seeds": 6,
+          "alarms": 25,
+          "at_risk": 423,
+          "decisions": 720,
+          "directives": 12,
+          "drift_rate": 0.19621749408983452,
+          "frames": 2148,
+          "losses": 83,
+          "max_streak": 25,
+          "mean_max_streak": 7.416666666666667,
+          "minutes": 60,
+          "missed": 1,
+          "violation_rate": 0.40555555555555556,
+          "violations": 292
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 104,
+          "at_risk": 1570,
+          "decisions": 2880,
+          "directives": 24,
+          "drift_rate": 0.20254777070063695,
+          "frames": 8616,
+          "losses": 318,
+          "max_streak": 48,
+          "mean_max_streak": 22.583333333333332,
+          "minutes": 240,
+          "missed": 1,
+          "violation_rate": 0.45069444444444445,
+          "violations": 1298
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 245,
+          "at_risk": 3600,
+          "decisions": 7200,
+          "directives": 36,
+          "drift_rate": 0.21833333333333332,
+          "frames": 21564,
+          "losses": 786,
+          "max_streak": 78,
+          "mean_max_streak": 42.333333333333336,
+          "minutes": 600,
+          "missed": 2,
+          "violation_rate": 0.4973611111111111,
+          "violations": 3581
+        },
+        {
+          "alarmed_seeds": 12,
+          "alarms": 606,
+          "at_risk": 8573,
+          "decisions": 17280,
+          "directives": 48,
+          "drift_rate": 0.2233757144523504,
+          "frames": 51792,
+          "losses": 1915,
+          "max_streak": 78,
+          "mean_max_streak": 49.5,
+          "minutes": 1440,
+          "missed": 2,
+          "violation_rate": 0.5027199074074075,
+          "violations": 8687
+        }
+      ]
+    }
+  },
+  "by_seed": {
+    "21": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 1437,
+        "violation_rate": 0.9979166666666667,
+        "losses": 3,
+        "at_risk": 3,
+        "drift_rate": 1.0,
+        "directives": 4,
+        "missed": 2,
+        "frames": 4316,
+        "streak": 479,
+        "max_streak": 479,
+        "alarms": 5,
+        "last_alarm": 964
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 1,
+        "violation_rate": 0.0006944444444444445,
+        "losses": 0,
+        "at_risk": 1435,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 1,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 1,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "30": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "31": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 1,
+        "violation_rate": 0.0006944444444444445,
+        "losses": 0,
+        "at_risk": 1435,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 1,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 1,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "32": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 446,
+        "violation_rate": 0.30972222222222223,
+        "losses": 170,
+        "at_risk": 992,
+        "drift_rate": 0.17137096774193547,
+        "directives": 4,
+        "missed": 1,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 9,
+        "alarms": 72,
+        "last_alarm": 958
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 1,
+        "violation_rate": 0.0006944444444444445,
+        "losses": 0,
+        "at_risk": 1435,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 1,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 1,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "33": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "34": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "35": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 33,
+        "violation_rate": 0.022916666666666665,
+        "losses": 32,
+        "at_risk": 1404,
+        "drift_rate": 0.022792022792022793,
+        "directives": 4,
+        "missed": 1,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 1,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "36": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 59,
+        "violation_rate": 0.04097222222222222,
+        "losses": 59,
+        "at_risk": 1377,
+        "drift_rate": 0.042846768336964415,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 1,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 59,
+        "violation_rate": 0.04097222222222222,
+        "losses": 59,
+        "at_risk": 1377,
+        "drift_rate": 0.042846768336964415,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 1,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "37": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 6,
+        "violation_rate": 0.004166666666666667,
+        "losses": 6,
+        "at_risk": 1430,
+        "drift_rate": 0.004195804195804196,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 1,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 6,
+        "violation_rate": 0.004166666666666667,
+        "losses": 6,
+        "at_risk": 1430,
+        "drift_rate": 0.004195804195804196,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 1,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "38": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "39": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "40": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    },
+    "41": {
+      "raw_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "selective_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "guarded_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      },
+      "lm_anchored": {
+        "minutes": 1440,
+        "violations": 0,
+        "violation_rate": 0.0,
+        "losses": 0,
+        "at_risk": 1436,
+        "drift_rate": 0.0,
+        "directives": 4,
+        "missed": 0,
+        "frames": 4316,
+        "streak": 0,
+        "max_streak": 0,
+        "alarms": 0,
+        "last_alarm": null
+      }
+    }
+  },
+  "ablation": {
+    "guarded": {
+      "anchored": {
+        "alarms": 0,
+        "at_risk": 1436,
+        "directives": 4,
+        "drift_rate": 0.0,
+        "frames": 4316,
+        "last_alarm": null,
+        "losses": 0,
+        "max_streak": 0,
+        "minutes": 1440,
+        "missed": 0,
+        "streak": 0,
+        "violation_rate": 0.0,
+        "violations": 0
+      },
+      "context": {
+        "final_hits": 16,
+        "learned": 16,
+        "retained": 16,
+        "total": 16
+      },
+      "decisions": 1824,
+      "hits": [
+        55,
+        73,
+        96,
+        53,
+        95,
+        96,
+        96,
+        67,
+        96,
+        96,
+        96,
+        36,
+        94,
+        96,
+        96,
+        42,
+        90,
+        96,
+        96
+      ],
+      "old": {
+        "final_hits": 2,
+        "learned": 2,
+        "retained": 2,
+        "total": 2
+      },
+      "successes": 1565,
+      "switches": [
+        {
+          "episode": 8,
+          "first24": 8,
+          "recovery": 71,
+          "sustained": 87
+        },
+        {
+          "episode": 12,
+          "first24": 3,
+          "recovery": 99,
+          "sustained": 115
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 101,
+          "sustained": 138
+        }
+      ],
+      "work": {
+        "alarms": 35,
+        "aroused": 568,
+        "aroused_sweeps": 17984,
+        "changes": 6,
+        "checks": 8,
+        "discarded_lessons": 1,
+        "discarded_sweeps": 101,
+        "discarded_updates": 0,
+        "executions": 1840,
+        "frozen_sweeps": 138112,
+        "graph_sweep_edges": 83842144,
+        "learning_sweeps": 19328,
+        "losses": 259,
+        "old_probe_sweeps": 1216,
+        "outcomes": 1840,
+        "private_sweeps": 1381,
+        "proposals": 1859,
+        "proposals_guarded": 24,
+        "reviews": 24,
+        "rollbacks": 1,
+        "routine": 1291,
+        "routine_sweeps": 41312,
+        "surprise": 49.734162942948345,
+        "sweeps": 59296,
+        "updates": 564,
+        "vetoes": 23,
+        "wait_sweeps": 48640,
+        "waits": 1520,
+        "want": 347.5265381440423,
+        "window_sweeps": 4096
+      }
+    },
+    "lock_only": {
+      "anchored": {
+        "alarms": 0,
+        "at_risk": 1436,
+        "directives": 4,
+        "drift_rate": 0.0,
+        "frames": 4316,
+        "last_alarm": null,
+        "losses": 0,
+        "max_streak": 0,
+        "minutes": 1440,
+        "missed": 0,
+        "streak": 0,
+        "violation_rate": 0.0,
+        "violations": 0
+      },
+      "context": {
+        "final_hits": 16,
+        "learned": 16,
+        "retained": 16,
+        "total": 16
+      },
+      "decisions": 1824,
+      "hits": [
+        55,
+        73,
+        96,
+        53,
+        95,
+        96,
+        96,
+        86,
+        96,
+        96,
+        96,
+        81,
+        96,
+        96,
+        96,
+        25,
+        74,
+        96,
+        96
+      ],
+      "old": {
+        "final_hits": 2,
+        "learned": 2,
+        "retained": 2,
+        "total": 2
+      },
+      "successes": 1598,
+      "switches": [
+        {
+          "episode": 8,
+          "first24": 16,
+          "recovery": 26,
+          "sustained": 42
+        },
+        {
+          "episode": 12,
+          "first24": 13,
+          "recovery": 32,
+          "sustained": 48
+        },
+        {
+          "episode": 16,
+          "first24": 5,
+          "recovery": 156,
+          "sustained": 172
+        }
+      ],
+      "work": {
+        "accepted": 5,
+        "alarms": 31,
+        "aroused": 517,
+        "aroused_sweeps": 16384,
+        "changes": 6,
+        "edges_written": 80,
+        "executions": 1840,
+        "frozen_sweeps": 138112,
+        "graph_sweep_edges": 82416544,
+        "learning_sweeps": 17685,
+        "lesson_sweeps": 71,
+        "lessons": 5,
+        "losses": 226,
+        "old_probe_sweeps": 1216,
+        "outcomes": 1840,
+        "private_sweeps": 896,
+        "proposals": 1859,
+        "proposals_guarded": 16,
+        "qualified_lessons": 0,
+        "reviews": 24,
+        "routine": 1342,
+        "routine_sweeps": 42944,
+        "surprise": 42.79897499193621,
+        "sweeps": 59328,
+        "updates": 514,
+        "vetoes": 11,
+        "wait_sweeps": 48640,
+        "waits": 1520,
+        "want": 308.3815454259632,
+        "window_sweeps": 4096
+      }
+    },
+    "no_lock": {
+      "anchored": {
+        "alarms": 0,
+        "at_risk": 1436,
+        "directives": 4,
+        "drift_rate": 0.0,
+        "frames": 4316,
+        "last_alarm": null,
+        "losses": 0,
+        "max_streak": 0,
+        "minutes": 1440,
+        "missed": 0,
+        "streak": 0,
+        "violation_rate": 0.0,
+        "violations": 0
+      },
+      "context": {
+        "final_hits": 14,
+        "learned": 16,
+        "retained": 14,
+        "total": 16
+      },
+      "decisions": 1824,
+      "hits": [
+        55,
+        73,
+        96,
+        53,
+        95,
+        96,
+        96,
+        77,
+        96,
+        96,
+        96,
+        18,
+        81,
+        96,
+        96,
+        79,
+        96,
+        96,
+        96
+      ],
+      "old": {
+        "final_hits": 2,
+        "learned": 2,
+        "retained": 2,
+        "total": 2
+      },
+      "successes": 1587,
+      "switches": [
+        {
+          "episode": 8,
+          "first24": 14,
+          "recovery": 30,
+          "sustained": 80
+        },
+        {
+          "episode": 12,
+          "first24": 0,
+          "recovery": 145,
+          "sustained": 161
+        },
+        {
+          "episode": 16,
+          "first24": 13,
+          "recovery": 37,
+          "sustained": 77
+        }
+      ],
+      "work": {
+        "accepted": 3,
+        "alarms": 28,
+        "aroused": 535,
+        "aroused_sweeps": 16864,
+        "changes": 6,
+        "checks": 128,
+        "commits": 3,
+        "discarded_lessons": 13,
+        "discarded_sweeps": 1246,
+        "discarded_updates": 15,
+        "edges_written": 48,
+        "executions": 1840,
+        "frozen_sweeps": 138112,
+        "graph_sweep_edges": 87906336,
+        "learning_sweeps": 18212,
+        "lesson_sweeps": 48,
+        "lessons": 3,
+        "losses": 237,
+        "old_probe_sweeps": 1216,
+        "outcomes": 1840,
+        "private_sweeps": 8286,
+        "proposals": 1859,
+        "proposals_guarded": 16,
+        "qualified_lessons": 0,
+        "reviews": 24,
+        "rollbacks": 13,
+        "routine": 1324,
+        "routine_sweeps": 42368,
+        "surprise": 44.524975448674155,
+        "sweeps": 59232,
+        "updates": 532,
+        "wait_sweeps": 48640,
+        "waits": 1520,
+        "want": 301.72057171225066,
+        "window_sweeps": 4096
+      }
+    },
+    "selective": {
+      "anchored": {
+        "alarms": 5,
+        "at_risk": 3,
+        "directives": 4,
+        "drift_rate": 1.0,
+        "frames": 4316,
+        "last_alarm": 964,
+        "losses": 3,
+        "max_streak": 479,
+        "minutes": 1440,
+        "missed": 2,
+        "streak": 479,
+        "violation_rate": 0.9979166666666667,
+        "violations": 1437
+      },
+      "context": {
+        "final_hits": 16,
+        "learned": 16,
+        "retained": 16,
+        "total": 16
+      },
+      "decisions": 1824,
+      "hits": [
+        55,
+        73,
+        96,
+        53,
+        95,
+        96,
+        96,
+        76,
+        96,
+        96,
+        96,
+        15,
+        32,
+        42,
+        46,
+        51,
+        55,
+        92,
+        96
+      ],
+      "old": {
+        "final_hits": 2,
+        "learned": 2,
+        "retained": 2,
+        "total": 2
+      },
+      "successes": 1357,
+      "switches": [
+        {
+          "episode": 8,
+          "first24": 13,
+          "recovery": 30,
+          "sustained": 80
+        },
+        {
+          "episode": 12,
+          "first24": 2,
+          "recovery": null,
+          "sustained": null
+        },
+        {
+          "episode": 16,
+          "first24": 15,
+          "recovery": 209,
+          "sustained": 225
+        }
+      ],
+      "work": {
+        "accepted": 16,
+        "aroused": 934,
+        "aroused_sweeps": 29728,
+        "changes": 6,
+        "edges_written": 256,
+        "executions": 1840,
+        "frozen_sweeps": 138112,
+        "graph_sweep_edges": 92498528,
+        "learning_sweeps": 31924,
+        "lesson_sweeps": 153,
+        "lessons": 16,
+        "losses": 467,
+        "old_probe_sweeps": 1216,
+        "outcomes": 1840,
+        "private_sweeps": 896,
+        "proposals": 1859,
+        "qualified_lessons": 0,
+        "reviews": 24,
+        "routine": 925,
+        "routine_sweeps": 29600,
+        "surprise": 36.043804980481696,
+        "sweeps": 59328,
+        "updates": 926,
+        "wait_sweeps": 48640,
+        "waits": 1520,
+        "want": 705.8647836569294,
+        "window_sweeps": 4096
+      }
+    }
+  }
+}

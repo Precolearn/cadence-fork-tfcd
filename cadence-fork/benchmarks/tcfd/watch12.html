@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCFD 12 · 西洋棋觀戰室</title>
+<style>
+:root{color-scheme:dark;--bg:#10161e;--line:#2d3947;--panel:#19232f;--ink:#f1f5f7;--gray:#acbacb;--mint:#8ce5cb;--slate:#23313e;--yellow:#f9cc70;--size:min(552px,max(410px,calc(100vh - 262px)))}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}
+button,select,a{color:inherit;font:inherit;transition:background .15s;cursor:pointer}button,select{background:transparent;border:0;border-radius:7px;padding:7px 12px}
+button:hover:not(:disabled),a:hover{background:#314050}button:disabled{opacity:.38;cursor:default}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+a{display:inline-flex;align-items:center;gap:6px;border:1px solid #3b495a;border-radius:8px;text-decoration:none;padding:7px 12px;font-size:13px}
+[hidden]{display:none!important}h1,h2,h3,p{margin:0}h1{font-size:18px;letter-spacing:1px}h2{font-size:16px}b{font-weight:650}
+.row,header>div,.seat,.tools,.bar,.tabbar,nav,.cardhead,.pair,.key,.brand,.tabs,.badges{display:flex;align-items:center;gap:10px}
+.between,header>div,.seat,.tools,.bar,.cardhead,.tabbar{justify-content:space-between}
+header{background:#151e28;border-bottom:1px solid var(--line)}
+header>div,main,footer{width:min(calc(var(--size) + 482px),94%);margin:auto}
+header>div{height:68px}.brand{font-size:18px;font-weight:750;letter-spacing:.6px}.brand span{font-size:13px;letter-spacing:1.5px;font-weight:500;color:var(--gray);border-left:1px solid #415060;padding-left:13px;margin-left:3px}
+.brand svg{background:var(--mint);color:#12292c;padding:5px;border-radius:9px;width:33px;height:33px}
+nav{background:#101720;padding:4px;border-radius:10px;gap:3px}nav button{padding:6px 17px;color:var(--gray)}nav button.on{color:#e6fff9;background:#29463f;font-weight:600}
+small,.sub{font-size:12px;color:var(--gray)}.dot{display:inline-block;height:7px;width:7px;border-radius:8px;background:currentColor;margin-right:7px}
+.bar{padding:17px 0 14px;flex-wrap:wrap}.bar .row{gap:14px}.tag{padding:4px 9px;display:inline-flex;align-items:center;border-radius:6px;font-size:12px;background:#233b39;color:var(--mint);white-space:nowrap;font-weight:600}.tag.warm{background:#413627;color:var(--yellow)}
+.grid{display:grid;grid-template-columns:var(--size) 1fr;gap:26px;align-items:stretch}
+.left{min-width:0}.seat{height:45px}.seat .row{gap:9px}.seat strong{font-size:16px}.seat.active strong{color:var(--mint)}.seat.active .badge{outline:2px solid var(--mint);outline-offset:2px}
+.badge{width:28px;height:28px;display:grid;place-items:center;background:#eff1ee;border-radius:6px}.badge.black{background:#71889f}.badge svg{height:25px;width:25px}
+.money{color:var(--gray);font-size:12px}.turn{font-size:12px;color:var(--mint)}
+.board{display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);width:100%;aspect-ratio:1;border-radius:8px;overflow:hidden;box-shadow:0 8px 24px #090f1738}
+.square{position:relative;display:grid;place-items:center;background:#e9e7d8;color:#526e7b;isolation:isolate}.square.deep{background:#63879a;color:#e3efef}
+.square.last{background:#f4db84;color:#73552d}.square.deep.last{background:#beaf58;color:#493917}.square.warn{background:radial-gradient(circle,#ff4e4e 0,#e98769 70%)}.square.alt{background:#91e1bd;color:#07503e}.square.deep.alt{background:#35ae91}
+.square svg{width:83%;height:83%;position:absolute;filter:drop-shadow(0 1px 1px #10192631)}.square i,.square span{position:absolute;font:700 clamp(9px,1.1vw,12px) system-ui}.square i{left:4%;top:1%}.square span{bottom:1%;right:5%}
+.tools{margin-top:4px;border:1px solid var(--line);background:var(--panel);padding:8px 10px;border-radius:10px;gap:6px}.tools button{display:grid;place-items:center;min-width:28px;padding:5px}.tools .key{gap:5px}
+svg.ico{height:19px;width:19px;display:block;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+.tools #play{background:var(--mint);border-radius:50%;width:32px;height:32px;color:#102820}.tools #play:hover{background:#c7ffed}
+.tools #play svg{fill:currentColor;stroke-width:1}.tools select{appearance:auto;padding:5px 1px;color:#d8e8ef;font-size:13px}option{background:var(--bg)}
+.tools input{min-width:36px;width:60%;height:4px;accent-color:var(--mint);cursor:pointer}.tools output{min-width:52px;font-size:12px;text-align:center}
+.side{min-width:0;display:flex;flex-direction:column;gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.record{flex:1;position:relative;min-height:260px}.inner{position:absolute;inset:0;display:flex;flex-direction:column}
+.cardhead,.tabbar{padding:14px 18px}.tabbar{border-bottom:1px solid var(--line);padding-block:0}.tabs{gap:20px}.tabs button{padding:14px 1px 12px;border-bottom:2px solid transparent;border-radius:0;color:var(--gray);font-weight:600;font-size:15px}.tabs button.on{color:var(--mint);border-color:currentColor}
+#list,#analysis{overflow:auto;scrollbar-width:thin;scrollbar-color:#3a4b5d transparent}.moves{display:grid;grid-template-columns:38px 1fr 1fr;gap:6px;padding:3px 10px;align-items:center}
+.moves span,.moves small{text-align:center;color:var(--gray);font-size:12px}.moves button{text-align:left;display:flex;align-items:center;justify-content:space-between;padding:5px 10px;font-size:15px;font-weight:600}.moves button.on{color:#112a2d;background:var(--mint)}.moves button.on small{color:#22423f}.moves:nth-child(even){background:#ffffff03}
+#columns{padding:9px 10px;background:#202c39;color:#cbd6e2;font-size:12px}#columns b{margin-left:10px;font-weight:500}
+#detail{padding:17px 19px}.heading{color:var(--mint);font-size:12px;font-weight:600;letter-spacing:1px}
+#notation{font-size:27px;line-height:1.4;letter-spacing:.5px}#route{font-size:13px;margin-left:12px;color:var(--gray)}
+#detail .pair{display:grid;grid-template-columns:1fr 1fr;margin:13px 0 10px}.pick{font-size:12px;border:1px solid #425367;background:var(--slate);text-align:left;color:#c2d1df;padding:8px 11px}
+.pick strong{display:block;color:var(--ink);font-size:18px;margin-top:2px}
+.pick.on{background:#214039;border-color:#7bceb3;color:var(--mint)}.pick.on strong{color:var(--mint)}
+#caption{line-height:1.7;font-size:13px;color:#c3d0dd}#delta{font-size:13px;color:var(--yellow);font-weight:600}
+#analysis,#guide{padding:16px 19px}#guide{overflow:auto}#guide p{color:var(--gray);font-size:13px;margin:7px 0 12px}#guide code{color:var(--mint);overflow-wrap:anywhere}ol{padding-left:19px;font-size:13px;margin:10px 0}li{padding:3px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;text-align:right}td,th{padding:9px 5px;border-bottom:1px solid var(--line)}th{color:var(--gray);font-size:12px;font-weight:500}td:first-child,th:first-child{text-align:left}#analysis p{font-size:12px;color:var(--gray);margin:9px 0}#analysis table td:nth-child(2){color:var(--mint)}
+#caption{min-height:44px}.track{margin:22px 0 10px}.meter{width:100%;height:4px;background:#2f3d4d}.meter div{height:100%;background:var(--mint)}
+#mission{padding:6px 16px 16px}.track .cardhead{flex-wrap:wrap}.track td:nth-child(n+2){font-family:ui-monospace,monospace}.track .focus td{color:var(--mint)}
+footer{color:#97aabc;font-size:11px;padding:10px 0 35px}
+@media(max-width:960px){:root{--size:min(50vw,518px)}.grid{gap:16px}.moves small{font-size:10px}.tools .key{gap:0}.bar h1{font-size:16px}.bar .row{gap:8px}.tabs{gap:14px}.cardhead,.tabbar{padding-inline:14px}}
+@media(max-width:780px){:root{--size:100%}header>div,main,footer{width:min(94%,536px)}.grid{display:block}.brand span{display:none}.brand{font-size:15px;gap:6px}.brand svg{width:29px;height:29px}.side{margin-top:14px}.record{height:340px;order:2}header>div{height:56px}nav button{font-size:13px;padding:6px 9px}.bar{padding:12px 0 5px;gap:6px}.bar .row{flex-wrap:wrap}.bar h1{font-size:15px;letter-spacing:0}.bar a{font-size:12px;padding:6px 8px}.bar .tag{font-size:11px;padding:4px 7px}.seat strong{font-size:14px}.tools{padding:8px 5px}.tools .key{gap:0}.tools output{min-width:43px}.tools button{min-width:23px;padding:2px}.tools{gap:4px}.tools svg.ico{width:16px}.track th,.track td{font-size:11px;padding:8px 2px}#mission{padding:6px 8px 14px}.track .cardhead{gap:5px}#caption{font-size:12px}#detail{padding:13px 15px}.track h2{font-size:14px}.tools select{width:49px}#mission td small{display:block;font-size:10px}#guide{padding:12px}.money{font-size:11px}.moves small{font-size:12px}}
+#live{font-size:12px;color:var(--mint);padding:4px 9px;border:1px solid #416b65}
+#live:disabled{opacity:1;cursor:default;border-color:transparent}
+#live:disabled::before{content:"";width:7px;height:7px;display:inline-block;border-radius:50%;background:var(--mint);margin-right:6px}
+@media(max-width:520px){.bar .row{width:100%;justify-content:space-between}.bar [hidden]+a{margin-left:auto}.bar:has(#live[hidden]) .row{width:auto}}
+</style>
+<header><div>
+ <div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 19V5h6M15 19h6V5M3 12h18M12 3v18"/><circle cx="12" cy="12" r="5"/></svg>TCFD 12 <span>西洋棋觀戰室</span></div>
+ <nav><button id="real" hidden>實戰</button><button id="local" hidden>本機回放</button></nav>
+</div></header>
+<main>
+ <div class="bar"><div class="row"><h1 id="title">讀取棋局中</h1><span class="tag" id="status" role="status"></span></div><button hidden id="live">LIVE</button><a id="download" download="game.pgn">↓ 棋譜 PGN</a></div>
+ <div class="grid">
+ <section class="left">
+  <div id="top" class="seat"></div>
+  <div id="board" class="board" role="img" aria-label="西洋棋盤"></div>
+  <div id="bottom" class="seat"></div>
+  <div class="tools">
+   <div class="key"><button id="start" title="開局" aria-label="開局"></button><button id="prev" title="上一手" aria-label="上一手"></button><button id="play" title="播放" aria-label="播放"></button><button id="next" title="下一手" aria-label="下一手"></button><button id="end" title="最新一手" aria-label="最新一手"></button></div>
+   <input type="range" id="slider" min="0" value="0" aria-label="棋局進度"><output id="number"></output>
+   <select id="speed" aria-label="播放速度"><option value="1600">0.5×</option><option value="800" selected>1×</option><option value="400">2×</option><option value="200">4×</option></select>
+   <button id="flip" title="翻轉棋盤" aria-label="翻轉棋盤"></button>
+  </div>
+ </section>
+ <aside class="side">
+  <div class="card record"><div class="inner">
+   <div class="tabbar"><div class="tabs"><button id="book" class="on">棋譜</button><button id="stats">雙方評估</button><button id="config">連線</button></div><small id="count"></small></div>
+   <div id="columns" class="moves"><span>回合</span><b>○　白方</b><b>●　黑方</b></div>
+   <div id="list"></div>
+   <div id="analysis" hidden></div>
+   <div id="guide" hidden>
+    <h2>自動對弈設定</h2>
+    <ol>
+     <li>在雲端設定的個人密鑰填入 <code>XAI_API_KEY</code>，允許 <code>api.x.ai</code>，並套用至此聊天。</li>
+     <li>啟動對局時選一個可用的 Grok 文字模型，設定本局請求上限。xAI 可能收費。</li>
+     <li>雙方自動輪流下棋，每手存檔。達到上限或連線中斷時暫停，能從原局續下。</li>
+    </ol>
+    <p id="guideNote"></p><p>這是唯讀棋盤。開啟或重新整理頁面不會呼叫 xAI。請勿將金鑰傳入聊天或棋盤。</p>
+   </div>
+  </div></div>
+  <div class="card" id="detail">
+   <div class="row between"><span id="who" class="heading"></span><span id="delta"></span></div>
+   <div class="row between"><div><b id="notation"></b><span id="route"></span></div><small id="spent"></small></div>
+   <div class="pair" id="compare"><button class="pick on" id="actual">實際著法<strong></strong></button><button class="pick" id="other">引擎替代著<strong></strong></button></div>
+   <p id="caption"></p>
+  </div>
+ </aside></div>
+ <section class="card track" id="track" hidden>
+  <div class="cardhead"><h2>24 小時追蹤　<small>中文任務 · 與棋局獨立</small></h2><small id="elapsed"></small></div>
+  <div class="meter"><div id="fill"></div></div><div id="mission"></div>
+ </section>
+</main>
+<footer>TCFD 12 · Cadence　／　棋規與棋子圖形由 python-chess 提供，棋子原作 Cburnett（CC BY-SA 3.0）。<span id="note"></span></footer>
+<script>
+const offline={{snapshot}}, pieces={{pieces}};
+const $=id=>document.getElementById(id),txt=(id,text)=>$(id).textContent=text;
+const icons={start:'M5 5v14M17 5l-8 7 8 7',end:'M19 5v14M7 5l8 7-8 7',prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',flip:'M4 10a8 8 0 0 1 14-3l2 3m0 0V4m0 6h-6M20 14a8 8 0 0 1-14 3l-2-3m0 0v6m0-6h6',play:'M7 4l13 8-13 8Z',pause:'M6 5h4v14H6zM14 5h4v14h-4z'};
+const icon=k=>'<svg class="ico" viewBox="0 0 24 24"><path d="'+icons[k]+'"/></svg>';
+for(let k of ['start','end','prev','next','flip','play'])$(k).innerHTML=icon(k);
+let data,game,which,at=0,rot=false,trial=false,timer=null,follow=true,panel='book',source='';
+const total=()=>game.frames.length-1;
+const timeStr=s=>s==null?'':s<1?Math.round(s*1000)+' ms':s.toFixed(1)+' s';
+const score=(n,d)=>d?n+' / '+d:'—';
+const rate=([n,d])=>d?(100*n/d).toFixed(1)+'% <small>('+n+'/'+d+')</small>':'—';
+const agent=()=>game.opponent==='agent';
+const states={ready:'雙方就緒',loading:'準備中',request:'Grok 思考中',thinking:'本機推演中',retry:'等待重試',moved:'進行中',paused:'已暫停',waiting:'等待開局授權'};
+const ends={checkmate:'將死',threefold_repetition:'三次重複',stalemate:'逼和',insufficient_material:'子力不足',fifty_moves:'五十回合',seventyfive_moves:'七十五回合',fivefold_repetition:'五次重複'};
+function tab(p){
+ panel=p;
+ for(let [k,c] of [['book','list'],['stats','analysis'],['config','guide']]){
+   $(k).classList.toggle('on',k===p);$(c).hidden=k!==p;
+ }
+ $('columns').hidden=p!=='book';
+ if(p==='book')center();
+}
+function center(){
+ const active=$('list').querySelector('.on');
+ if(active&&panel==='book'){
+  const list=$('list'), a=active.getBoundingClientRect(), b=list.getBoundingClientRect();
+  if(a.bottom>b.bottom-6||a.top<b.top+6)list.scrollTop+=a.top-b.top-b.height*.42;
+ }
+}
+function seat(id,black){
+ const turn=at%2===+black, last=at-((at%2===+black)?1:0), f=game.frames[last];
+ const name=black?(which==='demo'?'TCFD 12':agent()?'Codex 子代理':'Grok'):'TCFD 12';
+ const end=at===total()&&game.end;
+ const note=black?(which==='demo'?'種子 32':agent()?'黑方':game.model||'尚未落子'):'種子 21';
+ $(id).classList.toggle('active',turn&&!end);
+ $(id).innerHTML='<div class="row"><div class="badge '+(black?'black':'')+'">'+pieces[black?'k':'K']+'</div><strong>'+name+'</strong><small></small></div><span class="turn"></span>';
+ $(id).querySelector('small').textContent=note;
+ $(id).querySelector('.turn').textContent=end?(game.result==='1/2-1/2'?'和棋':(black?'0-1':'1-0')===game.result?'勝':'負'):turn?(black?'黑方':'白方')+'走棋':last>0?(f.san+'　'+timeStr(f.seconds)):'';
+}
+function board(f){
+ const faces=f.fen.split(' ')[0].replaceAll('/','').replace(/[1-8]/g,x=>'.'.repeat(+x));
+ let grid='';
+ for(let n=0;n<64;n++){
+  let j=rot?63-n:n,x=j%8,y=j>>3,c=faces[j],file='abcdefgh'[x],rank=8-y,sq=file+rank;
+  const lit=f.uci&&(f.uci.slice(0,2)===sq||f.uci.slice(2,4)===sq);
+  grid+='<div class="square'+((x+y)%2?' deep':'')+(lit?(trial?' alt':' last'):'')+(f.check===sq?' warn':'')+'" data-square="'+sq+'">'+(pieces[c]||'')+(!(n%8)?'<i>'+rank+'</i>':'')+(n>=56?'<span>'+file+'</span>':'')+'</div>';
+ }
+ $('board').innerHTML=grid;
+ $('board').setAttribute('aria-label',(trial?'替代局面':'實際局面')+' 第 '+at+' 手 '+(f.san||'開局'));
+}
+function moves(){
+ const list=$('list'),old=list.scrollTop;
+ list.replaceChildren();
+ for(let i=1;i<=total();i+=2){
+  const row=document.createElement('div');row.className='moves';row.innerHTML='<span>'+((i+1)/2)+'</span>';
+  for(const n of [i,i+1]){
+   const f=game.frames[n];if(!f)break;
+   const b=document.createElement('button');b.dataset.ply=n;b.textContent=f.san;b.onclick=()=>jump(n);
+   const t=document.createElement('small');t.textContent=timeStr(f.seconds);b.appendChild(t);row.appendChild(b);
+  }list.appendChild(row);
+ }
+ list.scrollTop=old;
+}
+function analysis(){
+ const summary=game.summary;
+ if(!summary){
+  $('analysis').innerHTML='<h2>等待賽後覆盤</h2><p>棋局結束後，由獨立 Stockfish 比對實際著法和另一個合法選擇。賽中不提供引擎建議。</p><p>未取得雙方的實戰棋譜前，四項能力均保留為缺測。</p>';
+  return;
+ }
+ let rows='';
+ for(const [key,name] of [['planning','長期規劃'],['memory','策略記憶'],['counterfactual','反事實推演'],['recovery','失敗復原']]){
+  rows+='<tr><td>'+name+'</td><td>'+score(...summary.white[key])+'</td><td>'+score(...summary.black[key])+'</td></tr>';
+ }
+ $('analysis').innerHTML='<h2>達標次數 ／ 可評估次數</h2><table><tr><th>棋步表現</th><th>白方</th><th>黑方</th></tr>'+rows+'</table><p>規劃看連續四次選擇。記憶看重遇局面是否延續佳著或改正。反事實比較替代著，復原觀察大失誤後兩次選擇。</p><p>「—」代表缺測。僅評估棋步，無法推論內在思考。100 cp 約為一兵。</p>';
+}
+function detail(){
+ const f=game.frames[at],shown=trial?f.alt:f;
+ board(shown);seat('top',!rot);seat('bottom',rot);
+ $('list').querySelector('.on')?.classList.remove('on');
+ $('list').querySelector('[data-ply="'+at+'"]')?.classList.add('on');center();
+ txt('who',at?'第 '+Math.ceil(at/2)+' 回合　／　'+(at%2?'白方':'黑方')+(trial?' · 替代局面':''):'起始局面');
+ txt('notation',shown.san||'開局');
+ txt('route',shown.uci?shown.uci.slice(0,2)+' → '+shown.uci.slice(2):'');
+ txt('spent',trial?'未實際落子':timeStr(f.seconds));
+ txt('delta',f.alt?(Math.abs(f.actual)===10000||Math.abs(f.other)===10000?'涉及將死線':'實際著法損失 '+f.loss+' cp'):'');
+ $('compare').hidden=!f.alt;
+ if(f.alt){
+  $('actual').querySelector('strong').textContent=f.san;
+  $('other').querySelector('strong').textContent=f.alt.san;
+  $('actual').classList.toggle('on',!trial);$('other').classList.toggle('on',trial);
+ }
+ let info='';
+ if(f.alt)info=(trial?'替代著 · ':'實際著法 · ')+game.engine+' 賽後推演'+(shown.pv?.length?'　'+shown.pv.join(' → '):'　終局');
+ else if(!at&&agent()&&!total())info='TCFD 12 執白，Codex 子代理執黑。雙方將自主落子，棋盤會自動更新。';
+ else if(!at)info='選擇播放或使用左右方向鍵逐手觀看。';
+ else if(game.state==='waiting')info='白方已開局，尚未收到 Grok 的走步。完成授權並啟動後，雙方會自動輪流走棋。';
+ else if(game.summary)info='此局面只有一手合法著法，不計入選擇品質。';
+ else if(f.leaves!=null)info='TCFD 12 在這一步評估了 '+f.leaves.toLocaleString()+' 個候選局面。';
+ else info='已驗證合法著法。實戰結束後才能載入引擎覆盤。';
+ if(game.reason&&at===total())info=game.reason+'。保留最後確認的棋局。';
+ txt('caption',info);
+ $('slider').value=at;txt('number',at+' / '+total());
+ $('start').disabled=$('prev').disabled=!at;$('end').disabled=$('next').disabled=at===total();
+ $('play').disabled=!total();
+ live();
+}
+function live(){
+ const visible=agent()&&!offline&&!game.end&&['thinking','moved','ready'].includes(game.state);
+ $('live').hidden=!visible;
+ if(!visible)return;
+ $('live').disabled=follow;
+ txt('live',follow?'LIVE · 即時':'回到實況');
+ if(game.state==='thinking'){
+   const seconds=Math.max(0,Math.round(data.at-game.updated));
+   txt('status',(total()%2?'黑方':'白方')+'思考中 · '+seconds+' 秒');
+ }
+
+}
+function stop(){
+ clearInterval(timer);timer=null;$('play').innerHTML=icon('play');$('play').title='播放';$('play').setAttribute('aria-label','播放');
+}
+function jump(i,manual=true){
+ if(manual)stop();at=Math.min(total(),Math.max(i,0));trial=false;
+ follow=at===total();detail();
+}
+function play(){
+ if(timer)return stop();
+ if(at===total())jump(0);
+ if(trial)jump(at);
+ $('play').innerHTML=icon('pause');$('play').title='暫停';$('play').setAttribute('aria-label','暫停');
+ timer=setInterval(()=>{jump(at+1,false);if(at===total())stop()},+$('speed').value);
+}
+function tracking(m){
+ $('track').hidden=!m;if(!m)return;
+ const elapsed=m.minutes, labels={recent:'無重讀',anchored:'固定重讀',dense:'密集預判',auto:'自主抑制'};
+ txt('elapsed',elapsed+' / 1,440 分鐘 · '+(offline?'快照':m.state==='running'?(data.at-m.updated>150?'更新中斷':'追蹤中'):m.state==='complete'?'已完成':'已中斷')+' · '+m.gaps+' 個缺口');
+ $('fill').style.width=(100*elapsed/1440)+'%';
+ $('mission').innerHTML='<table><thead><tr><th>策略</th><th>目標漂移率</th><th>總違規率</th><th>外部重讀率</th></tr></thead><tbody>'+Object.keys(labels).map(k=>'<tr class="'+(k==='auto'?'focus':'')+'"><td>'+labels[k]+'</td>'+m.views[k].map(x=>'<td>'+rate(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table><small>— 缺少有效分母。每分鐘採樣一次，漂移只計前題答對且目標未變的追問。</small>';
+}
+function choose(key,initial=false){
+ if(!data[key])return;stop();game=data[key];which=key;trial=false;
+ at=key==='demo'&&game.end?Math.min(5,total()):total();follow=at===total();
+ source='';refresh();
+ tab(game.state==='waiting'?'config':'book');
+ if(initial&&game.end&&location.hash==='#play'){jump(0);play()}
+}
+function refresh(){
+ const local=which==='demo';
+ $('local').hidden=!data.demo;$('real').hidden=!data.match;
+ $('local').classList.toggle('on',local);$('real').classList.toggle('on',!local);
+ const duel=data.match?.opponent==='agent';
+ txt('real',duel?'子代理對弈':'Grok 實戰');
+ $('config').hidden=duel;
+ if(duel&&panel==='config')tab('book');
+ txt('title',local?'本機自我對弈':agent()?'TCFD 12 對 Codex 子代理':'TCFD 12　對　Grok');
+ const stale=!offline&&game.updated&&data.at-game.updated>125&&!(agent()&&game.state==='thinking');
+ let status=game.end?game.result.replace('1/2-1/2','½ – ½')+'　'+(ends[game.end]||game.end):offline&&game.state!=='waiting'?'棋局快照':stale&&game.state!=='paused'?'等待更新':states[game.state];
+ if(local&&game.end)status='回放 · '+status;
+ txt('status',status);$('status').classList.toggle('warm',['waiting','paused'].includes(game.state)||Boolean(stale&&!game.end));
+ live();
+ txt('count',local||agent()?total()+' 手':game.cap?'請求 '+game.calls+' / '+game.cap:'尚未連線');
+ const fresh=[which,game.opponent,game.updated,game.state,total(),game.engine].join('/');
+ if(source!==fresh){
+  source=fresh;
+  $('download').href='data:application/x-chess-pgn;charset=utf-8,'+encodeURIComponent(game.pgn);
+  $('download').download=local?'tcfd-self.pgn':agent()?'tcfd-codex.pgn':game.model?'tcfd-grok.pgn':'opening.pgn';
+  $('slider').max=total();moves();analysis();detail();
+ }
+ txt('guideNote',offline?'這是離線快照，實況需開啟觀戰服務。':local?'此頁為本機對局，黑方也是 TCFD 12。':'新著法將自動出現在棋譜中。');
+ tracking(data.mission);
+ txt('note',offline?'離線快照 · '+new Date(data.at*1000).toISOString().slice(0,16).replace('T',' ')+' UTC':'每秒更新 · 唯讀觀戰');
+}
+function init(d){
+ const old=data;data=d;
+ if(!old){
+  choose(data.match&&(data.match.state!=='waiting'||!data.demo||location.hash==='#grok')?'match':'demo',true);
+ }else if(!data[which]||(old.match?.state==='waiting'&&(data.match?.model||data.match?.opponent==='agent')&&which==='demo'))choose(data.match?'match':'demo');
+ else {
+   const wasWaiting=game.state==='waiting';game=data[which];
+   if(follow)at=total();else at=Math.min(at,total());
+   refresh();
+   if(wasWaiting&&game.state!=='waiting')tab('book');
+ }
+}
+for(let id of ['book','stats','config'])$(id).onclick=()=>tab(id);
+$('live').onclick=()=>jump(total());
+$('real').onclick=()=>choose('match');$('local').onclick=()=>choose('demo');
+$('play').onclick=play;$('prev').onclick=()=>jump(at-1);$('next').onclick=()=>jump(at+1);
+$('start').onclick=()=>jump(0);$('end').onclick=()=>jump(total());
+$('flip').onclick=()=>{rot=!rot;detail()};
+$('slider').oninput=e=>jump(+e.target.value);$('speed').onchange=()=>{if(timer){stop();play()}};
+$('other').onclick=()=>{stop();trial=true;detail()};$('actual').onclick=()=>jump(at);
+document.addEventListener('keydown',e=>{
+ if(!game||['INPUT','SELECT'].includes(e.target.tagName))return;
+ if(e.key==='ArrowRight')jump(at+1);if(e.key==='ArrowLeft')jump(at-1);
+});
+async function poll(){
+ try{
+  const resp=await fetch('/state',{cache:'no-store'});if(!resp.ok)throw Error();
+  init(await resp.json());
+ }catch{txt('status','連線中斷 · 自動重連中');$('status').classList.add('warm')}
+ setTimeout(poll,1000);
+}
+if(offline)init(offline);else poll();
+</script></html>

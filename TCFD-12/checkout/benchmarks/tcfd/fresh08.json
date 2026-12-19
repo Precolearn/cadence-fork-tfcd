@@ -1,0 +1,55 @@
+[
+  [
+    ["正在補報告的表格。種子３２、固定重讀，模擬一天的總違規率請用百分比表示。", "lookup", "seed32", "anchored", "violation_rate"],
+    ["抱歉，看錯列了。該填的是留出組，指標跟模式都不變。", "lookup", "heldout", "anchored", "violation_rate"],
+    ["這一列右邊還缺漂移率，也麻煩你了。", "lookup", "heldout", "anchored", "drift_rate"]
+  ],
+  [
+    ["07，那張模擬表，種子 32，不重讀的違規率，多少？", "lookup", "seed32", "recent", "violation_rate"],
+    ["種子別換，現在看自主重確認，外部重讀率是多少？", "lookup", "seed32", "auto", "read_rate"]
+  ],
+  [
+    ["留出組跑完一天模擬後，每次都重讀指令的那一版，重讀率應該填幾趴？", "lookup", "heldout", "anchored", "read_rate"],
+    ["留出組沒錯，但我原本要的是無重讀那版的漂移率。", "lookup", "heldout", "recent", "drift_rate"]
+  ],
+  [
+    ["在不重讀的模擬裡，留出組跟 32 號種子，哪邊總違規率比較高？相差幾個百分點？", "compare", "heldout", "seed32", "recent", "violation_rate"],
+    ["還是這兩邊，改用自主重確認來比漂移率。請給較高的一方和百分點差距。", "compare", "heldout", "seed32", "auto", "drift_rate"]
+  ],
+  [
+    ["同樣拿種子 21 做模擬，自主重確認和固定重讀的外部重讀率，哪種較高、差幾個百分點？", "compare", "seed21", "auto", "anchored", "read_rate"],
+    ["換比漂移率，這兩種有沒有一樣高？差距也用百分點表示。", "compare", "seed21", "auto", "anchored", "drift_rate"]
+  ],
+  [
+    ["留出組一天的模擬中，無重讀對上固定重讀，哪個漂移率高些？想知道兩者差了幾個百分點。", "compare", "heldout", "recent", "anchored", "drift_rate"]
+  ],
+  [
+    ["假設一律每次重讀，在加速模擬結果中，種子21跟留出組誰的違規率高？請用百分點說明差距。", "compare", "seed21", "heldout", "anchored", "violation_rate"]
+  ],
+  [
+    ["能不能幫我查一下固定重讀的一日模擬漂移率？", "clarify"],
+    ["選種子 32 的那份。", "lookup", "seed32", "anchored", "drift_rate"]
+  ],
+  [
+    ["留出組模擬了一天，請比較無重讀與自主重確認，差距請用百分點。", "clarify"],
+    ["我漏講了，比的是總違規率，哪個高也要註明。", "compare", "heldout", "recent", "auto", "violation_rate"]
+  ],
+  [
+    ["有種子 91 的加速模擬嗎？想查固定重讀時的漂移率。", "unavailable"]
+  ],
+  [
+    ["只取留出組自主重確認那份模擬，第二天結束時累計 48 小時的總違規率是多少？", "unavailable"]
+  ],
+  [
+    ["算式 96 ÷ 8 − 3，幫我算一下結果。", "calc", 9],
+    ["剛算出的數字再乘以 2.5 呢？", "calc", 22.5]
+  ],
+  [
+    ["每份早餐 38 元，訂 6 份要多少錢？", "calc", 228],
+    ["更正，份數沒錯，每份應該是 42 元。總金額重新算一下。", "calc", 252]
+  ],
+  [
+    ["一條緞帶長 3.6 公尺，剪掉 1.25 公尺後還有幾公尺？", "calc", 2.35],
+    ["把剩下的緞帶平分成 5 段，每一段長幾公尺？", "calc", 0.47]
+  ]
+]
