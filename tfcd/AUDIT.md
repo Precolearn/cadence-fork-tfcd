@@ -1,6 +1,6 @@
 # TFCD 基準審計與分岔原型
 
-基準倉庫 `cadence-fork` 停在 `37cad258`。`src/cadence` 與上游 `3f7f7c8`（1.0.0rc1）相同。本目錄只放量測腳本與收據。最終部署設定要等產品選擇之後再寫。
+基準倉庫 `cadence-fork` 停在 `37cad258`。`src/cadence` 與上游 `3f7f7c8`（1.0.0rc1）相同。部署設定見 `DEPLOY.md` 與 `config.json`。
 
 重跑：
 
@@ -32,6 +32,6 @@ C. 線上 C1 仍鎖在 memory_choice。存檔交換的 C2 把反轉尾段降到 
 
 生命週期閘未過。memory_choice 鎖沒有解開。
 
-硬即時閘未過。1 ms 與 10 倍能耗都沒有收據。
+1 ms 閘未過。選定的 20 ms 桌面閘在本機 5 次 healthcheck 通過，p99.9 中位數 9.18 ms，最大 11.96 ms。沒有能量計，10 倍能耗仍無收據。
 
 不變量：球面範數誤差 1.1e-16，FrozenBurgBath 錨點差 0.0，因果前綴洩漏 0.0。Schmitt 脈衝列能喚醒並回到平靜。完整 ANS 狀態機與 TLA+ 還沒做。

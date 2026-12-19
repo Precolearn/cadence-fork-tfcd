@@ -12,3 +12,6 @@ ts	phase	decision	why	evidence	result
 2026-12-20T00:24:00Z	gate	marked the atlas alignment gate inconclusive	atlas npz tensors are absent from the checkout	atlases/atlas_v2_local_smoke_20m/manifest.json	only manifest.json present
 2026-12-20T00:25:00Z	gate	marked the 1 ms S1 deadline failed on this host	warmed live p99.9 was 9.15 ms	tfcd/receipts/realtime.json	149/200 steps above 1 ms
 2026-12-20T00:26:00Z	handoff	stopped before final deploy config	hardware, license, repo visibility, and actuator limits are preference choices	user phase 4	open
+2026-12-20T00:42:00Z	deploy	locked desktop, 20 ms, io none, vendor_min, private tfcd repo, fail_closed	user answered the preference questions	tfcd/config.json	locked
+2026-12-20T00:45:00Z	deploy	shipped native S1 live, A2 bath, memory_choice off, observers off	those were the measured settings that did not fail their own gates	tfcd/DEPLOY.md	runtime written
+2026-12-20T00:47:00Z	deploy	ran healthcheck five times against the 20 ms deadline	one run is not a deadline receipt	tfcd/receipts/healthcheck_runs.json	median p99.9 9.18 ms, max 11.96 ms, 0 violations
