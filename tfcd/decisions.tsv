@@ -1,0 +1,14 @@
+ts	phase	decision	why	evidence	result
+2026-12-19T23:40:00Z	frame	kept cadence-fork untouched and put TFCD work in cadence-fork-tfcd	the baseline repo must stay comparable to upstream 1.0.0rc1	git -C cadence-fork status	cadence-fork clean at 37cad25
+2026-12-19T23:42:00Z	audit	treated README claims as untrusted until a rerun	notebook stored 3-seed numbers only	Cadence_Benchmark_Env.ipynb cell 2	stored memory_choice reversal tail 42.2%
+2026-12-19T23:50:00Z	audit	measured association surprise after a cue change	the r=0 claim needed a live residual read	tfcd/receipts/residual.json	association max 0.0 on 8/8 seeds; sensory max 2.996
+2026-12-19T23:55:00Z	audit	measured same-cue association cosine after 160 live steps	plasticity drift had to be a number	tfcd/receipts/drift.json	mean cosine 0.394; Procrustes cosine 0.989
+2026-12-20T00:05:00Z	audit	reran reversal on 20 seeds	3-seed notebook output is not a gate	tfcd/receipts/reversal20.json	S1 rev tail 0.978 (20/20 reach 80%); memory_choice 0.515 (2/20)
+2026-12-20T00:08:00Z	fork-a	recommended A2 FrozenBurgBath bridge over A1 resettle	A1 moved anchors; A2 drift stayed 0	tfcd/receipts/fork_a.json	A1 drift median 0.344; A2 drift 0.0
+2026-12-20T00:12:00Z	fork-b	rejected shipping the first B2 law	it stayed aroused on noisy TV	tfcd/receipts/fork_b.json first run	B2 TV tail aroused 0.867
+2026-12-20T00:14:00Z	fork-b	kept B2 only as a prototype after a TV-std quench	maze coverage rose and TV tail calmed	tfcd/receipts/fork_b.json	B2 maze entropy 2.09; B2 TV tail aroused 0.0; maze tail aroused 0.70
+2026-12-20T00:18:00Z	fork-c	rejected the first C2 worker	it copied weights and never swapped them	first fork_c run	rev tail unchanged
+2026-12-20T00:22:00Z	fork-c	rejected the save/load C2 swap	accuracy and p99.9 both worsened	tfcd/receipts/fork_c.json	C2 rev tail 0.467 vs C1 0.533; C2 p99.9 40.1 ms
+2026-12-20T00:24:00Z	gate	marked the atlas alignment gate inconclusive	atlas npz tensors are absent from the checkout	atlases/atlas_v2_local_smoke_20m/manifest.json	only manifest.json present
+2026-12-20T00:25:00Z	gate	marked the 1 ms S1 deadline failed on this host	warmed live p99.9 was 9.15 ms	tfcd/receipts/realtime.json	149/200 steps above 1 ms
+2026-12-20T00:26:00Z	handoff	stopped before final deploy config	hardware, license, repo visibility, and actuator limits are preference choices	user phase 4	open
