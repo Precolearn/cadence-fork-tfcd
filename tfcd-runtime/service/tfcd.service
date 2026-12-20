@@ -1,0 +1,36 @@
+[Unit]
+Description=TFCD local shadow stream
+After=local-fs.target
+StartLimitIntervalSec=120
+StartLimitBurst=3
+
+[Service]
+Type=simple
+DynamicUser=yes
+RuntimeDirectory=tfcd
+RuntimeDirectoryMode=0700
+UMask=0077
+Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/tfcd/venv/bin/tfcd-runtime stream --config /opt/tfcd/config/default.toml --socket /run/tfcd/control.sock
+Restart=on-failure
+RestartSec=3s
+NoNewPrivileges=yes
+PrivateDevices=yes
+DevicePolicy=closed
+PrivateNetwork=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ProtectKernelModules=yes
+RestrictAddressFamilies=AF_UNIX
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+LockPersonality=yes
+CapabilityBoundingSet=
+TasksMax=16
+MemoryMax=2G
+
+[Install]
+WantedBy=multi-user.target

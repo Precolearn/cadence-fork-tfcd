@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [[ ! -x "$here/src/tfcd/bin/tfcd-probe" ]];then
+    bash "$here/tools/compile.sh"
+fi
+export PYTHONNOUSERSITE=1 PYTHONPATH="$here/src" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+exec "${PYTHON:-python3}" -m tfcd.hardware "$@"

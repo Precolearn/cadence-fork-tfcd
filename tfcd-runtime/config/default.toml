@@ -1,0 +1,15 @@
+# Local audit host only. No device writer.
+mode = "motor"
+seed = 200
+tau_us = 8000
+max_gap_us = 150000
+replay_steps = 0
+spent_pairs = 0
+atlas = ""
+
+[shadow]
+rate_hz = 0
+torque_nm = 0.0
+speed_rad_s = 0.0
+damping = 0.0
+heartbeat_us = 20000

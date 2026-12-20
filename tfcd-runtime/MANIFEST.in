@@ -1,0 +1,13 @@
+include tfcd_hw_certify tfcd_sw_certify LICENSE README.md
+recursive-include tools *.sh
+recursive-include config *.toml *.jsonl
+recursive-include service *.service
+recursive-include docs *.md
+recursive-include native *.c *.h *.rs Cargo.toml Cargo.lock
+recursive-include agency *.h *.rs Cargo.toml Cargo.lock
+recursive-include tests *.py
+recursive-include src/tfcd/data *.bin *.npz *.json
+prune native/target
+prune agency/target
+prune src/tfcd/bin
+global-exclude *.so *.pyc

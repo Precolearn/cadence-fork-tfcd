@@ -1,0 +1,24 @@
+[package]
+name = "tfcd-s1"
+version = "0.3.1"
+edition = "2021"
+rust-version = "1.95"
+license = "GPL-3.0-only"
+description = "Fixed-storage two-motor solver and single-writer TFCD runtime"
+publish = false
+
+[lib]
+name = "tfcd_s1"
+crate-type = ["rlib", "staticlib", "cdylib"]
+doctest = false
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+opt-level = 3
+panic = "abort"
+codegen-units = 1
+lto = "thin"
+overflow-checks = true
+

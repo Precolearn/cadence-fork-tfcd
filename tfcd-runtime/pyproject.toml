@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel>=0.45"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tfcd-runtime"
+version = "0.3.1"
+description = "Typed TFCD control, exact stability checks, and hardware qualification"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE", "licenses/*.txt"]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+dev = ["hypothesis>=6.100","pytest>=8","mypy>=1.13","ruff>=0.11"]
+
+[project.scripts]
+tfcd_hw_certify = "tfcd.hardware:main"
+tfcd_sw_certify = "tfcd.software:main"
+tfcd-runtime = "tfcd.cli:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+namespaces = false
+where = ["src"]
+
+[tool.setuptools.package-data]
+tfcd = ["py.typed", "*.so", "bin/*", "data/*"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src/tfcd"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 106
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "RUF", "SIM"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+

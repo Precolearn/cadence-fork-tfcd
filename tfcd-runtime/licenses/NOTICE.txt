@@ -1,0 +1,51 @@
+TFCD Runtime 0.3.1
+
+The integrated distribution follows GPL-3.0-only. The separate upstream
+Cadence source and historical TCFD archive are not republished in this wheel.
+The applicable terms of each input, data source and independently licensed
+component remain in force.
+
+Cadence, Bernhard Mueller and contributors
+https://github.com/mochi0950504/cadence-fork
+Revision 37cad2582a93ed73bd357b632b6004389203fcb4
+The model fixture contains the unscaled active part of 20 founder graphs.
+The deterministic binary inputs reproduce a memory task with reversals.
+
+Project 89, platonic-manifolds v0.17.0, revision 5fdfa76
+Copyright 2026 Project 89. Licensed under Apache License 2.0.
+https://github.com/project-89/platonic-manifolds
+src/tfcd/roles.py adapts the lexical centering and Procrustes operations in
+zero_nn/fiber_bundle_lm.py and zero_nn/procrustes_gauge.py with type and
+shape checks, two ordered slots and a local assignment solver.
+The public ATLAS schema is used only for read-only L256 interoperability.
+No private FoldCoreArchive implementation or AGPL engine is included.
+
+WordNet Release 3.0, Princeton University
+The calibration in data/isa.json contains selected, tokenized definition
+and name pairs derived from WordNet via the NLTK distribution.
+See WordNet-3.0.txt. The optional English table is supplied separately.
+
+WISDM Smartphone and Smartwatch Activity and Biometrics Dataset, Gary Weiss,
+UCI Machine Learning Repository, dataset 507, CC BY 4.0
+https://archive.ics.uci.edu/dataset/507/
+https://creativecommons.org/licenses/by/4.0/
+A reduced short-window estimator was fitted to the training split. Its
+coefficients and provenance are in data/imu.npz and data/imu.json.
+The raw activity streams are not packaged.
+
+Language Table, Lynch et al., Interactive Language, 2023
+https://interactive-language.github.io/
+https://huggingface.co/datasets/lerobot-raw/language_table_raw
+Revision 45c65bdf55ed7947fecb990ff14282c25255a074
+Only the fitted 6 x 2 coefficients and the training reference are included.
+
+The Linux measurement and replay executables use static glibc. The hosted
+Rust shared libraries use the system C runtime for memory operations.
+See glibc-Debian.txt, LGPL-2.1.txt and the compiler runtime notices.
+The Rust standard library is copyright the Rust Project Developers,
+under Apache-2.0 OR MIT. See the exact toolchain notices for dependencies.
+The complete local source build and link commands are in tools/compile.sh.
+Recompile with the host compiler and replacement libc development files
+to relink the helpers. Preserve these notices, provide corresponding source
+and satisfy relinking requirements before distributing binary builds.
+The wheel is intended for private local use on matching Linux hosts.
