@@ -177,6 +177,31 @@ class MotorCertificate:
     def accepts(self, movement: Fraction, evaluation_error: Fraction = Fraction()) -> bool:
         return self.certified and self.forward_bound(movement, evaluation_error) <= LIMIT
 
+    def fixed_shift(self, drift: Fraction) -> Fraction:
+        """Uniform change of the reduced map per update, in the same Euclidean norm."""
+        if (
+            not self.certified
+            or not isinstance(self.c_upper, Fraction)
+            or not 0 <= self.c_upper <= Fraction(66, 100)
+            or not isinstance(drift, Fraction)
+            or drift < 0
+        ):
+            raise ValueError("unverified map drift or contraction")
+        return drift / (1 - self.c_upper)
+
+    def tracking_step(
+        self, error: Fraction, drift: Fraction, age_steps: int, evaluation_error: Fraction
+    ) -> Fraction:
+        """One update of ageTracking in formal/Drift.lean. Age counts missed map updates."""
+        if (
+            type(age_steps) is not int
+            or not 0 <= age_steps < 2**63
+            or any(not isinstance(v, Fraction) or v < 0 for v in (error, evaluation_error))
+        ):
+            raise ValueError("invalid rational error or map age")
+        shift = self.fixed_shift(drift)
+        return self.c_upper * error + evaluation_error + age_steps * drift + shift
+
 
 def _outward(a: Array) -> NDArray[np.int64]:
     # ldexp by a positive power of two is exact, ceil dominates each contact.

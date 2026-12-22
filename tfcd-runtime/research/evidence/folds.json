@@ -1,0 +1,750 @@
+{
+  "default_order": "torso-arm-leg",
+  "exploratory": true,
+  "folds": [
+    {
+      "full": {
+        "accepted_correct": 1153,
+        "answered": 1220,
+        "correct": 1731,
+        "features": 6840,
+        "n": 2280
+      },
+      "model_sha256": "cc87a82e40932bb5f72f88eb6b15a49020968d48dc34916b68a247c12cb18981",
+      "order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "orders": {
+        "arm-leg-torso": {
+          "accepted_correct": 1205,
+          "answered": 1486,
+          "correct": 1640,
+          "features": 4928,
+          "n": 2280
+        },
+        "arm-torso-leg": {
+          "accepted_correct": 1254,
+          "answered": 1550,
+          "correct": 1644,
+          "features": 4615,
+          "n": 2280
+        },
+        "leg-arm-torso": {
+          "accepted_correct": 1291,
+          "answered": 1506,
+          "correct": 1691,
+          "features": 4441,
+          "n": 2280
+        },
+        "leg-torso-arm": {
+          "accepted_correct": 1378,
+          "answered": 1603,
+          "correct": 1696,
+          "features": 4178,
+          "n": 2280
+        },
+        "torso-arm-leg": {
+          "accepted_correct": 1402,
+          "answered": 1707,
+          "correct": 1698,
+          "features": 3696,
+          "n": 2280
+        },
+        "torso-leg-arm": {
+          "accepted_correct": 1419,
+          "answered": 1732,
+          "correct": 1698,
+          "features": 3670,
+          "n": 2280
+        }
+      },
+      "single": {
+        "arm": {
+          "direct": 460,
+          "learned": {
+            "accepted_correct": 554,
+            "answered": 769,
+            "correct": 1117,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "7": {
+              "direct": 237,
+              "learned": 554,
+              "n": 1140
+            },
+            "8": {
+              "direct": 223,
+              "learned": 563,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": [
+            52,
+            249,
+            127,
+            213,
+            171,
+            119,
+            131,
+            88,
+            39,
+            135
+          ]
+        },
+        "leg": {
+          "direct": 182,
+          "learned": {
+            "accepted_correct": 985,
+            "answered": 1134,
+            "correct": 1437,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "7": {
+              "direct": 98,
+              "learned": 760,
+              "n": 1140
+            },
+            "8": {
+              "direct": 84,
+              "learned": 677,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": [
+            171,
+            139,
+            172,
+            203,
+            179,
+            187,
+            80,
+            125,
+            123,
+            106
+          ]
+        },
+        "torso": {
+          "direct": 1578,
+          "learned": {
+            "accepted_correct": 1238,
+            "answered": 1513,
+            "correct": 1578,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "7": {
+              "direct": 781,
+              "learned": 781,
+              "n": 1140
+            },
+            "8": {
+              "direct": 797,
+              "learned": 797,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": []
+        }
+      }
+    },
+    {
+      "full": {
+        "accepted_correct": 1213,
+        "answered": 1447,
+        "correct": 1580,
+        "features": 6840,
+        "n": 2280
+      },
+      "model_sha256": "c9c77f274b67063fd9b57cfc29f426a1a5d3941e8e277772730247134ec22919",
+      "order": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        1,
+        2
+      ],
+      "orders": {
+        "arm-leg-torso": {
+          "accepted_correct": 1235,
+          "answered": 1707,
+          "correct": 1480,
+          "features": 4377,
+          "n": 2280
+        },
+        "arm-torso-leg": {
+          "accepted_correct": 1292,
+          "answered": 1754,
+          "correct": 1501,
+          "features": 4060,
+          "n": 2280
+        },
+        "leg-arm-torso": {
+          "accepted_correct": 1330,
+          "answered": 1670,
+          "correct": 1574,
+          "features": 4214,
+          "n": 2280
+        },
+        "leg-torso-arm": {
+          "accepted_correct": 1382,
+          "answered": 1745,
+          "correct": 1572,
+          "features": 3893,
+          "n": 2280
+        },
+        "torso-arm-leg": {
+          "accepted_correct": 1405,
+          "answered": 1831,
+          "correct": 1565,
+          "features": 3347,
+          "n": 2280
+        },
+        "torso-leg-arm": {
+          "accepted_correct": 1409,
+          "answered": 1826,
+          "correct": 1567,
+          "features": 3361,
+          "n": 2280
+        }
+      },
+      "single": {
+        "arm": {
+          "direct": 564,
+          "learned": {
+            "accepted_correct": 744,
+            "answered": 1078,
+            "correct": 1205,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "1": {
+              "direct": 267,
+              "learned": 577,
+              "n": 1140
+            },
+            "2": {
+              "direct": 297,
+              "learned": 628,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": [
+            150,
+            103,
+            49,
+            180,
+            160,
+            47,
+            57,
+            71,
+            153,
+            51
+          ]
+        },
+        "leg": {
+          "direct": 348,
+          "learned": {
+            "accepted_correct": 1026,
+            "answered": 1238,
+            "correct": 1471,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "1": {
+              "direct": 177,
+              "learned": 739,
+              "n": 1140
+            },
+            "2": {
+              "direct": 171,
+              "learned": 732,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": [
+            113,
+            184,
+            107,
+            178,
+            157,
+            99,
+            88,
+            89,
+            129,
+            97
+          ]
+        },
+        "torso": {
+          "direct": 1535,
+          "learned": {
+            "accepted_correct": 1309,
+            "answered": 1698,
+            "correct": 1535,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "1": {
+              "direct": 705,
+              "learned": 705,
+              "n": 1140
+            },
+            "2": {
+              "direct": 830,
+              "learned": 830,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": []
+        }
+      }
+    },
+    {
+      "full": {
+        "accepted_correct": 1183,
+        "answered": 1351,
+        "correct": 1451,
+        "features": 6840,
+        "n": 2280
+      },
+      "model_sha256": "22a65f7fb6ccf2ecec816943277cceec51d9a2fd4f8fcc980764c582f82047f0",
+      "order": [
+        5,
+        6,
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ],
+      "orders": {
+        "arm-leg-torso": {
+          "accepted_correct": 1181,
+          "answered": 1682,
+          "correct": 1360,
+          "features": 4466,
+          "n": 2280
+        },
+        "arm-torso-leg": {
+          "accepted_correct": 1194,
+          "answered": 1724,
+          "correct": 1366,
+          "features": 4355,
+          "n": 2280
+        },
+        "leg-arm-torso": {
+          "accepted_correct": 1260,
+          "answered": 1767,
+          "correct": 1430,
+          "features": 3787,
+          "n": 2280
+        },
+        "leg-torso-arm": {
+          "accepted_correct": 1302,
+          "answered": 1790,
+          "correct": 1434,
+          "features": 3622,
+          "n": 2280
+        },
+        "torso-arm-leg": {
+          "accepted_correct": 1379,
+          "answered": 1840,
+          "correct": 1504,
+          "features": 3553,
+          "n": 2280
+        },
+        "torso-leg-arm": {
+          "accepted_correct": 1390,
+          "answered": 1836,
+          "correct": 1504,
+          "features": 3482,
+          "n": 2280
+        }
+      },
+      "single": {
+        "arm": {
+          "direct": 498,
+          "learned": {
+            "accepted_correct": 596,
+            "answered": 932,
+            "correct": 1037,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "3": {
+              "direct": 277,
+              "learned": 473,
+              "n": 1140
+            },
+            "4": {
+              "direct": 221,
+              "learned": 564,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": [
+            124,
+            172,
+            76,
+            58,
+            155,
+            137,
+            93,
+            90,
+            136,
+            105
+          ]
+        },
+        "leg": {
+          "direct": 3,
+          "learned": {
+            "accepted_correct": 1052,
+            "answered": 1461,
+            "correct": 1357,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "3": {
+              "direct": 3,
+              "learned": 588,
+              "n": 1140
+            },
+            "4": {
+              "direct": 0,
+              "learned": 769,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": [
+            125,
+            122,
+            102,
+            103,
+            186,
+            144,
+            189,
+            142,
+            114,
+            87
+          ]
+        },
+        "torso": {
+          "direct": 1573,
+          "learned": {
+            "accepted_correct": 1233,
+            "answered": 1579,
+            "correct": 1573,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "3": {
+              "direct": 756,
+              "learned": 756,
+              "n": 1140
+            },
+            "4": {
+              "direct": 817,
+              "learned": 817,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": []
+        }
+      }
+    },
+    {
+      "full": {
+        "accepted_correct": 1050,
+        "answered": 1254,
+        "correct": 1584,
+        "features": 6840,
+        "n": 2280
+      },
+      "model_sha256": "0b6f87991f6f79b690549d9bc4857f9cd8474f5fd12eb27b880dcc18ebcf363e",
+      "order": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "orders": {
+        "arm-leg-torso": {
+          "accepted_correct": 1047,
+          "answered": 1495,
+          "correct": 1423,
+          "features": 4562,
+          "n": 2280
+        },
+        "arm-torso-leg": {
+          "accepted_correct": 1052,
+          "answered": 1506,
+          "correct": 1425,
+          "features": 4394,
+          "n": 2280
+        },
+        "leg-arm-torso": {
+          "accepted_correct": 1169,
+          "answered": 1552,
+          "correct": 1513,
+          "features": 4330,
+          "n": 2280
+        },
+        "leg-torso-arm": {
+          "accepted_correct": 1258,
+          "answered": 1627,
+          "correct": 1528,
+          "features": 4132,
+          "n": 2280
+        },
+        "torso-arm-leg": {
+          "accepted_correct": 1315,
+          "answered": 1657,
+          "correct": 1592,
+          "features": 3846,
+          "n": 2280
+        },
+        "torso-leg-arm": {
+          "accepted_correct": 1330,
+          "answered": 1673,
+          "correct": 1592,
+          "features": 3807,
+          "n": 2280
+        }
+      },
+      "single": {
+        "arm": {
+          "direct": 735,
+          "learned": {
+            "accepted_correct": 671,
+            "answered": 1032,
+            "correct": 1180,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "5": {
+              "direct": 359,
+              "learned": 588,
+              "n": 1140
+            },
+            "6": {
+              "direct": 376,
+              "learned": 592,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": [
+            132,
+            130,
+            111,
+            98,
+            69,
+            137,
+            90,
+            52,
+            133,
+            117
+          ]
+        },
+        "leg": {
+          "direct": 124,
+          "learned": {
+            "accepted_correct": 901,
+            "answered": 1144,
+            "correct": 1435,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "5": {
+              "direct": 64,
+              "learned": 756,
+              "n": 1140
+            },
+            "6": {
+              "direct": 60,
+              "learned": 679,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": [
+            73,
+            81,
+            94,
+            58,
+            123,
+            39,
+            102,
+            83,
+            79,
+            136
+          ]
+        },
+        "torso": {
+          "direct": 1528,
+          "learned": {
+            "accepted_correct": 1156,
+            "answered": 1418,
+            "correct": 1528,
+            "features": 2280,
+            "n": 2280
+          },
+          "people": {
+            "5": {
+              "direct": 733,
+              "learned": 733,
+              "n": 1140
+            },
+            "6": {
+              "direct": 795,
+              "learned": 795,
+              "n": 1140
+            }
+          },
+          "shuffled_correct": []
+        }
+      }
+    }
+  ],
+  "protocol": "research/GROUNDING_PROTOCOL.md",
+  "schema": "tfcd.folds.v1",
+  "source": "f42ad7744ecf14151c9fa3a86dfb5b24de9d7cb7ffe956ef5de242983459c77e",
+  "summary": {
+    "full": {
+      "accepted_correct": 4599,
+      "answered": 5272,
+      "correct": 6346,
+      "features": 27360,
+      "n": 9120
+    },
+    "orders": {
+      "arm-leg-torso": {
+        "accepted_correct": 4668,
+        "answered": 6370,
+        "correct": 5903,
+        "features": 18333,
+        "n": 9120
+      },
+      "arm-torso-leg": {
+        "accepted_correct": 4792,
+        "answered": 6534,
+        "correct": 5936,
+        "features": 17424,
+        "n": 9120
+      },
+      "leg-arm-torso": {
+        "accepted_correct": 5050,
+        "answered": 6495,
+        "correct": 6208,
+        "features": 16772,
+        "n": 9120
+      },
+      "leg-torso-arm": {
+        "accepted_correct": 5320,
+        "answered": 6765,
+        "correct": 6230,
+        "features": 15825,
+        "n": 9120
+      },
+      "torso-arm-leg": {
+        "accepted_correct": 5501,
+        "answered": 7035,
+        "correct": 6359,
+        "features": 14442,
+        "n": 9120
+      },
+      "torso-leg-arm": {
+        "accepted_correct": 5548,
+        "answered": 7067,
+        "correct": 6361,
+        "features": 14320,
+        "n": 9120
+      }
+    },
+    "single": {
+      "arm": {
+        "direct": 2257,
+        "improved_subjects": 8,
+        "learned": {
+          "accepted_correct": 2565,
+          "answered": 3811,
+          "correct": 4539,
+          "features": 9120,
+          "n": 9120
+        },
+        "shuffled": [
+          458,
+          654,
+          363,
+          549,
+          555,
+          440,
+          371,
+          301,
+          461,
+          408
+        ]
+      },
+      "leg": {
+        "direct": 657,
+        "improved_subjects": 8,
+        "learned": {
+          "accepted_correct": 3964,
+          "answered": 4977,
+          "correct": 5700,
+          "features": 9120,
+          "n": 9120
+        },
+        "shuffled": [
+          482,
+          526,
+          475,
+          542,
+          645,
+          469,
+          459,
+          439,
+          445,
+          426
+        ]
+      },
+      "torso": {
+        "direct": 6214,
+        "improved_subjects": 0,
+        "learned": {
+          "accepted_correct": 4936,
+          "answered": 6208,
+          "correct": 6214,
+          "features": 9120,
+          "n": 9120
+        },
+        "shuffled": []
+      }
+    }
+  }
+}

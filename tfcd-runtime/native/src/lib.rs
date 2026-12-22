@@ -4,9 +4,11 @@
 
 pub mod abi;
 mod actor;
+mod checkpoint;
 pub mod control;
 mod dispatch;
 pub mod exchange;
+mod guard;
 mod lane;
 pub mod motor;
 mod sleep;

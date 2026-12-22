@@ -38,7 +38,8 @@ def qualify(t: Trace, replay: dict[str, int]) -> dict[str, bool]:
         no_mixed=s["mixed"] == 0,
         no_starvation=s["missed_completed_before_entry"] == 0,
         safe=s["expired_at_return"] == 0,
-        full_load=summary["s2"]["cpu_fraction"] >= 0.90 and m["replayed"] > 0,
+        valid_cpu_clock=summary["s2"]["raw_recorded"] and summary["s2"]["cpu_clocks_consistent"],
+        full_load=summary["s2"]["load_qualified"] and m["replayed"] > 0,
     )
 
 
@@ -102,7 +103,7 @@ def main(argv: list[str] | None = None) -> int:
     except OSError as exc:
         parser.error(str(exc))
     doc: dict[str, Any] = dict(
-        schema="tfcd.sw.v1",
+        schema="tfcd.sw.v2",
         status="FAILED",
         G3a=False,
         G3b=None,

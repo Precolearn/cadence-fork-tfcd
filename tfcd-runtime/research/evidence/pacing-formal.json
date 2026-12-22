@@ -1,0 +1,20 @@
+{
+  "axioms": {
+    "TFCD.largeWake": "propext, Quot.sound",
+    "TFCD.noEarly": "propext, Classical.choice, Quot.sound",
+    "TFCD.positiveDelay": "propext, Classical.choice, Quot.sound",
+    "TFCD.shrinkWake": "propext, Quot.sound",
+    "TFCD.wakeBound": "propext, Quot.sound"
+  },
+  "cases": 320,
+  "checked_sha256": "0b6242ca8d0b9989869cf2a0a2f6f8eca91517a319af0ab37a5ccda7a51f0457",
+  "exact_equalities_and_inequalities": 8,
+  "files": {
+    "src/tfcd/pacing.py": "afa516677724296d7002279b44bb5f2c6bd9bb2147462b2125e6df8363dda311"
+  },
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.pacing-proof.v1",
+  "scope": "Integer request sizes, stopping condition and bounds conditional on a given raw clock ratio and explicit extra scheduling delay. No proof of Linux wake latency, physical clock rate or hard deadlines.",
+  "source_sha256": "17af4c418e9c5b6db6393fce80a155f47509463b08d16262614f20166b37ef0d"
+}

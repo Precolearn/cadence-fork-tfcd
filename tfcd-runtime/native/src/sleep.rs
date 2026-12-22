@@ -19,6 +19,7 @@ pub struct Update {
 }
 
 pub(crate) struct Teacher {
+    pub(crate) guard: crate::guard::Guard,
     writer: Writer,
     view: Snapshot,
     group: u64,
@@ -35,7 +36,16 @@ pub(crate) struct Teacher {
 }
 
 impl Teacher {
+    pub(crate) fn enable_filter(&mut self) -> bool {
+        if self.seen != 0 || self.ready || self.guard.enabled {
+            return false;
+        }
+        self.guard.enabled = true;
+        true
+    }
+
     pub const NEW: Self = Self {
+        guard: crate::guard::Guard::OFF,
         writer: Writer::new(),
         view: Snapshot::ZERO,
         group: u64::MAX,
@@ -52,6 +62,10 @@ impl Teacher {
     };
 
     fn reset(&mut self, model: &Model, group: u64) {
+        if self.guard.enabled {
+            self.guard = crate::guard::Guard::OFF;
+            self.guard.enabled = true;
+        }
         self.group = group;
         self.view.weights = model.weights;
         self.view.readout.fill([[0.; 16]; 2]);
@@ -178,10 +192,18 @@ impl Teacher {
         if self.group != e.group {
             self.reset(model, e.group);
         }
-        let Some((extent, loss)) = self.lesson(model, e, false) else {
+        if e.action >= 2 || e.context >= 8 || e.reward > 1 {
+            return -4;
+        }
+        let accepted = self.guard.admit(&e);
+        let Some((extent, loss)) = (if accepted {
+            self.lesson(model, e, false)
+        } else {
+            Some((0., 0.))
+        }) else {
             return -4;
         };
-        if e.reward != 0 {
+        if accepted && e.reward != 0 {
             self.replay[self.next] = e;
             self.next = (self.next + 1) % 64;
             self.length = (self.length + 1).min(64);
@@ -200,7 +222,7 @@ impl Teacher {
             release_ns: e.release,
             digest: self.view.checksum,
             updates: self.trained,
-            changed: u64::from(e.reward != 0),
+            changed: u64::from(accepted && e.reward != 0),
             extent,
             gram_loss: loss,
         };
@@ -220,5 +242,60 @@ impl Teacher {
             }
         }
         0
+    }
+}
+
+impl Teacher {
+    pub(crate) fn transfer(
+        &mut self,
+        w: &mut crate::checkpoint::Wire<'_>,
+        tick: u64,
+        contexts: usize,
+        serial: u64,
+        release: u64,
+    ) -> Option<()> {
+        if self.ready {
+            return None;
+        }
+        w.number(&mut self.group, 0)?;
+        w.number(&mut self.seen, tick - 1)?;
+        w.number(&mut self.serial, self.seen)?;
+        if self.seen != tick - 1 || self.serial != serial {
+            return None;
+        }
+        self.view.coefficients(w)?;
+        w.number(&mut self.length, 64)?;
+        w.number(&mut self.cursor, 63)?;
+        w.number(&mut self.next, 63)?;
+        w.word(&mut self.trained)?;
+        if self.cursor >= self.length.max(1) || (self.length < 64 && self.next != self.length) {
+            return None;
+        }
+        for (i, e) in self.replay.iter_mut().enumerate() {
+            w.number(&mut e.tick, tick - 2)?;
+            w.number(&mut e.release, release - 1)?;
+            w.number(&mut e.group, 0)?;
+            w.finite(&mut e.x, 128.)?;
+            w.number(&mut e.action, 1)?;
+            w.number(&mut e.reward, 1)?;
+            w.number(&mut e.context, (contexts - 1) as u64)?;
+            if (i < self.length) != (e.reward == 1) || (e.reward == 1 && e.release == 0) {
+                return None;
+            }
+        }
+        for row in self.prototypes.iter_mut().flatten() {
+            w.finite(row, 1.0000001)?;
+        }
+        for count in self.counts.iter_mut().flatten() {
+            w.number(count, self.trained)?;
+        }
+        Some(())
+    }
+
+    pub(crate) fn bootstrap(&mut self, lane: &Lane, snapshot: &Snapshot) {
+        // Both owners are quiescent, with a fresh mailbox and endpoint tokens.
+        unsafe {
+            self.writer.publish(&lane.snapshots, snapshot);
+        }
     }
 }

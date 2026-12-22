@@ -1,13 +1,36 @@
 include tfcd_hw_certify tfcd_sw_certify LICENSE README.md
 recursive-include tools *.sh
+recursive-include tools *.ps1
+recursive-include tools *.py
+recursive-include tools *.mjs
+include tools/doors-requirements.txt
+recursive-include tools/rta *.rs Cargo.toml Cargo.lock
+recursive-include formal *.lean
+recursive-include research *.md
+recursive-include research/evidence *.json
+include research/EVIDENCE.sha256
+include research/vision-seal.json
+recursive-include src/tfcd/lab_ui *.html *.css *.js
 recursive-include config *.toml *.jsonl
 recursive-include service *.service
 recursive-include docs *.md
 recursive-include native *.c *.h *.rs Cargo.toml Cargo.lock
 recursive-include agency *.h *.rs Cargo.toml Cargo.lock
+recursive-include sensor *.c *.h *.rs Cargo.toml Cargo.lock
+recursive-include codec *.c *.h *.rs Cargo.toml Cargo.lock
+recursive-include order *.c *.h *.rs Cargo.toml Cargo.lock
+recursive-include edge *.c *.h *.rs *.ld Cargo.toml Cargo.lock
+recursive-include brief *.c *.h *.rs *.ld Cargo.toml Cargo.lock
 recursive-include tests *.py
+recursive-include examples *.py *.md *.jsonl
 recursive-include src/tfcd/data *.bin *.npz *.json
 prune native/target
 prune agency/target
+prune sensor/target
+prune codec/target
+prune order/target
+prune edge/target
+prune brief/target
+prune tools/rta/target
 prune src/tfcd/bin
 global-exclude *.so *.pyc

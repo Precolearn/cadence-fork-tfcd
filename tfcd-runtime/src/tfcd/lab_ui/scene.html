@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>場景學習 · TFCD</title>
+    <link rel="stylesheet" href="/life.css" />
+    <link rel="stylesheet" href="/scene.css" />
+    <script defer src="/scene.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell row">
+        <a href="/home.html" class="back" aria-label="回到自主學習">
+          <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true">
+            <path d="m18 3 13 8v14l-13 8-13-8V11zm0 30V19L5 11m13 8 13-8" />
+            <circle cx="5" cy="11" r="2.8" />
+            <circle cx="31" cy="11" r="2.8" />
+            <circle cx="18" cy="33" r="2.8" /></svg
+          >TFCD<span>本機研究版</span>
+        </a>
+        <nav aria-label="其他操作">
+          <a href="/home.html">自主學習</a><a href="/listen.html">感測與預測</a
+          ><a href="#dictionary">詞義紀錄</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="title row">
+        <div>
+          <h1>場景學習</h1>
+          <p>從示範學比較，從試走學先後，再用兩種關係查記憶。</p>
+        </div>
+        <div class="totals" aria-label="學習進度">
+          <div><b id="seen">—</b>自選示範</div>
+          <div><b id="vocab">—</b>看過的詞</div>
+          <div><b id="memorySize">—</b>模型位元組</div>
+        </div>
+      </div>
+      <div class="modes" role="group" aria-label="選擇練習">
+        <button id="modeLearn" aria-pressed="true">自選示範</button>
+        <button id="modeTry" aria-pressed="false">新句試走</button>
+        <button id="modeOrder" aria-pressed="false">先後順序</button>
+        <button id="modeFind" aria-pressed="false">查感測記憶</button>
+      </div>
+      <div id="error" role="alert" hidden>
+        <span id="issue"></span><button id="refresh">重新讀取</button>
+      </div>
+      <div class="workspace" id="work" aria-busy="true">
+        <section class="gridPanel" aria-label="模擬場景">
+          <div class="row gridHead">
+            <h2 id="sceneTitle">載入場景</h2>
+            <span id="sourceTag">6 × 6</span>
+          </div>
+          <div id="diagram" role="group" aria-label="格子的座標由左至右 A 至 F，從上到下 1 至 6"></div>
+          <div class="gridFoot">
+            <span><i class="arrow" aria-hidden="true"></i>位置和朝向</span>
+            <span><i class="ring" aria-hidden="true"></i><span id="focusLabel">候選物件</span></span>
+            <span id="coordinates"></span>
+          </div>
+          <p id="objectInfo">在物件上按一下可查看特徵。</p>
+        </section>
+        <section class="desk">
+          <div id="waiting" role="status">正在讀取本機記憶…</div>
+          <div id="learnPanel" hidden>
+            <div class="eyebrow" id="nextTitle">下一個問題</div>
+            <h2 id="lessonTitle">想請老師示範這句</h2>
+            <p class="command" id="request" lang="en"></p>
+            <p id="principle"></p>
+            <div class="cost">
+              <div class="row"><span id="fraction"></span><span id="estimate"></span></div>
+              <progress id="meter" value="0" max="384" aria-label="已請教的題數"></progress>
+            </div>
+            <div class="controls">
+              <button id="many" class="primary">自選 32 例</button><button id="single">請教這一例</button>
+            </div>
+            <p class="note" id="studyHint">連學後會切到一個沒教過的句子。每次只取選中題目的示範動作。</p>
+            <div class="break">
+              <h3>為了回答問題，還需要學什麼？</h3>
+              <p class="note">
+                給它兩個事件描述。它會先找缺少的詞，再挑選有用的示範和房間。學過的部分會沿用。
+              </p>
+              <button id="bringGoal">用兩段記憶出題</button>
+            </div>
+            <div id="latest" class="break" hidden>
+              <h3>上一次請教</h3>
+              <p lang="en" id="lastWords"></p>
+              <p class="note" id="lastActions"></p>
+            </div>
+          </div>
+          <div id="tryPanel" hidden>
+            <div class="row">
+              <span class="eyebrow" id="exerciseNumber">練習</span>
+              <div class="controls compact">
+                <button id="prev" aria-label="上一題">←</button>
+                <button id="next" aria-label="下一題">→</button>
+              </div>
+            </div>
+            <h2 class="command" lang="en" id="sentence"></h2>
+            <p id="verdict"></p>
+            <ol id="reason"></ol>
+            <div class="controls">
+              <button id="run" class="primary">試走並核對</button>
+              <button id="extra">再學 8 例</button>
+            </div>
+            <div class="playback" id="playback" hidden>
+              <div class="row"><button id="pause">暫停</button><span id="step"></span></div>
+              <input id="stepper" type="range" min="0" max="1" value="0" aria-label="檢視每一個動作" />
+            </div>
+            <div class="feedback" id="result" role="status" hidden></div>
+            <p class="note">
+              只在格子裡模擬。這 24 句取自開發資料，沒有出現在 384 個示範中。每一步都相同才算通過。
+            </p>
+          </div>
+          <div id="orderPanel" hidden>
+            <div role="group" aria-label="順序學習環境" class="orbit">
+              <button id="basicPath" aria-pressed="true">固定練習</button>
+              <button id="changePath" aria-pressed="false">環境變動</button>
+            </div>
+            <div class="row">
+              <span class="eyebrow" id="roomHeading">局部視野</span>
+              <span id="roomScore"></span>
+            </div>
+            <h2 id="roomWords" class="command" lang="en"></h2>
+            <p id="roomResult" role="status"></p>
+            <div id="roomTrack" class="playback" hidden>
+              <div class="row"><button id="roomPlay">重播</button><span id="roomStep"></span></div>
+              <input
+                type="range"
+                id="roomFrame"
+                min="0"
+                max="1"
+                value="0"
+                aria-label="查看每一步與當時已看見的格子"
+              />
+            </div>
+            <div class="controls" id="fixedButtons">
+              <button id="roomMany" class="primary">試走 32 次</button>
+              <button id="roomNext">只試一次</button>
+              <button id="roomCheck">凍結測試</button>
+            </div>
+            <div id="changingButtons" hidden>
+              <div class="controls">
+                <button id="seekChange" class="primary">找下一個穩定解釋</button>
+                <button id="seekPrediction">試到能預測</button>
+                <button id="takeOne">試一回合</button>
+              </div>
+              <p class="note">一次最多 64 回合。它看不到規則何時改變，也不知道哪次成敗回報有誤。</p>
+              <div id="recentSteps" hidden>
+                <div class="row">
+                  <label for="turns">回看試走</label
+                  ><select id="turns"></select>
+                </div>
+                <section class="journeyCard" aria-label="試走依據">
+                  <b id="whyAct"></b>
+                  <p id="thisFeedback"></p>
+                  <details>
+                    <summary>為何從四句裡選這一句？</summary>
+                    <p class="note" id="whyQuestion"></p>
+                    <ol id="offered"></ol>
+                  </details>
+                </section>
+                <div class="performance">
+                  <div><span>依預測走對</span><b id="realHits"></b></div>
+                  <div><span>後續解釋吻合</span><b id="selfCheck"></b></div>
+                  <div><span>暫不用預測</span><b id="onHold"></b></div>
+                </div>
+                <p class="note" id="trustScore"></p>
+              </div>
+            </div>
+            <p class="note" id="roomOffer"></p>
+            <div class="break">
+              <div class="row">
+                <h3 id="worldTitle">還有幾種解釋</h3>
+                <b id="worldCount"></b>
+              </div>
+              <div id="worldCurve" aria-label="每回合剩下的解釋數"></div>
+              <div id="directionList"></div>
+              <div id="doorColors"></div>
+            </div>
+            <div class="row" id="toPair">
+              <button id="roomRecall">用先後查記憶</button>
+              <span class="note" id="orderSize"></span>
+            </div>
+            <p class="note" id="fixedNote">
+              只靠房內看見的門和每次成敗更新。起始假設六個顏色詞各有一個意思，兩種連接詞各有兩個方向。這是本機生成的練習，沒有連接實體裝置。
+            </p>
+            <p class="note" id="changingNote" hidden>
+              兩套練習分開保存。變動環境會改變顏色對應和語序，刻意加入錯報。只有分數最佳和相差一分的解釋一致時，才把這個方向用在查詢上。看過的房間只保留最近
+              24 回合供回放。
+            </p>
+          </div>
+          <div id="findPanel" hidden>
+            <label for="source" class="eyebrow">紀錄來源</label>
+            <select id="source"></select>
+            <p class="note" id="memoryHint"></p>
+            <details id="pairPanel">
+              <summary>依照句意回看兩段記憶</summary>
+              <p id="pairHint" class="note"></p>
+              <form id="pairForm">
+                <div class="row">
+                  <label for="pairCourse">語序依據</label>
+                  <select id="pairCourse">
+                    <option value="basic">固定練習</option>
+                    <option value="changing">環境變動</option>
+                  </select>
+                </div>
+                <div class="row">
+                  <label for="pairPreset">名稱來源</label>
+                  <select id="pairPreset">
+                    <option value="demo">範例指認</option>
+                    <option value="personal">我教的名字</option>
+                  </select>
+                </div>
+                <div class="field sort" id="queryA">
+                  <select id="nameA" aria-label="左側名稱"></select>
+                  <select id="rankA" aria-label="左側間隔">
+                    <option value="big">較長</option>
+                    <option value="small">較短</option>
+                  </select>
+                </div>
+                <div class="field sort">
+                  <select id="joint" aria-label="連接詞" lang="en">
+                    <option value="0">then</option>
+                    <option value="1">after you</option>
+                  </select>
+                  <button type="submit" class="primary" id="orderSeek">依序查找</button>
+                </div>
+                <div class="field sort" id="queryB">
+                  <select id="nameB" aria-label="右側名稱"></select>
+                  <select id="rankB" aria-label="右側間隔">
+                    <option value="small">較短</option>
+                    <option value="big">較長</option>
+                  </select>
+                </div>
+              </form>
+              <div id="pursueBox" hidden>
+                <div class="controls">
+                  <button id="pursue" class="primary">自選練習再查</button>
+                  <button id="verifyOrder">用新房間複查</button>
+                  <button id="deepOrder">進階複查</button>
+                </div>
+                <p class="note">
+                  自選練習會接續舊經驗。複查會另試房間，原進度不動。進階複查還允許前 8
+                  回改一次語序，並有兩段誤報。每次最多借 16 例示範、試走 24 回。結果會存入練習簿。
+                </p>
+                <p id="freshHint" class="note"></p>
+              </div>
+              <div class="feedback" role="status" id="pairAnswer" hidden></div>
+              <p class="note" id="pairInfo"></p>
+              <div class="controls" id="pairGo">
+                <button id="needScene">自選 32 例</button><button id="needDoor">去學先後</button>
+              </div>
+            </details>
+            <div class="facts">
+              <h2 id="eventTitle">選一件物件</h2>
+              <p id="transition"></p>
+            </div>
+            <form id="point">
+              <label for="word">給同形或同色的物件取一個名字</label>
+              <div class="field">
+                <input id="word" placeholder="例如 晨星" maxlength="12" autocomplete="off" required />
+                <button type="submit" class="primary" id="teach">指給它看</button>
+              </div>
+            </form>
+            <p class="note" id="suggestion"></p>
+            <div id="terms"></div>
+            <form id="search">
+              <label for="term">用一個或兩個名字，找符合條件的間隔</label>
+              <div class="field sort">
+                <select id="term" aria-label="選一個教過的名字"></select>
+                <select id="another" aria-label="同時符合另一個名字，可省略"></select>
+              </div>
+              <div class="field sort">
+                <select id="order" aria-label="比較間隔">
+                  <option value="small">較短的間隔</option>
+                  <option value="big">較長的間隔</option>
+                </select>
+                <button class="primary" type="submit" id="seek">找事件</button>
+              </div>
+            </form>
+            <p class="note" id="bands"></p>
+            <div class="feedback" id="found" hidden role="status"></div>
+          </div>
+        </section>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+      <details class="glossary" id="dictionary">
+        <summary>詞義紀錄 <span id="dictCount"></span></summary>
+        <p>依反覆出現的特徵和路線歸納。只看過一次的詞尤其可能有別的解釋。</p>
+        <div id="lexicon"></div>
+      </details>
+      <div class="row footnotes">
+        <p id="privacy"></p>
+        <p>物件示範來自 gSCAN，Laura Ruis 等人。開門房間由本機產生。沒有實體執行權限。</p>
+      </div>
+    </main>
+  </body>
+</html>

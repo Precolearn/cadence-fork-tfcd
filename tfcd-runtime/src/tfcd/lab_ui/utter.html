@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>從示範學語 · TFCD</title>
+    <link rel="stylesheet" href="/utter.css" />
+    <script defer src="/utter.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="page row">
+        <a class="brand" href="/"
+          ><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path d="M10 4 2 12l8 8M2 12h20" />
+          </svg>
+          TFCD <span>感知實驗室</span></a
+        >
+        <nav aria-label="切換實驗">
+          <a href="/home.html">自主學習</a>
+          <a href="/life.html">自主研習</a><a href="/vision.html">看動作學詞</a>
+        </nav>
+      </div>
+    </header>
+    <main class="page">
+      <div class="row intro">
+        <div>
+          <div class="eyebrow"><i></i> 本機記憶　/　模擬環境</div>
+          <h1>從示範學語</h1>
+          <p>看它怎麼拆一句沒學過的話，再換個環境試走。</p>
+        </div>
+        <div class="counts">
+          <div><b id="nStudy">—</b>示範</div>
+          <div><b id="nUnits">—</b>詞</div>
+          <div><b id="nRules">—</b>句型</div>
+        </div>
+      </div>
+      <div id="notice" role="alert" hidden></div>
+      <div class="layout">
+        <section class="meaning" aria-labelledby="title">
+          <div class="row">
+            <h2 id="title">這句怎麼走？</h2>
+            <span id="state" class="tag">讀取中</span>
+          </div>
+          <form id="question" class="inline">
+            <label class="sr" for="phrase">要解讀的短句</label>
+            <input
+              id="phrase"
+              maxlength="32"
+              value="飛魚接流星兩次"
+              autocomplete="off"
+              spellcheck="false"
+              required
+            />
+            <button type="submit" id="ask">查句意</button>
+          </form>
+          <div class="chips" aria-label="試試其他句子" id="chips">
+            <button>飛魚接流星兩次</button><button>小舟兩次接落雨</button><button>流星之前先飛魚</button>
+          </div>
+          <div id="diagram" aria-label="推導步驟"></div>
+          <div class="explain" aria-live="polite"><p id="explanation"></p></div>
+          <details id="proof" hidden>
+            <summary>看推導依據</summary>
+            <div id="proofList"></div>
+          </details>
+        </section>
+        <section class="lesson" aria-labelledby="lessonTitle">
+          <div class="row">
+            <h2 id="lessonTitle">自選教學</h2>
+            <button class="text" id="reload">重新讀取</button>
+          </div>
+          <div id="latest">
+            <small id="stage">想請教的句子</small><strong id="topic">—</strong>
+            <div id="movement"></div>
+          </div>
+          <p id="studyInfo">按「開始學習」，讓它挑問題、看模擬示範，直到讀懂左邊這句或題庫用完。</p>
+          <div class="inline">
+            <button class="primary" id="start" disabled>開始學習</button
+            ><button id="step" disabled>下一步</button>
+          </div>
+          <details>
+            <summary>教學題庫與限制</summary>
+            <p>
+              內建教師示範四個詞、重複、接續與倒序。學習器只看自己選到的句子和實際位移。題庫刻意保留「飛魚接流星兩次」。切到別頁會暫停。
+            </p>
+            <p>
+              每次探索會改變位置。遇到證據不足、額度用完或推演歧義，先停下來。這裡只操作軟體，無法理解任意中文。
+            </p>
+          </details>
+        </section>
+      </div>
+      <section id="practice">
+        <div class="row">
+          <h2>換個環境試走</h2>
+          <span id="readiness"></span>
+        </div>
+        <div class="stage">
+          <div id="map"></div>
+          <div class="panel">
+            <div class="inline world">
+              <label class="sr" for="room">模擬環境</label>
+              <select id="room">
+                <option value="track">環形軌道</option>
+                <option value="gear">分段傳動</option>
+                <option value="tanks">雙槽水位</option>
+              </select>
+              <button id="explore">重新探索</button><button class="primary" id="plan">只做推演</button>
+            </div>
+            <div id="recommend" class="muted"></div>
+            <div class="recap" id="scene" aria-live="polite"></div>
+            <div class="inline" id="approval" hidden>
+              <button class="primary" id="go">確認試走</button><button id="cancel">取消</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="layout bottom">
+        <section id="terms">
+          <h2>從路徑學到的詞和句型</h2>
+          <div id="atoms"></div>
+          <div id="rules"></div>
+          <p id="ties" class="muted"></p>
+        </section>
+        <section id="manual">
+          <h2>我來教這句</h2>
+          <p class="muted">
+            指定想看到的位移。先推演，確認並走完後才會記住。加入個人示範後，內建教師會暫停。
+          </p>
+          <label for="utter">自己的短句</label
+          ><input id="utter" maxlength="32" placeholder="例如　逆風" autocomplete="off" />
+          <div id="arrows" role="group" aria-label="選擇示範位移">
+            <button data-dir="左" aria-label="左">←</button
+            ><button data-dir="上" aria-label="上">↑</button
+            ><button data-dir="下" aria-label="下">↓</button
+            ><button data-dir="右" aria-label="右">→</button><button id="erase">退一格</button>
+          </div>
+          <div id="directions" aria-live="polite">最多 16 步</div>
+          <button id="show">推演示範</button>
+          <div id="borrow" hidden>
+            <label for="old">或選用首頁已走過的路徑</label>
+            <div class="inline">
+              <select id="old"></select
+              ><button id="attach">記住連結</button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section id="archive">
+        <div class="row">
+          <h2>留下的示範</h2>
+          <span class="muted" id="stored"></span>
+        </div>
+        <p class="muted">「暫時拿掉」只重算上方句意，記憶不變。移除示範不會撤銷已走過的步數。</p>
+        <div id="lessons"></div>
+        <details>
+          <summary>試走與偏差紀錄</summary>
+          <div id="trials"></div>
+        </details>
+        <details>
+          <summary>管理這本練習簿</summary>
+          <p>清除示範、試走與本頁學到的句型。其他實驗、模擬器的位置與共用移動紀錄都會保留。</p>
+          <button id="clear" class="danger">清除本頁記憶</button>
+        </details>
+      </section>
+      <footer class="row"><span id="revision"></span><a href="/">回感知實驗室</a></footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "axioms": {
+    "TFCD.fitFull": "propext, Quot.sound",
+    "TFCD.fitLongest": "propext, Quot.sound",
+    "TFCD.fitRepeat": "propext",
+    "TFCD.fitSingle": "propext, Quot.sound",
+    "TFCD.fitTails": "propext, Classical.choice, Quot.sound",
+    "TFCD.intervalInverse": "propext, Classical.choice, Quot.sound",
+    "TFCD.pageFlag": "propext, Classical.choice, Quot.sound",
+    "TFCD.prefixLength": "propext, Quot.sound",
+    "TFCD.sealSmall": "propext, Classical.choice, Quot.sound",
+    "TFCD.suffixOrdinal": "propext, Classical.choice, Quot.sound",
+    "TFCD.writeWord": "propext"
+  },
+  "cases": 236,
+  "checked_sha256": "8c27f7ecef7b98cc389218f89e28b52b575823a3787044ba03b19a756c7d11cb",
+  "exact_equalities_and_inequalities": 333,
+  "files": {
+    "src/tfcd/chronicle.py": "17aa6dab7be8e4312a9a34ad73bf21fc1990743c60a4b0ea13800bcbe3850edc",
+    "src/tfcd/page_codes.py": "ee3b84a4b905b3119fc4df8ebb3bd2eca38682dd004e7d7e9e7e7ff51fcba7f1",
+    "src/tfcd/pages.py": "9fccd73a7dcdaaa0548a16e5abb4b1ee9367040cc874d7aeaa781abf83163ee8"
+  },
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "gaps": 121,
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.pages-proof.v1",
+  "scope": "Natural-number packing, suffix, simultaneous byte and count limits, and exact examples. Neither a proof of the codecs nor a proof of optimal online retention.",
+  "seals": 86,
+  "source_sha256": "cc04b07e4894890a3345fcfc4049c35949428c05ceaa44cee2620433b515f1b1"
+}

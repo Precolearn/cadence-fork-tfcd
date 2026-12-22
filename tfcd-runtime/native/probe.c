@@ -32,6 +32,7 @@ typedef struct {
     _Alignas(64) _Atomic uint64_t ready, stop, epoch, foreground_index, failed;
     _Alignas(64) uint64_t consumed, accepted, replayed, empty, aborted;
     uint64_t work_ns, start, end, cpu_ns, slow_wall, slow_cpu, max_wall, max_cpu;
+    uint64_t raw_start, raw_end;
     uint64_t wall[SLOTS], cpu[SLOTS];
 } Control;
 typedef struct {
@@ -46,6 +47,7 @@ _Static_assert(ATOMIC_LLONG_LOCK_FREE == 2 && ATOMIC_CHAR_LOCK_FREE == 2, "atomi
 static unsigned long groups, each, n, worker, stress, fault, period, tau, fifo, core, train_core;
 static unsigned long park, warm, pull, deadline_ns;
 static uint64_t skipped;
+static uint64_t raw_before, raw_inner_end, raw_after;
 static Control *ctrl;
 static void *lane, *actor, *teacher;
 static TfcdModel *models;
@@ -251,8 +253,9 @@ static void worker_main(void) {
     }
     while (now() < activation && !atomic_load(&ctrl->stop)) {
     }
-    uint64_t cpu0 = cpu_time();
     ctrl->start = now();
+    ctrl->raw_start = ns(CLOCK_MONOTONIC_RAW);
+    uint64_t cpu0 = cpu_time();
     uint64_t steps = 0, expected = activation + period + 25000;
     for (;;) {
         int end = atomic_load_explicit(&ctrl->stop, memory_order_acquire) != 0;
@@ -319,8 +322,9 @@ static void worker_main(void) {
         expected = update.release_ns + 2 * period + 25000;
         steps = 0;
     }
-    ctrl->end = now();
     ctrl->cpu_ns = cpu_time() - cpu0;
+    ctrl->raw_end = ns(CLOCK_MONOTONIC_RAW);
+    ctrl->end = now();
     for (int i = 0; i < RAW_EVENTS; i++)
         perf_end(pm + i);
     save("worker.pmu", pm, sizeof pm);
@@ -394,6 +398,11 @@ static void output_stats(uint64_t start, uint64_t finish, uint64_t cpu, struct r
     ENTRY("bg_start", ctrl->start);
     ENTRY("bg_end", ctrl->end);
     ENTRY("bg_cpu", ctrl->cpu_ns);
+    ENTRY("bg_raw_start", ctrl->raw_start);
+    ENTRY("bg_raw_end", ctrl->raw_end);
+    ENTRY("raw_before", raw_before);
+    ENTRY("raw_inner_end", raw_inner_end);
+    ENTRY("raw_after", raw_after);
     ENTRY("over_wall", ctrl->slow_wall);
     ENTRY("over_cpu", ctrl->slow_cpu);
     ENTRY("max_wall", ctrl->max_wall);
@@ -538,6 +547,9 @@ int main(int argc, char **argv) {
         perf_begin(pm + i, i);
     if (fifo && (pm[0].err || pm[1].err))
         fail("foreground PMU");
+    /* Include the 10 ms startup lead in the upper bound on the stimulus window.
+       S2 cannot begin charging CPU before activation. No per-tick clock conversion. */
+    raw_before = ns(CLOCK_MONOTONIC_RAW);
     uint64_t epoch = now() + 10000000;
     atomic_store(&ctrl->epoch, epoch);
     usage(&a);
@@ -595,7 +607,9 @@ int main(int argc, char **argv) {
             skipped += (issued - due) / period;
     }
     timed = 0;
+    raw_inner_end = ns(CLOCK_MONOTONIC_RAW);
     uint64_t finish = now(), spent = cpu_time() - c0;
+    raw_after = ns(CLOCK_MONOTONIC_RAW);
     usage(&b);
     atomic_store(&ctrl->stop, 1);
     for (int i = 0; i < RAW_EVENTS; i++)

@@ -1,0 +1,347 @@
+{
+  "files": {
+    "src/tfcd/action_trace.py": "f9a14200c05b7d847e0a0cd5889df7c3f952e63ae8fc93a9c3f2603c74c0d76b",
+    "src/tfcd/lesson_store.py": "e94a14cb220598667f822ca87936fae31e03c421efd8be5c2b2a2ab02cbd96d3",
+    "src/tfcd/motor_phrases.py": "fd0b0bf004448f7bae5845235bcb3ec8515709b1226c7f986f4c8a12943afdb8",
+    "src/tfcd/scene_rules.py": "551d12db48e9d11a1716c8dfc8f7a2968056754ce36400d5f29f5a33be4ec312",
+    "src/tfcd/tiles.py": "ce7324260fc655c59c945a72846356eb6f082b90e859dbb2a326b61952bccb43",
+    "tools/grounded_attributes.py": "130b1fb1aebc9c9a5f40fd4363503fc725f5bbbbfec32603fd1afb4656929c23"
+  },
+  "series": {
+    "compositional_splits": {
+      "groups": {
+        "adverb_1": {
+          "identical": 112880,
+          "lag": {
+            "cell": 112763,
+            "declined": 68,
+            "exact": 112763,
+            "total": 112879
+          },
+          "lag_different": 116,
+          "n": 112880,
+          "normal": {
+            "cell": 112880,
+            "declined": 0,
+            "exact": 112880,
+            "total": 112880
+          },
+          "reordered": 112880,
+          "reverse": {
+            "cell": 112880,
+            "declined": 0,
+            "exact": 112880,
+            "total": 112880
+          }
+        },
+        "adverb_2": {
+          "identical": 38582,
+          "lag": {
+            "cell": 38543,
+            "declined": 32,
+            "exact": 38543,
+            "total": 38581
+          },
+          "lag_different": 38,
+          "n": 38582,
+          "normal": {
+            "cell": 38582,
+            "declined": 0,
+            "exact": 38582,
+            "total": 38582
+          },
+          "reordered": 38582,
+          "reverse": {
+            "cell": 38582,
+            "declined": 0,
+            "exact": 38582,
+            "total": 38582
+          }
+        },
+        "contextual": {
+          "identical": 11460,
+          "lag": {
+            "cell": 11444,
+            "declined": 5,
+            "exact": 11425,
+            "total": 11459
+          },
+          "lag_different": 35,
+          "n": 11460,
+          "normal": {
+            "cell": 11460,
+            "declined": 0,
+            "exact": 11460,
+            "total": 11460
+          },
+          "reordered": 11460,
+          "reverse": {
+            "cell": 11460,
+            "declined": 0,
+            "exact": 11460,
+            "total": 11460
+          }
+        },
+        "dev": {
+          "identical": 3716,
+          "lag": {
+            "cell": 358,
+            "declined": 2358,
+            "exact": 56,
+            "total": 3715
+          },
+          "lag_different": 3699,
+          "n": 3716,
+          "normal": {
+            "cell": 3716,
+            "declined": 0,
+            "exact": 3716,
+            "total": 3716
+          },
+          "reordered": 3716,
+          "reverse": {
+            "cell": 3716,
+            "declined": 0,
+            "exact": 3716,
+            "total": 3716
+          }
+        },
+        "situational_1": {
+          "identical": 88642,
+          "lag": {
+            "cell": 88408,
+            "declined": 146,
+            "exact": 88213,
+            "total": 88641
+          },
+          "lag_different": 428,
+          "n": 88642,
+          "normal": {
+            "cell": 88642,
+            "declined": 0,
+            "exact": 88642,
+            "total": 88642
+          },
+          "reordered": 88642,
+          "reverse": {
+            "cell": 88642,
+            "declined": 0,
+            "exact": 88642,
+            "total": 88642
+          }
+        },
+        "situational_2": {
+          "identical": 16808,
+          "lag": {
+            "cell": 16781,
+            "declined": 17,
+            "exact": 16753,
+            "total": 16807
+          },
+          "lag_different": 54,
+          "n": 16808,
+          "normal": {
+            "cell": 16808,
+            "declined": 0,
+            "exact": 16808,
+            "total": 16808
+          },
+          "reordered": 16808,
+          "reverse": {
+            "cell": 16808,
+            "declined": 0,
+            "exact": 16808,
+            "total": 16808
+          }
+        },
+        "test": {
+          "identical": 19282,
+          "lag": {
+            "cell": 1289,
+            "declined": 12296,
+            "exact": 257,
+            "total": 19281
+          },
+          "lag_different": 19220,
+          "n": 19282,
+          "normal": {
+            "cell": 19282,
+            "declined": 0,
+            "exact": 19282,
+            "total": 19282
+          },
+          "reordered": 19282,
+          "reverse": {
+            "cell": 19282,
+            "declined": 0,
+            "exact": 19282,
+            "total": 19282
+          }
+        },
+        "visual": {
+          "identical": 37436,
+          "lag": {
+            "cell": 37411,
+            "declined": 15,
+            "exact": 37372,
+            "total": 37435
+          },
+          "lag_different": 65,
+          "n": 37436,
+          "normal": {
+            "cell": 37436,
+            "declined": 0,
+            "exact": 37436,
+            "total": 37436
+          },
+          "reordered": 37436,
+          "reverse": {
+            "cell": 37436,
+            "declined": 0,
+            "exact": 37436,
+            "total": 37436
+          }
+        },
+        "visual_easier": {
+          "identical": 18718,
+          "lag": {
+            "cell": 18706,
+            "declined": 3,
+            "exact": 18686,
+            "total": 18717
+          },
+          "lag_different": 32,
+          "n": 18718,
+          "normal": {
+            "cell": 18718,
+            "declined": 0,
+            "exact": 18718,
+            "total": 18718
+          },
+          "reordered": 18718,
+          "reverse": {
+            "cell": 18718,
+            "declined": 0,
+            "exact": 18718,
+            "total": 18718
+          }
+        }
+      },
+      "inputs": {
+        "adverb_1.jsonl": "102c9273531c80c8413760414b9cc21eddda7e8ecc5fd403db5c47beaa537e6b",
+        "adverb_2.jsonl": "a77355e48ce81dcf52422e87deb73b040665687cc83824e1bb37e5b27257fda0",
+        "contextual.jsonl": "38d1cfa2b704fb2921ca8fe6df90ba98ac37477b2aa917e814165542d0643ef1",
+        "dev.jsonl": "61b5f60e8c7875d021c18d3e80b2f1bd21c6bb1deec91b3ca996cec424a652d8",
+        "situational_1.jsonl": "510d12e79521d00fff55621be88a9c1c0a1a81a65e93ac478cec062d7034280c",
+        "situational_2.jsonl": "ceb7dcf2f6960aac744ed850585647f830fc9b39eff5d1ba0e87d68bb2c11051",
+        "test.jsonl": "58a9a340b100ad131eb283074a9113c8646d571b0df904485c529fdc769cc9a1",
+        "train.jsonl": "eb3db7626915db58fc1b0284095bee27a4c393edc8d97c0cabc9f3ece2cc1491",
+        "visual.jsonl": "b0eabc8256517917ec9a7aa574078b0a9d2fce391e642926c40ae1709bfdb11e",
+        "visual_easier.jsonl": "b8a26eecb8dd8203778bb058d602404d327565e354da9f786d8fd39791f7f6be"
+      },
+      "outputs": {
+        "adverb_1.jsonl": "ba62ffa627ba0053e7e00a5f244727a7934a3ff3ba199d41b6fae314145f8810",
+        "adverb_2.jsonl": "bb12ff6292405fffccdf9b026d2557847a7131b1e3fe2ffe4a971488744e364b",
+        "contextual.jsonl": "0911650d9089a0662a837df35277cb3b02d6ed9f1a2a6105a01f52cf49e14de9",
+        "dev.jsonl": "9d28ce7d8786229a97beb97dd33b808014cad5d7bfd30ff6e85359573fb39071",
+        "situational_1.jsonl": "d33b125a8a1fce2c76919e4c3772d3c85b60bcbe1d4661b2cd21780628102bfa",
+        "situational_2.jsonl": "75dda7097f26c03caf81cf21111ffcc5ac918f96c082ae7c3f3d3540a797c40b",
+        "state.bin": "a2884443798db8daed6c2df90a47d74fde8ad25f29d6ef16d8c0f936d74270ba",
+        "test.jsonl": "6c88f8d1caf905740819380af51ffd52313c9781e7a2b12aa84f06d35a15ce47",
+        "visual.jsonl": "dd520a8447da6cf9a15693756ec32dd47175158ea5c8a2fce545539833d599a9",
+        "visual_easier.jsonl": "886c38e2d37a3a4cdb624272143b15efaabb0e3ab696e34de0fa15f0805f7383"
+      },
+      "training": 367933
+    },
+    "target_length_split": {
+      "groups": {
+        "dev": {
+          "identical": 1821,
+          "lag": {
+            "cell": 152,
+            "declined": 1131,
+            "exact": 78,
+            "total": 1820
+          },
+          "lag_different": 1787,
+          "n": 1821,
+          "normal": {
+            "cell": 1821,
+            "declined": 0,
+            "exact": 1821,
+            "total": 1821
+          },
+          "reordered": 1821,
+          "reverse": {
+            "cell": 1821,
+            "declined": 0,
+            "exact": 1821,
+            "total": 1821
+          }
+        },
+        "target_lengths": {
+          "identical": 198588,
+          "lag": {
+            "cell": 198453,
+            "declined": 79,
+            "exact": 198453,
+            "total": 198587
+          },
+          "lag_different": 134,
+          "n": 198588,
+          "normal": {
+            "cell": 198588,
+            "declined": 0,
+            "exact": 198588,
+            "total": 198588
+          },
+          "reordered": 198588,
+          "reverse": {
+            "cell": 198588,
+            "declined": 0,
+            "exact": 198588,
+            "total": 198588
+          }
+        },
+        "test": {
+          "identical": 37784,
+          "lag": {
+            "cell": 2919,
+            "declined": 24163,
+            "exact": 1260,
+            "total": 37783
+          },
+          "lag_different": 37365,
+          "n": 37784,
+          "normal": {
+            "cell": 37784,
+            "declined": 0,
+            "exact": 37784,
+            "total": 37784
+          },
+          "reordered": 37784,
+          "reverse": {
+            "cell": 37784,
+            "declined": 0,
+            "exact": 37784,
+            "total": 37784
+          }
+        }
+      },
+      "inputs": {
+        "dev.jsonl": "8a4d78661f7ca88a48cce141fcea036b5af4ca14a48de862d151b77d7ac88694",
+        "target_lengths.jsonl": "f2ea5fe323d1cc8b3107638b74ca7d52c8e74bf102c65b2847f9d89eb6d52d3f",
+        "test.jsonl": "d8509a0e7908ddff1b0d172ab81f28a4d3b82a63b18e20385ab245c8d6d8031a",
+        "train.jsonl": "e172856dba37c0305c2e80db8897d807ee695ef7088ee4a5d4d862f3938dfead"
+      },
+      "outputs": {
+        "dev.jsonl": "6bb5d9f4acdb03ac9757f574af20bef9a6e5530ed6d28fd1a43ade872086299e",
+        "state.bin": "0a36ff99fbc665b91a087bd14ee0baf44cb895ca19a5715242defd9379f95551",
+        "target_lengths.jsonl": "8a2ceae54853b01ed36e68de0059f8c2182ed0f2805c50494e3b60ca9869a4fb",
+        "test.jsonl": "317aeef9da1d9cab61d21fa9a3ac67ce7ba3e4bb5658b3f39ca052580e88ab62"
+      },
+      "training": 180301
+    }
+  },
+  "version": "tfcd.attribute.replay.v1"
+}

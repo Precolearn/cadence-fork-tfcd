@@ -1,0 +1,521 @@
+{
+  "files": {
+    "licenses/gSCAN.txt": "44c48f5a3ef8a5c399bc8df0cc1a6bb4f035b03a86fd3dee241b47efef88af53",
+    "research/GROUNDED_PROTOCOL.md": "03038ca7095af557b87aa265ffc65a07eafd909d11f583d094bf72478548dd13",
+    "research/GROUNDED_RULES.md": "27746ca75d64420d8b76baf5260e50342f9be8a028b2e6067dc9d002781d845f",
+    "research/MEMORY_SCENE_PROTOCOL.md": "50fcfb7f0494eec9a880cbf418084d69e64722256ae73750df5f9190ce4dd25e",
+    "research/SCENE_INQUIRY_PROTOCOL.md": "427af2b20f79db42e1d831f358a7144316f4874fb729be53255bf9d4f6252c97",
+    "src/tfcd/action_trace.py": "f9a14200c05b7d847e0a0cd5889df7c3f952e63ae8fc93a9c3f2603c74c0d76b",
+    "src/tfcd/data/electric.bin": "7a7857efe31ceae45cb721a2aa9666e6d4a09afdda2a901606234ba5ef14998b",
+    "src/tfcd/experience.py": "1aeadf06ad50ef0f5e28ee2c495d9d54e8b3e869619d4996e6c6b653b4125f05",
+    "src/tfcd/intervals.py": "e7855639d0c795a3bc9eaed887617ce65c89f1a439018c821424888da0a89b1f",
+    "src/tfcd/lesson_store.py": "e94a14cb220598667f822ca87936fae31e03c421efd8be5c2b2a2ab02cbd96d3",
+    "src/tfcd/memory_scene.py": "5abc21e0ebb8d23e224972cda2dc47947e80b97481f0bbe0e6b3d52334c638cf",
+    "src/tfcd/motor_phrases.py": "fd0b0bf004448f7bae5845235bcb3ec8515709b1226c7f986f4c8a12943afdb8",
+    "src/tfcd/scene_inquiry.py": "f5ddabef69144f445531562435f6517f51c0aa3eb4baea33e89e76d5eca2cd00",
+    "src/tfcd/scene_rules.py": "551d12db48e9d11a1716c8dfc8f7a2968056754ce36400d5f29f5a33be4ec312",
+    "src/tfcd/tiles.py": "ce7324260fc655c59c945a72846356eb6f082b90e859dbb2a326b61952bccb43",
+    "tests/test_memory_scene.py": "2b9c3abf32caa252b0dc55110dd6b08ef729ce3bc22615f6df5c1be2d731d5ec",
+    "tests/test_scene_inquiry.py": "b531c346bddfea3ac66c8504a41adc75c0766629f09630229d07ac2ac4634b71",
+    "tools/grounded_eval.py": "0531214dbd24bb42cd5df0795a0c1a38ca20c880a82b46fefc0f05c72b82c93a",
+    "tools/grounded_source.py": "37aae4f09b353c14a83d132f037224e372127667ad395ff26978ccb544132353",
+    "tools/memory_scene_eval.py": "b26720497fd2e80119f71f87175cbd3fdafda1c2d48bfd98ff4aa5064683a92a",
+    "tools/scene_inquiry.py": "337da5fb0ff8b1bbbe1ebf542e84e50da049cef87c28ff61124b175769c0d19d"
+  },
+  "model": "118cbe8219ce6631add03de41ad340d9e56f7bdaccf8ad29df817f2e50633b47",
+  "results": {
+    "electric": {
+      "counts": {
+        "boards": 1024,
+        "none": 23880,
+        "one": 3400,
+        "separate_times": 9533,
+        "ties": 9879,
+        "unique": 1753
+      },
+      "known": [
+        50,
+        51,
+        53,
+        61,
+        63,
+        65,
+        67
+      ],
+      "methods": {
+        "blank": {
+          "declined": 1753,
+          "empty_choice": 0,
+          "right": 0,
+          "single_right": 0,
+          "tie_ambiguous": 0,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 9879,
+          "unknown": 1753,
+          "wrong": 0
+        },
+        "changed": {
+          "declined": 1506,
+          "empty_choice": 3282,
+          "right": 0,
+          "single_right": 0,
+          "tie_ambiguous": 2066,
+          "tie_choice": 1072,
+          "tie_other": 6741,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 247
+        },
+        "fixed": {
+          "declined": 1375,
+          "empty_choice": 0,
+          "right": 259,
+          "single_right": 106,
+          "tie_ambiguous": 57,
+          "tie_choice": 374,
+          "tie_other": 9448,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 119
+        },
+        "one": {
+          "declined": 1753,
+          "empty_choice": 0,
+          "right": 0,
+          "single_right": 0,
+          "tie_ambiguous": 0,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 9879,
+          "unknown": 1753,
+          "wrong": 0
+        },
+        "retaught": {
+          "declined": 0,
+          "empty_choice": 0,
+          "right": 1753,
+          "single_right": 3400,
+          "tie_ambiguous": 9879,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 0
+        },
+        "reuse": {
+          "declined": 0,
+          "empty_choice": 0,
+          "right": 1753,
+          "single_right": 3400,
+          "tie_ambiguous": 9879,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 0
+        }
+      },
+      "outputs": "365761e4b669e2f221bc672378666a3a4baea5ed12b953f5dd6cccdb680b08bc",
+      "pointers": {
+        "50": [
+          694,
+          1959
+        ],
+        "51": [
+          0,
+          1
+        ],
+        "53": [
+          23,
+          48
+        ],
+        "61": [
+          5,
+          258
+        ],
+        "63": [
+          1,
+          23
+        ],
+        "65": [
+          0,
+          51
+        ],
+        "67": [
+          6,
+          48
+        ]
+      }
+    },
+    "motion": {
+      "counts": {
+        "boards": 121,
+        "none": 2142,
+        "one": 892,
+        "separate_times": 385,
+        "ties": 610,
+        "unique": 954
+      },
+      "known": [
+        50,
+        51,
+        53,
+        61,
+        63,
+        65,
+        67
+      ],
+      "methods": {
+        "blank": {
+          "declined": 954,
+          "empty_choice": 0,
+          "right": 0,
+          "single_right": 0,
+          "tie_ambiguous": 0,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 610,
+          "unknown": 954,
+          "wrong": 0
+        },
+        "changed": {
+          "declined": 509,
+          "empty_choice": 742,
+          "right": 0,
+          "single_right": 0,
+          "tie_ambiguous": 80,
+          "tie_choice": 287,
+          "tie_other": 243,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 445
+        },
+        "fixed": {
+          "declined": 498,
+          "empty_choice": 0,
+          "right": 277,
+          "single_right": 152,
+          "tie_ambiguous": 181,
+          "tie_choice": 69,
+          "tie_other": 360,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 179
+        },
+        "one": {
+          "declined": 954,
+          "empty_choice": 0,
+          "right": 0,
+          "single_right": 0,
+          "tie_ambiguous": 0,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 610,
+          "unknown": 954,
+          "wrong": 0
+        },
+        "retaught": {
+          "declined": 0,
+          "empty_choice": 0,
+          "right": 954,
+          "single_right": 892,
+          "tie_ambiguous": 610,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 0
+        },
+        "reuse": {
+          "declined": 0,
+          "empty_choice": 0,
+          "right": 954,
+          "single_right": 892,
+          "tie_ambiguous": 610,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 0
+        }
+      },
+      "outputs": "5db998d8246d13b13ff2986adf7b54ebb18b3f7bc38463638c1c35814c49cf9e",
+      "pointers": {
+        "50": [
+          0,
+          8
+        ],
+        "51": [
+          2,
+          3
+        ],
+        "53": [
+          1,
+          5
+        ],
+        "61": [
+          2,
+          5
+        ],
+        "63": [
+          0,
+          4
+        ],
+        "65": [
+          6,
+          20
+        ],
+        "67": [
+          1,
+          3
+        ]
+      }
+    },
+    "pamap": {
+      "counts": {
+        "boards": 92,
+        "none": 1656,
+        "one": 658,
+        "separate_times": 239,
+        "ties": 441,
+        "unique": 741
+      },
+      "known": [
+        50,
+        51,
+        53,
+        61,
+        63,
+        65,
+        67
+      ],
+      "methods": {
+        "blank": {
+          "declined": 741,
+          "empty_choice": 0,
+          "right": 0,
+          "single_right": 0,
+          "tie_ambiguous": 0,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 441,
+          "unknown": 741,
+          "wrong": 0
+        },
+        "changed": {
+          "declined": 414,
+          "empty_choice": 604,
+          "right": 0,
+          "single_right": 0,
+          "tie_ambiguous": 58,
+          "tie_choice": 214,
+          "tie_other": 169,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 327
+        },
+        "fixed": {
+          "declined": 297,
+          "empty_choice": 0,
+          "right": 297,
+          "single_right": 165,
+          "tie_ambiguous": 190,
+          "tie_choice": 35,
+          "tie_other": 216,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 147
+        },
+        "one": {
+          "declined": 741,
+          "empty_choice": 0,
+          "right": 0,
+          "single_right": 0,
+          "tie_ambiguous": 0,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 441,
+          "unknown": 741,
+          "wrong": 0
+        },
+        "retaught": {
+          "declined": 0,
+          "empty_choice": 0,
+          "right": 741,
+          "single_right": 658,
+          "tie_ambiguous": 441,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 0
+        },
+        "reuse": {
+          "declined": 0,
+          "empty_choice": 0,
+          "right": 741,
+          "single_right": 658,
+          "tie_ambiguous": 441,
+          "tie_choice": 0,
+          "tie_other": 0,
+          "tie_unknown": 0,
+          "unknown": 0,
+          "wrong": 0
+        }
+      },
+      "outputs": "8d790897c02b55de8eba72604ae04815a3deed128c41269a80c08c003486d200",
+      "pointers": {
+        "50": [
+          0,
+          8
+        ],
+        "51": [
+          2,
+          3
+        ],
+        "53": [
+          1,
+          5
+        ],
+        "61": [
+          2,
+          5
+        ],
+        "63": [
+          0,
+          4
+        ],
+        "65": [
+          6,
+          20
+        ],
+        "67": [
+          1,
+          3
+        ]
+      }
+    }
+  },
+  "schema": "tfcd.memory.scene.v1",
+  "sources": {
+    "groups": [
+      {
+        "events": 231,
+        "remainder": 6,
+        "subject": "m1",
+        "usable": 230
+      },
+      {
+        "events": 159,
+        "remainder": 6,
+        "subject": "m2",
+        "usable": 158
+      },
+      {
+        "events": 130,
+        "remainder": 1,
+        "subject": "m3",
+        "usable": 129
+      },
+      {
+        "events": 145,
+        "remainder": 0,
+        "subject": "m4",
+        "usable": 144
+      },
+      {
+        "events": 127,
+        "remainder": 6,
+        "subject": "m5",
+        "usable": 126
+      },
+      {
+        "events": 123,
+        "remainder": 2,
+        "subject": "m6",
+        "usable": 122
+      },
+      {
+        "events": 145,
+        "remainder": 0,
+        "subject": "m7",
+        "usable": 144
+      },
+      {
+        "events": 184,
+        "remainder": 7,
+        "subject": "m8",
+        "usable": 183
+      },
+      {
+        "events": 174,
+        "remainder": 5,
+        "subject": "m9",
+        "usable": 173
+      },
+      {
+        "events": 102,
+        "remainder": 5,
+        "subject": "m10",
+        "usable": 101
+      },
+      {
+        "events": 374,
+        "remainder": 3,
+        "subject": "p1",
+        "usable": 131
+      },
+      {
+        "events": 390,
+        "remainder": 5,
+        "subject": "p2",
+        "usable": 109
+      },
+      {
+        "events": 234,
+        "remainder": 6,
+        "subject": "p3",
+        "usable": 94
+      },
+      {
+        "events": 293,
+        "remainder": 6,
+        "subject": "p4",
+        "usable": 94
+      },
+      {
+        "events": 387,
+        "remainder": 0,
+        "subject": "p5",
+        "usable": 104
+      },
+      {
+        "events": 389,
+        "remainder": 2,
+        "subject": "p6",
+        "usable": 106
+      },
+      {
+        "events": 275,
+        "remainder": 2,
+        "subject": "p7",
+        "usable": 50
+      },
+      {
+        "events": 337,
+        "remainder": 0,
+        "subject": "p8",
+        "usable": 72
+      },
+      {
+        "events": 6,
+        "remainder": 1,
+        "subject": "p9",
+        "usable": 1
+      }
+    ],
+    "meter": "7a7857efe31ceae45cb721a2aa9666e6d4a09afdda2a901606234ba5ef14998b",
+    "record": "e1c213f115a7492a51aa0a121da0a5a1756db48802f3bc43f39579c134e579f1"
+  }
+}

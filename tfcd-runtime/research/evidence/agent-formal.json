@@ -1,0 +1,27 @@
+{
+  "axioms": {
+    "TFCD.batchInvariant": "propext, Quot.sound",
+    "TFCD.batchReplay": "propext, Quot.sound",
+    "TFCD.eventSaved": "propext",
+    "TFCD.imuAccumulate": "propext, Classical.choice, Quot.sound",
+    "TFCD.imuComplete": "propext, Classical.choice, Quot.sound",
+    "TFCD.imuSafe": "propext, Classical.choice, Quot.sound",
+    "TFCD.waitBound": "propext, Quot.sound"
+  },
+  "cases": 7320,
+  "checked_sha256": "1653913844a38c9163de9072e4493950d859ce372ad92ff955cd22433fed4538",
+  "exact_equalities_and_inequalities": 120,
+  "files": {
+    "sensor/src/lib.rs": "7f818c7a846f25e6cb6ab83a06b24039d9913f5a3437977b5a571ffbb84659b7",
+    "sensor/tfcd_imu.h": "7c10a6ea37891b61a09a8de3bae4263cb904198fe0fd1c2251b0ffc9a32e0b0b",
+    "src/tfcd/agent.py": "01961b33553f34ec563df4ab743b8a1526a1f7b0ec59a46e10f49e369aeb0641",
+    "src/tfcd/imu.py": "1468effbd5d8c8216766fd4ea8224573de29c5944bb4214b39a5354e666ffdb6"
+  },
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "groups": 120,
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "periods": 60,
+  "schema": "tfcd.agent-proof.v1",
+  "scope": "Integer bounds for a checked site, packet length, service decisions and replay of the deterministic fold from the actual durable prefix. Successful atomic writes only. No refinement theorem for the code, foreign calls, sender retention, filesystem or power.",
+  "source_sha256": "815770dd3d42293c7f30e5647234ed121f629a3fe3127d53771bb4c6ba745ec9"
+}

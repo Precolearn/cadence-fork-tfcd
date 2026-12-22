@@ -1,0 +1,290 @@
+.tools,
+.controls,
+.meter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.tools {
+  color: var(--sub);
+  font-size: 14px;
+}
+.tools strong {
+  font: 650 23px/1.4 var(--mono);
+  color: var(--ink);
+}
+.tools button {
+  font-size: 15px;
+}
+.controls {
+  flex-wrap: wrap;
+}
+.controls button,
+.controls select {
+  font-size: 15px;
+}
+#picked {
+  flex: 1 1 120px;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--sub);
+}
+.meter {
+  margin: 13px 0 8px;
+}
+.meter progress {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  height: 7px;
+}
+.meter span {
+  font: 14px var(--mono);
+  color: var(--sub);
+}
+.inputs {
+  padding-bottom: 6px;
+}
+#format {
+  font-size: 14px;
+}
+#format p {
+  margin-bottom: 10px;
+  max-width: 85ch;
+}
+#format summary {
+  padding: 9px 0 12px;
+}
+#format pre {
+  font-size: 14px;
+  overflow: auto;
+  padding: 13px;
+  border-radius: 8px;
+  background: var(--paper);
+}
+.practice {
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+#alert {
+  color: #842d22;
+  background: #ffefdf;
+  border-left: 4px solid #bb5838;
+  margin-bottom: 14px;
+  padding: 10px 16px;
+}
+.signals {
+  min-height: 355px;
+  gap: 16px;
+}
+#strength {
+  color: #a3d9cd;
+  font-size: 14px;
+}
+#forecast {
+  color: #fcfffc;
+  font-size: clamp(20px, 2.2vw, 27px);
+  font-weight: 650;
+  line-height: 1.5;
+}
+#explain {
+  margin-top: 6px;
+  max-width: 72ch;
+  color: #c5e1d8;
+}
+.signals .footnote {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #bad6cb;
+}
+.chart {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 6px;
+  padding-left: 47px;
+  position: relative;
+}
+.chart span {
+  display: grid;
+  gap: 6px;
+}
+.chart i {
+  height: 18px;
+  background: #295152;
+  border-radius: 3px;
+}
+.chart .joint {
+  margin-left: 5px;
+}
+.chart .lit {
+  background: #6ce0af;
+}
+.chart i:nth-child(2).lit {
+  background: #f0bc68;
+}
+.chart i:nth-child(3).lit {
+  background: #89c4f7;
+}
+.chart b {
+  font-size: 13px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 66px;
+  display: grid;
+  line-height: 18px;
+  gap: 6px;
+  font-weight: 500;
+  color: #e0efe5;
+}
+.chart .current {
+  outline: 1px solid #ccece1;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+.labels {
+  font-size: 14px;
+  color: #d4eee6;
+}
+.lesson {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.lesson #budget {
+  margin-top: auto;
+}
+#levels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+#levels span {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  padding: 8px 10px;
+  background: #f3f6f3;
+  border-radius: 9px;
+  color: var(--sub);
+}
+#levels b {
+  color: var(--green);
+  font: 600 16px/1.4 var(--mono);
+}
+#answer label {
+  display: block;
+  margin-bottom: 6px;
+}
+#answer .across,
+#talk,
+.labels {
+  gap: 7px;
+}
+#answer input,
+#answer button {
+  font-size: 15px;
+  padding: 9px 11px;
+}
+#evidence summary {
+  padding: 3px 0;
+}
+#evidence p {
+  margin-top: 6px;
+  font-size: 15px;
+}
+#forget form,
+#confirmWord {
+  margin-bottom: 20px;
+}
+#forget #remove,
+#wipe {
+  color: #99251f;
+  border-color: #b26555;
+}
+@media (max-width: 880px) {
+  .controls #picked {
+    flex-basis: calc(100% - 180px);
+  }
+  .controls select,
+  .controls #run {
+    flex: 1;
+  }
+  .tools {
+    flex-wrap: wrap;
+  }
+  .title {
+    flex-wrap: wrap;
+  }
+  .signals {
+    min-height: auto;
+  }
+}
+@media (max-width: 560px) {
+  .wrap {
+    width: calc(100% - 24px);
+  }
+  .controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+  .controls select {
+    max-width: 100%;
+    padding: 8px 5px;
+  }
+  .controls button,
+  .controls select {
+    font-size: 14px;
+  }
+  .tools {
+    gap: 8px;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 13px;
+  }
+  .tools strong {
+    font-size: 17px;
+  }
+  .tools button {
+    padding: 7px 10px;
+  }
+  #run {
+    grid-column: 1/-1;
+  }
+  .chart {
+    padding-left: 36px;
+    gap: 4px;
+  }
+  .chart span {
+    gap: 6px;
+  }
+  .chart .joint {
+    margin-left: 2px;
+  }
+  .lesson {
+    gap: 9px;
+  }
+  #levels span {
+    font-size: 13px;
+    padding: 7px 6px;
+  }
+  #answer input {
+    padding: 6px 8px;
+  }
+  #feedback {
+    font-size: 14px;
+  }
+  #format {
+    font-size: 14px;
+  }
+  #branch {
+    white-space: nowrap;
+  }
+  #erase {
+    flex-wrap: wrap;
+  }
+}

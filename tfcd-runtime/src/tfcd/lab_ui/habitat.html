@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="token" content="__NONCE__">
+<title>自主棲地 · TFCD 感知實驗室</title>
+<link rel="stylesheet" href="/habitat.css">
+<script defer src="/habitat.js"></script>
+</head>
+<body>
+<header><div class="shell head"><a href="/" class="brand">← TFCD <span>感知實驗室</span></a><span class="safe"><i></i>本機模擬 · 無實體動作</span></div></header>
+<main class="shell">
+<div class="heading">
+<div><p class="tag">11 &nbsp; / &nbsp; HABITAT</p><h1>自主棲地</h1></div>
+<div class="controls">
+<button class="primary" id="play" disabled>開始探索</button>
+<button id="one" disabled>走一回</button>
+<label>間隔<select id="pace" aria-label="探索間隔"><option value="1800">1.8 秒</option><option value="500">0.5 秒</option><option value="4000">4 秒</option></select></label>
+</div>
+</div>
+<div id="error" role="alert" hidden><span id="problem"></span> <button id="refresh">重新讀取</button></div>
+<div class="grid">
+<section class="terrain" aria-label="探索地圖">
+<div class="readout">
+<div><p id="moment">準備出發</p><h2 id="world">環形軌道</h2></div>
+<div class="energy"><label for="resource"><span id="when">模擬儲量</span> <b id="fuel">—</b></label><progress id="resource" max="64" value="32"></progress></div>
+</div>
+<svg id="island" viewBox="0 0 600 355" aria-label="五乘五棲地，等待探索" role="img">
+<defs>
+<linearGradient id="plate" x2=".35" y2="1"><stop stop-color="#396c66"/><stop offset="1" stop-color="#1a4846"/></linearGradient>
+<linearGradient id="petBody" x2=".15" y2="1"><stop stop-color="#fffef4"/><stop offset="1" stop-color="#87efc6"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#b2ffd7" stop-opacity=".42"/><stop offset="1" stop-color="#3dfab2" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle r="1" cx="1" cy="1" fill="#57918a" opacity=".31"/></pattern>
+</defs>
+<rect width="600" height="355" fill="url(#dots)"/>
+<g id="shelf"></g><g id="lines"></g><g id="stations"></g>
+<g id="sprout" transform="translate(300 179)">
+<ellipse cy="4" rx="26" ry="9" fill="#0e2523" opacity=".75"/>
+<circle cy="-20" r="58" fill="url(#glow)"/>
+<g class="breathe">
+<path d="M-1-32Q-1-50 13-53" stroke="#d8ffb9" stroke-width="3" fill="none"/>
+<path d="M4-46Q8-61 24-56Q23-44 4-46Z" fill="#cef291"/>
+<path d="M-1-43Q-14-41-18-54Q-3-56-1-43Z" fill="#63dcad"/>
+<path d="M-26-15Q-24-37 0-37Q24-37 26-15L26-10Q23 4 0 4Q-24 3-26-10Z" fill="url(#petBody)" stroke="#c7ffdb" stroke-width="1.6"/>
+<rect x="-19" y="-27" width="38" height="23" rx="11" fill="#102e31"/>
+<g fill="#95ffda"><rect x="-11" y="-21" width="5" height="10" rx="2.5"/><rect x="6" y="-21" width="5" height="10" rx="2.5"/></g>
+</g></g>
+</svg>
+<div class="legend"><span><i></i>實際走過</span><span><i></i>另一條路</span><span id="steps">尚未移動</span></div>
+<div class="notice"><strong id="motion">暫停中</strong><span id="narration" role="status">準備讀取記憶。</span></div>
+</section>
+<section class="paper thinking" aria-labelledby="think">
+<div class="row"><h2 id="think">選擇的依據</h2><span class="pill" id="cause">待觀察</span></div>
+<div id="intro">
+<p>讓它自己找路、選訊號、領補給。它只知道走了幾步和抵達後拿到多少點，要從回饋推測補給條件。</p>
+<ol><li>先學會在目前的環境移動。</li><li>從四對訊號挑一對，去甲站或乙站。</li><li>碰到預測不符，重看證據，必要時重新學。</li></ol>
+<p>每 16 次到站換一種訊號。跑久一點，看看它會不會認出曾經遇過的條件。</p>
+</div>
+<div id="details" hidden>
+<div class="pair">
+<figure><figcaption><b>甲</b><span id="a"></span></figcaption><svg role="img" id="chartA" viewBox="0 0 200 100"></svg></figure>
+<figure><figcaption><b>乙</b><span id="b"></span></figcaption><svg role="img" id="chartB" viewBox="0 0 200 100"></svg></figure>
+</div>
+<p class="quiet" id="scale"></p>
+<p class="label">到站前</p><p id="before"></p>
+<p class="label" id="paid">到站後</p><p id="result"></p>
+<p class="rule" id="hypothesis"></p>
+<details id="associate"><summary>用自己教過的詞再比一次</summary>
+<div class="relate"><select id="word" aria-label="比較詞"></select><button id="compare">比較</button></div>
+<p class="quiet" id="wordAnswer"></p></details>
+</div></section>
+</div>
+<section class="paper timeline" aria-label="近期紀錄">
+<div class="row"><h2>到站紀錄</h2><span class="quiet" id="stats">最近 12 次</span></div>
+<div id="recent" role="group" aria-label="暫停後選取紀錄"></div>
+<div class="row lower"><span id="trace">走過的路和看過的曲線會留在本機記憶。</span><button id="latest" hidden>回到最新</button></div>
+</section>
+<div class="grid bottom">
+<section class="paper brain">
+<div class="row"><h2>目前的記憶</h2><span id="recall" class="pill">沒有舊經驗</span></div>
+<p id="memory"></p><div id="ideas"></div>
+<p id="book" class="quiet"></p>
+</section>
+<section class="paper world">
+<h2>改變環境</h2>
+<p>換一種補給條件，保留所有已學到的經驗。它不會收到答案，要靠往後的回饋發現改變。</p>
+<button id="shift" disabled>改變補給條件</button>
+</section>
+</div>
+<details class="limits"><summary>資料來源、點數與限制</summary>
+<p>訊號依次為 UCI DSADS 的加速度片段、模擬滑車的速度、模擬電路的電壓。每對曲線使用相同單位與刻度。沒有開啟攝影機、麥克風或實體致動器。</p>
+<p>到站花 3 點加步數。符合條件得到 10 點，平手 4 點，另一側 0 點。模擬儲量上限 64 點，少於 12 點就休息，每次恢復 4 點。這些點數只用於模擬，不能換算為焦耳。</p>
+<p>選擇前先比較較簡單的解釋。必要時最多會考慮 1,232 種寫法。等價寫法可能重複計票。回想舊經驗也可能誤判。環形環境的跨邊界移動只畫起終點。</p>
+<p>所有實驗共用同一個本機存檔，內容未加密。返回首頁可問「棲地為什麼」「棲地記憶」「棲地回想 5」「棲地比較 目前 電路 1 2」。切換分頁會暫停探索。已送出的這一回仍會完成。</p>
+</details>
+</main></body></html>

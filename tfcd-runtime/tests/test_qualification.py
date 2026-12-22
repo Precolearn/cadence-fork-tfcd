@@ -13,7 +13,47 @@ from hypothesis import strategies as st
 from tfcd import hardware, linux, software
 from tfcd.artifacts import BIN, DATA
 from tfcd.energy import Interval, Limits, Reading, increment, integrate, ratio
-from tfcd.trace import Trace, counters, distribution
+from tfcd.trace import Trace, counters, distribution, load_evidence, worker_budget
+
+
+def test_raw_load_requires_full_brackets_and_debits_all_possible_drain():
+    m = dict(
+        epoch=20,
+        end=1000,
+        bg_start=21,
+        bg_end=1001,
+        bg_cpu=993,
+        bg_raw_start=11,
+        bg_raw_end=1011,
+        raw_before=1,
+        raw_inner_end=1001,
+        raw_after=1002,
+    )
+    r = load_evidence(m)
+    assert r["load_qualified"] and not r["adjusted_clock"]["cpu_clocks_consistent"]
+    assert r["in_window_cpu_lower_ns"] == 983 and r["window_upper_ns"] == 1001
+    assert not load_evidence({**m, "bg_cpu": 1001})["load_qualified"]
+    assert not load_evidence({**m, "raw_after": 1201})["load_qualified"]
+    assert not load_evidence({**m, "bg_raw_end": 1201})["load_qualified"]
+    with pytest.raises(ValueError, match="brackets"):
+        load_evidence({**m, "bg_start": 8})
+    del m["raw_before"]
+    with pytest.raises(ValueError, match="incomplete"):
+        load_evidence(m)
+
+
+def test_load_clocks_and_drain():
+    assert worker_budget(100, 1100, 100, 1100, 900)["load_qualified"]
+    assert not worker_budget(100, 1100, 100, 1100, 899)["load_qualified"]
+    inconsistent = worker_budget(100, 1100, 100, 1100, 1001)
+    assert not inconsistent["cpu_clocks_consistent"] and not inconsistent["load_qualified"]
+    assert inconsistent["cpu_fraction"] > 1 and inconsistent["in_window_fraction_lower"] == 0
+    assert not worker_budget(100, 1100, 100, 2200, 1950)["load_qualified"]
+    assert not worker_budget(100, 1100, 350, 1100, 750)["load_qualified"]
+    assert worker_budget(100, 1100, 90, 1200, 1010)["in_window_cpu_lower_ns"] == 900
+    assert not worker_budget(100, 1100, 1200, 1700, 500)["load_qualified"]
+    with pytest.raises(ValueError, match="interval"):
+        worker_budget(100, 1100, 500, 500, 10)
 
 
 @given(st.integers(0, 999999), st.integers(0, 99990))
@@ -168,3 +208,21 @@ def test_withdrawal_classification(tmp_path):
     assert doc["late_before_entry"] and doc["deadline_missed"] and doc["local"]
     assert doc["native_diagnostic"]["wait_ns"] == 213 and doc["core_ns"] == 5000
     assert doc["core_cpu_ns"] == 4700 and doc["snapshot_age_at_return_ns"] is None
+
+
+@pytest.mark.parametrize(
+    ("lower", "saving", "tenfold"),
+    [(99, False, False), (100, False, False), (101, True, False), (999, True, False), (1000, True, True)],
+)
+def test_deadline_independent_of_tenfold(lower, saving, tenfold):
+    from tfcd.energy import Interval
+
+    def bound(a, b):
+        return Interval(a, b, 0, 4, (0, 3), (1, 2))
+
+    windows = {False: [bound(72, 100), bound(71, 80)], True: [bound(lower, 2001), bound(1500, 1900)]}
+    result = hardware._verdict(hardware.Run(10**6, 10**6, 8000000, 90, Limits()), windows)
+    assert result["G3b"] and result["deadline_passed"]
+    assert result["energy_passed"] == tenfold and not result["tenfold_claim"]
+    assert result["positive_saving"] == saving
+    assert not hardware._verdict(hardware.Run(10**6, 10**6, 8000000, 80, Limits()), windows)["G3b"]

@@ -213,6 +213,8 @@ def inspect(
     )
     expect(not hints, "virtualization or container detected")
     expect(rt, "PREEMPT_RT required")
+    polling = "idle=poll" in _read("/proc/cmdline").split()
+    expect(not polling, "idle=poll invalidates the calm window")
     candidates = sorted(allowed & isolated)
     expect(len(candidates) >= 2, "two online isolated logical CPUs required")
     fg = core if core is not None else next(iter(candidates), -1)
@@ -276,6 +278,7 @@ def inspect(
         version=version,
         virtualization=hints,
         preempt_rt=rt,
+        idle_poll=polling,
         isolated=sorted(isolated),
         allowed=sorted(allowed),
         package=pkg,

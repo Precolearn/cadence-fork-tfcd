@@ -1,0 +1,823 @@
+{
+  "files": {
+    "clock-windows.log": "1fbb618d30258c8c4b76cd048a98dd4d857dba6c5e16c808346b4faefdbd9072",
+    "output.log": "173b0bb1742f7770c2fd843049c36069ccf7049dcf732b4fa96bd6ebe6208b7b",
+    "record.json": "edd4bbf2f07a3be8a78bc71567cbefe30d00c8b6684aa117ee0b1fdc0f3b5a7c"
+  },
+  "groups": [
+    {
+      "clock": {
+        "largest": 1202519,
+        "n": 3,
+        "over": 0,
+        "sum": 486342
+      },
+      "key": "m1",
+      "paired": {
+        "commit": {
+          "both": 1,
+          "neither": 11,
+          "queued_only": 0,
+          "sync_only": 0
+        },
+        "release": {
+          "both": 0,
+          "neither": 299,
+          "queued_only": 0,
+          "sync_only": 1
+        },
+        "sent_first": {
+          "queued": 207,
+          "sync": 93,
+          "tied": 0
+        }
+      },
+      "peak": 1,
+      "queued": {
+        "after": {
+          "late": 0,
+          "n": 300,
+          "p50": 255032,
+          "p95": 326053,
+          "p99": 412716,
+          "p999": 512612,
+          "second": 0,
+          "total": 78683026,
+          "worst": 512612
+        },
+        "commit": {
+          "late": 1,
+          "n": 12,
+          "p50": 9011858,
+          "p95": 43130347,
+          "p99": 43130347,
+          "p999": 43130347,
+          "second": 0,
+          "total": 152927653,
+          "worst": 43130347
+        },
+        "longest": 0,
+        "release": {
+          "late": 0,
+          "n": 300,
+          "p50": 2415252,
+          "p95": 2592161,
+          "p99": 2655992,
+          "p999": 5918606,
+          "second": 0,
+          "total": 727339781,
+          "worst": 5918606
+        },
+        "submitted": {
+          "late": 0,
+          "n": 300,
+          "p50": 2157277,
+          "p95": 2251144,
+          "p99": 2332849,
+          "p999": 5635244,
+          "second": 0,
+          "total": 648656755,
+          "worst": 5635244
+        },
+        "trains": 0
+      },
+      "steps": {},
+      "sync": {
+        "after": {
+          "late": 1,
+          "n": 300,
+          "p50": 253968,
+          "p95": 384193,
+          "p99": 7344560,
+          "p999": 41007857,
+          "second": 0,
+          "total": 190782235,
+          "worst": 41007857
+        },
+        "commit": {
+          "late": 1,
+          "n": 12,
+          "p50": 8824519,
+          "p95": 43164608,
+          "p99": 43164608,
+          "p999": 43164608,
+          "second": 0,
+          "total": 142504026,
+          "worst": 43164608
+        },
+        "longest": 1,
+        "release": {
+          "late": 1,
+          "n": 300,
+          "p50": 2431836,
+          "p95": 2718732,
+          "p99": 9519609,
+          "p999": 43164608,
+          "second": 0,
+          "total": 844750639,
+          "worst": 43164608
+        },
+        "submitted": {
+          "late": 0,
+          "n": 300,
+          "p50": 2169581,
+          "p95": 2277674,
+          "p99": 2366158,
+          "p999": 5685882,
+          "second": 0,
+          "total": 653968404,
+          "worst": 5685882
+        },
+        "trains": 1
+      }
+    },
+    {
+      "clock": {
+        "largest": 259102,
+        "n": 3,
+        "over": 0,
+        "sum": -291385
+      },
+      "key": "m2",
+      "paired": {
+        "commit": {
+          "both": 0,
+          "neither": 12,
+          "queued_only": 0,
+          "sync_only": 0
+        },
+        "release": {
+          "both": 0,
+          "neither": 300,
+          "queued_only": 0,
+          "sync_only": 0
+        },
+        "sent_first": {
+          "queued": 219,
+          "sync": 81,
+          "tied": 0
+        }
+      },
+      "peak": 1,
+      "queued": {
+        "after": {
+          "late": 0,
+          "n": 300,
+          "p50": 254082,
+          "p95": 345027,
+          "p99": 537166,
+          "p999": 2304075,
+          "second": 0,
+          "total": 81824821,
+          "worst": 2304075
+        },
+        "commit": {
+          "late": 0,
+          "n": 12,
+          "p50": 8557867,
+          "p95": 11400871,
+          "p99": 11400871,
+          "p999": 11400871,
+          "second": 0,
+          "total": 106831568,
+          "worst": 11400871
+        },
+        "longest": 0,
+        "release": {
+          "late": 0,
+          "n": 300,
+          "p50": 2423433,
+          "p95": 2633866,
+          "p99": 2828268,
+          "p999": 5898327,
+          "second": 0,
+          "total": 734927125,
+          "worst": 5898327
+        },
+        "submitted": {
+          "late": 0,
+          "n": 300,
+          "p50": 2168246,
+          "p95": 2247456,
+          "p99": 2525241,
+          "p999": 5608273,
+          "second": 0,
+          "total": 653102304,
+          "worst": 5608273
+        },
+        "trains": 0
+      },
+      "steps": {},
+      "sync": {
+        "after": {
+          "late": 0,
+          "n": 300,
+          "p50": 248085,
+          "p95": 515871,
+          "p99": 6168198,
+          "p999": 9101127,
+          "second": 0,
+          "total": 146064796,
+          "worst": 9101127
+        },
+        "commit": {
+          "late": 0,
+          "n": 12,
+          "p50": 7973082,
+          "p95": 11273824,
+          "p99": 11273824,
+          "p999": 11273824,
+          "second": 0,
+          "total": 96077519,
+          "worst": 11273824
+        },
+        "longest": 0,
+        "release": {
+          "late": 0,
+          "n": 300,
+          "p50": 2440557,
+          "p95": 2820073,
+          "p99": 8497006,
+          "p999": 11273824,
+          "second": 0,
+          "total": 804863995,
+          "worst": 11273824
+        },
+        "submitted": {
+          "late": 0,
+          "n": 300,
+          "p50": 2187387,
+          "p95": 2298896,
+          "p99": 2556243,
+          "p999": 5648444,
+          "second": 0,
+          "total": 658799199,
+          "worst": 5648444
+        },
+        "trains": 0
+      }
+    },
+    {
+      "clock": {
+        "largest": 528283,
+        "n": 3,
+        "over": 0,
+        "sum": -518743
+      },
+      "key": "m3",
+      "paired": {
+        "commit": {
+          "both": 0,
+          "neither": 12,
+          "queued_only": 0,
+          "sync_only": 0
+        },
+        "release": {
+          "both": 0,
+          "neither": 300,
+          "queued_only": 0,
+          "sync_only": 0
+        },
+        "sent_first": {
+          "queued": 173,
+          "sync": 127,
+          "tied": 0
+        }
+      },
+      "peak": 1,
+      "queued": {
+        "after": {
+          "late": 0,
+          "n": 300,
+          "p50": 273706,
+          "p95": 368834,
+          "p99": 417754,
+          "p999": 613848,
+          "second": 0,
+          "total": 83962644,
+          "worst": 613848
+        },
+        "commit": {
+          "late": 0,
+          "n": 12,
+          "p50": 8277204,
+          "p95": 14073784,
+          "p99": 14073784,
+          "p999": 14073784,
+          "second": 0,
+          "total": 103668529,
+          "worst": 14073784
+        },
+        "longest": 0,
+        "release": {
+          "late": 0,
+          "n": 300,
+          "p50": 2445603,
+          "p95": 2606375,
+          "p99": 2874038,
+          "p999": 5882115,
+          "second": 0,
+          "total": 739144845,
+          "worst": 5882115
+        },
+        "submitted": {
+          "late": 0,
+          "n": 300,
+          "p50": 2171636,
+          "p95": 2276662,
+          "p99": 2600647,
+          "p999": 5608261,
+          "second": 0,
+          "total": 655182201,
+          "worst": 5608261
+        },
+        "trains": 0
+      },
+      "steps": {},
+      "sync": {
+        "after": {
+          "late": 0,
+          "n": 300,
+          "p50": 274488,
+          "p95": 482364,
+          "p99": 5338647,
+          "p999": 6389434,
+          "second": 0,
+          "total": 143457539,
+          "worst": 6389434
+        },
+        "commit": {
+          "late": 0,
+          "n": 12,
+          "p50": 7283203,
+          "p95": 8690024,
+          "p99": 8690024,
+          "p999": 8690024,
+          "second": 0,
+          "total": 88937148,
+          "worst": 8690024
+        },
+        "longest": 0,
+        "release": {
+          "late": 0,
+          "n": 300,
+          "p50": 2452299,
+          "p95": 2798554,
+          "p99": 7519434,
+          "p999": 8690024,
+          "second": 0,
+          "total": 800711297,
+          "worst": 8690024
+        },
+        "submitted": {
+          "late": 0,
+          "n": 300,
+          "p50": 2178836,
+          "p95": 2300590,
+          "p99": 2532886,
+          "p999": 5643973,
+          "second": 0,
+          "total": 657253758,
+          "worst": 5643973
+        },
+        "trains": 0
+      }
+    }
+  ],
+  "paired": {
+    "commit": {
+      "both": 1,
+      "neither": 35,
+      "queued_only": 0,
+      "sync_only": 0
+    },
+    "release": {
+      "both": 0,
+      "neither": 899,
+      "queued_only": 0,
+      "sync_only": 1
+    },
+    "sent_first": {
+      "queued": 599,
+      "sync": 301,
+      "tied": 0
+    }
+  },
+  "peak": 1,
+  "queued": {
+    "after": {
+      "late": 0,
+      "n": 900,
+      "p50": 259025,
+      "p95": 356613,
+      "p99": 460355,
+      "p999": 2304075,
+      "second": 0,
+      "total": 244470491,
+      "worst": 2304075
+    },
+    "commit": {
+      "late": 1,
+      "n": 36,
+      "p50": 8538252,
+      "p95": 15897574,
+      "p99": 43130347,
+      "p999": 43130347,
+      "second": 0,
+      "total": 363427750,
+      "worst": 43130347
+    },
+    "longest": 0,
+    "release": {
+      "late": 0,
+      "n": 900,
+      "p50": 2426438,
+      "p95": 2607299,
+      "p99": 2820524,
+      "p999": 5918606,
+      "second": 0,
+      "total": 2201411751,
+      "worst": 5918606
+    },
+    "submitted": {
+      "late": 0,
+      "n": 900,
+      "p50": 2165768,
+      "p95": 2272064,
+      "p99": 2433253,
+      "p999": 5635244,
+      "second": 0,
+      "total": 1956941260,
+      "worst": 5635244
+    },
+    "trains": 0
+  },
+  "rates": {
+    "asked": 0,
+    "changes": 3,
+    "cost": 0,
+    "done": 0,
+    "enabled": 0,
+    "hits": 0,
+    "impossible": 0,
+    "incomplete": 0,
+    "matched": 0,
+    "original": 0,
+    "proposed": 0,
+    "samples": 36,
+    "scored": 0,
+    "skipped": 0,
+    "suspended": 0,
+    "total": 0,
+    "withdrawn": 0
+  },
+  "run": {
+    "files": {
+      "research/INTAKE_PAIR_PROTOCOL.md": "e2846869793b9aa4e63e104745d42d86279a7046d574d5d9607e302084e526a7",
+      "research/LISTEN_PROTOCOL.md": "965249519ef7a52dec03005107b86f05e08bfcea274a057ca334d6a029e6172d",
+      "src/tfcd/analogy.py": "9f0c470283918a37c2c8aa07ba81a96c2678fca36111a3a7f1eb3f43762b6f93",
+      "src/tfcd/blend.py": "1ccfe6bd4019e88d3cfff827db0183f9a7c262299c287a0a9f641fe5c7405136",
+      "src/tfcd/cutoff.py": "ba4a1b8b1e3f0c667c511e377d0932d9f157ef1e62f01964a4527477c0c84dc5",
+      "src/tfcd/experience.py": "1aeadf06ad50ef0f5e28ee2c495d9d54e8b3e869619d4996e6c6b653b4125f05",
+      "src/tfcd/field.py": "6c7ea971a7896f937044578716d7bd47501be2f2b849a10eb3eacfc94f5dae1b",
+      "src/tfcd/ingest.py": "6d79e9a3d879f5b7f08bf83434a2a844a406410417d9516f50fc3b22fd4bdd29",
+      "src/tfcd/intake.py": "4ad56eb61ea48528da679e3e16e5c3acd39f937bb52b8ee0ecc4e010084e3103",
+      "src/tfcd/intervals.py": "e7855639d0c795a3bc9eaed887617ce65c89f1a439018c821424888da0a89b1f",
+      "src/tfcd/journal.py": "4e4f27c0d182155f693ffb05d6cbe50b9773d6bfc82a65d87b38cb235d785e66",
+      "src/tfcd/life_feed.py": "5255bec3c76080a81004f7fab556ae0e8f2cbafc0244cef04c3dc66156cfd177",
+      "src/tfcd/life_room.py": "73c4ccc100a9138a6f8892bcc1c8569417643febcaf79d967b31a81b31666767",
+      "src/tfcd/living.py": "30dddf5ceb79d3b47fd1d87e8616e075ade63473f0b8bedaa9476b1328bbcb92",
+      "src/tfcd/living_dialog.py": "703d7d296146252cc59a33a000b145d41d05b42e8c89b75c3d688b0b62de0125",
+      "src/tfcd/motifs.py": "caa33a3dea07554ac1e8da3b0716699cb5e9484f4da04645e00a955fd2ddb37b",
+      "src/tfcd/motion_stream.py": "d353e2ab3f931748aa422eab6c24b6b0434616ca8edf0c901c2f4ca2eb661574",
+      "src/tfcd/movement.py": "cc17cb0dbaf5a5a92e2e29d2b1a25554ed3b077c8df2d4b3bf22f025302708cc",
+      "src/tfcd/patterns.py": "4687a4b32fdc5775ca88f15a9158f29b93ed2f9700c842ee7c4e195134029a0c",
+      "src/tfcd/play.py": "ba6c7d8de4434436d50d792a008ec43b2855230bb638bc8c6c7124db4fa40365",
+      "src/tfcd/play_space.py": "ca44086505b245b8b7acde1d5111fb5b45d754de1292c7531d675617cba82e5a",
+      "src/tfcd/rest.py": "7cd5a7a3e44e3d05461f4decb6dd848653f0961ffe56ff4effff7a6f4a3bcfdc",
+      "src/tfcd/rhythm.py": "dcbf46c0beadb8a83d772ef17c2b5fc3a401936680f867998d4d72b637eb4028",
+      "tools/intake_pair.py": "81749bf91524c57c525465c30101370517ed26898c1a277b9c8c09835fc681c6",
+      "tools/listen_clock.py": "5f79b99325bad9f655b0cb029bae828337773268dfaf8aacb7f37e348f44bd17",
+      "tools/listen_source.py": "d8a21cddfd18ec3148020f87ebb33f09a1b2e2f25a6313baaec5e46342d5c638",
+      "tools/motion_source.py": "111a8a33ff6e65587a45c38508b1912530cc474601fe06a3aca09ccce2c09e6c",
+      "tools/motion_trial.py": "1c648bead8fd98dcce32eb88093ed4cb246034393e5e80b86f10eb965e8d2225",
+      "tools/natural_source.py": "503ea9c4641ad2fe1a4762ba3f4ac0acf81e509fe554cf44cd00117ea05d8b1c",
+      "tools/observer_recovery.py": "b53b091270f487601eea98761da419b4e81ef6d67640497521be03ff39643b0e"
+    },
+    "input": "8e1af12f036f3760644e7a8ab7a9555fb7b38b970b95ee51414d21a0946091d9",
+    "parts": [
+      {
+        "after": "745a9436632c2b9c2ceb7689aea00480737c8116e6b41bf9f2fe563560ecf97a",
+        "before": "5873b9ef6d37bad86ab0d7ba1c88a5b7a2efe59d3f14286e179b51b26d9f7a17",
+        "elapsed": 12000274010,
+        "files": {
+          "queued.bin": "62f153c6ef066ca060d0695d12c71a5d34938ee6e475b1204e9577cab3c78cbe",
+          "sync.bin": "62f153c6ef066ca060d0695d12c71a5d34938ee6e475b1204e9577cab3c78cbe",
+          "trace.xz": "ede2025e0b8313d44b2c8623a9cad9708a3f3c556d3014f6d5be51a3d9b0ae07"
+        },
+        "frames": "f53b3adc2ef77234fc6fd97b438461bb130e31e3326f911fcc8c7035438eb928",
+        "key": "m1",
+        "rows": 300,
+        "stamps": [
+          [
+            3,
+            3002140952,
+            74,
+            75
+          ],
+          [
+            6,
+            6001742706,
+            150,
+            150
+          ],
+          [
+            9,
+            9001849929,
+            225,
+            225
+          ]
+        ]
+      },
+      {
+        "after": "1757f7db7d25ccc917c0d728706beb62246ea4e46d9d5c810a5ca93ba42ef87e",
+        "before": "745a9436632c2b9c2ceb7689aea00480737c8116e6b41bf9f2fe563560ecf97a",
+        "elapsed": 12000393930,
+        "files": {
+          "queued.bin": "f69d27b2dc120617f45de070ccceb79b3191c7b516dfb3abf24ccb7a4c1f0ebe",
+          "sync.bin": "f69d27b2dc120617f45de070ccceb79b3191c7b516dfb3abf24ccb7a4c1f0ebe",
+          "trace.xz": "cbb91f9a8b93829f9ab862d622cb51c821298aec585e2133ec4fcea828d2e7f1"
+        },
+        "frames": "82be2c7ddc994059a73c566610c30ca700ddcd41a04d83b6579f96f138f12a43",
+        "key": "m2",
+        "rows": 300,
+        "stamps": [
+          [
+            3,
+            3001683845,
+            75,
+            75
+          ],
+          [
+            6,
+            6001878922,
+            150,
+            150
+          ],
+          [
+            9,
+            9001742428,
+            225,
+            225
+          ]
+        ]
+      },
+      {
+        "after": "f04fc74619560b5d29b7cfa4fcd504e1f37f1cd05dc30a377b98f935e0a8b254",
+        "before": "1757f7db7d25ccc917c0d728706beb62246ea4e46d9d5c810a5ca93ba42ef87e",
+        "elapsed": 12023017750,
+        "files": {
+          "queued.bin": "e21b331da92f67d6f98202e9b59395d985d11f4c28073439bb4d9bfc7f3273d4",
+          "sync.bin": "e21b331da92f67d6f98202e9b59395d985d11f4c28073439bb4d9bfc7f3273d4",
+          "trace.xz": "f82809918abc52a6c06c726af71309dd84f73a9cc26b2409f5b35d6a485460d3"
+        },
+        "frames": "b010b4d5f12f8e81782ba58f8c820908054a6db71f0d96e5de368e7b1bbd65e8",
+        "key": "m3",
+        "rows": 300,
+        "stamps": [
+          [
+            3,
+            3001479307,
+            75,
+            75
+          ],
+          [
+            6,
+            6001827490,
+            150,
+            150
+          ],
+          [
+            9,
+            9001829786,
+            225,
+            225
+          ]
+        ]
+      }
+    ],
+    "pilot": true,
+    "schema": "tfcd.intake.pair.v1",
+    "snapshot": {
+      "__init__.py": "49ad1db11982024c9cf42b176a623026be6945c26bdb132418711a3d546ef3f2",
+      "acoustic.py": "686780d302c2ec15659e7497c338a998dad09415d3ea060969b9fe18e9279166",
+      "activity.py": "d4ea6083048e66e0bdeb4668bfd416360c67ff648b82e56648df56049bde9aaa",
+      "analogy.py": "9f0c470283918a37c2c8aa07ba81a96c2678fca36111a3a7f1eb3f43762b6f93",
+      "apparatus.py": "5fc4c507a7c12570ae8b3953bc028b55f35eba2259f8e38f192ab04d0fb8499f",
+      "artifacts.py": "32623ab0956ce824a37d4d7a14443b5fb81b29b511dca3fa5515b0c73b4777cb",
+      "ask_phrase.py": "72883a51a6f82d44bf3e8e81da6dce092bfd068fd18e72b40adc9ac07f38e45a",
+      "associations.py": "e07035c0ebe8bdaf2cf0dd74f6e46424f8cf68451bd235fcbd14191d1efbbae2",
+      "atlas.py": "6acb2fffaab69da022f4d22cd2c6ec052646fe3ccaeaf6a214c1f2f2fa2cabe3",
+      "attention.py": "ec8647af4fc839614adc03042e370d9002d7ef073ff453599cfcb614f57e913c",
+      "background.py": "0204612c3137805b06abb1be019f256079738195336d6f4ecd693f7379d40e62",
+      "blend.py": "1ccfe6bd4019e88d3cfff827db0183f9a7c262299c287a0a9f641fe5c7405136",
+      "blend_code.py": "2eb7b30af1fde4c197b25af50738b0da271afbfe57fc2aa6e658b00b54499361",
+      "camp.py": "8a6cfb5d99738b263cb9ec4b7531bc6786b3b28d6a91798bbb3712c04a33f9ed",
+      "certificates.py": "562f089ad0221ff7f8ff525291f04ee5eb58b1ebd60e7f29aa553fb0a0d45b49",
+      "challenges.py": "87eb67fe81687288ef9e4d0fc4b3c212461ef717f0339cb9dc794f57a192c189",
+      "cli.py": "dc40ec2d7a030d2c95112bd5e670887eab0a79be23f41c14e04f0226e3d1bccc",
+      "compare_lab.py": "e7bb0a79eccbb6d119481d09cd9d0c5fd4950a1f51ea9f1dd84badc01cd56a4b",
+      "comparisons.py": "cd5b96196d5323f8301e8a303bb207258a8c9953d1617f1345318fd603e5d63d",
+      "confirm.py": "4306367935056b2fccf91efcf3cf797be301c5bb320e6626e6b75486b4710c58",
+      "consolidation.py": "c8bb4b8c9bd084ebd2c1b96e46173323f93e9e08cfe0bb6f2a2d6a271c2d11b3",
+      "constructions.py": "e1ae38fdf4baf05bd6f955a96421edbc5c3a7592364f0450894ae1bf05bee011",
+      "continuity.py": "c545f7b441c66a9a53b242fb6ab10804a931eff2feeabf0d35d96fdcafa9f1fa",
+      "correspondence.py": "c2957ca00debcef8ef80195fcb3a60530bdee125bbf6e91e2314a516cf74e8fb",
+      "curiosity.py": "9043b016749af436446127c92770e6a183a6796c455556e106538eee91bf5074",
+      "cutoff.py": "ba4a1b8b1e3f0c667c511e377d0932d9f157ef1e62f01964a4527477c0c84dc5",
+      "daybook.py": "3658fd33ab5442f89f4c15dc315f13d82e88292061c0c879c42e66319015d4e1",
+      "delta.py": "2503823f9c40b43492e0939ec4d559b6be5934a2490429bb70f4b53d655df1a8",
+      "diary.py": "a6b8db4cce1ffe08e87a0a4d85d28aad2b52700f22f61014c8c2f249580e6326",
+      "discrete.py": "4073eadd45e0519971cdc892f244942508b7c01949ba27367c9eab484ead4cb6",
+      "dormant.py": "977987e1c615ec6f07cff7b94cfbee115b9d20ea52ec7691df28c4982301734d",
+      "dynamics.py": "2e421b25992ec542ec3fdc02533e5aba6c036f959da2878b966ad709650e9278",
+      "energy.py": "df29c2b9a947ee14eaf22e726d5c492266aa119d96267e0834a0930607f7a9e2",
+      "episodes.py": "8d25840fa59fc11088c05a8e90ab589a16f3dc7d9c07f7765dc93879c8fd5031",
+      "evolve.py": "911e43a5f2423ca173a729ee1a420875ded58976fe643f2d7dd898a79429fe06",
+      "experience.py": "1aeadf06ad50ef0f5e28ee2c495d9d54e8b3e869619d4996e6c6b653b4125f05",
+      "familiar.py": "d2857e6be74e2f6568155ced54d858653406f4e0cd8f2fac0fc6e41daf89bc68",
+      "field.py": "6c7ea971a7896f937044578716d7bd47501be2f2b849a10eb3eacfc94f5dae1b",
+      "field_stream.py": "ed628042307af98700f612ff033ce508c663f75ecd799ab423a1fdfd6396b496",
+      "glimpse.py": "3b041cfdc93bb2c1094e4de2b7eda7646883fac4f77b8c1e0997e6b25e30cdf9",
+      "glimpse_stream.py": "fb91b06633facc5d53f6f641e8a43a4fb2f7806aae55b78b6240a7f35190d813",
+      "grammar_revision.py": "8e18b3aaf2d2fe1121b8321c5c6f33b9a1afe93d36bcca5e30fec37557615277",
+      "grounding.py": "f4c08676fa1d7c59f4909b5e2342e91f88ab1237986ac204982d0a2009d82f30",
+      "grove.py": "f541195e8a4e251708dd8db1ab6b024dae6f6924c6cfaf67b255daa03747bead",
+      "habitat.py": "d13baab49c0a295e73522ba067c3c036f5c66fbd35e7e3232133af303973c115",
+      "hardware.py": "093c98ece0ddad4e90a483e5fbcf49d821d51f6c201f4d6d2dc9a991e5dec9ed",
+      "induction.py": "550d4ce567e18358604671ac129619a57ff8def9e4c290983a638899eb217901",
+      "ingest.py": "6d79e9a3d879f5b7f08bf83434a2a844a406410417d9516f50fc3b22fd4bdd29",
+      "ink.py": "7321e8cfb33d5705dc0e208f43609a0a2023f79bec11f9056cd1201c8701b65d",
+      "inquiry.py": "4a13b00a55f5c48e6f2ba628ea1ec3ba29c07ffcee8dca78b9fa5a4c9c1c1185",
+      "intake.py": "4ad56eb61ea48528da679e3e16e5c3acd39f937bb52b8ee0ecc4e010084e3103",
+      "intervals.py": "e7855639d0c795a3bc9eaed887617ce65c89f1a439018c821424888da0a89b1f",
+      "intervention.py": "819b3533783de7285e9fe668d21cdb6c5f503e8e0f34e63819b2dec504d31216",
+      "interview.py": "0d4d5063a4416b6ab814254e36641299bc005928c10d1cfcae403e18f595ebd8",
+      "invention.py": "cf28ac521363e417263016a397417a2a806e3846be19499d461b8d6d92a0c6f3",
+      "itinerary.py": "6d9f0a64ad05832a0beea8558896f34db3a6a991e24ec94f83e09836c8d34c4d",
+      "journal.py": "4e4f27c0d182155f693ffb05d6cbe50b9773d6bfc82a65d87b38cb235d785e66",
+      "kinematics.py": "805695df7a2d21ed88334aaac2ecf32c406e61f661b9c92a64a6614d05434735",
+      "lab.py": "21b8285aaefc736022bbb20f3d91cec0c91446d4fc4ef6c2f6a19362930bd363",
+      "landmarks.py": "b94f9bb3200b12401fd72c5c9611120a5949c44c0becc9bb1fc768fd7c8399ec",
+      "life.py": "678f02aaf16bf15559bb1b44f061c02e2196534afb85e246f88596679f0347fc",
+      "life_feed.py": "5255bec3c76080a81004f7fab556ae0e8f2cbafc0244cef04c3dc66156cfd177",
+      "life_room.py": "73c4ccc100a9138a6f8892bcc1c8569417643febcaf79d967b31a81b31666767",
+      "lineage.py": "7611a9ecfe7e9429cfe3c68b626ff9fc6dbcddc324aebadbbdc700663312bcfc",
+      "linux.py": "b9cad2322a46693d952534817a03fe3d1250ab97148dffb652aae1729c3ffa6d",
+      "listening.py": "e5c5bc25e8569e866c262268ef75e7e0739592eba8f400824e03508ac0cb0f5c",
+      "live.py": "e8567037d9ef92983d7dcc6c9b87b65e3645b00a458586fa6fc977187e243e03",
+      "living.py": "30dddf5ceb79d3b47fd1d87e8616e075ade63473f0b8bedaa9476b1328bbcb92",
+      "living_dialog.py": "703d7d296146252cc59a33a000b145d41d05b42e8c89b75c3d688b0b62de0125",
+      "maps.py": "1211f601844e16a386f7b2403553a82193ce6c07cbd3f3657446fbd04b80ac56",
+      "materials.py": "20486404f069f1615d38a77b3fb09362a176956bfc9ab80cc6919abba2ca996d",
+      "measurement.py": "9785a79590a1eadada7b80bf6fd69e863351f23bce0985888f4657781beff872",
+      "mesh.py": "ad4b7e90084167fc4dc9034e245da56f5a302a359d2959050106884644d6aef8",
+      "motifs.py": "caa33a3dea07554ac1e8da3b0716699cb5e9484f4da04645e00a955fd2ddb37b",
+      "motion_book.py": "913e4c3cdb64021cbf6673f62f12261d4774f698a172f71aeaced7870bf6e553",
+      "motion_data.py": "b1cd0693ae283afcab4d720ced6df52171bfa98719af6d3c28338ec8ceb69ffe",
+      "motion_room.py": "9c0e311d4a5e404d9257f09e1f9da88da56399bf74bc48b14a3093f6d0642e50",
+      "motion_stream.py": "d353e2ab3f931748aa422eab6c24b6b0434616ca8edf0c901c2f4ca2eb661574",
+      "movement.py": "cc17cb0dbaf5a5a92e2e29d2b1a25554ed3b077c8df2d4b3bf22f025302708cc",
+      "notices.py": "0f0fe089855cff01a8825eb1be90a61ea053e155c9a1c4db4b46f70d7f5551e4",
+      "observe.py": "8d6a875f7e199f619b87756baf7b7a2f89551ce32043bb401b0e4554347ff6ba",
+      "orchard.py": "25e11ca7ac7e8177d90abf75ad1d0ed37a682e4ba0df486bbc0261d3c1e68f3b",
+      "outlook.py": "d43d430fb2275e04fa00975fc708dfd08624e7fd0967dc4dc3e984b6fca68a65",
+      "passive.py": "925a9167b75c47284456fbb0a2432401ca01c495f5c3f932e55d930e90c43e26",
+      "pattern_action.py": "a98dfa256e5ec8037962869c20952dbcfd43cfe4bd7e18178f6ac9013b3bef47",
+      "pattern_book.py": "f064a000fd69aa345139a3fd3527d2fd9d257a78251e1a06bd559beba41585f9",
+      "pattern_review.py": "a9ac7ece184abda7deb4604158d567edd6d4d964e3c1572fef429e252e0f18f4",
+      "pattern_room.py": "012925b7ba864148031a2b502e5101b7c726e72d2480362bb6c25b747f24ba92",
+      "pattern_samples.py": "f46487074f08b7071ec50c0657c260a0f5b4360cb3a7308ede0dc544dcf57004",
+      "pattern_search.py": "803aa8dd63042819be2e049aafb42512e3f0f8b25757f93339da084cd6f43b27",
+      "pattern_words.py": "0367d93e90df8b60db4d223fa86c2e0c2a633db5953cc60e8227913e3b3bcff2",
+      "patterns.py": "4687a4b32fdc5775ca88f15a9158f29b93ed2f9700c842ee7c4e195134029a0c",
+      "percepts.py": "c9dfab9016b8fad104ac96d3715cc278878c5403db1eb77cb9072d764a4a10d2",
+      "phrases.py": "bca53205357fb702d6c2ae4671a752b3e4f397873ce0c0645c05601373ede13c",
+      "physics.py": "6dcbd532a892dc0a3e40fff845c8426ec210a32de6dc6381279bd901d8ba3564",
+      "play.py": "ba6c7d8de4434436d50d792a008ec43b2855230bb638bc8c6c7124db4fa40365",
+      "play_space.py": "ca44086505b245b8b7acde1d5111fb5b45d754de1292c7531d675617cba82e5a",
+      "probes.py": "51f4eb1dc924a54c7e2e4c5254f5180deaa3f44f40df957d05545b815777ac5a",
+      "protected.py": "15725518c20b1f8dd83429ac4739b5121212e55b15a9c46e769d984266a2ef3f",
+      "pulse.py": "0d653c08290fde47275ff0432cead7bf4c1040cbefe37d1dbac9cb6eaf86bce4",
+      "recall.py": "90a4e40a4d2d7e48f59f5222621edab7c6165f121b182b112aae2f38aed11b59",
+      "recipes.py": "c724e75b6e3a1eca9cf18c94c5f5e741fe7f49aaa623fae335f4879ed2301884",
+      "recollection.py": "bac93b191749a299d07fff57754c9043507d4da342d53d56e095c1436528dfb5",
+      "reconsider.py": "fce93590628e09bebca52380c152c498d68845bd9ec2a8c3ffee92747f4aceac",
+      "regions.py": "426d83360d43406fda31553795281cd52399b539ef76f3bdeef398b0e0bcdbc6",
+      "relations.py": "e5ec83597eb2c7c8c4f3be581e84f874e881389327d4363eab7cdb19f63389ae",
+      "relay.py": "274e32c901a65bcb44c1c54cf6210ee8233e6355c2669114b678d22e591cdb96",
+      "relay_book.py": "7fc2b6b198f32df95e21e7e6f4a63652637141db7ace7d30793e07f93fbb51d5",
+      "relay_room.py": "be544856307cce379b32d84246686fc80fb53f85b0eba193e7f36567d0cd54d9",
+      "relay_space.py": "1ab7ff3feeca402cf32d38fbee5edb17e6636938117679ea28d8aada7c3ae062",
+      "reminisce.py": "507500058531dabdb95ab366d37c8c9649f30681cdec8419e1b979f458125540",
+      "resample.py": "487ecbff249f90f7d43bc42397c186d9e9847c0401622ff1d5e0e1aa7864f184",
+      "response.py": "c4830a168564b419ab0b7ef9c4908dcccb821523d5cf2247df9bb0c85f67bb30",
+      "rest.py": "7cd5a7a3e44e3d05461f4decb6dd848653f0961ffe56ff4effff7a6f4a3bcfdc",
+      "retrace.py": "4cf6cc3424cfb7fd98a0c7946c266c4af3fb37e29ddeb3e6491f14de144ea672",
+      "rhythm.py": "dcbf46c0beadb8a83d772ef17c2b5fc3a401936680f867998d4d72b637eb4028",
+      "rig.py": "8de7fb8369b0f8c1f200ff0a0829fae554fc8614673b2296d529929789ddc255",
+      "roam.py": "071b934cde2b2be77dda1501c1c38e05149b5c91f9e9d4de95800eb9e019edb5",
+      "roles.py": "27c04c854a396c31f9c48a6450637de22636d140b9e8ebf4e5d2f8906e7f927e",
+      "runtime.py": "8eac50eda36854d7a2ef1261b183ac91adc1d6c91179351688aebe3f59ee1889",
+      "safety.py": "45b5468548fef8d3eb0d82f97bb89b8456c1ce6fc5c69036adf5bdd624d9f8cb",
+      "scout.py": "b9b8b5f21a0998393f917785e0e5552741f8008256383e0f95c7f6ae0066de74",
+      "seasons.py": "292066a9110e889811694e6d304dc00525bc67795243688ed376d6b49f4e377c",
+      "second_look.py": "414c4ab9d2b636fbe21ad4f63515320c9a6bb68766e8a0d50f41b2c2fa77aeb7",
+      "senses.py": "971b2cc99576d57c0452287d3d9c0ba5a70ba9d056c5cacd771741349a01892d",
+      "session.py": "1e84ccfc9bbdb65b5a03efa2625b7587b4efef4d9a03b83e559779402db323a4",
+      "settlement.py": "512d8a14d02564b4844008215fc1f3ce281eadab296c97a8253195414145c6f2",
+      "signal_room.py": "b9c808e4036e7dff079bceb4dde5601b1a79334cf275df11d3b58903ba4d90f3",
+      "signal_words.py": "b4f2e7ec034588181963cf07ea66903026fed23b2d1c2e19df5d92a32916cd4e",
+      "soak.py": "09376895fe66267849fe0febd81fd6e4a7ce6231f927664792fce7433a032bec",
+      "software.py": "ca20831ea0bbd1fa13039790805aa2157d58fa92bf02b386080fd634a8f56def",
+      "solver.py": "059321b0d641b89ecaf983bdaf159364a1904e907ddc4dbc84cbc1090bb7a248",
+      "speech.py": "aca7f68c8fd5e4f3df683284b47508de3971e28f4429635995bc57388898d335",
+      "spotcheck.py": "4f421d80517784c3c3dc84d962988a34bbf8051ea981358201dbcb3faa25fa6f",
+      "stations.py": "afdc861b12991c298cfa9f327f6111d7229e25c35cfc5c7ee18e6fc29c6d662f",
+      "strokes.py": "d14371396b3f66c51cb2e278b1946c1b08a06d33d7523d5cc66d21a8ae483585",
+      "support.py": "1499606cdb2c4e46bfbe7ca3a3602c4945f5e8e398d039a681c8824561082b86",
+      "time_grid.py": "ec404026fde7f04c0d11480dbc486f7bcdd9354afd90b366720c7b31b42a2de9",
+      "trace.py": "9b85aabafddb0e17a35ce6e916fff08a512fe6c5b06dd38c77d0b1a5f66b103d",
+      "trust.py": "0cda827c6a08df51d06d7c25e5d41a70befe628642a667358d107140df68e863",
+      "utter_cli.py": "b6a65bc5f926b4794b122242e217a70e8c9a1350466427a33f975d504e2e44a4",
+      "utter_room.py": "133ce195b968ec6bd4c997960b5d22c13426c4dfe7aa06571f5145c3bdca64d7",
+      "utter_tutor.py": "7525d9c51d6f8be1752b88adb6a168fb447beaf819998e7ed9786241dfb9ddaf",
+      "utter_view.py": "65e6d820841fada66f66a96a6b7efe7a87c5714252174dff0648ee61706570f9",
+      "utterance.py": "e20a7b95d7637da9ad9fcfd85372edc67442d3d1e7eb2c717c0d19f2439d872b",
+      "viewpoint.py": "e7b3f246c0f9e4060648303b1edda719bb1331760297adf64ece317c26da2d7e",
+      "vision.py": "ff46dfa7906f92885626177e7c19915247536392ecea8a41261d5a6781a5efc3",
+      "voice.py": "33ac74a38f25f25f0b4dc991eb3aa80a8327d67e21ab165185d586b52d93d3e2",
+      "watch.py": "2baa32f667768889f1241d1972f2bdf22818c2bac1ff69cfa92144495d95baaa",
+      "witness.py": "24a191167bfaafdb104f98f30d48553fcf4965650929e09f1a0bb51439903d0b",
+      "workrooms.py": "30ceed3b4b2153e482d02aac27b5afcc89d4af04484bf442eea39cd086ace4e4",
+      "workshop.py": "52482c52bba49cf45c06620741250b1e708d83728000f680d44be2e40d5e5f72",
+      "worlds.py": "175a6ea47a4513843485e2b4e16c1e717a0a6af899e3663975fa47a2337f2601"
+    }
+  },
+  "schema": "tfcd.intake.comparison.v1",
+  "steps": {},
+  "sync": {
+    "after": {
+      "late": 1,
+      "n": 900,
+      "p50": 256724,
+      "p95": 461841,
+      "p99": 6677019,
+      "p999": 41007857,
+      "second": 0,
+      "total": 480304570,
+      "worst": 41007857
+    },
+    "commit": {
+      "late": 1,
+      "n": 36,
+      "p50": 7973082,
+      "p95": 13699038,
+      "p99": 43164608,
+      "p999": 43164608,
+      "second": 0,
+      "total": 327518693,
+      "worst": 43164608
+    },
+    "longest": 1,
+    "release": {
+      "late": 1,
+      "n": 900,
+      "p50": 2440631,
+      "p95": 2807137,
+      "p99": 8824519,
+      "p999": 43164608,
+      "second": 0,
+      "total": 2450325931,
+      "worst": 43164608
+    },
+    "submitted": {
+      "late": 0,
+      "n": 900,
+      "p50": 2178131,
+      "p95": 2295862,
+      "p99": 2532886,
+      "p999": 5685882,
+      "second": 0,
+      "total": 1970021361,
+      "worst": 5685882
+    },
+    "trains": 1
+  },
+  "windows": {
+    "calendar_max_abs_delta_ns": 552000,
+    "frequency": 10000000,
+    "windows_ns": 40162409100,
+    "windows_utc_ns": 40162000000
+  }
+}

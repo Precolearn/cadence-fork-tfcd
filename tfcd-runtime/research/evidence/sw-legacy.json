@@ -1,0 +1,209 @@
+{
+  "G3a": true,
+  "G3a_with_age": true,
+  "G3b": null,
+  "binaries": {
+    "bin/arch": "aaf631698ae5160ceb04a97681a14887fdcab47cd6e0f163c87485b3b1340b62",
+    "bin/tfcd-probe": "ba31fa8721c2d8c913fb0ce959e1703892bbf9dd4fc0dd923d711d370bf7ae50",
+    "bin/tfcd-replay": "5f59802fea1d5b965c00746cb74ea03914daa6fd0f70636887b82fef9f7822fa",
+    "bin/tfcd-soak": "138b715d43c85a08a0130ee422ec0469070e2f2e441944dc62b8a65ece78581a",
+    "libtfcd_ans.so": "d946a301a61cc5ac1eea36e69011cbaa6d7d1f2066dc2e5c4f66f99ac8927b9a",
+    "libtfcd_s1.so": "6967e2e3268631fe7a1fb38cfa79af07fc536168c9ffc671e50888e1ee57812b"
+  },
+  "checks": {
+    "full_load": true,
+    "hot_path": true,
+    "no_mixed": true,
+    "no_starvation": true,
+    "p50": true,
+    "p999": true,
+    "safe": true
+  },
+  "correct": 135172,
+  "freshness_under_10ms": true,
+  "microsteps_under_2ms": true,
+  "rejections": [],
+  "replay": {
+    "feedback": 135980,
+    "frames": 136000,
+    "mismatches": 0,
+    "rehearsals_before_updates": 300243,
+    "versions": 135980
+  },
+  "schema": "tfcd.sw.v1",
+  "scope": "Throughput and freshness. No hardware, deadline or energy claim.",
+  "settings": {
+    "arch": "x86_64",
+    "background": 4,
+    "foreground": 2,
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "period_ns": 10000,
+    "sources": {
+      "affine.json": "8ead1bedcd772936b2b2ff8d8b3047b0477bc5d2d34eefddc507e17d2b54fcf7",
+      "imu.json": "e54de98ae74a5c6ac769e199d5529bcf0e876b899b8d9402fb939e4b714fe4d9",
+      "imu.npz": "c947dbf9fe90291dc746cc077336556086754100c4f69876a607c2dab0db1cbd",
+      "inputs.bin": "82786acfb6c473a8249adc18c2b9f962e9600813d8a88c0fcd3876b65b07ca1e",
+      "isa.json": "e986af5352ef84ca8d4bf1f685419a10c2847f8d72b67257e2bb38caf94598b4",
+      "models.bin": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+      "proofs.json": "eb94e5dbd29fb73edb9d59a705aebaa35da10872b319db5a511af78e7bccdcbf"
+    },
+    "tau_ns": 8000000
+  },
+  "sha256": {
+    "cpu.hist": "a3c9fc53334417983c7a29c5979906dd54bd834ed898779621909edb02c66d09",
+    "frames.bin": "38d5c8ee4a913a2b464b306b2abd0a925a60f376b71304b5dfa8d97768925018",
+    "lessons.bin": "04325d85df1182873e9564e5cb55e1b8348620ed2b5e2d046c75fdecf5b549f6",
+    "measured.tsv": "48d62d59ffc53eb6b4061f28d7f702312a707e689e62e6a76d251351394d0bad",
+    "native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "wall.hist": "7bf67cced8ac979dbde62613955a0452195efffaa8a9208469c9549eee556b18",
+    "worker.pmu": "1e4388be3889fef7f024dde241ae77897b1841175c2e1ed6113736464dca21d1"
+  },
+  "status": "PASS",
+  "summary": {
+    "context_switches": {
+      "involuntary": 1,
+      "voluntary": 0
+    },
+    "core_ns": {
+      "max": 1300047,
+      "min": 1229,
+      "p50": 2913,
+      "p95": 3581,
+      "p99": 4356,
+      "p999": 35308
+    },
+    "count": 136000,
+    "dispatch_ns": {
+      "max": 1303901,
+      "min": 0,
+      "p50": 10,
+      "p95": 13389,
+      "p99": 239028,
+      "p999": 767338
+    },
+    "events": {
+      "allocations": 0,
+      "frees": 0,
+      "locks": 0,
+      "major": 0,
+      "minor": 0
+    },
+    "late": 7879,
+    "late_at_entry": 7124,
+    "late_inside": 755,
+    "period_ns": 10000,
+    "response_ns": {
+      "max": 1313846,
+      "min": 1245,
+      "p50": 2959,
+      "p95": 18495,
+      "p99": 243061,
+      "p999": 775219
+    },
+    "s2": {
+      "aborted": 0,
+      "all_microsteps_at_least_2ms": 0,
+      "all_microsteps_max_ns": 1035255,
+      "cpu_fraction": 1.090901656657909,
+      "event_cpu_ns": {
+        "max": 971614,
+        "min": 480,
+        "p50": 3855,
+        "p95": 4492,
+        "p99": 5356,
+        "p999": 31226
+      },
+      "event_wall_ns": {
+        "max": 888851,
+        "min": 438,
+        "p50": 3531,
+        "p95": 4116,
+        "p99": 4982,
+        "p999": 28874
+      },
+      "feedback_release_to_visible_ns": {
+        "max": 1386665,
+        "min": 1468,
+        "p50": 5746,
+        "p95": 114566,
+        "p99": 380971,
+        "p999": 1020992
+      },
+      "handoff_ns": {
+        "max": 299719,
+        "min": 28,
+        "p50": 277,
+        "p95": 321,
+        "p99": 340,
+        "p999": 410
+      },
+      "max_weight_delta_logged": 0.0006626717511292856,
+      "published": 135980,
+      "published_at_least_2ms": 0,
+      "ready_events_at_least_2ms_cpu": 0,
+      "rehearsals": 300244
+    },
+    "safe": 180,
+    "schedstat_wait_ns": 8017,
+    "skipped_slots": 0,
+    "snapshots": {
+      "acquired": 127336,
+      "age_ns": {
+        "max": 1640048,
+        "min": 21766,
+        "p50": 23033,
+        "p95": 152831,
+        "p99": 433392,
+        "p999": 968048
+      },
+      "age_ticks": {
+        "max": 118,
+        "min": 2,
+        "p50": 2,
+        "p95": 8,
+        "p99": 29,
+        "p999": 64
+      },
+      "causal_floor_at_least_10ms": 0,
+      "causal_floor_ns": {
+        "max": 1333846,
+        "min": 21245,
+        "p50": 22960,
+        "p95": 38562,
+        "p99": 263170,
+        "p999": 797314
+      },
+      "cold": 180,
+      "expired_at_return": 0,
+      "extra_age_ns": {
+        "max": 1160000,
+        "min": 0,
+        "p50": 0,
+        "p95": 60000,
+        "p99": 270000,
+        "p999": 620000
+      },
+      "missed_completed_before_entry": 0,
+      "mixed": 0,
+      "raw_at_least_10ms": 0,
+      "stale_fallbacks": 0,
+      "used_age_ns": {
+        "max": 1640048,
+        "min": 21766,
+        "p50": 23033,
+        "p95": 152831,
+        "p99": 433392,
+        "p999": 968048
+      }
+    },
+    "steps": {
+      "max": 22,
+      "min": 5,
+      "p50": 14,
+      "p95": 19,
+      "p99": 20,
+      "p999": 21
+    },
+    "x86_vector_bits": 256
+  }
+}

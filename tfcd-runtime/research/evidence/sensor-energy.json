@@ -1,0 +1,28 @@
+{
+  "archive": "0bf7446dd2e6aca6f7a6ea55012c7e3d7a43887c34c6d05d480473f3216ee07b",
+  "binaries": {
+    "bin/arch": "aaf631698ae5160ceb04a97681a14887fdcab47cd6e0f163c87485b3b1340b62",
+    "bin/tfcd-probe": "4445d45af51bd9998499c78d8efff2faadc673173a1c68fcb5af2d0191433082",
+    "bin/tfcd-replay": "5f59802fea1d5b965c00746cb74ea03914daa6fd0f70636887b82fef9f7822fa",
+    "bin/tfcd-soak": "0d3194a6ce495b1c5e948a08e99a84257cf1975fbd6e00d3c2e208e12a80804d",
+    "libtfcd_ans.so": "d946a301a61cc5ac1eea36e69011cbaa6d7d1f2066dc2e5c4f66f99ac8927b9a",
+    "libtfcd_s1.so": "6967e2e3268631fe7a1fb38cfa79af07fc536168c9ffc671e50888e1ee57812b",
+    "libtfcd_signal.so": "db1b50fef44e1552a80ec2cf1560f817d6e6abbcbea85ffc2f191de9d4d5f781"
+  },
+  "blockers": [
+    "physical host required",
+    "expected one independent package-0 RAPL meter, found 0"
+  ],
+  "core": 2,
+  "host": "6.6.87.2-microsoft-standard-WSL2",
+  "limits": {
+    "lag_ns": 10000000,
+    "quantum_uj": 1000,
+    "watts": 4096
+  },
+  "meter": null,
+  "result": null,
+  "schema": "tfcd.sensor_energy.v1",
+  "status": "BLOCKED",
+  "windows": []
+}

@@ -1,0 +1,337 @@
+{
+  "input": "103e6682af59b5c8a3410a0c88e3c9cabd2493670bab0a3d950e691bd1f02aab",
+  "orders": [
+    "ABABAC",
+    "ABABCAB",
+    "ABACDAB",
+    "ABACDBA",
+    "ABCABA",
+    "ABCABAB",
+    "ABCACA",
+    "ABCADA",
+    "ABCADAD",
+    "ABCBCAD",
+    "ABCDBAB",
+    "ABCDCDC"
+  ],
+  "raw": "53b18a1878f81d05d8ab64f7391ecb09e809600815ee797ffb42bc28d39dabde",
+  "result": {
+    "environments": {
+      "dial": {
+        "checked": {
+          "all": {
+            "examined": 2216,
+            "impossible": 8,
+            "possible": 2208,
+            "prepare": 0,
+            "sha256": "7c5fdc44789bc98ab11a818e88842195912e653afdbf124eb721a942b71e93b4"
+          },
+          "kind": "dial",
+          "learned": {
+            "examined": 11232,
+            "impossible": 1248,
+            "possible": 9984,
+            "prepare": 0,
+            "sha256": "e12750a3483cdc362798cfd2746a9329d7b07a0ae7e1009d2d357c528d4976c4"
+          },
+          "strings": 43648
+        },
+        "possible": 24,
+        "results": {
+          "active": {
+            "at16": 1024,
+            "at32": 2014,
+            "at48": 2048,
+            "at64": 2048,
+            "at80": 2048,
+            "cost": 2082,
+            "done16": 0,
+            "done32": 30,
+            "done48": 64,
+            "done64": 64,
+            "done80": 64,
+            "finished": 64,
+            "sum_finish": 2082
+          },
+          "after": {
+            "done": 1536,
+            "possible": 1536,
+            "preparation": 0,
+            "presses": 13056,
+            "probes": 0,
+            "shown": 13056,
+            "tested": 1536
+          },
+          "again": {
+            "at16": 1088,
+            "at32": 2048,
+            "at48": 2048,
+            "at64": 2048,
+            "at80": 2048,
+            "cost": 2016,
+            "done16": 0,
+            "done32": 64,
+            "done48": 64,
+            "done64": 64,
+            "done80": 64,
+            "finished": 64,
+            "sum_finish": 2016
+          },
+          "before": {
+            "done": 1536,
+            "possible": 1536,
+            "preparation": 0,
+            "presses": 13056,
+            "probes": 0,
+            "shown": 13056,
+            "tested": 1536
+          },
+          "random": {
+            "at16": 831,
+            "at32": 1305,
+            "at48": 1595,
+            "at64": 1799,
+            "at80": 1896,
+            "cost": 5087,
+            "done16": 0,
+            "done32": 0,
+            "done48": 0,
+            "done64": 0,
+            "done80": 7,
+            "finished": 7,
+            "sum_finish": 527
+          },
+          "switch": {
+            "changed": 64,
+            "first_step": 64,
+            "possible": 64,
+            "presses": 64,
+            "probes": 0,
+            "tested": 64,
+            "up_to_surprise": 64
+          }
+        }
+      },
+      "lights": {
+        "checked": {
+          "all": {
+            "examined": 2216,
+            "impossible": 1288,
+            "possible": 928,
+            "prepare": 0,
+            "sha256": "04fe0118b422404e193d1e257ac7ea77f9263b365233b0fb78e5cfc805abf4b9"
+          },
+          "kind": "lights",
+          "learned": {
+            "examined": 11232,
+            "impossible": 10464,
+            "possible": 768,
+            "prepare": 0,
+            "sha256": "4e1de59bb365d38dac9dfd5f5ea6677dc5f61ccf395b7356aaa154a0a2ea0921"
+          },
+          "strings": 43648
+        },
+        "possible": 4,
+        "results": {
+          "active": {
+            "at16": 1024,
+            "at32": 1920,
+            "at48": 2048,
+            "at64": 2048,
+            "at80": 2048,
+            "cost": 2240,
+            "done16": 0,
+            "done32": 0,
+            "done48": 64,
+            "done64": 64,
+            "done80": 64,
+            "finished": 64,
+            "sum_finish": 2240
+          },
+          "after": {
+            "done": 256,
+            "impossible": 1280,
+            "possible": 256,
+            "preparation": 0,
+            "presses": 1792,
+            "probes": 0,
+            "shown": 1792,
+            "tested": 1536
+          },
+          "again": {
+            "at16": 1088,
+            "at32": 1920,
+            "at48": 2048,
+            "at64": 2048,
+            "at80": 2048,
+            "cost": 2176,
+            "done16": 0,
+            "done32": 0,
+            "done48": 64,
+            "done64": 64,
+            "done80": 64,
+            "finished": 64,
+            "sum_finish": 2176
+          },
+          "before": {
+            "done": 256,
+            "impossible": 1280,
+            "possible": 256,
+            "preparation": 0,
+            "presses": 1792,
+            "probes": 0,
+            "shown": 1792,
+            "tested": 1536
+          },
+          "random": {
+            "at16": 831,
+            "at32": 1320,
+            "at48": 1620,
+            "at64": 1797,
+            "at80": 1899,
+            "cost": 5052,
+            "done16": 0,
+            "done32": 0,
+            "done48": 0,
+            "done64": 1,
+            "done80": 6,
+            "finished": 6,
+            "sum_finish": 412
+          },
+          "switch": {
+            "changed": 64,
+            "first_step": 64,
+            "possible": 64,
+            "presses": 64,
+            "probes": 0,
+            "tested": 64,
+            "up_to_surprise": 64
+          }
+        }
+      },
+      "tank": {
+        "checked": {
+          "all": {
+            "examined": 2216,
+            "impossible": 40,
+            "possible": 2176,
+            "prepare": 660,
+            "sha256": "830d040422c4687c0444036dcded26b77ab39832e403f2bedff9a89da3c3bbfd"
+          },
+          "kind": "tank",
+          "learned": {
+            "examined": 11232,
+            "impossible": 1722,
+            "possible": 9510,
+            "prepare": 4656,
+            "sha256": "a8be57d2c960f7188cf939dc75d97fe1d637e62d7fc97a62488e5afc5d293816"
+          },
+          "strings": 43648
+        },
+        "possible": 24,
+        "results": {
+          "active": {
+            "at16": 956,
+            "at32": 1779,
+            "at48": 2048,
+            "at64": 2048,
+            "at80": 2048,
+            "cost": 2580,
+            "done16": 0,
+            "done32": 0,
+            "done48": 64,
+            "done64": 64,
+            "done80": 64,
+            "finished": 64,
+            "sum_finish": 2580
+          },
+          "after": {
+            "done": 1536,
+            "possible": 1536,
+            "preparation": 154,
+            "presses": 13210,
+            "probes": 0,
+            "shown": 13056,
+            "tested": 1536
+          },
+          "again": {
+            "at16": 1031,
+            "at32": 1818,
+            "at48": 2048,
+            "at64": 2048,
+            "at80": 2048,
+            "cost": 2508,
+            "done16": 0,
+            "done32": 0,
+            "done48": 64,
+            "done64": 64,
+            "done80": 64,
+            "finished": 64,
+            "sum_finish": 2508
+          },
+          "before": {
+            "done": 1536,
+            "possible": 1536,
+            "preparation": 150,
+            "presses": 13206,
+            "probes": 0,
+            "shown": 13056,
+            "tested": 1536
+          },
+          "random": {
+            "at16": 772,
+            "at32": 1227,
+            "at48": 1492,
+            "at64": 1679,
+            "at80": 1802,
+            "cost": 5117,
+            "done16": 0,
+            "done32": 0,
+            "done48": 0,
+            "done64": 0,
+            "done80": 1,
+            "finished": 1,
+            "sum_finish": 77
+          },
+          "switch": {
+            "changed": 64,
+            "first_step": 51,
+            "possible": 64,
+            "presses": 77,
+            "probes": 0,
+            "tested": 64,
+            "up_to_surprise": 77
+          }
+        }
+      }
+    },
+    "sha256": "dfb11f22756c28f19d3079d15954f3cd36a3d719e6b35a03339eee95ce3b38f2"
+  },
+  "schema": "tfcd.play.eval.v1",
+  "seed": 871123,
+  "sources": {
+    "research/ANALOGY_PROTOCOL.md": "068d8e6dbf38a532aa3c557b21b3009438bfdef93aadd1c1cc04928cec877230",
+    "research/MOTIFS_PROTOCOL.md": "2f489a7fe3294110cda9382638d89d8b1a6bf23deccabfbc59979e608cad7ff8",
+    "research/PLAY_PROTOCOL.md": "ca1ec61db293ca82b392f6c022937a713371b0ae615e5f978b39f27f4e6be690",
+    "src/tfcd/analogy.py": "9f0c470283918a37c2c8aa07ba81a96c2678fca36111a3a7f1eb3f43762b6f93",
+    "src/tfcd/blend.py": "1ccfe6bd4019e88d3cfff827db0183f9a7c262299c287a0a9f641fe5c7405136",
+    "src/tfcd/data/electric.bin": "7a7857efe31ceae45cb721a2aa9666e6d4a09afdda2a901606234ba5ef14998b",
+    "src/tfcd/data/motion.bin": "3f0c0c30fe128a85a628e58a89d43e4f65de1d351eb7b323356665775906617b",
+    "src/tfcd/intervals.py": "e7855639d0c795a3bc9eaed887617ce65c89f1a439018c821424888da0a89b1f",
+    "src/tfcd/motifs.py": "caa33a3dea07554ac1e8da3b0716699cb5e9484f4da04645e00a955fd2ddb37b",
+    "src/tfcd/motion_data.py": "b1cd0693ae283afcab4d720ced6df52171bfa98719af6d3c28338ec8ceb69ffe",
+    "src/tfcd/movement.py": "cc17cb0dbaf5a5a92e2e29d2b1a25554ed3b077c8df2d4b3bf22f025302708cc",
+    "src/tfcd/patterns.py": "4687a4b32fdc5775ca88f15a9158f29b93ed2f9700c842ee7c4e195134029a0c",
+    "src/tfcd/play.py": "ba6c7d8de4434436d50d792a008ec43b2855230bb638bc8c6c7124db4fa40365",
+    "src/tfcd/play_space.py": "ca44086505b245b8b7acde1d5111fb5b45d754de1292c7531d675617cba82e5a",
+    "src/tfcd/rhythm.py": "dcbf46c0beadb8a83d772ef17c2b5fc3a401936680f867998d4d72b637eb4028",
+    "tools/analogy_eval.py": "da666174843a9c54465fcab8e04894ad65904873ce8b930955ab67d806a67465",
+    "tools/analogy_reference.py": "7db5b31be3e3ec21f580cbf2423c2b4f4d4428acdaf9ab20fb708bb78509bdac",
+    "tools/household_source.py": "7d47824849442246f0c390def5c0057b0d9cbeb1b752bb2da77d8fcd957ce33b",
+    "tools/motif_reference.py": "f91fde7eb372936021275446f992541e10b4fc46e471106dc20253a6f97719cc",
+    "tools/motifs_eval.py": "e55715a360f9db117951234afa0c5191e8301cc565c33e9989711bb466a593f8",
+    "tools/play_eval.py": "0dd54bf3044beebfb52f06e560e0531da56a9576dd72d032f1d5a3cf55afdf9d",
+    "tools/play_oracle.py": "58deeb212a087b8748e20dc9da7d82d3b82bbb79d221e13aaa7c51348b4c92a1"
+  },
+  "trials": 64
+}

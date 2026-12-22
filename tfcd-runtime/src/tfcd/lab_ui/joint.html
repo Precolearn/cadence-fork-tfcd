@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>主動感知 · TFCD</title>
+    <link rel="stylesheet" href="/life.css" />
+    <link rel="stylesheet" href="/joint.css" />
+    <script src="/joint.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell row">
+        <a href="/" class="back">
+          <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 12H4m7-7-7 7 7 7" />
+          </svg>
+          TFCD <span>感知實驗室</span></a
+        >
+        <nav>
+          <a href="/home.html">自主學習</a>
+          <a href="/life.html">自主研習</a><a href="#wordsPanel">跨域對照</a><a href="#about">讀法</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="row intro">
+        <div>
+          <div class="cap"><i></i> 感知與推理　/　每三次讀六個值</div>
+          <h1>主動感知</h1>
+          <p id="prompt">只看到兩盞燈，能推算第三盞嗎？再試試只改一盞，看看誰會跟著變。</p>
+        </div>
+        <div id="score">
+          <div>已觀察<b id="progress">—</b></div>
+          <div>完整抽驗<b id="checks">—</b></div>
+          <div>猜錯位元<b id="miss">—</b></div>
+        </div>
+      </div>
+      <div class="controls row">
+        <div id="sources" class="actions" role="group" aria-label="觀察來源">
+          <button data-src="lights" aria-pressed="true">三燈實驗</button
+          ><button data-src="movement" aria-pressed="false">穿戴紀錄</button
+          ><button data-src="electric" aria-pressed="false">家庭分電表</button>
+        </div>
+        <div class="actions" id="readers">
+          <button id="one">讀一次</button><button id="cycle">讀 12 次</button
+          ><button id="run" class="primary">讀到規律改變</button><button id="halt" hidden>暫停</button>
+        </div>
+      </div>
+      <div id="notice" role="alert" hidden></div>
+      <div class="row checkpoint">
+        <span id="message" role="status">讀取記憶中…</span
+        ><button class="link" id="reopen">重讀記憶</button>
+      </div>
+      <div class="columns top">
+        <section class="instrument">
+          <div class="row">
+            <div>
+              <div class="cap">01　/　先選要讀哪裡</div>
+              <h2 id="request">準備觀察</h2>
+            </div>
+            <span class="tag" id="kind"></span>
+          </div>
+          <div id="ports"></div>
+          <div class="row traceHeading">
+            <b id="range">最近 12 次</b><button id="reveal" aria-pressed="false">對照實際值</button>
+          </div>
+          <div id="tracks" aria-label="最近各路讀值"></div>
+          <div class="legend">
+            <span><i></i>有讀</span><span><i></i>推測</span><span><i></i>規律唯一解</span
+            ><span id="wrong" hidden><i></i>原先猜錯</span>
+          </div>
+          <p id="explain"></p>
+        </section>
+        <section class="card law">
+          <div class="row">
+            <div>
+              <div class="cap">02　/　從實測找規律</div>
+              <h2>推算哪一路</h2>
+            </div>
+            <select id="site" aria-label="選定推算目標">
+              <option>A</option>
+              <option>B</option>
+              <option selected>C</option>
+            </select>
+          </div>
+          <div class="row"><strong id="active"></strong><span id="tally" class="small"></span></div>
+          <table>
+            <thead>
+              <tr>
+                <th id="left">A</th>
+                <th id="right">B</th>
+                <th id="output">C</th>
+                <th>最近兩次實測</th>
+              </tr>
+            </thead>
+            <tbody id="examples"></tbody>
+          </table>
+          <p class="small" id="evidence">
+            四種組合各有兩次結果一致的完整實測才採用。表內數字是第幾次有效觀察。
+          </p>
+          <form id="teach">
+            <input
+              id="word"
+              type="text"
+              placeholder="替這條規律取名"
+              aria-label="規律名稱"
+              required
+              maxlength="12"
+              autocomplete="off"
+            /><button id="keep" class="primary">記住</button>
+          </form>
+          <p id="hint" role="status" class="small"></p>
+        </section>
+      </div>
+      <div class="board">
+        <section id="predict" class="card">
+          <div class="cap">03　/　假設</div>
+          <h2>如果只知道這些</h2>
+          <p class="small">
+            選 1、0 或未知，再看哪些組合仍可能成立。查詢只用目前採納的規律，不會改動記憶。
+          </p>
+          <form id="ifForm">
+            <div id="bits"></div>
+            <button id="infer">推算可能值</button>
+          </form>
+          <div id="answer" class="answer" role="status" hidden></div>
+          <div class="compare">
+            <h3>少讀的代價</h3>
+            <p id="baseline"></p>
+            <p class="small">
+              兩種算法看同一批讀值。猜錯次數由模擬器或原始紀錄事後核對，正解不拿來補教。統計不含下方試按。
+            </p>
+          </div>
+        </section>
+        <section class="card" id="bench">
+          <div class="row">
+            <div>
+              <div class="cap">04　/　只在模擬器試按</div>
+              <h2>哪一盞會跟著變</h2>
+            </div>
+            <span class="badge">三燈實驗</span>
+          </div>
+          <p class="small">
+            兩個輸入決定一個輸出。先找最能分辨接線的試按，再試著間接改變目標燈。燈號順序為 A、B、C。
+          </p>
+          <div class="pairs">
+            <div><span>光看紀錄，輸出可能是</span><b id="possible">—</b></div>
+            <div><span>加上試按後，還剩</span><b id="remaining">—</b></div>
+          </div>
+          <div class="actions experiments">
+            <button id="diagnose" class="primary">設計辨別試驗</button>
+            <div class="actions">
+              <label
+                >讓<select id="target" aria-label="目標燈">
+                  <option>A</option>
+                  <option>B</option>
+                  <option selected>C</option>
+                </select></label
+              >
+              <select id="goal" aria-label="希望燈的狀態">
+                <option value="1">亮</option>
+                <option value="0">熄</option>
+              </select>
+              <button id="reach">不碰它試算</button>
+            </div>
+          </div>
+          <div id="proposal" class="answer" role="status" hidden>
+            <b id="intent"></b>
+            <p id="forecast"></p>
+            <div class="actions" id="agree">
+              <button id="commit" class="primary">確認在模擬器試按</button
+              ><button id="cancel">取消</button>
+            </div>
+          </div>
+          <div id="finding" role="status" hidden>
+            <h3 id="verdict"></h3>
+            <p id="result"></p>
+          </div>
+          <p id="bill" class="small"></p>
+          <details id="prior" hidden>
+            <summary>查閱過去的修正</summary>
+            <div id="mistakes"></div>
+          </details>
+          <details id="switches">
+            <summary>暗中改變接線</summary>
+            <p class="small">
+              改接輸出會保留相同的觀察規律。反轉亮暗會換一套規律。兩者都不通知學習器，先前的預測可能已過期。
+            </p>
+            <div class="actions">
+              <button id="redirect">改接輸出</button><button id="reverse">反轉亮暗</button
+              ><span class="small" id="controls"></span>
+            </div>
+          </details>
+        </section>
+        <section id="wordsPanel" class="card">
+          <div class="row">
+            <div>
+              <div class="cap">記憶　/　跨域對照</div>
+              <h2>同一個名字，換一份資料</h2>
+            </div>
+            <span class="small" id="capacity"></span>
+          </div>
+          <p id="dictionaryLead"></p>
+          <div id="dictionary"></div>
+        </section>
+      </div>
+      <details class="card" id="about">
+        <summary>資料來源、讀法和限制</summary>
+        <p>
+          每三次，各路恰讀兩次。每十二次只安排一輪同時讀取三路，前一次只讀一路。虛框中的值是推測，金框表示規律只留下一種答案，也可能出錯。橘色的對照值只向你揭示結果。
+        </p>
+        <p>
+          三燈實驗中 1 表示亮，0
+          表示熄。試驗時先還原一個看過的起點，再固定一盞燈到相反狀態，另外兩盞依接線反應。起點不符就停止。每次還原和實際試按都各讀三個值。
+        </p>
+        <p>
+          穿戴資料取自公開 MHEALTH 前三人，依軀幹、手臂和腿部每秒是否達標轉成三個值。家庭資料取自 UCI
+          家庭用電紀錄，依廚房、洗衣區、熱水與空調分表每分鐘有無用電轉換。跳過缺失，遇到缺口不沿用前一次狀態作連續預測。
+        </p>
+        <p>
+          比較規律時按三個位置一一對應。相符不能證明成因相同。只對三燈模擬器提供試按，沒有實體控制或電力計量。進度儲存在本機實驗室。
+        </p>
+      </details>
+      <footer><span id="digest"></span><button class="caution" id="clear">清除這組觀測</button></footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+[package]
+name = "tfcd-edge"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+license = "GPL-3.0-only"
+description = "Bounded aggregation of three-site IMU activity at confirmed changes"
+publish = false
+
+[lib]
+name = "tfcd_edge"
+crate-type = ["rlib", "staticlib", "cdylib"]
+doctest = false
+
+[dependencies]
+tfcd-imu = { package = "tfcd-imu-core", path = "window" }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+opt-level = 3
+panic = "abort"
+codegen-units = 1
+lto = "thin"
+overflow-checks = true

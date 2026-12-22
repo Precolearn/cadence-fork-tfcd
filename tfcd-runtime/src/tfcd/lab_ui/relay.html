@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>換機推演 · TFCD</title>
+    <link rel="stylesheet" href="/life.css" />
+    <link rel="stylesheet" href="/relay.css" />
+    <script defer src="/relay.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell row">
+        <a href="/" class="back"
+          ><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M10 5 3 12l7 7M3 12h18" /></svg
+          >TFCD<span>感知實驗室</span></a
+        >
+        <nav aria-label="切換實驗">
+          <a href="/life.html">自主研習</a><a href="/utter.html">從示範學語</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="intro row">
+        <div>
+          <div class="cap"><i></i> 本機學習　/　八個顯示值　·　四個模擬按鍵</div>
+          <h1>換機推演</h1>
+          <p>換一台按鍵順序和顯示編號都不同的機器。它能借用舊經驗嗎？</p>
+        </div>
+        <div id="score">
+          <div><b id="rules">—</b>已學規則</div>
+          <div><b id="cost">—</b>累計按鍵</div>
+        </div>
+      </div>
+      <div id="feedback" aria-live="polite">
+        <span id="news">正在讀取本機筆記…</span> <button class="link" id="refresh">重讀</button>
+      </div>
+      <section class="deck">
+        <div class="left">
+          <article class="card">
+            <h2>舊裝置的經驗</h2>
+            <p id="hint">從三台模擬器開始。程式會找最近還沒按過的鍵，直到每一格都試過。</p>
+            <div id="history"></div>
+            <button class="primary" id="learn" disabled>學完三台舊裝置</button>
+          </article>
+          <article class="card" id="connect" hidden>
+            <h2>換一台試試</h2>
+            <form id="begin">
+              <label>模擬器<select id="design"></select></label>
+              <label
+                >起點和編碼<input id="seed" required type="number" min="0" max="999999" value="240"
+              /></label>
+              <button class="primary" id="next">接上新機</button>
+            </form>
+            <p class="help">
+              換個數字可以改變起點、按鍵和顯示。只有模擬器使用這些設定。推論時只看過去的表和這台機器的實測。
+            </p>
+          </article>
+          <article class="card" id="controls" hidden>
+            <h2>下一次探查</h2>
+            <p id="nextProbe"></p>
+            <div class="actions">
+              <button class="primary" id="probe">主動探查</button><button id="verify">逐格驗證</button>
+              <label
+                >最多按<select id="amount">
+                  <option value="1">1 步</option>
+                  <option value="4">4 步</option>
+                  <option value="8">8 步</option>
+                  <option value="16" selected>16 步</option>
+                  <option value="24">24 步</option>
+                </select></label
+              >
+            </div>
+            <p class="help">
+              探查可以走到任何顯示值。有完整推測時就停。逐格驗證會接著按尚未試過的鍵。兩者遇到矛盾都會先停步。
+            </p>
+            <div id="challenge" hidden>
+              <div class="actions">
+                <label
+                  >隨機抽查<select id="size">
+                    <option value="1">1 格</option>
+                    <option value="3">3 格</option>
+                    <option value="6" selected>6 格</option>
+                  </select></label
+                >
+                <button id="sample">開始抽查</button>
+              </div>
+              <p class="help" id="odds"></p>
+            </div>
+            <p id="receipt" role="status" hidden></p>
+            <div id="newRule" hidden>
+              <p>所有按鍵都已試過，且沒有一台舊裝置能解釋這張表。</p>
+              <button class="primary" id="adopt">收下這份新規則</button>
+            </div>
+          </article>
+        </div>
+        <article class="card screen">
+          <div class="row">
+            <div>
+              <div class="cap">按鍵表</div>
+              <h2 id="device">等待接上新機</h2>
+            </div>
+            <div id="readout" aria-label="目前顯示值">—</div>
+          </div>
+          <div class="meter">
+            <span>實測 <b id="facts">0</b></span
+            ><span>推測 <b id="loans">0</b></span
+            ><span>未知 <b id="missing">32</b></span>
+          </div>
+          <table class="board" aria-label="依左側目前值與上方按鍵，讀出下一個顯示值">
+            <thead>
+              <tr>
+                <th scope="col">目前值</th>
+                <th scope="col">鍵 0</th>
+                <th scope="col">鍵 1</th>
+                <th scope="col">鍵 2</th>
+                <th scope="col">鍵 3</th>
+              </tr>
+            </thead>
+            <tbody id="cells"></tbody>
+          </table>
+          <p class="legend">
+            每格是按下後的顯示值。<strong>實線</strong>為實測，<em>虛線</em>為推測，點號代表還不確定。
+          </p>
+          <div id="claim" hidden>
+            <p id="identity"></p>
+            <p id="status"></p>
+          </div>
+        </article>
+      </section>
+      <div id="after" hidden>
+        <section class="card language">
+          <div class="cap">沿用自主研習裡取的名字</div>
+          <h2>把一句話帶到新裝置</h2>
+          <p id="words"></p>
+          <form id="plan">
+            <label>句子<input required id="query" maxlength="32" placeholder="例如　交替三次" /></label>
+            <label
+              >試走時避開<select id="avoid">
+                <option value="">不限</option>
+              </select></label
+            >
+            <button class="primary">只做推演</button>
+          </form>
+          <div id="routes" hidden>
+            <div class="pair" id="options"></div>
+            <p id="decision"></p>
+            <div id="approval" hidden>
+              <button class="primary" id="accept">確認試走</button><button id="cancel">取消試走</button>
+            </div>
+          </div>
+          <p class="help">
+            指定避開值時，只能試走實測路線。沒有指定時可在模擬器嘗試推測路線，最多 24
+            步。發現偏差前可能已經走錯一步。
+          </p>
+        </section>
+        <section class="card evidence">
+          <h2>最近的按鍵</h2>
+          <p id="lastNote"></p>
+          <p class="help">保留這台機器最近 24 次按鍵的顯示紀錄。推測不合時仍會記下實際發生的結果。</p>
+          <div id="empty">還沒試過這台機器。</div>
+          <table id="log" hidden>
+            <thead>
+              <tr>
+                <th>次序</th>
+                <th>起點</th>
+                <th>按鍵</th>
+                <th>依據</th>
+                <th>預期</th>
+                <th>看到</th>
+              </tr>
+            </thead>
+            <tbody id="presses"></tbody>
+          </table>
+        </section>
+      </div>
+      <footer class="row">
+        <a href="/life.html">回自主研習</a><button class="caution" id="erase" hidden>清除換機筆記</button>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "accepted": 70,
+  "axioms": {
+    "TFCD.correctStep": "propext",
+    "TFCD.history": "propext, Quot.sound",
+    "TFCD.joinSteps": "propext, Quot.sound",
+    "TFCD.noFalseExclusion": "propext, Quot.sound",
+    "TFCD.recognized": "propext, Quot.sound",
+    "TFCD.sameTail": "propext, Quot.sound",
+    "TFCD.unanimous": "propext, Quot.sound"
+  },
+  "binary": 16777216,
+  "checked_sha256": "1d1f582297fae7ca93e06b6f8962cd6abe5b1fd6f0c42a232723923d0e18f2ca",
+  "exact_equalities_and_inequalities": 31,
+  "files": {
+    "src/tfcd/reconfirm.py": "e60c7c81def0b97d40f034f0645530be47bd100b10ebb9c9b7a53797634d430e",
+    "tools/check_reconfirm.py": "766c599cd15af5772e26f49e995b811cc2a5e13dddb35075aeb82c0f48142152"
+  },
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "groups": [
+    1,
+    1,
+    1,
+    1,
+    66
+  ],
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "length": 24,
+  "schema": "tfcd.reconfirm.proof.v1",
+  "scope": "One fixed representable interpretation with truthful visibility and at most one contiguous burst of up to three false bits. No guarantee of a decision or of robustness under a mid-check change.",
+  "source_sha256": "581654c94587f75a32bbe3a299099f4aa6f31ff827d7f1871dada6612eaeae05",
+  "ternary": 29524,
+  "through": 9
+}

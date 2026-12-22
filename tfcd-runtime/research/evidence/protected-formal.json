@@ -1,0 +1,84 @@
+{
+  "assumptions": "Exact rational mixtures of the saved score vectors. The retrospective noise bound applies per score. Extraction of minima, floating point operations, unseen inputs and task semantics are outside the theorem.",
+  "axioms": {
+    "TFCD.revisionLead": "propext, Classical.choice, Quot.sound",
+    "TFCD.revisionMargin": "propext, Classical.choice, Quot.sound",
+    "TFCD.revisionWinner": "propext, Classical.choice, Quot.sound"
+  },
+  "checked_sha256": "76762ab53d5467db377e35f06c1c3fb6b20645374853379fb19504921913bb8f",
+  "epsilon": "1/10000",
+  "exact_equalities_and_inequalities": 12,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "measurements": [
+    {
+      "hits": 64,
+      "margins": [
+        "617615638490077/9007199254740992",
+        "618335993863653/9007199254740992"
+      ],
+      "profile": "waist",
+      "role": "practice",
+      "scores": "2e4e559779795b29ad10a0deda23d1929a7d3fd6890d0081afca9f667350e2c9",
+      "stage": 1
+    },
+    {
+      "hits": 29,
+      "margins": [
+        "1536777689367043/9007199254740992",
+        "350533567425807/9007199254740992"
+      ],
+      "profile": "waist",
+      "role": "review",
+      "scores": "b7c1fae7933695636d0b89cd3c5210d4c689f27bae4e713c251948bb11e22afd",
+      "stage": 1
+    },
+    {
+      "hits": 155,
+      "margins": [
+        "10024174417437/9007199254740992",
+        "9130097398757/9007199254740992"
+      ],
+      "profile": "watch",
+      "role": "practice",
+      "scores": "f60e06c5480fd4b3f428924b61b843c253af60961c744fb13b3b1f828f61c709",
+      "stage": 1
+    },
+    {
+      "hits": 77,
+      "margins": [
+        "16608037958181/18014398509481984",
+        "387646591912345/18014398509481984"
+      ],
+      "profile": "watch",
+      "role": "review",
+      "scores": "fd6c61a494a6f98e470621423098d0a6ecd6cab35e951dc419d83e7f380d857b",
+      "stage": 1
+    },
+    {
+      "hits": 157,
+      "margins": [
+        "583899254907/2251799813685248",
+        "402049274181303/36028797018963968"
+      ],
+      "profile": "watch-time",
+      "role": "practice",
+      "scores": "d75c350ba8fb4b244702f3dcaba4727a1bcf0f92cdef617a221417463499f896",
+      "stage": 1
+    },
+    {
+      "hits": 75,
+      "margins": [
+        "203120059414119/18014398509481984",
+        "297828928330251/18014398509481984"
+      ],
+      "profile": "watch-time",
+      "role": "review",
+      "scores": "f65d7a2f637f93a659c476e298ffcfc9a0fc5723fec8c244911cfe3305a40726",
+      "stage": 1
+    }
+  ],
+  "preserved": 557,
+  "schema": "tfcd.protected.lean.v1",
+  "source_sha256": "f376a07ca1b511c7564717a1ca65e1eabf284a170042823cfceb3519e51293a4"
+}

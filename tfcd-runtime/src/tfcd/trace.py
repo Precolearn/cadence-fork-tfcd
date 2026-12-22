@@ -18,6 +18,55 @@ def ensure(value: object, reason: str) -> None:
         raise ValueError(reason)
 
 
+def worker_budget(start: int, finish: int, before: int, after: int, cpu: int) -> dict[str, Any]:
+    """Single thread. Charge all possible work outside the foreground window to the drain."""
+    ensure(0 < start < finish and 0 < before < after and cpu >= 0, "invalid worker interval")
+    window = finish - start
+    overlap = max(0, min(finish, after) - max(start, before))
+    outside = after - before - overlap
+    valid = cpu <= after - before
+    lower = max(0, cpu - outside) if valid else 0
+    return dict(
+        cpu_fraction=cpu / (after - before),
+        cpu_clocks_consistent=valid,
+        foreground_overlap_ns=overlap,
+        in_window_cpu_lower_ns=lower,
+        in_window_fraction_lower=lower / window,
+        load_qualified=valid and lower * 10 >= 9 * window,
+    )
+
+
+def load_evidence(m: dict[str, int]) -> dict[str, Any]:
+    """Keep MONOTONIC deadline measurements and unadjusted elapsed CPU accounting distinct.
+
+    The CPU counter starts after activation. Include the entire 10 ms preparatory interval
+    in the RAW denominator, and subtract all possible CPU time in the completion bracket
+    and the drain. An implausible counter must not be silently clipped or rescaled.
+    """
+    adjusted = worker_budget(m["epoch"], m["end"], m["bg_start"], m["bg_end"], m["bg_cpu"])
+    keys = {"bg_raw_start", "bg_raw_end", "raw_before", "raw_after", "raw_inner_end"}
+    if not keys.intersection(m):
+        return dict(**adjusted, load_clock="legacy_monotonic", raw_recorded=False)
+    ensure(keys.issubset(m), "incomplete raw clock record")
+    start, inner, end = m["raw_before"], m["raw_inner_end"], m["raw_after"]
+    ensure(
+        0 < start < inner <= end and m["bg_raw_start"] >= start and m["bg_start"] >= m["epoch"],
+        "clock brackets",
+    )
+    raw = worker_budget(start, inner, m["bg_raw_start"], m["bg_raw_end"], m["bg_cpu"])
+    lower = raw["in_window_cpu_lower_ns"]
+    raw.update(
+        in_window_fraction_lower=lower / (end - start),
+        load_qualified=(10 * lower >= 9 * (end - start)),
+        adjusted_clock=adjusted,
+        load_clock="monotonic_raw",
+        raw_recorded=True,
+        window_upper_ns=end - start,
+        finish_bracket_ns=end - inner,
+    )
+    return raw
+
+
 def distribution(values: Words) -> dict[str, int]:
     ensure(len(values) > 0 and values.ndim == 1, "empty measurement")
     names = ("min", "p50", "p95", "p99", "p999", "max")
@@ -213,7 +262,7 @@ class Trace:
                 "missed_completed_before_entry": 0,
             }
             data["s2"] = {
-                "cpu_fraction": m["bg_cpu"] / (m["bg_end"] - m["bg_start"]),
+                **load_evidence(m),
                 "rehearsals": m["replayed"],
                 "published": m["published"],
                 "aborted": m["aborted"],

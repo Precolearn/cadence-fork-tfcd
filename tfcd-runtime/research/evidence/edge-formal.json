@@ -1,0 +1,43 @@
+{
+  "axioms": {
+    "TFCD.localAfterGap": "propext, Quot.sound",
+    "TFCD.localBuffered": "propext, Quot.sound",
+    "TFCD.localMeaning": "propext",
+    "TFCD.localTrigger": "propext",
+    "TFCD.orderedFold": "propext, Quot.sound",
+    "TFCD.packetLength": "propext, Classical.choice, Quot.sound",
+    "TFCD.uniquePacketLength": "propext, Classical.choice, Quot.sound",
+    "TFCD.wireBytes": "propext, Quot.sound"
+  },
+  "causes": 36,
+  "checked_sha256": "e3a8d5f8bcee71b73046620b3763f027977caa27efd553dd741e06b0d894d6d9",
+  "exact_equalities_and_inequalities": 166,
+  "files": {
+    "edge/src/device.rs": "647200fb18de65192e696cbfa7a24815d3f1124b6c85cd5d0ebb2051b011f1fa",
+    "edge/src/lib.rs": "e5b898596b2ff31fd83f1a5dfd6d35486301ce36573358dde6cce7bd0f54198e",
+    "src/tfcd/agent.py": "01961b33553f34ec563df4ab743b8a1526a1f7b0ec59a46e10f49e369aeb0641",
+    "src/tfcd/edge.py": "633873162b33f0dec0a5b238be962825a3272f4c1c7e50acd24a1a966294e6ea",
+    "src/tfcd/intervals.py": "e7855639d0c795a3bc9eaed887617ce65c89f1a439018c821424888da0a89b1f"
+  },
+  "filters": 1296,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.edge-proof.v1",
+  "scope": "Abstract filter and ordered grouping, integer bounds and Python examples. The firmware, transport and power properties have not been verified formally.",
+  "sizes": [
+    40,
+    53,
+    66,
+    79,
+    92,
+    105,
+    118,
+    131,
+    144,
+    157,
+    170,
+    183,
+    196
+  ],
+  "source_sha256": "6d9bbe339718f38ec59787ab0507fe7e1e0468618324156b2831dd89817f52d6"
+}

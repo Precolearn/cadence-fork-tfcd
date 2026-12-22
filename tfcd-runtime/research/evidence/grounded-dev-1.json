@@ -1,0 +1,304 @@
+{
+  "alternate": false,
+  "development": true,
+  "files": {
+    "licenses/gSCAN.txt": "44c48f5a3ef8a5c399bc8df0cc1a6bb4f035b03a86fd3dee241b47efef88af53",
+    "research/GROUNDED_PROTOCOL.md": "03038ca7095af557b87aa265ffc65a07eafd909d11f583d094bf72478548dd13",
+    "research/GROUNDED_RULES.md": "27746ca75d64420d8b76baf5260e50342f9be8a028b2e6067dc9d002781d845f",
+    "src/tfcd/action_trace.py": "f9a14200c05b7d847e0a0cd5889df7c3f952e63ae8fc93a9c3f2603c74c0d76b",
+    "src/tfcd/lesson_store.py": "e94a14cb220598667f822ca87936fae31e03c421efd8be5c2b2a2ab02cbd96d3",
+    "src/tfcd/motor_phrases.py": "fd0b0bf004448f7bae5845235bcb3ec8515709b1226c7f986f4c8a12943afdb8",
+    "src/tfcd/scene_rules.py": "551d12db48e9d11a1716c8dfc8f7a2968056754ce36400d5f29f5a33be4ec312",
+    "src/tfcd/tiles.py": "ce7324260fc655c59c945a72846356eb6f082b90e859dbb2a326b61952bccb43",
+    "tools/grounded_eval.py": "0531214dbd24bb42cd5df0795a0c1a38ca20c880a82b46fefc0f05c72b82c93a",
+    "tools/grounded_source.py": "37aae4f09b353c14a83d132f037224e372127667ad395ff26978ccb544132353"
+  },
+  "python": [
+    3,
+    12,
+    3
+  ],
+  "schema": "tfcd.grounded.v1",
+  "series": {
+    "compositional_splits": {
+      "groups": {
+        "dev": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 63,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 2130,
+              "earlier": 8,
+              "exact": 1578,
+              "later": 0,
+              "long_exact": 0,
+              "n": 3716,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 3716,
+              "wrong": 2138
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 3716,
+              "later": 0,
+              "long_exact": 0,
+              "n": 3716,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 3716,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 1092,
+              "diverged": 271,
+              "earlier": 16,
+              "exact": 2319,
+              "later": 18,
+              "long_exact": 0,
+              "n": 3716,
+              "none_cell": 1092,
+              "novel_exact": 0,
+              "reasons": {
+                "ambiguous": 191,
+                "no_target": 901
+              },
+              "right_cell": 2319,
+              "wrong": 305
+            },
+            "table": {
+              "declined": 30,
+              "diverged": 0,
+              "earlier": 993,
+              "exact": 2340,
+              "later": 353,
+              "long_exact": 0,
+              "n": 3716,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 30
+              },
+              "right_cell": 3716,
+              "wrong": 1346
+            }
+          },
+          "n": 3716,
+          "novel": 0,
+          "output": {
+            "bytes": 40964,
+            "count": 3716,
+            "data": "5e38143d68523d9632b26f0c6e1bd37591f74680829ab74b1904b831a48df597",
+            "sha256": "be950306e6211afce23b371d5ba28ca66612d3c73c9241319ab1bd8a2a85a359"
+          },
+          "steps": 49407,
+          "unknown": 0
+        }
+      },
+      "index": "ec5af48729ee937638e0254fc5efbda15ec26dd9e82f9e2a95df124a5c9e8aaa",
+      "source": "92228fef0551c5ac1de349c34a91ab714a159bd3f07979bd9704e1a89c7431f9",
+      "training": {
+        "axes": [
+          0
+        ],
+        "force": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "frequency": [
+          1,
+          35537,
+          35583,
+          52109,
+          52311,
+          66229,
+          83333,
+          99590,
+          100550,
+          100648,
+          103116,
+          114518,
+          127332,
+          134813,
+          137485,
+          137485,
+          149787,
+          367933
+        ],
+        "learned": 367933,
+        "max_steps": 73,
+        "model": {
+          "bytes": 667,
+          "sha256": "e13391b64c8a9631374823bf9a4bae6faeafefb7f8c958520123840bd1130d08"
+        },
+        "rejected": {},
+        "reversal": 1,
+        "sentences": 430,
+        "table": {
+          "bytes": 1095825,
+          "sha256": "30dcddb04403845c2881999adad24dae7b1287f12361c17ec2dbc4073f8c1889"
+        },
+        "table_rows": 40101,
+        "tokens": 18,
+        "visible": 367925
+      }
+    },
+    "target_length_split": {
+      "groups": {
+        "dev": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 15,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 1821,
+              "later": 0,
+              "long_exact": 0,
+              "n": 1821,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 1821,
+              "wrong": 0
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 1821,
+              "later": 0,
+              "long_exact": 0,
+              "n": 1821,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 1821,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 567,
+              "diverged": 116,
+              "earlier": 2,
+              "exact": 1133,
+              "later": 3,
+              "long_exact": 0,
+              "n": 1821,
+              "none_cell": 567,
+              "novel_exact": 0,
+              "reasons": {
+                "ambiguous": 70,
+                "no_target": 497
+              },
+              "right_cell": 1133,
+              "wrong": 121
+            },
+            "table": {
+              "declined": 94,
+              "diverged": 0,
+              "earlier": 469,
+              "exact": 985,
+              "later": 273,
+              "long_exact": 0,
+              "n": 1821,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 94
+              },
+              "right_cell": 1821,
+              "wrong": 742
+            }
+          },
+          "n": 1821,
+          "novel": 0,
+          "output": {
+            "bytes": 17584,
+            "count": 1821,
+            "data": "18473f5e877435f985d1c5e6f69b58150d5140efadd112e9fa2df390db1e3d85",
+            "sha256": "a41b6cc73e11bb5a4d229b00ee3705eea9495d5f8371c30e9ce648f1e623a132"
+          },
+          "steps": 17619,
+          "unknown": 0
+        }
+      },
+      "index": "8f5243b4da50eba11794519c58d333af8705ed6d610001c843498c4307d23b2b",
+      "source": "6c506c9174c29d82aa4907f26d342c49cfce9fe6b970242bebcde8d540a9797c",
+      "training": {
+        "axes": [
+          0
+        ],
+        "force": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "frequency": [
+          22736,
+          22754,
+          22799,
+          22917,
+          35292,
+          54159,
+          57808,
+          60021,
+          60119,
+          60161,
+          63447,
+          81562,
+          81562,
+          180301
+        ],
+        "learned": 180301,
+        "max_steps": 15,
+        "model": {
+          "bytes": 553,
+          "sha256": "61be726d1275cd08d70186f618542808a06c30926e5cb3b65eeebbe9c5db449a"
+        },
+        "rejected": {},
+        "reversal": 1,
+        "sentences": 135,
+        "table": {
+          "bytes": 776919,
+          "sha256": "a38c47979b301c6495b92eb323a406dc7d758b7c92b5a3f36ad84854d21a72c6"
+        },
+        "table_rows": 32830,
+        "tokens": 14,
+        "visible": 180301
+      }
+    }
+  },
+  "timing_ns": {
+    "compositional_splits": {
+      "dev": {
+        "cpu": 267359144,
+        "wall": 240722699
+      },
+      "train": {
+        "cpu": 14344614948,
+        "wall": 13696708785
+      }
+    },
+    "target_length_split": {
+      "dev": {
+        "cpu": 156739249,
+        "wall": 144348051
+      },
+      "train": {
+        "cpu": 9023785742,
+        "wall": 8152904355
+      }
+    }
+  }
+}

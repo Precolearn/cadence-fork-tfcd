@@ -49,7 +49,14 @@ int main(int argc, char **argv) {
     uint64_t action = 0;
     for (frame = 0; frame <= n; frame++) {
         uint64_t wanted = frame < n ? trace[frame].d.serial : 0;
-        while ((frame < n && version < wanted) || (frame == n && lesson < total)) {
+        /* A rejected lesson never changes the visible serial. At a model boundary
+         * the reader also discards all preceding-group snapshots. Drain these
+         * invisible updates once their feedback exists, or replay alone can fill
+         * the 4096-entry ring even when the measured producer never detached.
+         * A visible publication still requires the exact recorded serial. */
+        while ((frame < n && version < wanted) || (frame == n && lesson < total) ||
+               (frame < n && lesson < total && tfcd_pending(lane) == 1 &&
+                (!log[lesson].permit || log[lesson].task.source / each < frame / each))) {
             require(lesson < total && tfcd_pending(lane) == 1, "publication precedes feedback");
             Lesson *row = &log[lesson];
             require(row->replays <= 1000000 && work + row->replays <= 5000000000ULL,

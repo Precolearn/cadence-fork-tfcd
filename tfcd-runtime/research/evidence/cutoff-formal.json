@@ -1,0 +1,21 @@
+{
+  "algorithm": {
+    "cutoff": "ba4a1b8b1e3f0c667c511e377d0932d9f157ef1e62f01964a4527477c0c84dc5",
+    "movement": "cc17cb0dbaf5a5a92e2e29d2b1a25554ed3b077c8df2d4b3bf22f025302708cc"
+  },
+  "assumptions": "The exact integer prefix describes the same already quantized samples as the complete 25-vector sum. The supplied floor square root satisfies both inequalities. Partial windows are not classified. This proof does not cover quantization, software, clocks, energy, sensor accuracy or other movement features.",
+  "axioms": {
+    "TFCD.cutoffComplete": "propext, Classical.choice, Quot.sound",
+    "TFCD.cutoffIncrement": "propext, Classical.choice, Quot.sound",
+    "TFCD.cutoffRoot": "propext, Quot.sound",
+    "TFCD.cutoffStep": "propext, Classical.choice, Quot.sound",
+    "TFCD.cutoffTail": "propext, Classical.choice, Quot.sound"
+  },
+  "cases": 82,
+  "checked_sha256": "13eb54f02b496505288f388a5d07c4723e8858ae208369de7487bb55a9277239",
+  "exact_equalities_and_inequalities": 82,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.cutoff.proof.v1",
+  "source_sha256": "4e350d26eb4d6c26ebb7692f3f39f2274e68e026af43ab9286dc6e58e9874ea5"
+}

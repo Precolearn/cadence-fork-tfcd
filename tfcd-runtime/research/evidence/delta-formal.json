@@ -1,0 +1,20 @@
+{
+  "assumptions": "Finite nonnegative squared distances with a cap. Kept distances are a subset and have a surviving minimum or the cap. Conditional proof, separate from C memory behavior, clock deadlines and semantic labels.",
+  "axioms": {
+    "TFCD.deltaMerge": "propext, Quot.sound",
+    "TFCD.deltaPair": "propext, Classical.choice, Quot.sound",
+    "TFCD.deltaRetain": "propext, Quot.sound"
+  },
+  "checked_sha256": "520cb6daebb5878351a4ee1f5300b5d973d70dce8d333681c2c2b8b084a015e4",
+  "exact_equalities_and_inequalities": 5,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "native": {
+    "delta_audit.c": "b57da4e84cadbe030279cd9ee3041f80c6013d1a8e46a55a934e1434cb442651",
+    "pulse.c": "1ea7009c86f3c647923a8221aacbc10679765c6b7c7d46637d272d5ad9247f52",
+    "pulse_delta.c": "9f6f0bdab3550cd712b29caa951026083d68acf63e426e4c68b9736dd106b2d8",
+    "tfcd_delta.h": "73366250216f7367a27de0846da7279b070ca67236e71a773b3bf89b4b816256"
+  },
+  "schema": "tfcd.delta.lean.v1",
+  "source_sha256": "faf578541e264a13c0789b0f2c21758e3f3c60a0e8fdbb438bc10c071efb7c10"
+}

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import ctypes as ct
+import hashlib
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -45,6 +46,11 @@ def native(source: Path) -> ct.CDLL:
     lib.tfcd_size.argtypes = [_U32]
     lib.tfcd_size.restype = ct.c_size_t
     lib.tfcd_initialize.argtypes = [_PTR] * 3
+    lib.tfcd_queue_depth.argtypes = [_PTR]
+    lib.tfcd_queue_depth.restype = _UINT
+    lib.tfcd_recall.argtypes = [_PTR, _PTR, _PTR, _U32]
+    lib.tfcd_filter.argtypes = [_PTR, _U32, _PTR]
+    lib.tfcd_checkpoint.argtypes = [_PTR] * 4 + [ct.c_size_t, _U32]
     lib.tfcd_begin.argtypes = [_PTR] * 4 + [_UINT] * 6 + [_U32, _PTR]
     lib.tfcd_seal.argtypes = [_PTR, _UINT, _UINT, _U32, _PTR]
     lib.tfcd_microstep.argtypes = [_PTR] * 3 + [ct.c_size_t, _UINT, _U32, _PTR]
@@ -77,6 +83,10 @@ class Choice:
     raw: bytes
     detached: bool
 
+    @property
+    def context(self) -> int:
+        return int.from_bytes(self.raw[40:48], "little")
+
 
 def _time(value: int) -> int:
     if type(value) is not int or not 0 < value < 2**64:
@@ -87,7 +97,9 @@ def _time(value: int) -> int:
 class AuditSession:
     """Use one thread. Any rejected kernel call invalidates the host until a fresh start."""
 
-    def __init__(self, packed: Array, *, tau_ns: int = 8_000_000, library: Path = LIBRARY) -> None:
+    def __init__(
+        self, packed: Array, *, tau_ns: int = 8_000_000, library: Path = LIBRARY, guarded: bool = False
+    ) -> None:
         if packed.shape != (1346,) or packed.dtype != np.float64:
             raise ValueError("one flat binary64 model required")
         self._model = np.frombuffer(packed.tobytes(), dtype="<f8")
@@ -102,6 +114,81 @@ class AuditSession:
         self._tick = 0
         self._length = 2**63
         self._stamp = 0
+        self._last_action: int | None = None
+        if type(guarded) is not bool:
+            raise ValueError("explicit guard switch required")
+        if guarded:
+            self._filter(1)
+
+    def _filter(self, enable: int) -> tuple[bool, int, int]:
+        data = np.zeros(3, "<u8")
+        self._require(self._lib.tfcd_filter(self._teacher, enable, data.ctypes.data) == 0)
+        return bool(data[0]), int(data[1]), int(data[2])
+
+    @property
+    def write_filter(self) -> tuple[bool, int, int]:
+        """Enabled, accepted and withheld positive writes (excluding rehearsal)."""
+        return self._filter(0)
+
+    def recall(self, reading: Array, context: int) -> int:
+        """Offline query of the last actor-visible state, with an explicit context cue."""
+        self._require(not self._poison)
+        values = np.ascontiguousarray(reading, dtype="<f8")
+        if values.shape != (4,) or type(context) is not int or not 0 <= context < 8:
+            raise ValueError("invalid recall query")
+        result = int(
+            self._lib.tfcd_recall(self._actor, self._model.ctypes.data, values.ctypes.data, context)
+        )
+        if result not in (0, 1):
+            raise ValueError("no matching frozen context")
+        return result
+
+    @property
+    def last_action(self) -> int | None:
+        return self._last_action
+
+    @property
+    def next_tick(self) -> int:
+        return self._tick
+
+    @property
+    def last_stamp_ns(self) -> int:
+        return self._stamp
+
+    @property
+    def pending(self) -> int:
+        return int(self._lib.tfcd_queue_depth(self._channel))
+
+    def checkpoint(self) -> bytes:
+        """Called by the exclusive host after update(). Never called by the timed actor."""
+        self._require(not self._poison)
+        words = np.zeros(8192, dtype="<u8")
+        n = self._lib.tfcd_checkpoint(
+            self._channel, self._actor, self._teacher, words.ctypes.data, len(words), 0
+        )
+        if not 4 <= n <= len(words):
+            raise ValueError("checkpoint requires a drained, attached session and completed feedback")
+        body = hashlib.sha256(self._model.tobytes()).digest() + words[:n].tobytes()
+        return hashlib.sha256(body).digest() + body
+
+    @classmethod
+    def restore(cls, packed: Array, payload: bytes, *, library: Path = LIBRARY) -> AuditSession:
+        """Restore the original logical clock. Never redate an old publication as fresh."""
+        if (
+            not 96 <= len(payload) <= 64 + 8192 * 8
+            or len(payload) % 8
+            or hashlib.sha256(payload[32:]).digest() != payload[:32]
+            or hashlib.sha256(packed.tobytes()).digest() != payload[32:64]
+        ):
+            raise ValueError("bad checkpoint or wrong founder")
+        words = np.frombuffer(payload[64:], dtype="<u8").copy()
+        a = cls(packed, tau_ns=int(words[3]), library=library)
+        n = a._lib.tfcd_checkpoint(a._channel, a._actor, a._teacher, words.ctypes.data, len(words), 1)
+        if n != len(words):
+            raise ValueError("invalid checkpoint structure")
+        a._tick, a._stamp = int(words[1]), int(words[2])
+        a._last_action = int(words[5])
+        return a
 
     def _require(self, ok: bool) -> None:
         if self._poison or not ok:
@@ -147,6 +234,7 @@ class AuditSession:
         self._detached = bool(frame[12] == 2)
         self._tick += 1
         self._stamp = stamp_ns
+        self._last_action = int(frame[11])
         return Choice(
             self._tick - 1,
             int(frame[11]),

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="token" content="__NONCE__">
+<title>聲音學習 · TFCD 感知實驗室</title>
+<link rel="stylesheet" href="/sound.css">
+<script defer src="/sound.js"></script>
+</head>
+<body>
+<header><div class="shell top">
+<a href="/" class="home"><span aria-hidden="true">←</span> TFCD <b>感知實驗室</b></a>
+<span class="local">僅本機推演</span>
+</div></header>
+<main class="shell">
+<div class="intro">
+<div><p class="eyebrow">09 &nbsp; / &nbsp; LISTENING</p><h1>讓聲音有意思</h1></div>
+<p class="hint">先教它用「上行音」表示右，再試聽一次。<br>換個環境，看看它會選哪顆鍵。</p>
+</div>
+<div id="error" role="alert" hidden><span></span> <button id="reload">重新讀取記憶</button></div>
+<div class="columns">
+<section aria-labelledby="editor">
+<div class="studio">
+<div class="topline"><h2 id="editor">聲音片段</h2><span id="format">8 kHz · 單聲道</span></div>
+<div class="wave">
+<canvas width="1040" height="216" id="waveform" aria-label="所選聲音的振幅波形"></canvas>
+<div><button id="play" aria-label="播放所選片段"><svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path d="M2 2v12l10-6z" fill="currentColor"/></svg>播放</button><span id="now">上行音</span><span id="duration"></span></div>
+</div>
+<div class="row clips" id="clips" role="group" aria-label="選擇或增添片段"></div>
+</div>
+<div class="paper controls">
+<div class="row between"><h3 id="source">替換目前片段</h3><button id="remove" class="minimal">移除</button></div>
+<div class="tones" role="group" aria-labelledby="source">
+<button data-tone="0"><svg viewBox="0 0 40 16"><path d="M3 13h9V8h11V3h14"/></svg>上行音</button>
+<button data-tone="1"><svg viewBox="0 0 40 16"><path d="M3 3h9v5h11v5h14"/></svg>下行音</button>
+<button data-tone="2"><svg viewBox="0 0 40 16"><path d="M2 13h7V3h7v10h8V3h7v10h7"/></svg>雙響</button>
+<button data-tone="3"><svg viewBox="0 0 40 16"><path d="M2 8h6l3-5 5 10 6-10 6 10 3-5h7"/></svg>顫音</button>
+</div>
+<div class="row sources">
+<button id="record">開始錄音</button><button id="browse">選本機音檔</button>
+<input type="file" id="file" accept="audio/*" hidden>
+<span class="small" id="mic">麥克風未啟用</span>
+</div>
+<p class="small">每段一個詞，長度 0.08–3 秒，檔案上限 1 MB。錄音會在 2.4 秒後自動停止。</p>
+</div>
+<div class="paper lesson">
+<div class="row between"><h2>教它一個詞</h2><button id="ask" class="minimal">讓它挑一段問我</button></div>
+<div class="row teach"><label for="word" id="pair">第 1 段表示</label><select id="word"></select><button id="teach" class="primary">記住這一段</button></div>
+<p class="feedback" id="note" role="status">讀取本機記憶中…</p>
+</div>
+</section>
+<section class="paper counter" aria-labelledby="test">
+<div class="row between"><h2 id="test">試聽與推演</h2><span class="small" id="count"></span></div>
+<div class="row switches">
+<label for="mode">怎麼聽</label>
+<select id="mode"><option value="path">連續動作 · 1 至 3 段</option><option value="repeat">同一詞重說 · 2 段</option><option value="language">新語句子 · 3 段</option></select>
+</div>
+<p class="small" id="modeHint"></p>
+<div class="row switches">
+<label for="world">模擬環境</label>
+<select id="world"><option value="track">環形軌道</option><option value="tanks">雙槽水位</option><option value="gear">分段傳動</option></select>
+<button id="place">重新觀察</button>
+</div>
+<div class="result">
+<div class="row between"><b id="location">正在讀取</b><span class="small" id="ready"></span></div>
+<svg id="grid" viewBox="0 0 410 194" role="img" aria-label="模擬位置和預測路徑"></svg>
+<div class="row key"><span>起點</span><span>推演</span><span>終點</span></div>
+</div>
+<button id="hear" class="primary wide">試聽全部片段</button>
+<div class="answer" role="status"><h3 id="heard">尚未試聽</h3><p id="message">先記住一段聲音，再把它和已學過的動作連起來。</p><p class="small" id="moves"></p></div>
+<details id="details" hidden><summary>辨認依據</summary><div id="measures"></div></details>
+</section>
+</div>
+<section class="paper store">
+<div class="row between"><h2>聲音記憶</h2><span class="small" id="capacity"></span></div>
+<div id="memory" class="row"></div>
+<p class="small">最多 12 個名稱，每個名稱可保留 8 份聲音特徵。選「其他」來教它排除干擾聲。相近或陌生的聲音仍可能誤認，推演不會移動裝置。</p>
+</section>
+<details class="guide">
+<summary>怎麼教新語、錄音和管理記憶？</summary>
+<p>先回到<a href="/#syntax">感知實驗室教新語</a>，把自訂句子和走過的路徑配對。再回到這裡為每個詞配音。加入三段，選「新語句子」測試一個未教過的組合。</p>
+<p id="syntax"></p>
+<p>錄音只在按下「開始錄音」並取得瀏覽器許可後進行。匯入、錄音和播放都在瀏覽器內完成。按下請教、記住或試聽，才會把對應片段送到本機服務。它只持久保存教過的聲學特徵，每份 480 位元組。特徵仍可能包含個人資訊。</p>
+<p>離開頁面會清除尚未教過的片段。移除片段不會改變已學的內容。要移除某個詞的全部聲音示範，請在「聲音記憶」點選該詞後確認。這只會更新目前記憶，舊版本或備份可能仍保有特徵。</p>
+</details>
+</main>
+</body>
+</html>

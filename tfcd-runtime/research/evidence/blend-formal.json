@@ -1,0 +1,17 @@
+{
+  "algorithm": "1ccfe6bd4019e88d3cfff827db0183f9a7c262299c287a0a9f641fe5c7405136",
+  "assumptions": "Positive expert support for the observed successor, integer share update rounded down or up, weights normalized, and per-step total including the fixed expert. Conditional product guarantee only. Does not prove Python execution, prediction accuracy, or energy.",
+  "axioms": {
+    "TFCD.blendAggregate": "propext",
+    "TFCD.blendEqual": "propext, Quot.sound",
+    "TFCD.blendExtend": "propext, Quot.sound",
+    "TFCD.blendFloor": "propext, Quot.sound",
+    "TFCD.blendShare": "propext, Quot.sound"
+  },
+  "checked_sha256": "bcf2fb4c5385bd57460f887261034669b72c6bec9509fdddc38ad54bd22c2f2f",
+  "exact_equalities_and_inequalities": 5,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.blend.proof.v1",
+  "source_sha256": "7e859ea87dce4009bb59608c10e44709ff725e0f9c5a6d2bfbfaf6a60c1913e0"
+}

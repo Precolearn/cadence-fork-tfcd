@@ -80,6 +80,11 @@ impl Mailbox {
     pub(crate) fn reset_control(&mut self) {
         *self.ready.get_mut() = 1;
     }
+    /// Both owners have stopped. Do not consume a pending publication.
+    pub(crate) fn unread(&mut self) -> Option<Snapshot> {
+        let tag = *self.ready.get_mut();
+        (tag & DIRTY != 0).then(|| *self.data[(tag & INDEX) as usize].get_mut())
+    }
 }
 impl Default for Mailbox {
     fn default() -> Self {

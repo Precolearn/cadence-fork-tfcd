@@ -1,0 +1,35 @@
+{
+  "accepted": 3376,
+  "axioms": {
+    "TFCD.exactCoverage": "propext, Classical.choice, Quot.sound",
+    "TFCD.incompatible": "propext, Quot.sound",
+    "TFCD.postChange": "",
+    "TFCD.preserved": "propext, Classical.choice, Quot.sound",
+    "TFCD.project": "propext, Classical.choice, Quot.sound",
+    "TFCD.reliable": "propext, Classical.choice, Quot.sound",
+    "TFCD.witness": "propext, Classical.choice, Quot.sound"
+  },
+  "binary": 16777216,
+  "checked_sha256": "e53c4533542ca56a1cfa541473b8ef9f2aaadcee62b4301f4c774e461429eeea",
+  "exact_equalities_and_inequalities": 127,
+  "files": {
+    "src/tfcd/reassess.py": "d0360785e8874a90a37fd193fca1a1fbd54066188410241629b0d5c7dc773658",
+    "tools/check_reassess.py": "176aaed57d4a7e4376777d53576712cf8e045bca59163d5aeeb98edba1c3eebf"
+  },
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "groups": [
+    1,
+    1,
+    2,
+    88,
+    84,
+    160,
+    3040
+  ],
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "length": 24,
+  "schema": "tfcd.reassess.proofs.v1",
+  "scope": "Exact error-window coverage. The visibility, direction change assumptions, grammar, correspondence and inclusion of the true path are separate conditions. No liveness claim.",
+  "source_sha256": "32ca076bee26729dac77b492f924130f1331ec350bd6eec298bd5f48fa0cda9f",
+  "ternary": 29524
+}

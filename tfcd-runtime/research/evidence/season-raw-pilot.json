@@ -1,0 +1,664 @@
+{
+  "clock": {
+    "beats": 16,
+    "calendar_max_abs_delta_ns": 800700,
+    "clockwork_ns": 7172866705,
+    "console": "de8f39fe14cdec21efa9d6bbdbfc62a4d6ab213b0f1b9bd2956ea335d68abda9",
+    "frequency": 10000000,
+    "host": "8015578b8213ccfb34ac0ab88abccf87bc40815cecb9520909d520d4c124c719",
+    "max_abs_ns": 320741,
+    "maximum_ns": 320741,
+    "minimum_ns": -311769,
+    "overhead_ns": 2512332595,
+    "windows_ns": 9685199300,
+    "windows_utc_ns": 9686000000
+  },
+  "complete": true,
+  "contract": {
+    "config": {
+      "beat": 24,
+      "parts": 4,
+      "period": 10000000,
+      "seconds": null,
+      "seed": 205,
+      "span": 96,
+      "total": 384
+    },
+    "pid": 66860,
+    "pilot": true,
+    "runtime": {
+      "src/tfcd/lab.py": "03520a0e1941ae0c89fb512e1857eddbe5f2839745aeba4ca06146a0d0183b84",
+      "src/tfcd/libtfcd_ans.so": "d946a301a61cc5ac1eea36e69011cbaa6d7d1f2066dc2e5c4f66f99ac8927b9a",
+      "src/tfcd/life.py": "1bf69c56ff9d0a33e8322d425182ee624b7f15de76b927129256e984aead1226"
+    },
+    "schema": "tfcd.season.v1",
+    "sources": {
+      "research/SEASON_PROTOCOL.md": "422614fff9b6867f1e71b6226ba801b2ec0b31067c0e9a383cb3d6f87b62cea4",
+      "research/SEASON_RAW_PROTOCOL.md": "66596f91d27b597b0355e1635703f7f01bfb806b3f19d3cbd2b288344c0679fc",
+      "src/tfcd/continuity.py": "c545f7b441c66a9a53b242fb6ab10804a931eff2feeabf0d35d96fdcafa9f1fa",
+      "src/tfcd/induction.py": "550d4ce567e18358604671ac129619a57ff8def9e4c290983a638899eb217901",
+      "src/tfcd/intervention.py": "819b3533783de7285e9fe668d21cdb6c5f503e8e0f34e63819b2dec504d31216",
+      "src/tfcd/journal.py": "4e4f27c0d182155f693ffb05d6cbe50b9773d6bfc82a65d87b38cb235d785e66",
+      "src/tfcd/materials.py": "20486404f069f1615d38a77b3fb09362a176956bfc9ab80cc6919abba2ca996d",
+      "src/tfcd/recipes.py": "c724e75b6e3a1eca9cf18c94c5f5e741fe7f49aaa623fae335f4879ed2301884",
+      "src/tfcd/relations.py": "e5ec83597eb2c7c8c4f3be581e84f874e881389327d4363eab7cdb19f63389ae",
+      "src/tfcd/seasons.py": "292066a9110e889811694e6d304dc00525bc67795243688ed376d6b49f4e377c",
+      "src/tfcd/stations.py": "afdc861b12991c298cfa9f327f6111d7229e25c35cfc5c7ee18e6fc29c6d662f",
+      "src/tfcd/workrooms.py": "30ceed3b4b2153e482d02aac27b5afcc89d4af04484bf442eea39cd086ace4e4",
+      "src/tfcd/workshop.py": "52482c52bba49cf45c06620741250b1e708d83728000f680d44be2e40d5e5f72",
+      "src/tfcd/worlds.py": "175a6ea47a4513843485e2b4e16c1e717a0a6af899e3663975fa47a2337f2601",
+      "tools/season_eval.py": "c7e18041849e47f801c2b9aec6adb74e4c9b7d8b5ee2f97fc5c57e5d867a4188",
+      "tools/season_raw.py": "7316e5f5ec751005abd5ac6c15665beed5e0208855ccb9925745154312ab6094",
+      "tools/season_run.py": "22ab56fb966a9be786799a6ef06f7ee771fe8e632cb422c5e9d466e4e94a5dfb",
+      "tools/station_trace.py": "bac144bd1e4bdd23f5a3653941635613459088f44967402538ed8256e079c2ed"
+    },
+    "start": 31281436771309
+  },
+  "elapsed_ns": 7172866705,
+  "lanes": {
+    "F": {
+      "asked": {
+        "abstain": 4,
+        "correct": 20,
+        "false_yes": 1
+      },
+      "belief": {
+        "correct": 745,
+        "stale": 117,
+        "uncertain": 290
+      },
+      "cases": [
+        {
+          "answer": "依水庭的記錄，可按「水紋 → 霧氣」取得。操作前還要核對當下條件。",
+          "question": "工坊如果沒有漩渦還能做霧氣嗎",
+          "slot": 255,
+          "verdict": "false_yes"
+        }
+      ],
+      "changes": [
+        {
+          "at": 212,
+          "cause": "review",
+          "correct_ns": 1946210373,
+          "corrected": 23,
+          "detect_ns": 1883367367,
+          "detected": 18,
+          "first": true,
+          "lamp": 3,
+          "place": "track",
+          "version": 1
+        },
+        {
+          "at": 252,
+          "cause": "blocked",
+          "correct_ns": 2039752612,
+          "corrected": 11,
+          "detect_ns": 1965879137,
+          "detected": 6,
+          "first": true,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 1
+        },
+        {
+          "at": 292,
+          "cause": null,
+          "correct_ns": null,
+          "corrected": null,
+          "detect_ns": null,
+          "detected": null,
+          "first": true,
+          "lamp": 1,
+          "place": "gear",
+          "version": 2
+        }
+      ],
+      "conditions": {
+        "correct": {
+          "correct": 1664
+        },
+        "stale": {
+          "correct": 171,
+          "false_no": 6,
+          "longer": 15
+        },
+        "uncertain": {
+          "abstain": 427,
+          "correct": 21
+        }
+      },
+      "finish": {
+        "high": 3316474159,
+        "low": 3287826,
+        "n": 384,
+        "p50": 1042833249,
+        "p95": 3155533326,
+        "p999": 3316474159,
+        "total": 513859812030
+      },
+      "offline": {
+        "abstain": 427,
+        "correct": 1856,
+        "false_no": 6,
+        "longer": 15
+      },
+      "onset": {
+        "again": {
+          "correct_ns": null,
+          "corrected": null,
+          "detect_ns": null,
+          "detected": null,
+          "n": 0,
+          "restricted": 0,
+          "source": {},
+          "unobserved": 0,
+          "unresolved": 0
+        },
+        "both": {
+          "correct_ns": {
+            "high": 2039752612,
+            "low": 1946210373,
+            "n": 2,
+            "p50": 1946210373,
+            "p95": 2039752612,
+            "p999": 2039752612,
+            "total": 3985962985
+          },
+          "corrected": {
+            "high": 23,
+            "low": 11,
+            "n": 2,
+            "p50": 11,
+            "p95": 23,
+            "p999": 23,
+            "total": 34
+          },
+          "detect_ns": {
+            "high": 1965879137,
+            "low": 1883367367,
+            "n": 2,
+            "p50": 1883367367,
+            "p95": 1965879137,
+            "p999": 1965879137,
+            "total": 3849246504
+          },
+          "detected": {
+            "high": 18,
+            "low": 6,
+            "n": 2,
+            "p50": 6,
+            "p95": 18,
+            "p999": 18,
+            "total": 24
+          },
+          "n": 3,
+          "restricted": 1374,
+          "source": {
+            "blocked": 1,
+            "review": 1
+          },
+          "unobserved": 1,
+          "unresolved": 1
+        },
+        "first": {
+          "correct_ns": {
+            "high": 2039752612,
+            "low": 1946210373,
+            "n": 2,
+            "p50": 1946210373,
+            "p95": 2039752612,
+            "p999": 2039752612,
+            "total": 3985962985
+          },
+          "corrected": {
+            "high": 23,
+            "low": 11,
+            "n": 2,
+            "p50": 11,
+            "p95": 23,
+            "p999": 23,
+            "total": 34
+          },
+          "detect_ns": {
+            "high": 1965879137,
+            "low": 1883367367,
+            "n": 2,
+            "p50": 1883367367,
+            "p95": 1965879137,
+            "p999": 1965879137,
+            "total": 3849246504
+          },
+          "detected": {
+            "high": 18,
+            "low": 6,
+            "n": 2,
+            "p50": 6,
+            "p95": 18,
+            "p999": 18,
+            "total": 24
+          },
+          "n": 3,
+          "restricted": 1374,
+          "source": {
+            "blocked": 1,
+            "review": 1
+          },
+          "unobserved": 1,
+          "unresolved": 1
+        }
+      },
+      "total": {
+        "decisions": 384,
+        "delivered": {
+          "gear": 16,
+          "tanks": 19,
+          "track": 19
+        },
+        "durable": 8544794,
+        "end": "2af5ebe473cbf5b9d8509563fd7c7e435ee4133886d021a4e5fb57dbab62bef3",
+        "incomplete": 0,
+        "inspections": 51,
+        "labels": {
+          "blocked": 1,
+          "local": 87,
+          "make": 193,
+          "name": 24,
+          "review": 47,
+          "revisit": 4,
+          "split": 28
+        },
+        "learned": [
+          8,
+          8,
+          8
+        ],
+        "orders": "00af6eae202e55b559eb7560f86d2b96ae6e49bb03431d56d85946079e27eb55",
+        "orientation": {
+          "high": 504,
+          "low": 278,
+          "n": 49,
+          "p50": 314,
+          "p95": 390,
+          "p999": 504,
+          "total": 15765
+        },
+        "partial": 1,
+        "peak": 21200,
+        "recall": 24,
+        "requests": 139,
+        "reserved": 88200,
+        "restored": 3,
+        "revisions": 2,
+        "short": 43,
+        "tasks": 54,
+        "turns": 384,
+        "walk": {
+          "high": 6,
+          "low": 0,
+          "n": 193,
+          "p50": 3,
+          "p95": 6,
+          "p999": 6,
+          "total": 571
+        },
+        "withdrawn": 6,
+        "writes": 486
+      }
+    },
+    "R": {
+      "asked": {
+        "abstain": 4,
+        "correct": 20,
+        "false_yes": 1
+      },
+      "belief": {
+        "correct": 745,
+        "stale": 117,
+        "uncertain": 290
+      },
+      "cases": [
+        {
+          "answer": "依水庭的記錄，可按「水紋 → 霧氣」取得。操作前還要核對當下條件。",
+          "question": "工坊如果沒有漩渦還能做霧氣嗎",
+          "slot": 255,
+          "verdict": "false_yes"
+        }
+      ],
+      "changes": [
+        {
+          "at": 212,
+          "cause": "review",
+          "correct_ns": 1940924172,
+          "corrected": 23,
+          "detect_ns": 1889737242,
+          "detected": 18,
+          "first": true,
+          "lamp": 3,
+          "place": "track",
+          "version": 1
+        },
+        {
+          "at": 252,
+          "cause": "blocked",
+          "correct_ns": 2034410175,
+          "corrected": 11,
+          "detect_ns": 1971205044,
+          "detected": 6,
+          "first": true,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 1
+        },
+        {
+          "at": 292,
+          "cause": null,
+          "correct_ns": null,
+          "corrected": null,
+          "detect_ns": null,
+          "detected": null,
+          "first": true,
+          "lamp": 1,
+          "place": "gear",
+          "version": 2
+        }
+      ],
+      "conditions": {
+        "correct": {
+          "correct": 1664
+        },
+        "stale": {
+          "correct": 171,
+          "false_no": 6,
+          "longer": 15
+        },
+        "uncertain": {
+          "abstain": 427,
+          "correct": 21
+        }
+      },
+      "finish": {
+        "high": 3322615149,
+        "low": 3086450,
+        "n": 384,
+        "p50": 1046559325,
+        "p95": 3139879074,
+        "p999": 3322615149,
+        "total": 513953197987
+      },
+      "offline": {
+        "abstain": 427,
+        "correct": 1856,
+        "false_no": 6,
+        "longer": 15
+      },
+      "onset": {
+        "again": {
+          "correct_ns": null,
+          "corrected": null,
+          "detect_ns": null,
+          "detected": null,
+          "n": 0,
+          "restricted": 0,
+          "source": {},
+          "unobserved": 0,
+          "unresolved": 0
+        },
+        "both": {
+          "correct_ns": {
+            "high": 2034410175,
+            "low": 1940924172,
+            "n": 2,
+            "p50": 1940924172,
+            "p95": 2034410175,
+            "p999": 2034410175,
+            "total": 3975334347
+          },
+          "corrected": {
+            "high": 23,
+            "low": 11,
+            "n": 2,
+            "p50": 11,
+            "p95": 23,
+            "p999": 23,
+            "total": 34
+          },
+          "detect_ns": {
+            "high": 1971205044,
+            "low": 1889737242,
+            "n": 2,
+            "p50": 1889737242,
+            "p95": 1971205044,
+            "p999": 1971205044,
+            "total": 3860942286
+          },
+          "detected": {
+            "high": 18,
+            "low": 6,
+            "n": 2,
+            "p50": 6,
+            "p95": 18,
+            "p999": 18,
+            "total": 24
+          },
+          "n": 3,
+          "restricted": 1374,
+          "source": {
+            "blocked": 1,
+            "review": 1
+          },
+          "unobserved": 1,
+          "unresolved": 1
+        },
+        "first": {
+          "correct_ns": {
+            "high": 2034410175,
+            "low": 1940924172,
+            "n": 2,
+            "p50": 1940924172,
+            "p95": 2034410175,
+            "p999": 2034410175,
+            "total": 3975334347
+          },
+          "corrected": {
+            "high": 23,
+            "low": 11,
+            "n": 2,
+            "p50": 11,
+            "p95": 23,
+            "p999": 23,
+            "total": 34
+          },
+          "detect_ns": {
+            "high": 1971205044,
+            "low": 1889737242,
+            "n": 2,
+            "p50": 1889737242,
+            "p95": 1971205044,
+            "p999": 1971205044,
+            "total": 3860942286
+          },
+          "detected": {
+            "high": 18,
+            "low": 6,
+            "n": 2,
+            "p50": 6,
+            "p95": 18,
+            "p999": 18,
+            "total": 24
+          },
+          "n": 3,
+          "restricted": 1374,
+          "source": {
+            "blocked": 1,
+            "review": 1
+          },
+          "unobserved": 1,
+          "unresolved": 1
+        }
+      },
+      "total": {
+        "decisions": 384,
+        "delivered": {
+          "gear": 16,
+          "tanks": 19,
+          "track": 19
+        },
+        "durable": 8746887,
+        "end": "0274620cd8542ea6ded606cd7bf5bd6ae3754f9746c4a2aef5f5c2f3ac7e5d15",
+        "incomplete": 0,
+        "inspections": 51,
+        "labels": {
+          "blocked": 1,
+          "local": 87,
+          "make": 193,
+          "name": 24,
+          "review": 51,
+          "split": 28
+        },
+        "learned": [
+          8,
+          8,
+          8
+        ],
+        "orders": "00af6eae202e55b559eb7560f86d2b96ae6e49bb03431d56d85946079e27eb55",
+        "orientation": {
+          "high": 438,
+          "low": 285,
+          "n": 53,
+          "p50": 323,
+          "p95": 380,
+          "p999": 438,
+          "total": 17299
+        },
+        "partial": 1,
+        "peak": 21368,
+        "recall": 24,
+        "requests": 139,
+        "reserved": 95400,
+        "restored": 3,
+        "revisions": 2,
+        "short": 49,
+        "tasks": 54,
+        "turns": 384,
+        "walk": {
+          "high": 7,
+          "low": 0,
+          "n": 193,
+          "p50": 3,
+          "p95": 6,
+          "p999": 7,
+          "total": 605
+        },
+        "withdrawn": 6,
+        "writes": 494
+      }
+    }
+  },
+  "launch_to_ready": {
+    "high": 16504481,
+    "low": 6706767,
+    "n": 4,
+    "p50": 12277887,
+    "p95": 16504481,
+    "p999": 16504481,
+    "total": 51114932
+  },
+  "paired": {
+    "again": {
+      "difference_slots": 0,
+      "faster": 0,
+      "n": 0,
+      "same": 0,
+      "slower": 0
+    },
+    "both": {
+      "difference_slots": 0,
+      "faster": 0,
+      "n": 3,
+      "same": 3,
+      "slower": 0
+    },
+    "first": {
+      "difference_slots": 0,
+      "faster": 0,
+      "n": 3,
+      "same": 3,
+      "slower": 0
+    }
+  },
+  "parts": 4,
+  "proofs": [
+    {
+      "F.xz": "c83a36951b1a512f82f292c8ff0de1f33bb1a65ed145170344afe58e19dde4f5",
+      "R.xz": "4d2c7b48820457a3a984928c4dedcd4682448f03ccc83adf646d7989308173d3",
+      "closed.json": "6b6a06ae8eb0182ae887acd4a5964390406f0adb88fc18a1cbe0547e77267146",
+      "opened.json": "8b4bcce48cb5164e9020517c7c8e94409a240ca3344fb48cf9c89dfc011aa0dc",
+      "slots.jsonl": "321aa34c9c57654093df60815b1028feafe005cbb7a5597d60c51cf8679af033"
+    },
+    {
+      "F.xz": "34f8fbc02228193588aeabc8dc72f773753fbcde48699bade400aeb189db1016",
+      "R.xz": "26b58c6618284d1058639ae7c118655db6e7404571375b881ec057e991e5b4af",
+      "closed.json": "e23f6bee7622a3cd436c5e418b657c784b131326da270d1d0366bf2ada39b75e",
+      "opened.json": "baa1b7430293c1aafe26547a3df2487051857ce9bfcbdeecb5845c9faec18f88",
+      "slots.jsonl": "12912be33139fa8f3fb9481bac8b2b24f2946380d7ac9ca8ecb84738fb68090f"
+    },
+    {
+      "F.xz": "e03a6329a6e04e88200a6f3f70ecb6a4a2a2fba886c6863ede53e890de188e9f",
+      "R.xz": "a5f5e7914264566acfb5142c71985dcff6bbe4dc93a1ced2a5ba9eda210bf43b",
+      "closed.json": "7135e02e49caf53ca650ce3ad799547fcc72a5dcf2d531219d89bd5518bf62ee",
+      "opened.json": "05f4d7e30df19ae521e7b301f75b2e5bff2ffc703d7a3be9c4eaf6e0e9780ac0",
+      "slots.jsonl": "88a46277695eee839320e2ffc947d2bc0a7c959122f5a1b4601c8a2c107bdf4c"
+    },
+    {
+      "F.xz": "948d4fac6dcdd11b1a3625a0e56e0f42324fac550d872c9873ff6994548f4473",
+      "R.xz": "5822bc4cb3e22c9db3e306830ac6390515cbe65043e1ac073cc2c0ea9106bba7",
+      "closed.json": "5bc56b187c8ba93374b9758603d37186126477a0b794f5aac247cc95cacee7db",
+      "opened.json": "185c134a514bd14523a5a7229c59edc8ab9fcdf894f7281c021d50a6d80edc5f",
+      "slots.jsonl": "f61803b2086c49b131e741f705f5bc1e56e0b301caadc82e095da382eb3369cb"
+    }
+  ],
+  "samples": 384,
+  "schema": "tfcd.season.summary.v1",
+  "timing": {
+    "cpu": {
+      "high": 34630635,
+      "late": 87,
+      "low": 1090135,
+      "n": 384,
+      "p50": 8078702,
+      "p95": 25154007,
+      "p999": 34630635,
+      "total": 3740815091
+    },
+    "entry": {
+      "high": 3298089575,
+      "late": 329,
+      "low": 73964,
+      "n": 384,
+      "p50": 1033889052,
+      "p95": 3121592792,
+      "p999": 3298089575,
+      "total": 509552954959
+    },
+    "finish": {
+      "high": 3322615149,
+      "late": 355,
+      "low": 5632922,
+      "n": 384,
+      "p50": 1046559325,
+      "p95": 3157034670,
+      "p999": 3322615149,
+      "total": 515321834637
+    },
+    "stored": {
+      "high": 3323490222,
+      "late": 358,
+      "low": 5826870,
+      "n": 384,
+      "p50": 1046948889,
+      "p95": 3158102747,
+      "p999": 3323490222,
+      "total": 515523421015
+    }
+  }
+}

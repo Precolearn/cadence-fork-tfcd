@@ -1,0 +1,3043 @@
+{
+  "draws": 53396,
+  "files": {
+    "agency/src/evidence.rs": "035f41f7d3e405783e0358131556e47e8ec834d367a0f73b73fc1ab00a7c4c7a",
+    "agency/src/intervene.rs": "60e92e8323f7503ca489d3b343f54d3893d54d60f87169f1800b90222a15707f",
+    "agency/src/lib.rs": "e1fa5d64b33539cb334cc90be289987e5d4ff8441e47a9d5e890e93803636a58",
+    "agency/src/math.rs": "d7cd1bbd68bd47ec5374f7fa7735b87c67695367addd0b8a780b85c2c345f38f",
+    "agency/src/memory.rs": "aed6ff90c207932e39633d8fea12b6aed4b1df270f51fe94d8cfb0019ee39617",
+    "agency/src/random.rs": "e084706dfc1c903172ef05017dd1f3d40234d33e78b11e00c2fdbc9769bd3583",
+    "research/SYNTAX_PROTOCOL.md": "de6636f6e97823a13d647b01dc0ce625c40fec39c5f5438ee4fed5835052c4d3",
+    "research/SYNTAX_REVIEW_PROTOCOL.md": "ceef4b4b2f25ed3eb870606125228937d7fed3b294426f3786329f2f43adc747",
+    "research/UTTER_PROTOCOL.md": "73ff4b8ee9dc625e4f580de55e83e31d93562a6f346ba4cb259b3eb6ab4c7ce9",
+    "research/UTTER_REPLAY_PROTOCOL.md": "eeba113193de8b515dc0d986d954cb9e5a05281da1fa48bb4670799793a0276a",
+    "src/tfcd/ask_phrase.py": "72883a51a6f82d44bf3e8e81da6dce092bfd068fd18e72b40adc9ac07f38e45a",
+    "src/tfcd/constructions.py": "e1ae38fdf4baf05bd6f955a96421edbc5c3a7592364f0450894ae1bf05bee011",
+    "src/tfcd/continuity.py": "c545f7b441c66a9a53b242fb6ab10804a931eff2feeabf0d35d96fdcafa9f1fa",
+    "src/tfcd/grammar_revision.py": "8e18b3aaf2d2fe1121b8321c5c6f33b9a1afe93d36bcca5e30fec37557615277",
+    "src/tfcd/induction.py": "550d4ce567e18358604671ac129619a57ff8def9e4c290983a638899eb217901",
+    "src/tfcd/intervention.py": "819b3533783de7285e9fe668d21cdb6c5f503e8e0f34e63819b2dec504d31216",
+    "src/tfcd/journal.py": "4e4f27c0d182155f693ffb05d6cbe50b9773d6bfc82a65d87b38cb235d785e66",
+    "src/tfcd/utter_cli.py": "b6a65bc5f926b4794b122242e217a70e8c9a1350466427a33f975d504e2e44a4",
+    "src/tfcd/utter_room.py": "133ce195b968ec6bd4c997960b5d22c13426c4dfe7aa06571f5145c3bdca64d7",
+    "src/tfcd/utter_tutor.py": "7525d9c51d6f8be1752b88adb6a168fb447beaf819998e7ed9786241dfb9ddaf",
+    "src/tfcd/utter_view.py": "65e6d820841fada66f66a96a6b7efe7a87c5714252174dff0648ee61706570f9",
+    "src/tfcd/utterance.py": "e20a7b95d7637da9ad9fcfd85372edc67442d3d1e7eb2c717c0d19f2439d872b",
+    "src/tfcd/worlds.py": "175a6ea47a4513843485e2b4e16c1e717a0a6af899e3663975fa47a2337f2601",
+    "tools/scan_eval.py": "d63a024f93b6824b4eeff8d94650b660c932949970948d86dd3221c8be9fd7b6",
+    "tools/syntax_revision.py": "6c59167176ab07027be575b09a919e9c2e1151923cac2fca7fb4b4083e238142",
+    "tools/utter_eval.py": "1b69df883987914ac095df85614425c16dd37961d935018ab4eed2b62d6c075a",
+    "tools/utter_replay.py": "0669399bc30705c841962d685af17f6d570e48da04098de5e3b4eb875799e2a1"
+  },
+  "schema": "tfcd.utter.draws.v1",
+  "sha256": "947259d93cc0bccf961f8da27e14a70a2deb823f034bbbc359838841573ec19c",
+  "study": {
+    "categories": {
+      "both": 96,
+      "course": 84,
+      "long": 4,
+      "mixed": 48,
+      "novel": 4,
+      "overflow": 4,
+      "triple": 48
+    },
+    "files": {
+      "research/SYNTAX_PROTOCOL.md": "de6636f6e97823a13d647b01dc0ce625c40fec39c5f5438ee4fed5835052c4d3",
+      "research/SYNTAX_REVIEW_PROTOCOL.md": "ceef4b4b2f25ed3eb870606125228937d7fed3b294426f3786329f2f43adc747",
+      "research/UTTER_PROTOCOL.md": "73ff4b8ee9dc625e4f580de55e83e31d93562a6f346ba4cb259b3eb6ab4c7ce9",
+      "src/tfcd/ask_phrase.py": "72883a51a6f82d44bf3e8e81da6dce092bfd068fd18e72b40adc9ac07f38e45a",
+      "src/tfcd/constructions.py": "e1ae38fdf4baf05bd6f955a96421edbc5c3a7592364f0450894ae1bf05bee011",
+      "src/tfcd/grammar_revision.py": "8e18b3aaf2d2fe1121b8321c5c6f33b9a1afe93d36bcca5e30fec37557615277",
+      "src/tfcd/induction.py": "550d4ce567e18358604671ac129619a57ff8def9e4c290983a638899eb217901",
+      "src/tfcd/journal.py": "4e4f27c0d182155f693ffb05d6cbe50b9773d6bfc82a65d87b38cb235d785e66",
+      "src/tfcd/utter_cli.py": "b6a65bc5f926b4794b122242e217a70e8c9a1350466427a33f975d504e2e44a4",
+      "src/tfcd/utter_room.py": "133ce195b968ec6bd4c997960b5d22c13426c4dfe7aa06571f5145c3bdca64d7",
+      "src/tfcd/utter_tutor.py": "7525d9c51d6f8be1752b88adb6a168fb447beaf819998e7ed9786241dfb9ddaf",
+      "src/tfcd/utter_view.py": "65e6d820841fada66f66a96a6b7efe7a87c5714252174dff0648ee61706570f9",
+      "src/tfcd/utterance.py": "e20a7b95d7637da9ad9fcfd85372edc67442d3d1e7eb2c717c0d19f2439d872b",
+      "src/tfcd/worlds.py": "175a6ea47a4513843485e2b4e16c1e717a0a6af899e3663975fa47a2337f2601",
+      "tools/scan_eval.py": "d63a024f93b6824b4eeff8d94650b660c932949970948d86dd3221c8be9fd7b6",
+      "tools/syntax_revision.py": "6c59167176ab07027be575b09a919e9c2e1151923cac2fca7fb4b4083e238142",
+      "tools/utter_eval.py": "1b69df883987914ac095df85614425c16dd37961d935018ab4eed2b62d6c075a"
+    },
+    "people": [
+      {
+        "end": "d75795e8c01795ed4f7c5132e22f5b0b0ffc28b5ea47aa05374e20c88f3b1430",
+        "length": 14699,
+        "log": "691558796f21ad9f91cea0dec1449a92028aa7d441ef599e10c19c95345be4be",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 4,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          600,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "f869f30535a9f65421e2fb52e98d0d6883069a601e3277fdfff89e3bb9a91223",
+        "length": 14761,
+        "log": "714ef01247a3f5d45d257f294f58954a1c85f27ebdf80a4cfd0027d0aea13e01",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 3,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          600,
+          "右上左下",
+          false
+        ]
+      },
+      {
+        "end": "898557df1038ec5cc39c838b9fec56e01c5ae1f087afc8e86791f0af444e1b08",
+        "length": 14698,
+        "log": "68b2cbada1509658482897c1e66ccf8c5fb12e61ab22ab92c6e1338cf6c9b07e",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          601,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "e7e0de237153134568070ad508ce83f4a59406429d6990a0ec60d85b6b2ce0ce",
+        "length": 14788,
+        "log": "57e45c7bbf08af5c44a1d4cf8cf779534c65900e9a25e793b7662f65a230ae80",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          601,
+          "右上下左",
+          false
+        ]
+      },
+      {
+        "end": "3c013da714c5e28f72e6bcc92620a490471b0df976bbd58223097833185a2760",
+        "length": 14617,
+        "log": "8f83b434069c5de0faf1cba4419d9b94133b0d370cc77443b58c5a3df380cc13",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 1,
+              "held": 3,
+              "possible": 1,
+              "refused_possible": 0,
+              "stepped": 1,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          602,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "084eea9eed8698a306894071ce704194a7ad54b4c48169b7fa6c20569f849e7d",
+        "length": 14604,
+        "log": "93c77f7879a0be56cfeca2136db1a6ca4fcece45e27894e7e2f0910609932637",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 1,
+              "held": 3,
+              "possible": 1,
+              "refused_possible": 0,
+              "stepped": 1,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          602,
+          "右左上下",
+          false
+        ]
+      },
+      {
+        "end": "467e5c1c98ceef4ce2ca2ec62185a66dcd0d937a1664e4aa9fed887d8b23169e",
+        "length": 14703,
+        "log": "e5df2b17946d1a5236692ac69609f1a416f06a4924866336d2afce2e2c89b95b",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          603,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "134a249297428f220e3184086423ddf785cf3df435bce41841c4a9ca3783d480",
+        "length": 14874,
+        "log": "b75c17fe180d214869e0439872cad630060d56d0c6b485831de314ab396b11f1",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          603,
+          "右左下上",
+          false
+        ]
+      },
+      {
+        "end": "d23b2213a70baf6226ceb18cfcecd2b85c63770ba103d98547eead63703e972b",
+        "length": 14796,
+        "log": "6ada23db79dc9459665b8ae5d032be387a7a8bc5a0ca49eeb5b850d3fa825a35",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          604,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "7d272eac06dacbc2cf2e086c69b91f809e1b02ac7099baa7c772b9941821b08b",
+        "length": 14590,
+        "log": "072137d16e9fb52d4d91a2bcf65a49df89144e95af5a76a5719aea270a7fca30",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 1,
+              "held": 3,
+              "possible": 1,
+              "refused_possible": 0,
+              "stepped": 1,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          604,
+          "右下上左",
+          false
+        ]
+      },
+      {
+        "end": "59683076677a2d6a68fa09eac2aff4a98a4367ca0a66d559b6f3f8bccfaa6239",
+        "length": 14732,
+        "log": "c6778a7e668c113c9fbe8319a7fc700e24fee4230a395e3befea10a13179aec7",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          605,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "1d2feff75761105dab97ed51666160b1fec256e38af9bee85f96e02ca20d3ffa",
+        "length": 14519,
+        "log": "ea3f18c60e444c9767be7995083c8fd349530f0183274819e7e531ae9729be20",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 0,
+              "held": 4,
+              "possible": 0,
+              "refused_possible": 0,
+              "stepped": 0,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          605,
+          "右下左上",
+          false
+        ]
+      },
+      {
+        "end": "c6cdf90cc356dff87f08783dca455e892ff0ed5ab77eb1bc7706ada2af421acb",
+        "length": 14354,
+        "log": "80f14a4a6576801643029e55dbe5f1f4cc0bf964ad9fac171d40dbe01dfcac90",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 0,
+              "held": 4,
+              "possible": 0,
+              "refused_possible": 0,
+              "stepped": 0,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          606,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "6858d8d1747b62ce82dc501ba1df2c6ea5f5a925271130bafb48dfeba63454c4",
+        "length": 14890,
+        "log": "bacaec75e3d62df0ec0ea2fb631126c5272a51bb0f44fc483bc530434cd738c3",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          606,
+          "上右左下",
+          false
+        ]
+      },
+      {
+        "end": "169815f5d50fa66fb54920ec5d5379a545b209abc0a8b43a88400b38b60c436d",
+        "length": 14695,
+        "log": "8a0b3cb288efb4e29c494371f152a54b4d28471e212eee51240dc8b9ee20c282",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          607,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "23c3056d41e0b659e48fb25bdd642bd500fdc3cf4f89c141977c7778621d48be",
+        "length": 14795,
+        "log": "93500856dc4177faedec549b4c993a95ee69bed0e33c9dc4ae4780f6c910fb2b",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          607,
+          "上右下左",
+          false
+        ]
+      },
+      {
+        "end": "f5561d7047cdbd81a6b377e4c1f72502c413097162f82622d142d1fca06d07c4",
+        "length": 14449,
+        "log": "877668af33c09341803fa72e7d348efa9f2e46636c64cde522dbaa7887df1975",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 0,
+              "held": 4,
+              "possible": 0,
+              "refused_possible": 0,
+              "stepped": 0,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          608,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "8de04d8ee1b41c6a221c699e68c22106535ed929de13e39b873b6253653fc5f3",
+        "length": 14769,
+        "log": "87efe78a63b8d38398c02152b3ced926a5f482e082bb5c0f66c51c0a471551f3",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          608,
+          "上左右下",
+          false
+        ]
+      },
+      {
+        "end": "ea179c0d6a416728eca0f5010c78ac5ef162c9df2cb8578f6ab588980fcf5492",
+        "length": 14619,
+        "log": "473507ecc25ec8c59733a21657d6156fadb8eb7cae1a6e0ca82545a211e0dbcd",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 1,
+              "held": 3,
+              "possible": 1,
+              "refused_possible": 0,
+              "stepped": 1,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          609,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "e5f94b10aa643532be7b34898b4e3c0a50025fefbdb3a2f93b93d9049fbc92ad",
+        "length": 14744,
+        "log": "b0d693487d335a8d1f0d2efade41bab723841fbfbc0b4df3aaf5440e8bedba9f",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          609,
+          "上左下右",
+          false
+        ]
+      },
+      {
+        "end": "3efe784b191ccae318f56f69ddc6f9599b8e3f6ab1f71cb056b1722f8e3bb77d",
+        "length": 14803,
+        "log": "a4948ecc566559818a180863dd4a67f3b40a1fe047a58e0d14e094d324366a8d",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 2,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          610,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "40affa22aef3bcceb980611ee95041af23a6c8cdc8728c6ea44bc9ae092ec40b",
+        "length": 14765,
+        "log": "e4e98cfb7c75ffe070cb4b0bc6763f723bb5838cc7008c7f76c755a8b9c5692a",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 3,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          610,
+          "上下右左",
+          false
+        ]
+      },
+      {
+        "end": "583f7303d5bd390dbd9025dea641a6c3077ec83dbbc1fac4bfcd4deda38a7938",
+        "length": 14699,
+        "log": "19930095412f6695b085b1638d0259fd1b866877c4b9e2ada30465d10c007566",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          611,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "81c92248e2006a207e12ae0b4adb3da7ec1de7901e96b06cf523bd72b70ddde7",
+        "length": 14774,
+        "log": "687c4d92ce68a7ebc6858ed53b7e95e40fbfff7cc600297cabe314c16c1f9ea9",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          611,
+          "上下左右",
+          false
+        ]
+      },
+      {
+        "end": "5cde72ef8d8e3b67654b786011917ef92117f3f7c02fa294341e7241c10959f3",
+        "length": 14462,
+        "log": "442fa6f93504ccf1d4fc43be88c0d0132631000ddaa5ad29fc9bf75f02f9548a",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 0,
+              "held": 4,
+              "possible": 0,
+              "refused_possible": 0,
+              "stepped": 0,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          612,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "1c0f7ea5ad377fe7aeb1033e67c92ec011da87cdfea047b470f37fb1d68a8ffd",
+        "length": 14759,
+        "log": "3034fa586380495f58d3f82e138e8b14b811fd602d41bc3cbf9c88b0279432af",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          612,
+          "左右上下",
+          false
+        ]
+      },
+      {
+        "end": "b92fdaf7093f610110b02587cc125fe0811ba66f4781dec507abf8b77f5031c1",
+        "length": 14802,
+        "log": "8b4972e7d772d38c7104db137421fdcbf485113b9e568add02f55579bfc2a50a",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          613,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "120ffa2e4327c33cba787920b61c95fecfacf789c2c89598dd01d4aa70b70058",
+        "length": 14753,
+        "log": "abceb13ed80f5767684207f6e78dfca812c48f9e30c649a097d1501901fb62d0",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          613,
+          "左右下上",
+          false
+        ]
+      },
+      {
+        "end": "0dd8d54843f2aaec45955722b25a313d09a6356b4ec6eea767dfd393e6324723",
+        "length": 14688,
+        "log": "bd43fce6b5bfbfacdc5af3616182365453420cdd3993e7017d77a1ed54f3c2b8",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 1,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          614,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "809d4616711741e37cadbfc567f33a39dfc95a663b275429a20a4f409c2e8853",
+        "length": 14421,
+        "log": "49f5fd934dc67a78d4810d59b9dce02a7efb63a217c6aa04e341916c2592b28e",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 0,
+              "held": 4,
+              "possible": 0,
+              "refused_possible": 0,
+              "stepped": 0,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          614,
+          "左上右下",
+          false
+        ]
+      },
+      {
+        "end": "c2bc7a851a344dcd0e25e4dd798608b69f56dc05b360b2e7dcc9df455fb39cb1",
+        "length": 14699,
+        "log": "b3d8169ce77216e36105076068cb58b1682cb954c7f22e6916f32eecd2f64b89",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 3,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          615,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "a355e273510a2252adc00a1c4431a682ad57d86afe0d81b2423a6724a002d527",
+        "length": 14760,
+        "log": "0467784eca59bbda0abe6cb6632b90848832a622b5958b8a028544e82bf78619",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 3,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          615,
+          "左上下右",
+          false
+        ]
+      },
+      {
+        "end": "f5be1c040caae242605ca5efcdbb08b5fdd4e097c84bd0b0dc27fa92def2886d",
+        "length": 14799,
+        "log": "bbeade9b7aef14aac8f2f4d732cc614f2241f22b77eaa93298d7c416d06074a3",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          616,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "9db46d4831e2ab7af2cdf11a53dd55c1947d38aaf3c8164929518040a806e59d",
+        "length": 14757,
+        "log": "85b3c033e338518e011907734bfa422c51af371a3405da4dbed419058de77424",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 1,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          616,
+          "左下右上",
+          false
+        ]
+      },
+      {
+        "end": "92d25a10265d90c72053b3b786d89f78b4497b3fe7f95bf24c973c56ff1edaf0",
+        "length": 14735,
+        "log": "77d85e2f8829386c3aa0d88baca7cc567432e88676ce0290ed63a8dcaca7e73c",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          617,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "a7686fa76f164b071c7598db6384020c1ee157db6d89e869dccc74051a05d170",
+        "length": 14794,
+        "log": "1f96085fafe94e5f18d40be7a87aa5cebce7150e1eeaf735f05826bea531e014",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          617,
+          "左下上右",
+          false
+        ]
+      },
+      {
+        "end": "951cd2a2d9e17f79a756166af0124cf9259d2384f258babaddeb609f1a9951c6",
+        "length": 14832,
+        "log": "6082cdfd29955ab566cb3ce6837b65dd3a27e16d66475c9dbcae77f06b56def8",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          618,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "9c8d603bbe0562d21d1a696acf7efb6d1f8b21cc9915a20ee42e41cc649c0a08",
+        "length": 14760,
+        "log": "4d158a8c336e07b2ab771ae274f9364f224308232891cdd096101766923d70d7",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          618,
+          "下右上左",
+          false
+        ]
+      },
+      {
+        "end": "e87970faf83f2a134eba1870c38741652bf274c8035c9f9bd57a504e91d3f2a9",
+        "length": 14694,
+        "log": "95d28dcc00da658243b587de218c45c5c993098284a6e45a1fe5e727369ef6df",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          619,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "90bcd9621bdd51dd008740f1f76ec5b9a4f5b1868c14749c1fef1c39f1c3262a",
+        "length": 14421,
+        "log": "768c2a3a37d7f87d5101a650dd4428762da61c268530d208675ebcd656bfebd6",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 0,
+              "held": 4,
+              "possible": 0,
+              "refused_possible": 0,
+              "stepped": 0,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          619,
+          "下右左上",
+          false
+        ]
+      },
+      {
+        "end": "ba39ad2c5018d40dd74476f82c384a5a9fb298362d8a4e710a0cca281b5c35ad",
+        "length": 14696,
+        "log": "1ee97f35e76673928e5a1119cb08f4c6c4e9a73ff292baf37c1f77ea05d58676",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          620,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "955baca8161438982e12bfe3b0cfb4953b4ff8bceae4663d15b8b0117b466ba3",
+        "length": 14857,
+        "log": "cfccce80a8ce77108de9f0ebd23bca1f7412d1c3195d28b68baa7e104455d416",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 2,
+              "held": 2,
+              "possible": 2,
+              "refused_possible": 0,
+              "stepped": 2,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          620,
+          "下上右左",
+          false
+        ]
+      },
+      {
+        "end": "c38c900852ac1bec3b8429158d5641777359c1f9ac50aa0b89242783710773f9",
+        "length": 14354,
+        "log": "d660f154dee436fc3895c49de81297234a8ba8a701f4d503a8ff4044262873fd",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 4,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 0,
+              "held": 4,
+              "possible": 0,
+              "refused_possible": 0,
+              "stepped": 0,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          621,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "f1bad9cf8825bc051a67cdf0f93c4b27ac7bf15759d72cb2e1592e92488de47c",
+        "length": 14895,
+        "log": "59379eac61bb4f5c0e82966ae30e72a4baf8bda8837c17dfc1bf80c9e6893e7c",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 1,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          621,
+          "下上左右",
+          false
+        ]
+      },
+      {
+        "end": "b18f68475874be136b8a33171e3b5a899f1058fc37a8d57093ea02d452d1394f",
+        "length": 14731,
+        "log": "7e65f7661b8614cf8539a6fa782296b1e3cf49f57c8d6580882744f89b32a110",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 1,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          622,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "f61e4c7cb16fcf8c643967f3407f9f4eaa2603cc1967a3f474101bc54eaa4f16",
+        "length": 14761,
+        "log": "1bf1e3b70ec5048b2a0e985d3e1136bb5a6af0d02020550fdbf5245fa0e33e5b",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 1,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 1,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          622,
+          "下左右上",
+          false
+        ]
+      },
+      {
+        "end": "45bf2af0a232751717f8c23cf625bcb8aaf364e0e7002b225ae1866ae06abe0e",
+        "length": 14727,
+        "log": "ccb836ad06925893ac51b69455cdd52ce5e4218a1c54f52eb81085063a3c4165",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          623,
+          "右上左下",
+          true
+        ]
+      },
+      {
+        "end": "9593d5f8da9751ad54452b8d8c917d7b00bbcaaf6a705274b786d02817d60aa9",
+        "length": 14895,
+        "log": "4529f7be1a4fd531851b4d696990779f8ea97bc95521658883f6b0b7d27dfa92",
+        "scores": {
+          "flags": {
+            "detected": 1,
+            "explorations": 4,
+            "first_step": 1,
+            "lessons": 20,
+            "recovered": 1,
+            "target": 1
+          },
+          "language": {
+            "both": 96,
+            "long": 4,
+            "mixed": 48,
+            "new": 64,
+            "novel": 4,
+            "overflow": 4,
+            "taught": 20,
+            "triple": 48
+          },
+          "places": {
+            "gear": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            },
+            "tanks": {
+              "copied": 0,
+              "copies": 4,
+              "correct": 3,
+              "held": 1,
+              "possible": 3,
+              "refused_possible": 0,
+              "stepped": 3,
+              "violations": 0
+            },
+            "track": {
+              "copied": 0,
+              "copies": 0,
+              "correct": 4,
+              "held": 0,
+              "possible": 4,
+              "refused_possible": 0,
+              "stepped": 4,
+              "violations": 0
+            }
+          }
+        },
+        "session": [
+          623,
+          "下左上右",
+          false
+        ]
+      }
+    ],
+    "schema": "tfcd.utter.study.v1"
+  }
+}

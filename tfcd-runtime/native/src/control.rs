@@ -70,10 +70,10 @@ pub unsafe extern "C" fn tfcd_transition(state: *const Gate, signal: u32, out: *
 
 #[derive(Clone, Copy)]
 pub(crate) struct Hot {
-    obs: [[f64; 4]; 24],
-    decisions: [i8; 24],
-    size: usize,
-    next: usize,
+    pub(crate) obs: [[f64; 4]; 24],
+    pub(crate) decisions: [i8; 24],
+    pub(crate) size: usize,
+    pub(crate) next: usize,
 }
 impl Hot {
     pub const ZERO: Self = Self {

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>TFCD · 感測與預測</title>
+    <link rel="stylesheet" href="/life.css" />
+    <link rel="stylesheet" href="/listen.css" />
+    <script defer src="/listen.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell row">
+        <a href="/home.html" class="back" aria-label="TFCD 自主學習">
+          <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true">
+            <path d="m18 3 13 8v14l-13 8-13-8V11zm0 30V19L5 11m13 8 13-8" />
+            <circle cx="5" cy="11" r="2.8" />
+            <circle cx="31" cy="11" r="2.8" />
+            <circle cx="18" cy="19" r="2.8" />
+            <circle cx="18" cy="33" r="2.8" /></svg
+          >TFCD<span>本機研究版</span></a
+        >
+        <nav>
+          <a href="/home.html">自主學習</a><a href="/life.html">研習記憶</a><a href="/">全部實驗 ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="row heading">
+        <div>
+          <h1>感測與預測</h1>
+          <p id="summary">讀取本機記憶中</p>
+        </div>
+        <div class="actions">
+          <span class="cap" id="scopeName"></span> <button class="link" id="read">重讀記憶</button>
+        </div>
+      </div>
+      <p id="notice" hidden role="alert"></p>
+      <div class="hero">
+        <section class="instrument" aria-labelledby="station">
+          <div class="row">
+            <div>
+              <span class="cap">三處加速度 · 25 Hz</span>
+              <h2 id="station">等待第一個感測秒</h2>
+            </div>
+            <span id="lamp" class="tag">未接收</span>
+          </div>
+          <svg id="history" viewBox="0 0 580 201" role="img" aria-label="最近十六次確認的活動狀態">
+            <defs>
+              <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+                <circle cx="6" cy="6" r=".8" fill="#3c6a66" stroke="none" />
+              </pattern>
+            </defs>
+            <rect x="0" y="0" width="580" height="201" rx="16" fill="#082c2d" stroke="none" />
+            <rect
+              x="0"
+              y="0"
+              width="580"
+              height="201"
+              rx="16"
+              fill="url(#dots)"
+              opacity=".62"
+              stroke="none"
+            />
+            <g id="tracks"></g>
+          </svg>
+          <div class="row chart-note">
+            <span>每欄是一次確認，從左到右，最多 16 次</span><span><i></i>活動　<b></b>分段</span>
+          </div>
+          <div id="meters">
+            <div><span>已存感測秒</span><strong id="seconds">0</strong></div>
+            <div><span>確認次數</span><strong id="events">0</strong></div>
+            <div><span>預測下個狀態</span><strong id="next">—</strong></div>
+          </div>
+          <p id="sensorLine">先收滿 25 筆。連續兩個相同的新狀態才確認。</p>
+        </section>
+        <section class="card receive" aria-labelledby="sourceTitle">
+          <div class="row">
+            <h2 id="sourceTitle">選擇資料</h2>
+            <span class="cap" id="sourceKind"></span>
+          </div>
+          <div id="live" hidden>
+            <p>標準輸入正在接收。這個視窗只讀，資料更新時會顯示最新的已存記憶。</p>
+            <dl>
+              <dt>本輪已觀察</dt>
+              <dd id="arrived"></dd>
+              <dt>還在暫收</dt>
+              <dd id="dirty"></dd>
+              <dt>本輪已提交</dt>
+              <dd id="writes"></dd>
+              <dt>自主練習</dt>
+              <dd id="practised"></dd>
+            </dl>
+            <p class="small" id="heartbeat"></p>
+            <p class="small">請讓送端保留尚未提交的樣本。結束輸入後可回到自主學習頁。</p>
+          </div>
+          <div id="blocked" hidden>
+            <p>這份記憶正在研習公開穿戴或家庭電表資料。原有進度會保留。</p>
+            <p>請用桌面資料夾中的「體驗感測 TFCD」播放穿戴範例，或用「啟動感測 TFCD」讀個人檔案。</p>
+            <a href="/home.html">回到這份記憶的自主學習</a>
+          </div>
+          <div id="inputs" hidden>
+            <div id="publicClip" hidden>
+              <p>第一位受試者的前 1,024 秒。只讀三處加速度，沒有提供動作名稱。</p>
+            </div>
+            <div id="localFile" hidden>
+              <label class="file"
+                >選擇一個本機檔案
+                <input
+                  id="pick"
+                  type="file"
+                  accept=".jsonl,.ndjson,.tfcdi,.bin,application/octet-stream"
+                />
+              </label>
+              <p class="small" id="selected">可讀 JSONL 或 TFCDI001。只在按下接收後送至本機。</p>
+              <label id="skipBox" class="check" hidden
+                ><input id="skip" type="checkbox" />重送同一檔，略過已存時間</label
+              >
+            </div>
+            <div class="consent">
+              <label class="check"><input id="practice" type="checkbox" />允許自主練習，最多 48 步</label>
+              <label class="check"
+                ><input id="timeOption" type="checkbox" /><span id="timeLabel"
+                  >從下一次確認開始學習等待時間</span
+                ></label
+              >
+              <label class="check"
+                ><input id="archiveOption" type="checkbox" /><span id="archiveLabel"
+                  >多留一段可查詢的活動經驗</span
+                ></label
+              >
+            </div>
+            <div class="actions send">
+              <button class="primary" id="play">開始接收</button>
+              <button id="pause" hidden>停止接收</button>
+              <label for="pace" class="sr">接收速度</label>
+              <select id="pace">
+                <option value="12">加速重播</option>
+                <option value="1">每秒約 25 筆</option>
+                <option value="48">最快接收</option>
+              </select>
+            </div>
+            <progress id="progress" max="1" value="0" aria-label="接收進度"></progress>
+            <div class="row">
+              <span id="transfer" class="small"></span><span class="small" id="position"></span>
+            </div>
+            <p id="info" role="status" aria-live="polite">沒有進行中的傳送。</p>
+            <button id="dismiss" class="caution" hidden>中止舊連線的暫收</button>
+          </div>
+        </section>
+      </div>
+      <div class="below">
+        <section class="card prediction" aria-labelledby="futureTitle">
+          <div class="row">
+            <h2 id="futureTitle">多久後會再改變</h2>
+            <span class="cap" id="evidence"></span>
+          </div>
+          <p id="explain"></p>
+          <div id="prediction" hidden>
+            <div class="readout">
+              <div><span class="small">五個感測秒內</span><strong id="chance"></strong></div>
+              <div><span class="small">估計中位等待</span><strong id="median"></strong></div>
+            </div>
+            <ol id="bars" aria-label="在不同等待時間內確認改變的機率"></ol>
+            <p class="small">
+              橫軸是未來的感測秒，柱高是到那時為止至少確認一次改變的估計機率。接近 100%
+              仍可能猜錯。缺測、換人或中斷會另起一段。
+            </p>
+            <p id="why"></p>
+          </div>
+          <div class="actions" id="enableWrap"><button id="enableTime">開啟時間預測</button></div>
+          <details id="errors" hidden>
+            <summary>分支與預測誤差</summary>
+            <p id="shape"></p>
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">逐格預測方式</th>
+                  <th scope="col">均方誤差</th>
+                </tr>
+              </thead>
+              <tbody id="models"></tbody>
+            </table>
+            <p class="small" id="scored"></p>
+          </details>
+        </section>
+        <section class="card lessons" aria-labelledby="lessonTitle">
+          <div class="row">
+            <h2 id="lessonTitle">學到了什麼</h2>
+            <a href="/home.html">試走一句話 ↗</a>
+          </div>
+          <div id="rules"></div>
+          <p class="small" id="learning">確認狀態後會找出反覆出現的順序。</p>
+          <ol id="actions"></ol>
+          <details id="memory">
+            <summary>本機記憶與重送位置</summary>
+            <p id="stored"></p>
+            <dl>
+              <dt>已存時間戳（奈秒）</dt>
+              <dd id="through"></dd>
+              <dt>存檔摘要（SHA-256）</dt>
+              <dd id="checksum"></dd>
+            </dl>
+            <p class="small">
+              感測秒與活動摘要會保留在本機，仍可能透露作息。時間預測與延長記憶可各自清除。未滿一秒的原始數值不會寫入這份記憶。
+            </p>
+            <div class="actions">
+              <button id="archive">開啟延長記憶</button>
+              <button id="eraseTime">清除時間預測</button>
+              <button id="clear" class="caution">清除自主研習</button>
+            </div>
+          </details>
+        </section>
+      </div>
+      <details id="guide" class="card">
+        <summary>如何讀這張圖與準備資料</summary>
+        <p>
+          每組讀數包含軀幹、手臂、腿部三處的加速度。用一秒內的變動量判斷各處有無活動。三處各有 1、2、4
+          的代碼，加起來就是狀態。例如 5 表示軀幹和腿部有活動。靜止時代碼為
+          0。圖上的欄距只表示順序，不代表實際間隔。
+        </p>
+        <p>
+          JSONL 每行一筆，依序給遞增的整數奈秒和三組 XYZ（m/s²，每軸 −156 到 156）。每筆約隔 40
+          毫秒。間隔小於 32 或大於 48 毫秒會捨棄未滿一秒的部分，重新開始確認。
+        </p>
+        <pre>
+{"at_ns":0,"torso":[0,0,9],"arm":[2,0,9],"leg":[0,0,9]}
+{"at_ns":40000000,"torso":[0,0,9],"arm":[-2,0,9],"leg":[0,0,9]}</pre
+        >
+        <p>
+          分段另起一行寫 <code>{"segment":true}</code>。二進位檔用
+          <code>tfcd-agent --encode</code>
+          產生。重送只適用同一時間軸的原檔，請保留到畫面確定已存為止。接收會分批提交，格式錯誤或中斷不會撤回先前已存的整秒。
+        </p>
+        <p>
+          範例使用 Banos、Garcia 與 Saez（2014）的
+          <a href="https://doi.org/10.24432/C5TW22" target="_blank" rel="noreferrer">UCI MHEALTH</a>
+          第一段資料，經重採樣、量化與相對時間轉換。依
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer"
+            >CC BY 4.0</a
+          >
+          使用。
+        </p>
+      </details>
+      <footer><span>僅限本機研究。練習在模擬器執行。</span><a href="/home.html">回自主學習</a></footer>
+    </main>
+  </body>
+</html>

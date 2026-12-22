@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>自學工坊 · TFCD</title>
+    <link rel="stylesheet" href="/workshop.css" />
+    <script defer src="/workshop.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell between">
+        <a class="back" href="/"
+          ><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 4 12l7 7M4 12h16" /></svg
+          >TFCD <span>感知實驗室</span></a
+        >
+        <div class="local"><i></i> 本機模擬 <span>實體致動關閉</span></div>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="title between">
+        <div>
+          <h1>自學工坊</h1>
+          <p>先試出每盞燈需要的材料，再走到各站，從零開始做出成品。</p>
+        </div>
+        <div class="actions">
+          <button id="play" class="primary" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path id="playShape" d="M6 4 20 12 6 20Z" /></svg
+            ><span id="playLabel">開始自學</span>
+          </button>
+          <button id="one" disabled>走一回</button><button id="finish" disabled>做到一件</button>
+          <select id="speed" aria-label="每回間隔">
+            <option value="900">慢速</option>
+            <option value="330" selected>一般</option>
+            <option value="70">快速</option>
+          </select>
+        </div>
+      </div>
+      <div class="notice" id="issue" role="alert" hidden>
+        <span id="error"></span><button id="read">重新讀取</button>
+      </div>
+      <nav class="places" aria-label="目前工坊" id="rooms">
+        <button data-key="track" aria-pressed="true" disabled>光學室<span>0 / 8</span></button>
+        <button data-key="tanks" aria-pressed="false" disabled>水庭<span>0 / 8</span></button>
+        <button data-key="gear" aria-pressed="false" disabled>聲音室<span>0 / 8</span></button>
+      </nav>
+      <div class="layout">
+        <section class="panel map" aria-label="位置和工坊站點">
+          <div class="maphead between">
+            <strong id="zone">光學室</strong><span id="position">讀取中</span>
+          </div>
+          <svg id="board" viewBox="0 0 564 386" aria-label="五乘五位置圖" role="group">
+            <defs>
+              <pattern id="grain" width="19" height="19" patternUnits="userSpaceOnUse">
+                <circle r=".75" cx="2" cy="3" fill="#c0efde" opacity=".16" />
+              </pattern>
+              <radialGradient id="light">
+                <stop stop-color="#7affdc" stop-opacity=".27" />
+                <stop offset="1" stop-color="#82eed1" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="coat" x1=".2" y1="0" x2=".7" y2="1">
+                <stop stop-color="#f6fff7" />
+                <stop offset="1" stop-color="#80e1c7" />
+              </linearGradient>
+            </defs>
+            <rect width="564" height="386" fill="url(#grain)" />
+            <g id="grid" aria-hidden="true"></g>
+            <g id="trail" aria-hidden="true"></g>
+            <g id="ports"></g>
+            <g id="herb" aria-hidden="true" transform="translate(282 193)">
+              <circle r="45" fill="url(#light)" />
+              <g class="bud">
+                <ellipse cy="15" rx="22" ry="5" fill="#001b1e" opacity=".6" />
+                <path
+                  d="M-15 4q-11-3-9 8m39-8q11-3 9 8"
+                  fill="none"
+                  stroke="#77bfae"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+                <path d="M0-14q1-12-9-15M0-21q6-10 14-9" stroke="#bff2b4" fill="none" stroke-width="2" />
+                <path d="M-4-25q-12 2-14-9 12-1 14 9M3-24q4-13 17-10-4 13-17 10" fill="#c1ee8d" />
+                <path d="M-19 0Q-18-19 0-19T19 0Q19 14 0 15T-19 0" fill="url(#coat)" />
+                <rect x="-14" y="-11" width="28" height="17" rx="8.5" fill="#153737" />
+                <g fill="#c4fce6">
+                  <rect x="-8" y="-7" width="4" height="9" rx="2" />
+                  <rect x="4" y="-7" width="4" height="9" rx="2" />
+                </g>
+              </g>
+            </g>
+          </svg>
+          <div class="legend">
+            <span class="gold">下一站</span><span class="mint">已確認</span
+            ><span class="route">最近路線</span><span>點站點看依據</span>
+          </div>
+          <div class="stock">
+            <strong id="stockTitle">試驗輸入</strong>
+            <div id="tray"></div>
+          </div>
+        </section>
+        <section class="panel live" aria-labelledby="liveTitle">
+          <div class="between">
+            <h2 id="liveTitle">它的下一步</h2>
+            <span id="activity" class="pill">等待開始</span>
+          </div>
+          <div class="focus">
+            <div class="tag" id="mode"></div>
+            <p id="forecast"></p>
+            <ol id="chain" hidden></ol>
+            <p class="minor" id="mapping"></p>
+          </div>
+          <div class="echo" id="echo">
+            <div class="between">
+              <h3>剛才觀察到</h3>
+              <small id="turn"></small>
+            </div>
+            <p id="past"></p>
+            <span id="motion"></span>
+          </div>
+          <dl class="numbers">
+            <div>
+              <dt>已學規則</dt>
+              <dd id="known">0 / 24</dd>
+            </div>
+            <div>
+              <dt>完成件數</dt>
+              <dd id="made">0</dd>
+            </div>
+            <div>
+              <dt>記住做法</dt>
+              <dd id="saved">0</dd>
+            </div>
+          </dl>
+          <div class="experiment">
+            <button id="shift" disabled>悄悄改一條規則</button
+            ><label><input type="checkbox" id="bias" disabled />優先複查舊反例</label>
+          </div>
+          <p class="minor" id="hint">更換規則後，它要等看到反例才會修正舊記憶。</p>
+        </section>
+      </div>
+      <div class="layout lower">
+        <section class="panel card" id="ledger">
+          <div class="between">
+            <h2>站點筆記</h2>
+            <button id="follow" class="text" disabled>跟隨下一站</button>
+          </div>
+          <div class="split" id="switches" role="group" aria-label="選擇站點"></div>
+          <div id="detail">
+            <div class="between">
+              <h3 id="chosen">尚未試驗</h3>
+              <span class="minor" id="version"></span>
+            </div>
+            <p id="conditions"></p>
+            <p id="skill" class="minor"></p>
+            <details id="proof">
+              <summary id="proofLabel">查看觀測</summary>
+              <ul id="observations"></ul>
+            </details>
+            <button id="request" disabled>指定成品</button><span class="minor" id="restriction"></span>
+          </div>
+        </section>
+        <section class="panel card talk">
+          <h2>問它怎麼知道</h2>
+          <form id="speak">
+            <input
+              id="words"
+              autocomplete="off"
+              maxlength="88"
+              placeholder="如何取得微光？"
+              aria-label="工坊問題"
+              required
+            /><button class="primary" id="send" disabled>提問</button>
+          </form>
+          <div id="examples" class="examples"></div>
+          <div class="answer" role="status">
+            <small id="asked">根據工坊記憶回答</small>
+            <p id="reply">選一個問題，或用畫面裡學到的名字提問。</p>
+            <details id="recorded" hidden>
+              <summary id="trialCount">查看當場試驗</summary>
+              <ul id="checks"></ul>
+            </details>
+          </div>
+          <div id="testNow" hidden>
+            <button id="verify" disabled>當場驗證</button><span class="minor" id="charge"></span>
+          </div>
+          <p class="minor">它只能理解幾種問法。答案依照當時的記錄，可能已經過期。提問會暫停自學。</p>
+        </section>
+      </div>
+      <section class="panel card log">
+        <div class="between">
+          <h2>經驗紀錄</h2>
+          <span class="minor">最多保留 48 回</span>
+        </div>
+        <div id="entries"></div>
+        <details id="meter">
+          <summary>查看移動、試驗和儲存用量</summary>
+          <p id="counts"></p>
+          <p id="receipt" class="minor"></p>
+        </details>
+      </section>
+      <footer>每回自動儲存在本機。切換分頁時會暫停，送出的操作仍會完成。模擬點數無法換算為焦耳。</footer>
+      <p class="sr" role="status" id="announce"></p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,119 @@
+{
+  "dataset": "UCI HAR 240",
+  "source_sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+  "sensors": "3-axis total acceleration, g, 50 Hz",
+  "weights_sha256": "47f9de1c125b72432b08443dbcafb72ee4272d85ffa140e0b9b28dab880dfae0",
+  "replay_sha256": "b84540dd2ee7ab5d5e6f681bf78af6c609f686d0346a48c7a9ac974debae83f6",
+  "replay_start_indices_zero_based": [
+    79,
+    133,
+    109,
+    31,
+    0,
+    55
+  ],
+  "weight_bytes": 3840,
+  "sufficient_bytes": 55040,
+  "train_subjects": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    11,
+    14,
+    15,
+    16,
+    17,
+    19,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "test_subjects": [
+    2,
+    4,
+    9,
+    10,
+    12,
+    13,
+    18,
+    20,
+    24
+  ],
+  "trained": 7352,
+  "queries": 2947,
+  "correct": 2513,
+  "majority_train_class_correct": 537,
+  "labels": [
+    "步行",
+    "上樓",
+    "下樓",
+    "坐姿",
+    "站姿",
+    "躺姿"
+  ],
+  "actual_by_predicted": [
+    [
+      495,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      106,
+      338,
+      27,
+      0,
+      0,
+      0
+    ],
+    [
+      26,
+      20,
+      374,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      321,
+      168,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      59,
+      471,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      23,
+      514
+    ]
+  ],
+  "software_window_ns": {
+    "p50": 153666,
+    "p99": 369193,
+    "p999": 800077,
+    "max": 1043791
+  }
+}

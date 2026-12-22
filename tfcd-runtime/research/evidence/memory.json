@@ -1,0 +1,111 @@
+{
+  "archive": {
+    "array_sizes": [
+      39552
+    ],
+    "correct": 2880,
+    "encoded_bytes": 39556,
+    "events": 100000,
+    "input_bytes": 64000000,
+    "occupied": 96,
+    "queries": 2880,
+    "synthetic": true
+  },
+  "context_switch": {
+    "correct": 13492,
+    "max": 1,
+    "observations": 13600,
+    "total": 80,
+    "within24": 80
+  },
+  "limits": {
+    "detection_min": 0.98,
+    "false_max": 0.01,
+    "max_c": 0.66,
+    "minimum_long_accuracy": 0.97,
+    "poison_loss_max": 0.03,
+    "recall_loss_max": 0.05,
+    "retention_min": 0.95,
+    "slowdown_max": 0.15,
+    "warm_min": 0.98,
+    "window": 24
+  },
+  "plasticity": {
+    "early": {
+      "mean": 20.0225,
+      "p95": 20
+    },
+    "late": {
+      "mean": 20,
+      "p95": 20
+    },
+    "missed": 0,
+    "rounds": 200,
+    "slowest": 21
+  },
+  "poison": {
+    "guard_False_outliers_False": {
+      "clean_positive": 9800,
+      "hits": 2000,
+      "queries": 2000,
+      "repeat_outlier_positive": 0,
+      "withheld": 0
+    },
+    "guard_False_outliers_True": {
+      "clean_positive": 9800,
+      "hits": 2000,
+      "queries": 2000,
+      "repeat_outlier_positive": 4200,
+      "withheld": 0
+    },
+    "guard_True_outliers_False": {
+      "clean_positive": 9800,
+      "hits": 2000,
+      "queries": 2000,
+      "repeat_outlier_positive": 0,
+      "withheld": 7006
+    },
+    "guard_True_outliers_True": {
+      "clean_positive": 9800,
+      "hits": 2000,
+      "queries": 2000,
+      "repeat_outlier_positive": 4200,
+      "withheld": 10199
+    }
+  },
+  "residual": {
+    "-3.0": {
+      "detected": 2000,
+      "trials": 2000
+    },
+    "0.0": {
+      "detected": 0,
+      "trials": 2000
+    },
+    "0.8": {
+      "detected": 0,
+      "trials": 2000
+    },
+    "3.0": {
+      "detected": 2000,
+      "trials": 2000
+    }
+  },
+  "retention": {
+    "consolidated": {
+      "correct": 2400,
+      "queries": 2400,
+      "replay_budget": 544
+    },
+    "none": {
+      "correct": 2400,
+      "queries": 2400,
+      "replay_budget": 0
+    },
+    "replay": {
+      "correct": 2400,
+      "queries": 2400,
+      "replay_budget": 8400
+    }
+  }
+}

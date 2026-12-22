@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="token" content="__NONCE__">
+<title>看動作學詞 · TFCD 感知實驗室</title>
+<link rel="stylesheet" href="/vision.css">
+<script type="module" src="/vision.js"></script>
+</head>
+<body>
+<header><div class="shell bar">
+<a href="/" class="home"><span aria-hidden="true">←</span> TFCD <small>感知實驗室</small></a>
+<div id="safety"><i></i><span id="sensor">鏡頭關閉</span><span> · 本機模擬</span></div>
+</div></header>
+<main class="shell">
+<div class="headline">
+<div><p class="eyebrow">12 &nbsp; / &nbsp; VISION</p><h1>看動作學詞</h1></div>
+<div class="inputs">
+<label id="directionLabel">桌面方向<select id="orientation" aria-label="桌面方向">
+<option value="0">一般</option><option value="1">左右鏡像</option><option value="2">向右轉 90°</option><option value="3">上下鏡像</option>
+</select></label>
+<button id="connect" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2-3h6l2 3h3q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V8q0-2 2-2"/><circle cx="12" cy="13" r="4"/></svg><span id="connectLabel">使用鏡頭</span></button>
+</div>
+</div>
+<div class="warning" id="error" role="alert" hidden><span id="problem"></span><button id="refresh">重新讀取</button></div>
+<div class="panes">
+<section class="paper optical" aria-labelledby="stageTitle">
+<div class="brow"><h2 id="stageTitle">移動標記</h2><span id="source">桌面練習</span></div>
+<div class="display">
+<canvas id="frame" width="160" height="90" tabindex="0" aria-label="示範區。拖曳移動標記，或聚焦後用方向鍵移動，再按 Enter 送出。"></canvas>
+<svg id="overlay" viewBox="0 0 640 360" aria-hidden="true">
+<path id="ghost" /><path id="trail" />
+<path id="box" />
+<circle id="focus" r="3.2" fill="#effff2" cx="320" cy="180"/>
+</svg>
+<p id="flag"><i></i><span id="flagText">待命</span></p><span class="spec">160 × 90</span>
+</div>
+<div class="readings">
+<span>追蹤 <strong id="found">—</strong></span>
+<span>失去目標 <strong id="lost">—</strong></span>
+<span>比對中位 <strong id="time">—</strong></span>
+</div>
+<div class="instruction">
+<p id="guide" role="status">正在讀取方向記憶。</p>
+<div class="actions" id="deskTools">
+<button class="primary" id="auto" disabled>讓它自己校正</button>
+<button id="example" disabled>示範轉角</button>
+<button id="hide" disabled>遮擋測試</button>
+</div>
+<div class="actions" id="cameraTools" hidden>
+<button id="calibrate" class="primary" disabled>示範方向</button>
+<button id="record" disabled>示範動作</button>
+<button id="finish" disabled>完成這段</button>
+</div>
+<div class="actions" id="returnTools" hidden>
+<button id="returnDemo" class="primary" hidden>示範回程</button>
+<button id="returnCam" class="primary" hidden>錄製回程座標</button>
+<button id="cancelReturn">取消核對</button>
+</div>
+</div>
+<div class="options">
+<label><input id="paired" type="checkbox">沿原路返回核對</label>
+<label><input id="adapt" type="checkbox">更新外觀</label>
+<button class="text" id="clear" disabled>清除軌跡</button>
+</div>
+</section>
+<section class="paper memory" aria-labelledby="memoryTitle">
+<div class="brow"><h2 id="memoryTitle">方向記憶</h2><span id="saved">—</span></div>
+<div class="learned">
+<div class="count"><strong id="hypotheses">8</strong><span>種可能對應</span></div>
+<svg viewBox="0 0 116 26" id="choices" role="img" aria-label="候選對應數"></svg>
+</div>
+<p id="state">先從兩條軸的觀察開始。</p>
+<div class="grid" id="directions" aria-label="已觀察的方向"></div>
+<div class="note">
+<h3 id="question">它會自己選下一題</h3>
+<p id="why">在軌道學到方向詞後，先找出畫面和移動之間的對應。</p>
+</div>
+<details><summary>查看最近的方向示範</summary><ol id="history"></ol></details>
+<div class="privacy">
+<h3>先確認，再模擬</h3>
+<p>相同外觀的物件可能被看成同一個。回程可核對方向，無法證明物件身分。</p>
+<p>影像只在這個頁面處理。本機程式只接收座標，保留方向配對與你命名的模擬路徑。</p>
+</div>
+</section>
+</div>
+<section class="paper preview" aria-labelledby="planTitle" id="plan">
+<div class="planHeader">
+<div><p class="eyebrow">模擬推演</p><h2 id="planTitle">把動作帶到另一個環境</h2></div>
+<label>目前環境<select id="domain" aria-label="目前環境" disabled>
+<option value="track">環形軌道</option><option value="gear">分段傳動</option><option value="tanks">雙槽水位</option>
+</select></label>
+</div>
+<div class="planBody">
+<div class="board"><svg viewBox="0 0 300 169" id="model" role="img" aria-label="等待推演的五乘五狀態圖"></svg><p id="position">—</p></div>
+<div class="intent">
+<p id="words">等待示範</p><p id="forecast" role="status">完成校正後，在上方拖曳標記，或按「示範轉角」。</p>
+<div class="remember"><label for="name">名字</label><input type="text" maxlength="12" id="name" autocomplete="off" placeholder="例如「折角」（選填）" disabled>
+<button id="walk" class="primary" disabled>在模擬中走一次</button>
+<button class="text" id="again" disabled>再推演</button></div>
+<p class="hint" id="terms">只在走完且預測相符後記住名字，不會控制實體裝置。</p>
+</div>
+</div>
+</section>
+<p class="bottom">一次示範一到四段直線。相同方向連續移動算一步，距離和速度不代表步數。鏡頭模式需先圈選物件，離開分頁或兩分鐘後會自動關閉。</p>
+</main>
+</body>
+</html>

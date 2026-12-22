@@ -1,0 +1,28 @@
+{
+  "axioms": {
+    "TFCD.cutSurvival": "propext, Quot.sound",
+    "TFCD.eventCount": "propext",
+    "TFCD.interiorRate": "propext, Classical.choice, Quot.sound",
+    "TFCD.riskSplit": "propext, Quot.sound",
+    "TFCD.riskTotal": "propext, Quot.sound",
+    "TFCD.scoreBin": "propext, Quot.sound",
+    "TFCD.stableWait": "propext",
+    "TFCD.tickOrder": "propext, Quot.sound",
+    "TFCD.windowCover": "propext, Classical.choice, Quot.sound"
+  },
+  "blocked": 64,
+  "checked_sha256": "9bbc8c981912d9731e23cdaec5ec0c72ae5e0df58bbb1e5614a2ec618e374fe9",
+  "exact_equalities_and_inequalities": 131,
+  "exposure": 544,
+  "files": {
+    "src/tfcd/duration.py": "a6131e09c62279a34d14aedd780df0f5a336a0256c7dfbb72e6c53bc75b751d7",
+    "src/tfcd/intervals.py": "e7855639d0c795a3bc9eaed887617ce65c89f1a439018c821424888da0a89b1f",
+    "src/tfcd/timing.py": "5a8071d6a55a1ffbfe792f71d535028ac4b994b9d58bab40bd93ddf91ad443d1"
+  },
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "losses": 297,
+  "schema": "tfcd.duration-proof.v1",
+  "scope": "Integer exposures, per-bin sum of squared errors, clamping, selection index bound and one-step exclusion in the abstract model. No general refinement, forecast accuracy, calibration or clock guarantee.",
+  "source_sha256": "8019b8f477daaf2e91a02463e8f120afe9e5a6506e26acb4552b24ebd898f6d6"
+}

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>我的觀測 · TFCD</title>
+    <link rel="stylesheet" href="/day.css" />
+    <link rel="stylesheet" href="/signals.css" />
+    <script defer src="/signals.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap across">
+        <a href="/" class="back"
+          ><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 4 12l7 7M4 12h16" /></svg
+          >TFCD <span>感知實驗室</span></a
+        >
+        <nav aria-label="其他實驗">
+          <a href="/day.html">公開日誌</a><a href="/roam.html">從觀察到行動</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="title across">
+        <div>
+          <div class="over"><i></i> 三處加速度　/　本機檔案</div>
+          <h1>我的觀測</h1>
+          <p>先看身體哪裡在動，再聽你怎麼稱呼。</p>
+        </div>
+        <div class="tools">
+          <div><strong id="elapsed">—</strong> 觀察秒數</div>
+          <div><strong id="taught">—</strong> 筆示範</div>
+          <button id="reload">重新讀取</button>
+        </div>
+      </section>
+      <div id="alert" role="alert" hidden></div>
+      <section class="card inputs" aria-label="檔案輸入">
+        <div class="controls">
+          <input type="file" accept=".jsonl,.ndjson,.txt" id="file" hidden />
+          <button id="choose">選擇 JSONL 檔</button>
+          <span id="picked">尚未選擇檔案</span>
+          <select id="scale" aria-label="活動幅度尺度">
+            <option value="raw">原始單位</option>
+            <option value="public">公開步行參照</option>
+            <option value="personal" disabled>個人步行參照</option>
+          </select>
+          <select id="continue" aria-label="選擇讀取方式">
+            <option value="fresh">從頭讀新段</option>
+            <option value="resume">接續同一份檔案</option>
+          </select>
+          <button id="run" class="main" disabled>開始觀察</button>
+        </div>
+        <div class="meter">
+          <progress id="position" max="1" value="0" aria-label="本檔進度"></progress
+          ><span id="progressText">0 秒</span>
+        </div>
+        <p id="feedback" role="status" aria-live="polite">
+          每讀滿一分鐘就多一次提問機會。讀到問題會暫停，等你回答。
+        </p>
+        <details id="format">
+          <summary>檔案格式、練習資料與隱私</summary>
+          <p>
+            每秒 25 行，每行一筆 UTF-8 JSON。時間戳用遞增的整數奈秒，間隔 32 至 48
+            毫秒。三組數值依序為軀幹、手臂、腿部的 x、y、z 加速度，單位為 m/s²，保留重力。單軸絕對值最多
+            156。未滿一秒的尾端不會寫入。
+          </p>
+          <pre>{"at_ns":0,"torso":[0,0,9.8],"arm":[0,0,9.8],"leg":[0,0,9.8]}</pre>
+          <p>
+            資料送到本機實驗室。記憶會保留時間、活動組合、五秒摘要及你教的名字，不儲存原始加速度陣列。摘要仍可能反映生活習慣。接續時必須選原檔，系統只按上一次時間戳尋找位置，無法確認整份內容相同。跨程序或換檔後重新確認穩定狀態。使用同一個資料夾時，這裡和命令列的個人觀測共用記憶，與公開日誌分開。
+          </p>
+          <p>
+            「原始單位」的活動門檻為 1
+            m/s²，另兩種尺度採用步行參照的一半。個人參照需由命令列校正。每份記憶只用一種尺度。
+          </p>
+          <div class="across practice">
+            <span>可先試 150 秒合成訊號。按「開始觀察」才會寫入這份記憶。</span
+            ><button id="example">選用練習檔</button>
+          </div>
+        </details>
+      </section>
+      <div class="primary panels">
+        <section class="scope signals" aria-labelledby="forecastHeading">
+          <div class="across">
+            <h2 id="forecastHeading">下一次變化</h2>
+            <span id="strength">等待觀察</span>
+          </div>
+          <div>
+            <p id="forecast">還沒有穩定的組合。</p>
+            <p id="explain"></p>
+          </div>
+          <div class="chart" id="view" role="img" aria-label="最近確認的組合"></div>
+          <div class="across labels">
+            <span id="stateName">連續兩秒相同後才確認</span><span id="branch"></span>
+          </div>
+          <p class="footnote">
+            每欄為一次確認，亮色表示該處達門檻。等距排列僅表示先後。預測以最新進度為準，選取舊提問不會改變預測，也不會觸發動作。
+          </p>
+        </section>
+        <section class="card lesson" aria-labelledby="lessonHead">
+          <div class="across">
+            <span class="tag" id="badge">還沒提問</span><span id="when" class="sub"></span>
+          </div>
+          <h2 id="lessonHead">先選一份觀測檔</h2>
+          <p id="lessonText">系統會從最近五秒的活動幅度、差異和穩定度選擇問題。你也可以跳過。</p>
+          <div id="levels" hidden></div>
+          <form id="answer" hidden>
+            <label for="word">這五秒該叫什麼？</label>
+            <div class="across">
+              <input
+                id="word"
+                autocomplete="off"
+                placeholder="輸入一個名字"
+                maxlength="24"
+                required
+                pattern="[a-zA-Z0-9一-鿿]{1,24}"
+              /><button class="main">教它</button><button type="button" id="pass">跳過</button>
+            </div>
+          </form>
+          <button id="waiting" hidden>回到待答題</button>
+          <details id="evidence" hidden>
+            <summary>教學前後的根據</summary>
+            <p id="proof"></p>
+            <p id="replay"></p>
+            <p id="current"></p>
+          </details>
+          <p id="budget" class="sub"></p>
+        </section>
+      </div>
+      <div class="secondary panels">
+        <section class="card discuss" aria-labelledby="converse">
+          <div class="across">
+            <h2 id="converse">追問觀測</h2>
+            <span class="sub">只讀記憶</span>
+          </div>
+          <div id="chat" role="log" aria-live="polite">
+            <p>詢問下一次變化，或選擇一個問題回看當時的判斷。</p>
+          </div>
+          <div class="shortcuts">
+            <button>我教了什麼</button><button>哪次猜錯</button><button>為什麼</button
+            ><button>如果沒看過那一段呢</button><button>現在呢</button><button>接下來呢</button
+            ><button>預測依據</button>
+          </div>
+          <form class="across" id="talk">
+            <input
+              id="q"
+              aria-label="詢問個人觀測"
+              maxlength="128"
+              autocomplete="off"
+              placeholder="試問「為什麼提問？」"
+              required
+            /><button class="main">送出</button>
+          </form>
+        </section>
+        <section class="card history" aria-labelledby="past">
+          <div class="across">
+            <h2 id="past">最近提問</h2>
+            <span class="sub">最多八題</span>
+          </div>
+          <div id="items"></div>
+          <p class="sub">換檔保留示範。秒數只累計完整的觀測。</p>
+        </section>
+      </div>
+      <details class="record" id="forget">
+        <summary>個人詞彙與記憶管理</summary>
+        <p>
+          按詞選擇要忘記的名稱。確認後會刪去該詞的示範和全部八題以內的問答歷史，保留其他名稱、提問次數、未命名的活動歷程和校正。先回答或略過待答題。
+        </p>
+        <div id="words"></div>
+        <div id="confirmWord" hidden>
+          <p id="forgotten"></p>
+          <button id="remove">確認忘記</button> <button id="cancel">取消</button>
+        </div>
+        <details>
+          <summary>清除全部個人觀測</summary>
+          <p>
+            刪除目前的個人示範、觀測摘要、歷程、校正與待答題。保留公開日誌、其他實驗記憶、原始檔和舊備份。輸入「清除我的觀測」再確認。
+          </p>
+          <form id="erase" class="across">
+            <input id="confirm" aria-label="確認清除個人觀測" autocomplete="off" required /><button
+              id="wipe"
+            >
+              確認清除
+            </button>
+          </form>
+        </details>
+      </details>
+      <footer><a href="/day.html">回到公開日誌</a><a href="/motion.html">動作詞典</a><span id="version"></span></footer>
+    </main>
+  </body>
+</html>

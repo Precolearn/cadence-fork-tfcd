@@ -1,0 +1,322 @@
+{
+  "files": {
+    "research/INTAKE_DELAY_PROTOCOL.md": "c0f8e7615e030e6f44852895b1f56e7a7ecd0f6b8a28aab2705120c6af3a1376",
+    "research/INTAKE_PROTOCOL.md": "d2e5a4d48309491701d626d4b5002dfadfd1e4b1aeb056d62f12ff8b6bcc58b1",
+    "research/LISTEN_PROTOCOL.md": "965249519ef7a52dec03005107b86f05e08bfcea274a057ca334d6a029e6172d",
+    "src/tfcd/analogy.py": "9f0c470283918a37c2c8aa07ba81a96c2678fca36111a3a7f1eb3f43762b6f93",
+    "src/tfcd/blend.py": "1ccfe6bd4019e88d3cfff827db0183f9a7c262299c287a0a9f641fe5c7405136",
+    "src/tfcd/cutoff.py": "ba4a1b8b1e3f0c667c511e377d0932d9f157ef1e62f01964a4527477c0c84dc5",
+    "src/tfcd/experience.py": "1aeadf06ad50ef0f5e28ee2c495d9d54e8b3e869619d4996e6c6b653b4125f05",
+    "src/tfcd/field.py": "6c7ea971a7896f937044578716d7bd47501be2f2b849a10eb3eacfc94f5dae1b",
+    "src/tfcd/ingest.py": "6d79e9a3d879f5b7f08bf83434a2a844a406410417d9516f50fc3b22fd4bdd29",
+    "src/tfcd/intake.py": "4ad56eb61ea48528da679e3e16e5c3acd39f937bb52b8ee0ecc4e010084e3103",
+    "src/tfcd/intervals.py": "e7855639d0c795a3bc9eaed887617ce65c89f1a439018c821424888da0a89b1f",
+    "src/tfcd/journal.py": "4e4f27c0d182155f693ffb05d6cbe50b9773d6bfc82a65d87b38cb235d785e66",
+    "src/tfcd/life_feed.py": "5255bec3c76080a81004f7fab556ae0e8f2cbafc0244cef04c3dc66156cfd177",
+    "src/tfcd/life_room.py": "73c4ccc100a9138a6f8892bcc1c8569417643febcaf79d967b31a81b31666767",
+    "src/tfcd/living.py": "30dddf5ceb79d3b47fd1d87e8616e075ade63473f0b8bedaa9476b1328bbcb92",
+    "src/tfcd/living_dialog.py": "703d7d296146252cc59a33a000b145d41d05b42e8c89b75c3d688b0b62de0125",
+    "src/tfcd/motifs.py": "caa33a3dea07554ac1e8da3b0716699cb5e9484f4da04645e00a955fd2ddb37b",
+    "src/tfcd/motion_stream.py": "d353e2ab3f931748aa422eab6c24b6b0434616ca8edf0c901c2f4ca2eb661574",
+    "src/tfcd/movement.py": "cc17cb0dbaf5a5a92e2e29d2b1a25554ed3b077c8df2d4b3bf22f025302708cc",
+    "src/tfcd/patterns.py": "4687a4b32fdc5775ca88f15a9158f29b93ed2f9700c842ee7c4e195134029a0c",
+    "src/tfcd/play.py": "ba6c7d8de4434436d50d792a008ec43b2855230bb638bc8c6c7124db4fa40365",
+    "src/tfcd/play_space.py": "ca44086505b245b8b7acde1d5111fb5b45d754de1292c7531d675617cba82e5a",
+    "src/tfcd/rest.py": "7cd5a7a3e44e3d05461f4decb6dd848653f0961ffe56ff4effff7a6f4a3bcfdc",
+    "src/tfcd/rhythm.py": "dcbf46c0beadb8a83d772ef17c2b5fc3a401936680f867998d4d72b637eb4028",
+    "tools/intake_pressure.py": "ca05badd0bdf4ad933f96fff04be2285419fd6fc54b27d476811e3e8fa93b40b",
+    "tools/intake_recovery.py": "17b7d36e036981345b4183b744f1bf12e8b2b6e6d1610c27c0e1b9fdb0a25ea0",
+    "tools/listen_audit.py": "81ffdc72899254ff45ca2161ef563b34290920bd71c8e033697aa993713904f0",
+    "tools/listen_clock.py": "5f79b99325bad9f655b0cb029bae828337773268dfaf8aacb7f37e348f44bd17",
+    "tools/listen_source.py": "d8a21cddfd18ec3148020f87ebb33f09a1b2e2f25a6313baaec5e46342d5c638",
+    "tools/motion_source.py": "111a8a33ff6e65587a45c38508b1912530cc474601fe06a3aca09ccce2c09e6c",
+    "tools/motion_trial.py": "1c648bead8fd98dcce32eb88093ed4cb246034393e5e80b86f10eb965e8d2225",
+    "tools/natural_source.py": "503ea9c4641ad2fe1a4762ba3f4ac0acf81e509fe554cf44cd00117ea05d8b1c",
+    "tools/observer_recovery.py": "b53b091270f487601eea98761da419b4e81ef6d67640497521be03ff39643b0e"
+  },
+  "reference": "93c01a5439cad0b95739031a6698f30ee266c1c34d073edcd29c27e56a43ba90",
+  "runs": [
+    {
+      "commit": {
+        "late": 12,
+        "n": 54,
+        "p50": 9686944,
+        "p95": 3505737645,
+        "p99": 5490173574,
+        "p999": 5490173574,
+        "second": 7,
+        "total": 22857572674,
+        "worst": 5490173574
+      },
+      "delays": [
+        {
+          "commit": 69113249,
+          "miss_next_7": 0,
+          "release": 69113249,
+          "second": 6
+        },
+        {
+          "commit": 239329863,
+          "miss_next_7": 5,
+          "release": 239329863,
+          "second": 14
+        },
+        {
+          "commit": 1527227607,
+          "miss_next_7": 37,
+          "release": 1527227607,
+          "second": 23
+        },
+        {
+          "commit": 5490173574,
+          "miss_next_7": 137,
+          "release": 5490173574,
+          "second": 36
+        },
+        {
+          "commit": 1525185159,
+          "miss_next_7": 37,
+          "release": 1525185159,
+          "second": 47
+        }
+      ],
+      "longest": 138,
+      "mode": "sync",
+      "peak": 0,
+      "release": {
+        "late": 221,
+        "n": 1350,
+        "p50": 2412318,
+        "p95": 2827908477,
+        "p99": 4972522747,
+        "p999": 5450397566,
+        "second": 142,
+        "total": 446095432482,
+        "worst": 5490173574
+      },
+      "submitted": {
+        "late": 216,
+        "n": 1350,
+        "p50": 2156574,
+        "p95": 2787919696,
+        "p99": 4932533738,
+        "p999": 5410428635,
+        "second": 139,
+        "total": 436634382856,
+        "worst": 5450231526
+      }
+    },
+    {
+      "commit": {
+        "late": 12,
+        "n": 54,
+        "p50": 10388156,
+        "p95": 3508196001,
+        "p99": 5489364126,
+        "p999": 5489364126,
+        "second": 7,
+        "total": 22927402802,
+        "worst": 5489364126
+      },
+      "delays": [
+        {
+          "commit": 71788885,
+          "miss_next_7": 0,
+          "release": 2462118,
+          "second": 6
+        },
+        {
+          "commit": 245192493,
+          "miss_next_7": 0,
+          "release": 2382207,
+          "second": 14
+        },
+        {
+          "commit": 1527885499,
+          "miss_next_7": 0,
+          "release": 2475274,
+          "second": 23
+        },
+        {
+          "commit": 5489364126,
+          "miss_next_7": 61,
+          "release": 2404133,
+          "second": 36
+        },
+        {
+          "commit": 1531442798,
+          "miss_next_7": 0,
+          "release": 2548997,
+          "second": 47
+        }
+      ],
+      "longest": 61,
+      "mode": "queued",
+      "peak": 4,
+      "release": {
+        "late": 61,
+        "n": 1350,
+        "p50": 2412559,
+        "p95": 2833010,
+        "p99": 1932215658,
+        "p999": 2410599259,
+        "second": 37,
+        "total": 80021960695,
+        "worst": 2450350728
+      },
+      "submitted": {
+        "late": 60,
+        "n": 1350,
+        "p50": 2149852,
+        "p95": 2309746,
+        "p99": 1892228504,
+        "p999": 2370673100,
+        "second": 36,
+        "total": 77197480463,
+        "worst": 2410384781
+      }
+    },
+    {
+      "commit": {
+        "late": 12,
+        "n": 54,
+        "p50": 9833752,
+        "p95": 3504933610,
+        "p99": 5491870706,
+        "p999": 5491870706,
+        "second": 7,
+        "total": 22904358798,
+        "worst": 5491870706
+      },
+      "delays": [
+        {
+          "commit": 71236469,
+          "miss_next_7": 0,
+          "release": 2453133,
+          "second": 6
+        },
+        {
+          "commit": 241631213,
+          "miss_next_7": 0,
+          "release": 2446068,
+          "second": 14
+        },
+        {
+          "commit": 1527006721,
+          "miss_next_7": 0,
+          "release": 2673310,
+          "second": 23
+        },
+        {
+          "commit": 5491870706,
+          "miss_next_7": 61,
+          "release": 2321510,
+          "second": 36
+        },
+        {
+          "commit": 1529298212,
+          "miss_next_7": 0,
+          "release": 2506521,
+          "second": 47
+        }
+      ],
+      "longest": 61,
+      "mode": "queued",
+      "peak": 4,
+      "release": {
+        "late": 61,
+        "n": 1350,
+        "p50": 2402974,
+        "p95": 2673500,
+        "p99": 1934643786,
+        "p999": 2412902654,
+        "second": 37,
+        "total": 79899893413,
+        "worst": 2452776001
+      },
+      "submitted": {
+        "late": 60,
+        "n": 1350,
+        "p50": 2149229,
+        "p95": 2295347,
+        "p99": 1894675548,
+        "p999": 2372915829,
+        "second": 36,
+        "total": 77095831740,
+        "worst": 2412802947
+      }
+    },
+    {
+      "commit": {
+        "late": 12,
+        "n": 54,
+        "p50": 8309871,
+        "p95": 3503491696,
+        "p99": 5488727931,
+        "p999": 5488727931,
+        "second": 7,
+        "total": 22806551608,
+        "worst": 5488727931
+      },
+      "delays": [
+        {
+          "commit": 70436802,
+          "miss_next_7": 0,
+          "release": 70436802,
+          "second": 6
+        },
+        {
+          "commit": 241766148,
+          "miss_next_7": 5,
+          "release": 241766148,
+          "second": 14
+        },
+        {
+          "commit": 1528782697,
+          "miss_next_7": 37,
+          "release": 1528782697,
+          "second": 23
+        },
+        {
+          "commit": 5488727931,
+          "miss_next_7": 137,
+          "release": 5488727931,
+          "second": 36
+        },
+        {
+          "commit": 1525511506,
+          "miss_next_7": 37,
+          "release": 1525511506,
+          "second": 47
+        }
+      ],
+      "longest": 138,
+      "mode": "sync",
+      "peak": 0,
+      "release": {
+        "late": 221,
+        "n": 1350,
+        "p50": 2415561,
+        "p95": 2826318497,
+        "p99": 4970720520,
+        "p999": 5448990294,
+        "second": 141,
+        "total": 445842067994,
+        "worst": 5488727931
+      },
+      "submitted": {
+        "late": 216,
+        "n": 1350,
+        "p50": 2157416,
+        "p95": 2786340361,
+        "p99": 4930731141,
+        "p999": 5409020908,
+        "second": 138,
+        "total": 436417224017,
+        "worst": 5448796483
+      }
+    }
+  ],
+  "schema": "tfcd.intake.pressure.v1",
+  "trace": "b6f54d0010e3ce6264679cc0f1aaa8c87f2c153b5ef9d0258ac92523c4bea3b0"
+}

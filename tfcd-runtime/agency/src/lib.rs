@@ -139,7 +139,7 @@ impl Agent {
         let signal = self.demand - 0.12 * self.persistence;
         self.ans = self
             .ans
-            .next(if signal >= 0.58 {
+            .next(if signal >= 0.58 || self.pair.needs_review(progress) {
                 2
             } else if signal < 0.26 {
                 0
@@ -172,8 +172,9 @@ impl Agent {
         if choice != plan {
             self.map.interrupt();
         }
-        self.prev = u;
-        self.last = choice;
+        // Arm 3 reserves key 4 for a real null interval. Never add it to the four-key map.
+        self.prev = if choice == 4 { NONE } else { u };
+        self.last = if choice == 4 { 0 } else { choice };
         let mut out = [0u64; FIELDS];
         out[..12].copy_from_slice(&[
             self.map.tick - 1,
@@ -225,7 +226,7 @@ pub unsafe extern "C" fn tfcd_ans_init(
         || seed.is_null()
         || !seed.is_aligned()
         || spent >= evidence::MAX_PAIRS
-        || arm > 2
+        || arm > 3
     {
         return -1;
     }

@@ -1,0 +1,20 @@
+{
+  "algorithm": "9f0c470283918a37c2c8aa07ba81a96c2678fca36111a3a7f1eb3f43762b6f93",
+  "assumptions": "The two branches use nonnegative integer scores with a common denominator. The realized mixture is positive and the last contribution is bounded by its sum. The product bound uses the specified integer gate, starting at equal weights. No claim about top choices, distribution shift, Python execution or power consumption.",
+  "axioms": {
+    "TFCD.analogBoth": "propext, Quot.sound",
+    "TFCD.analogLoan": "propext",
+    "TFCD.analogLoanStep": "propext",
+    "TFCD.analogLocal": "propext, Quot.sound",
+    "TFCD.analogLocalStep": "propext, Quot.sound",
+    "TFCD.analogRange": "propext, Quot.sound",
+    "TFCD.analogRun": "propext"
+  },
+  "cases": 54,
+  "checked_sha256": "d2423332edacd4122dc603200958f5677135db14477d8ddb84a712b9e9f56aa2",
+  "exact_equalities_and_inequalities": 54,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.analogy.proof.v1",
+  "source_sha256": "d83063d403db1400cd293f7f4a39ee0c2208c10ae950b84e504abb7ec8896c43"
+}

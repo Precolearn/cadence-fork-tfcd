@@ -1,0 +1,61 @@
+{
+  "criterion": "any CONFIRMED, excluding MICRO",
+  "first_key": "fresh OS random nibble after independently drawn delay",
+  "modes": {
+    "control": {
+      "blank_steps": 4491,
+      "confirmed": 20,
+      "confirmed_after_revocation": 19,
+      "micro_steps": 162,
+      "peak_micro_96": 2,
+      "trials": 20
+    },
+    "echo": {
+      "blank_steps": 249293,
+      "by_delay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "confirmed": 0,
+      "micro_steps": 12288,
+      "peak_micro_96": 2,
+      "trials": 768
+    },
+    "movie": {
+      "blank_steps": 251101,
+      "confirmed": 0,
+      "micro_steps": 12288,
+      "peak_micro_96": 2,
+      "trials": 768
+    },
+    "partial": {
+      "blank_steps": 250310,
+      "confirmed": 0,
+      "micro_steps": 12288,
+      "peak_micro_96": 2,
+      "trials": 768
+    },
+    "third": {
+      "blank_steps": 251280,
+      "confirmed": 0,
+      "micro_steps": 12288,
+      "peak_micro_96": 2,
+      "trials": 768
+    }
+  },
+  "steps_per_interval": 768
+}

@@ -1,0 +1,1265 @@
+{
+  "abstention_counts_as_miss": true,
+  "founders": 20,
+  "gear": {
+    "all_pairs": 12500,
+    "checks": 161,
+    "confirmations": 1290,
+    "grounded": 1600,
+    "new_states": 1920,
+    "nodes": 160,
+    "one_step": 2000,
+    "promotions": 80,
+    "queries_attempted": 1600,
+    "raw_key": 464,
+    "ready": 20,
+    "untrained_bindings": 0
+  },
+  "limits": {
+    "all_pairs": 12500,
+    "grounded": 1600,
+    "new_states": 1920,
+    "one_step": 2000,
+    "raw_key": 1600
+  },
+  "observed_routines": {
+    "cold_abstain": 20,
+    "gear": {
+      "blocked": 0,
+      "correct": 500,
+      "old_keys": 60,
+      "stopped_at_boundary": 0,
+      "total": 500
+    },
+    "named": 20,
+    "tanks": {
+      "blocked": 180,
+      "correct": 304,
+      "old_keys": 32,
+      "stopped_at_boundary": 171,
+      "total": 320
+    }
+  },
+  "qwen_intent_only": {
+    "correct": 19,
+    "items": [
+      {
+        "actual": "unknown",
+        "expected": "status",
+        "input": "現在的狀態如何"
+      },
+      {
+        "actual": "status",
+        "expected": "status",
+        "input": "你停在什麼地方"
+      },
+      {
+        "actual": "status",
+        "expected": "status",
+        "input": "告訴我所在的格子"
+      },
+      {
+        "actual": "unknown",
+        "expected": "status",
+        "input": "目前可控制嗎"
+      },
+      {
+        "actual": "energy",
+        "expected": "energy",
+        "input": "消耗了幾度電"
+      },
+      {
+        "actual": "unknown",
+        "expected": "energy",
+        "input": "你省不省電"
+      },
+      {
+        "actual": "energy",
+        "expected": "energy",
+        "input": "請報告能源開銷"
+      },
+      {
+        "actual": "energy",
+        "expected": "energy",
+        "input": "跑一次耗掉的能量"
+      },
+      {
+        "actual": "memory",
+        "expected": "memory",
+        "input": "剛剛的經歷"
+      },
+      {
+        "actual": "memory",
+        "expected": "memory",
+        "input": "回憶最近一次觀測"
+      },
+      {
+        "actual": "memory",
+        "expected": "memory",
+        "input": "前一刻按的鍵是什麼"
+      },
+      {
+        "actual": "memory",
+        "expected": "memory",
+        "input": "有留下哪些往事"
+      },
+      {
+        "actual": "why",
+        "expected": "why",
+        "input": "說明推斷的根據"
+      },
+      {
+        "actual": "why",
+        "expected": "why",
+        "input": "你憑什麼下結論"
+      },
+      {
+        "actual": "why",
+        "expected": "why",
+        "input": "這麼做的原因是什麼"
+      },
+      {
+        "actual": "why",
+        "expected": "why",
+        "input": "如何證明"
+      },
+      {
+        "actual": "words",
+        "expected": "words",
+        "input": "你的詞庫有哪些內容"
+      },
+      {
+        "actual": "unknown",
+        "expected": "words",
+        "input": "你認得幾種說法"
+      },
+      {
+        "actual": "words",
+        "expected": "words",
+        "input": "懂得什麼方向字"
+      },
+      {
+        "actual": "words",
+        "expected": "words",
+        "input": "有哪些語彙"
+      },
+      {
+        "actual": "unknown",
+        "expected": "unknown",
+        "input": "幫我算稅"
+      },
+      {
+        "actual": "unknown",
+        "expected": "unknown",
+        "input": "推薦一首歌曲"
+      },
+      {
+        "actual": "status",
+        "expected": "unknown",
+        "input": "幾點了"
+      },
+      {
+        "actual": "unknown",
+        "expected": "unknown",
+        "input": "你喜歡咖啡嗎"
+      }
+    ],
+    "total": 24
+  },
+  "reversal": {
+    "correct": 2000,
+    "ready": 20,
+    "withdrawals": 81
+  },
+  "rows": [
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 8,
+        "confirmations": 68,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 12,
+        "ready": true,
+        "serialized_bytes": 9550,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 200,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 6,
+        "confirmations": 66,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 40,
+        "ready": true,
+        "serialized_bytes": 6986,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 71,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4363,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 11,
+        "confirmations": 76,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 28,
+        "ready": true,
+        "serialized_bytes": 9550,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 201,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 72,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 6984,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 8,
+        "confirmations": 69,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4362,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 7,
+        "confirmations": 62,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 9549,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 202,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 64,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 6986,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 67,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4363,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 12,
+        "confirmations": 59,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 9551,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 203,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 9,
+        "confirmations": 52,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 6986,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 82,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4363,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 12,
+        "confirmations": 69,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 28,
+        "ready": true,
+        "serialized_bytes": 9556,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 204,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 11,
+        "confirmations": 59,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 40,
+        "ready": true,
+        "serialized_bytes": 6990,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 51,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4363,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 16,
+        "confirmations": 59,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 12,
+        "ready": true,
+        "serialized_bytes": 9551,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 205,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 72,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 6985,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 55,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4363,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 58,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 32,
+        "ready": true,
+        "serialized_bytes": 9552,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 206,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 12,
+        "confirmations": 71,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 6989,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 9,
+        "confirmations": 59,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4364,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 56,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 56,
+        "ready": true,
+        "serialized_bytes": 9548,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 207,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 6,
+        "confirmations": 79,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 40,
+        "ready": true,
+        "serialized_bytes": 6985,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 6,
+        "confirmations": 62,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4363,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 11,
+        "confirmations": 59,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 9551,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 208,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 13,
+        "confirmations": 66,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 20,
+        "ready": true,
+        "serialized_bytes": 6986,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 69,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4362,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 66,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 28,
+        "ready": true,
+        "serialized_bytes": 9549,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 209,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 8,
+        "confirmations": 60,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 6986,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 54,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4362,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 74,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 12,
+        "ready": true,
+        "serialized_bytes": 9547,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 210,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 9,
+        "confirmations": 76,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 6985,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 6,
+        "confirmations": 73,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4361,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 6,
+        "confirmations": 61,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 12,
+        "ready": true,
+        "serialized_bytes": 9548,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 211,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 71,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 6985,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 81,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4363,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 9,
+        "confirmations": 76,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 64,
+        "ready": true,
+        "serialized_bytes": 9553,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 212,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 15,
+        "confirmations": 81,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 6988,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 74,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4363,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 6,
+        "confirmations": 65,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 12,
+        "ready": true,
+        "serialized_bytes": 9549,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 213,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 9,
+        "confirmations": 79,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 40,
+        "ready": true,
+        "serialized_bytes": 6984,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 5,
+        "confirmations": 65,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4362,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 19,
+        "confirmations": 65,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 32,
+        "ready": true,
+        "serialized_bytes": 9550,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 214,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 71,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 40,
+        "ready": true,
+        "serialized_bytes": 6984,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 55,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4362,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 5,
+        "confirmations": 69,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 28,
+        "ready": true,
+        "serialized_bytes": 9553,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 215,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 15,
+        "confirmations": 60,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 6988,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 54,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4362,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 6,
+        "confirmations": 70,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 8,
+        "ready": true,
+        "serialized_bytes": 9551,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 216,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 10,
+        "confirmations": 85,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 20,
+        "ready": true,
+        "serialized_bytes": 6987,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 68,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4363,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 64,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 56,
+        "ready": true,
+        "serialized_bytes": 9547,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 217,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 5,
+        "confirmations": 52,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 6984,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 56,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4362,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 61,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 12,
+        "ready": true,
+        "serialized_bytes": 9552,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 5
+      },
+      "seed": 218,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 5,
+        "confirmations": 72,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 0,
+        "ready": true,
+        "serialized_bytes": 6988,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 65,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4362,
+        "untrained_bindings": 0
+      }
+    },
+    {
+      "gear": {
+        "all_pairs": 625,
+        "checks": 9,
+        "confirmations": 53,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 8,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 32,
+        "ready": true,
+        "serialized_bytes": 9548,
+        "untrained_bindings": 0
+      },
+      "reversal": {
+        "correct": 100,
+        "ready": true,
+        "withdrawals": 4
+      },
+      "seed": 219,
+      "tanks": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 53,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 20,
+        "ready": true,
+        "serialized_bytes": 6985,
+        "untrained_bindings": 0
+      },
+      "track": {
+        "all_pairs": 625,
+        "checks": 4,
+        "confirmations": 74,
+        "grounded": 80,
+        "new_states": 96,
+        "nodes": 4,
+        "one_step": 100,
+        "promotions": 4,
+        "queries_attempted": 80,
+        "raw_key": 80,
+        "ready": true,
+        "serialized_bytes": 4362,
+        "untrained_bindings": 0
+      }
+    }
+  ],
+  "steps_per_world": 1800,
+  "tanks": {
+    "all_pairs": 12500,
+    "checks": 157,
+    "confirmations": 1361,
+    "grounded": 1600,
+    "new_states": 1920,
+    "nodes": 80,
+    "one_step": 2000,
+    "promotions": 80,
+    "queries_attempted": 1600,
+    "raw_key": 420,
+    "ready": 20,
+    "untrained_bindings": 0
+  },
+  "track": {
+    "all_pairs": 12500,
+    "checks": 94,
+    "confirmations": 1304,
+    "grounded": 1600,
+    "new_states": 1920,
+    "nodes": 80,
+    "one_step": 2000,
+    "promotions": 80,
+    "queries_attempted": 1600,
+    "raw_key": 1600,
+    "ready": 20,
+    "untrained_bindings": 0
+  }
+}

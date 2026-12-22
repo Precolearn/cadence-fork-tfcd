@@ -1,0 +1,22 @@
+{
+  "assumptions": "Ordered natural clocks and a binary selector. The fixed cost bound assumes timely service or enough slack for the next tick. The margin lemma is over signed integers in common units. No verification of machine code, floating-point error, timer behavior, scheduler fairness or task accuracy.",
+  "axioms": {
+    "TFCD.ageClip": "propext, Classical.choice, Quot.sound",
+    "TFCD.ageLate": "propext, Quot.sound",
+    "TFCD.ageSlow": "propext, Quot.sound",
+    "TFCD.ageSpan": "propext, Quot.sound",
+    "TFCD.ageTrigger": "propext, Quot.sound"
+  },
+  "checked_sha256": "59080649b41888f5632689733a738504a89f74ec3aca91e95bfc42e4aa8dfe0d",
+  "exact_equalities_and_inequalities": 38,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "native": {
+    "age.c": "5548b3985236d98650741bb9ce45a03d329090c64a042763cd148e419416be86",
+    "age_audit.c": "a158d41d08a7186abd19b1c55a9682dbbddde55a2fc0afa5d32fa4c4a7782a7e",
+    "age_trial.c": "6ff973214613f4053d8005fd65dd45c3552671b1c9396deba0c00a25a3cf6519",
+    "tfcd_age.h": "19094ec7b4e39518cf00da9f12096e076ab90dc71ddd75d78d52a103baca1099"
+  },
+  "schema": "tfcd.age.lean.v1",
+  "source_sha256": "cda84a4f0963185dd719bfc73e40625f32d2c65f5e95ead0da63be472aba5fbd"
+}

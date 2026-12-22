@@ -1,0 +1,22 @@
+{
+  "assumptions": "The measurements satisfy the stated integer rounding bounds and the 25 lengths can be shifted by the minimum, leaving 23 interior entries and two endpoints. The voting inequalities assume correct per-tree bounds. This does not verify a C implementation, clock, energy use, or label truth.",
+  "axioms": {
+    "TFCD.glimpseLead": "propext, Quot.sound",
+    "TFCD.glimpseNormalize": "propext, Classical.choice, Quot.sound",
+    "TFCD.glimpsePartial": "",
+    "TFCD.glimpseRange": "propext, Classical.choice, Quot.sound",
+    "TFCD.glimpseShortcut": "propext, Classical.choice, Quot.sound",
+    "TFCD.glimpseSquare": "propext, Quot.sound"
+  },
+  "checked_sha256": "241257e4c79a1c01a7acc090dfe4159e08a462fda4d30386d08685db30c908bf",
+  "exact_equalities_and_inequalities": 9,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "native": {
+    "glimpse.c": "fd6569fa70d94c71afa31bb649f3a1b6bf488a49148cff77f0d5a7a0671782d9",
+    "glimpse_audit.c": "35825df7680140bd9ce60a6900634dcd820c6a0b048b5791ce728e985c9b1152",
+    "tfcd_glimpse.h": "12883e218739d61b9dcac436605219e6635db1475960da9e311c27f1516a3699"
+  },
+  "schema": "tfcd.motion.proof.v1",
+  "source_sha256": "7e191c1b93ec6f66960687d997f4662e0eaaced1848a8a1da469693d87d9d81e"
+}

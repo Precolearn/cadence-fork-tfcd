@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tfcd-runtime"
-version = "0.3.1"
+version = "0.3.1+research.1"
 description = "Typed TFCD control, exact stability checks, and hardware qualification"
 readme = "README.md"
 license = "GPL-3.0-only"
@@ -13,12 +13,41 @@ requires-python = ">=3.11"
 dependencies = ["numpy>=1.26,<3"]
 
 [project.optional-dependencies]
+language = ["llama-cpp-python==0.3.38"]
 dev = ["hypothesis>=6.100","pytest>=8","mypy>=1.13","ruff>=0.11"]
 
 [project.scripts]
 tfcd_hw_certify = "tfcd.hardware:main"
 tfcd_sw_certify = "tfcd.software:main"
 tfcd-runtime = "tfcd.cli:main"
+tfcd-lab = "tfcd.lab:main"
+tfcd-home = "tfcd.home:main"
+tfcd-sense = "tfcd.activity:main"
+tfcd-ground = "tfcd.grounding:main"
+tfcd-field = "tfcd.field_stream:main"
+tfcd-scout = "tfcd.motion_stream:main"
+tfcd-glimpse = "tfcd.glimpse_stream:main"
+tfcd-observe = "tfcd.observe:main"
+tfcd-roam = "tfcd.roam:main"
+tfcd-life = "tfcd.life_feed:main"
+tfcd-agent = "tfcd.agent:main"
+tfcd-edge = "tfcd.edge:main"
+tfcd-brief = "tfcd.brief_cli:main"
+tfcd-onboard-send = "tfcd.onboard_sender:main"
+tfcd-onboard-decode = "tfcd.onboard:main"
+tfcd-timing = "tfcd.timing_cli:main"
+tfcd-intake = "tfcd.intake:main"
+tfcd-memory = "tfcd.chronicle_cli:main"
+tfcd-pages = "tfcd.page_cli:main"
+tfcd-attend = "tfcd.selective_stream:main"
+tfcd-joint = "tfcd.joint_stream:main"
+tfcd-say = "tfcd.utter_cli:main"
+tfcd-evolve = "tfcd.evolve:main"
+tfcd-pulse = "tfcd.pulse:main"
+tfcd-live = "tfcd.live:main"
+tfcd-map = "tfcd.maps:main"
+tfcd-forecast = "tfcd.trust:main"
+tfcd-soak = "tfcd.soak:main"
 
 [tool.setuptools]
 include-package-data = false
@@ -28,7 +57,7 @@ namespaces = false
 where = ["src"]
 
 [tool.setuptools.package-data]
-tfcd = ["py.typed", "*.so", "bin/*", "data/*"]
+tfcd = ["py.typed", "*.so", "bin/*", "data/*", "lab_ui/*"]
 
 [tool.mypy]
 python_version = "3.12"
@@ -46,4 +75,3 @@ ignore = ["RUF001", "RUF002", "RUF003"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
-

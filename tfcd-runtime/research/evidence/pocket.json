@@ -1,0 +1,574 @@
+{
+  "dataset": "MotionSense B_Accelerometer_data",
+  "diagnostic": {
+    "adaptive": {
+      "actual_by_predicted": [
+        [
+          811,
+          15,
+          22,
+          0,
+          1,
+          0
+        ],
+        [
+          54,
+          260,
+          2,
+          0,
+          1,
+          27
+        ],
+        [
+          67,
+          20,
+          204,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          906,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          846,
+          0
+        ],
+        [
+          1,
+          7,
+          8,
+          0,
+          0,
+          310
+        ]
+      ],
+      "correct": 3337,
+      "macro_recall": 0.8874913818270226,
+      "total": 3597
+    },
+    "artificial_file_starts": 60,
+    "artificial_first_prediction_differs": 0,
+    "changed_prediction": 12,
+    "common_five": {
+      "few": {
+        "correct": 2654,
+        "total": 3271
+      },
+      "pocket": {
+        "correct": 3027,
+        "total": 3271
+      },
+      "waist": {
+        "correct": 363,
+        "total": 3271
+      }
+    },
+    "constant": {
+      "actual_by_predicted": [
+        [
+          0,
+          0,
+          0,
+          849,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          344,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          291,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          935,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          852,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          326,
+          0,
+          0
+        ]
+      ],
+      "correct": 935,
+      "macro_recall": 0.16666666666666666,
+      "total": 3597
+    },
+    "few": {
+      "actual_by_predicted": [
+        [
+          494,
+          187,
+          144,
+          0,
+          6,
+          18
+        ],
+        [
+          23,
+          262,
+          12,
+          38,
+          0,
+          9
+        ],
+        [
+          38,
+          48,
+          194,
+          2,
+          0,
+          9
+        ],
+        [
+          7,
+          6,
+          1,
+          895,
+          21,
+          5
+        ],
+        [
+          28,
+          1,
+          0,
+          14,
+          809,
+          0
+        ],
+        [
+          0,
+          61,
+          19,
+          0,
+          1,
+          245
+        ]
+      ],
+      "correct": 2899,
+      "macro_recall": 0.7780731827833236,
+      "total": 3597
+    },
+    "full_feature_calls_skipped": 864,
+    "people": [
+      {
+        "correct": 732,
+        "person": 13,
+        "windows": 789
+      },
+      {
+        "correct": 838,
+        "person": 14,
+        "windows": 873
+      },
+      {
+        "correct": 853,
+        "person": 15,
+        "windows": 921
+      },
+      {
+        "correct": 914,
+        "person": 16,
+        "windows": 1014
+      }
+    ],
+    "pocket": {
+      "actual_by_predicted": [
+        [
+          811,
+          15,
+          22,
+          0,
+          1,
+          0
+        ],
+        [
+          54,
+          260,
+          2,
+          0,
+          1,
+          27
+        ],
+        [
+          67,
+          20,
+          204,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          909,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          9,
+          843,
+          0
+        ],
+        [
+          1,
+          7,
+          8,
+          0,
+          0,
+          310
+        ]
+      ],
+      "correct": 3337,
+      "macro_recall": 0.8874392867252174,
+      "total": 3597
+    }
+  },
+  "few_shot_windows": 216,
+  "labels": [
+    "步行",
+    "上樓",
+    "下樓",
+    "坐姿",
+    "站姿",
+    "慢跑"
+  ],
+  "majority": 3,
+  "source_sha256": "0bf7446dd2e6aca6f7a6ea55012c7e3d7a43887c34c6d05d480473f3216ee07b",
+  "test": {
+    "adaptive": {
+      "actual_by_predicted": [
+        [
+          1489,
+          313,
+          26,
+          0,
+          1,
+          0
+        ],
+        [
+          34,
+          805,
+          18,
+          0,
+          0,
+          2
+        ],
+        [
+          112,
+          111,
+          456,
+          19,
+          1,
+          3
+        ],
+        [
+          0,
+          4,
+          0,
+          1500,
+          129,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          6,
+          1639,
+          0
+        ],
+        [
+          15,
+          5,
+          5,
+          0,
+          0,
+          674
+        ]
+      ],
+      "correct": 6563,
+      "macro_recall": 0.8797911725016508,
+      "total": 7369
+    },
+    "artificial_file_starts": 120,
+    "artificial_first_prediction_differs": 0,
+    "changed_prediction": 45,
+    "common_five": {
+      "few": {
+        "correct": 4864,
+        "total": 6670
+      },
+      "pocket": {
+        "correct": 5908,
+        "total": 6670
+      },
+      "waist": {
+        "correct": 701,
+        "total": 6670
+      }
+    },
+    "constant": {
+      "actual_by_predicted": [
+        [
+          0,
+          0,
+          0,
+          1829,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          859,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          702,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1633,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1647,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          699,
+          0,
+          0
+        ]
+      ],
+      "correct": 1633,
+      "macro_recall": 0.16666666666666666,
+      "total": 7369
+    },
+    "few": {
+      "actual_by_predicted": [
+        [
+          801,
+          643,
+          373,
+          0,
+          12,
+          0
+        ],
+        [
+          215,
+          600,
+          41,
+          1,
+          0,
+          2
+        ],
+        [
+          179,
+          118,
+          371,
+          31,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          4,
+          1480,
+          146,
+          2
+        ],
+        [
+          32,
+          1,
+          2,
+          0,
+          1612,
+          0
+        ],
+        [
+          11,
+          33,
+          29,
+          1,
+          0,
+          625
+        ]
+      ],
+      "correct": 5489,
+      "macro_recall": 0.7406853335326429,
+      "total": 7369
+    },
+    "full_feature_calls_skipped": 1664,
+    "people": [
+      {
+        "correct": 824,
+        "person": 17,
+        "windows": 858
+      },
+      {
+        "correct": 913,
+        "person": 18,
+        "windows": 974
+      },
+      {
+        "correct": 744,
+        "person": 19,
+        "windows": 1115
+      },
+      {
+        "correct": 813,
+        "person": 20,
+        "windows": 853
+      },
+      {
+        "correct": 1018,
+        "person": 21,
+        "windows": 1070
+      },
+      {
+        "correct": 834,
+        "person": 22,
+        "windows": 869
+      },
+      {
+        "correct": 685,
+        "person": 23,
+        "windows": 843
+      },
+      {
+        "correct": 751,
+        "person": 24,
+        "windows": 787
+      }
+    ],
+    "pocket": {
+      "actual_by_predicted": [
+        [
+          1489,
+          313,
+          26,
+          0,
+          1,
+          0
+        ],
+        [
+          34,
+          805,
+          18,
+          0,
+          0,
+          2
+        ],
+        [
+          112,
+          111,
+          456,
+          19,
+          1,
+          3
+        ],
+        [
+          0,
+          4,
+          0,
+          1521,
+          108,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          8,
+          1637,
+          0
+        ],
+        [
+          15,
+          5,
+          5,
+          0,
+          0,
+          674
+        ]
+      ],
+      "correct": 6582,
+      "macro_recall": 0.8817320788710288,
+      "total": 7369
+    }
+  },
+  "train_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "trained_windows": 10899,
+  "weights_sha256": "abaedf956dd04feb58c0ccb05c0e8f6d31f62cfaff2b1c966f9958c6f02037ce"
+}

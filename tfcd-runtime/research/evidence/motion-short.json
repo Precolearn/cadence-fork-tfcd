@@ -1,0 +1,446 @@
+{
+  "clocks": [
+    {
+      "difference_ns": 75061,
+      "guest_ns": 35002329939,
+      "host_ns": 35002405000,
+      "intervals": 7,
+      "max_abs": 482489,
+      "over": 0,
+      "person": 4
+    },
+    {
+      "difference_ns": 12226028,
+      "guest_ns": 35001665872,
+      "host_ns": 35013891900,
+      "intervals": 7,
+      "max_abs": 13007862,
+      "over": 0,
+      "person": 5
+    }
+  ],
+  "frames": 2000,
+  "host_log": "1c31a89db352d0e30194b49b1a802e3a3e9a185982a1048bfb632c96c12dfe02",
+  "late_revisions": 0,
+  "learned": 3,
+  "mismatches": null,
+  "motion_log": "ab9700180aa68f3fa18984c64459449c4d721ba0561a5c978534a86d67e16d4d",
+  "over_one_second": 0,
+  "pilot": true,
+  "questions": 4,
+  "results": [
+    {
+      "advance": 0,
+      "changed": null,
+      "lessons": 1,
+      "over_one_second": 0,
+      "person": 4,
+      "score": {
+        "confusion": [
+          [
+            5,
+            0,
+            6
+          ],
+          [
+            5,
+            4,
+            4
+          ],
+          [
+            5,
+            5,
+            17
+          ]
+        ],
+        "correct": 17,
+        "known": 27,
+        "mixed": 1,
+        "mixed_called": 1,
+        "new": 0,
+        "new_correct": 0,
+        "shared": 27,
+        "shared_correct": 17,
+        "silent": 6,
+        "transfer": 27,
+        "transfer_correct": 17,
+        "unlabelled": 12,
+        "unlabelled_called": 12,
+        "wrong": 4
+      },
+      "skips": 1,
+      "teaching": {
+        "high": 29262318,
+        "n": 1,
+        "over": 0,
+        "p50": 29262318,
+        "p99": 29262318,
+        "p999": 29262318,
+        "total": 29262318
+      },
+      "timing": {
+        "entry": {
+          "high": 4199152,
+          "n": 1000,
+          "over": 0,
+          "p50": 1826126,
+          "p99": 2247335,
+          "p999": 2692730,
+          "total": 1843928522
+        },
+        "finish": {
+          "high": 11154208,
+          "n": 1000,
+          "over": 0,
+          "p50": 1926275,
+          "p99": 2685812,
+          "p999": 4890601,
+          "total": 1971930121
+        },
+        "post": {
+          "high": 4085723,
+          "n": 1000,
+          "over": 0,
+          "p50": 1653558,
+          "p99": 1940671,
+          "p999": 2518663,
+          "total": 1670197889
+        },
+        "return": {
+          "high": 4877491,
+          "n": 1000,
+          "over": 0,
+          "p50": 1925174,
+          "p99": 2684269,
+          "p999": 4776667,
+          "total": 1964328687
+        }
+      }
+    },
+    {
+      "advance": 0,
+      "changed": null,
+      "lessons": 2,
+      "over_one_second": 0,
+      "person": 5,
+      "score": {
+        "confusion": [
+          [
+            1,
+            1,
+            40
+          ]
+        ],
+        "correct": 40,
+        "known": 40,
+        "mixed": 0,
+        "mixed_called": 0,
+        "new": 0,
+        "new_correct": 0,
+        "shared": 40,
+        "shared_correct": 40,
+        "silent": 0,
+        "transfer": 0,
+        "transfer_correct": 0,
+        "unlabelled": 0,
+        "unlabelled_called": 0,
+        "wrong": 0
+      },
+      "skips": 0,
+      "teaching": {
+        "high": 29753603,
+        "n": 2,
+        "over": 0,
+        "p50": 18096148,
+        "p99": 29753603,
+        "p999": 29753603,
+        "total": 47849751
+      },
+      "timing": {
+        "entry": {
+          "high": 4231550,
+          "n": 1000,
+          "over": 0,
+          "p50": 1937065,
+          "p99": 2282254,
+          "p999": 2765153,
+          "total": 1945349312
+        },
+        "finish": {
+          "high": 10485790,
+          "n": 1000,
+          "over": 0,
+          "p50": 2040397,
+          "p99": 3100909,
+          "p999": 4590542,
+          "total": 2085907184
+        },
+        "post": {
+          "high": 4112203,
+          "n": 1000,
+          "over": 0,
+          "p50": 1739081,
+          "p99": 2030481,
+          "p999": 2582472,
+          "total": 1752202505
+        },
+        "return": {
+          "high": 4479701,
+          "n": 1000,
+          "over": 0,
+          "p50": 2039207,
+          "p99": 3099267,
+          "p999": 4444245,
+          "total": 2078536226
+        }
+      }
+    }
+  ],
+  "run": {
+    "config": {
+      "beat": 125,
+      "people": [
+        4,
+        5
+      ],
+      "period": 40000000,
+      "pilot": true,
+      "quick": false
+    },
+    "dataset": "16ad0ce709f3f00df18f348610d15bce0884b79e2143f57f446493673f02b8e0",
+    "parts": [
+      {
+        "after": {
+          "examples": 1,
+          "physical_authority": false,
+          "sha256": "54bc4f6557396457a71aa129c64a95eca42aa17d867c8eb46416ea982380ea65",
+          "tick": 2,
+          "transfer": true,
+          "words": [
+            "站立",
+            "坐姿",
+            "躺臥",
+            "步行",
+            "爬樓梯",
+            "騎自行車",
+            "跑步"
+          ]
+        },
+        "asks": 2,
+        "before": {
+          "examples": 0,
+          "physical_authority": false,
+          "sha256": "8907aaa71577db7bf8888cb0ecabcfbf34f66b842d921bbf1e13b3d365cdae5c",
+          "tick": 1,
+          "transfer": true,
+          "words": [
+            "站立",
+            "坐姿",
+            "躺臥",
+            "步行",
+            "爬樓梯",
+            "騎自行車",
+            "跑步"
+          ]
+        },
+        "cpu_ns": 397512374,
+        "duration_ns": 39965237208,
+        "files": {
+          "elapsed.xz": "8a9777ff6f2706d1b0f6337c83858cdbc5d06834628eed645c1f3e3e778420c6",
+          "events.xz": "4111648f2811ee4086fca609c382e229f97fdb288bd4c82bcef3a7261fb05a9c",
+          "memory.bin": "3ec7032986e825cb873c420fa14f8e4cbdf60006e50c9e054f85455694f67175"
+        },
+        "from_tree": "0fff445e95d596a442ed0fe20e6308adb81cd6df34c11ae8980cbe7d67369617",
+        "max_wait_ns": 660501,
+        "peak": 1,
+        "person": 4,
+        "resume_ns": 13097412,
+        "rows": 1000,
+        "seconds": 40,
+        "sha256": "6b2de0c137873c1569d40dc6108c0d6c044428a3eb7168e334cfbb21b6a7c75e",
+        "tag": {
+          "dropped": 36,
+          "features": "935944e79db4b1acc93bf55faf96d30e20fec1a590db21ad3220610bc7f36f50",
+          "labels": "0b2af9b564ad400cb6a59569de26376774a90fc9cf4633dcb9ddb17caddb5b4a",
+          "person": 4,
+          "raw": "15134afa2a875d996ec6198bf909266f9af5efc43d1b3bb3a79d5607f49e06c2",
+          "rows": 116736,
+          "seconds": 2334
+        },
+        "to_tree": "0474fef2d32ea75729556771af4fbad7fbc86e870b8b7002aac993dd0a1733f2"
+      },
+      {
+        "after": {
+          "examples": 3,
+          "physical_authority": false,
+          "sha256": "847d04562ae5f448d3e3149575a0a14930807a945ee3e0023e6bd0bb08a9663e",
+          "tick": 4,
+          "transfer": true,
+          "words": [
+            "站立",
+            "坐姿",
+            "躺臥",
+            "步行",
+            "爬樓梯",
+            "騎自行車",
+            "跑步"
+          ]
+        },
+        "asks": 2,
+        "before": {
+          "examples": 1,
+          "physical_authority": false,
+          "sha256": "54bc4f6557396457a71aa129c64a95eca42aa17d867c8eb46416ea982380ea65",
+          "tick": 2,
+          "transfer": true,
+          "words": [
+            "站立",
+            "坐姿",
+            "躺臥",
+            "步行",
+            "爬樓梯",
+            "騎自行車",
+            "跑步"
+          ]
+        },
+        "cpu_ns": 455349828,
+        "duration_ns": 39982659270,
+        "files": {
+          "elapsed.xz": "13837cbc1091ffed038f7c79755d244d3995dbcade616aa5d0b9502af4c680d2",
+          "events.xz": "5b9113a2dad782fa51e4ba493443ae8ab21f0f8541be48aeba520445caf0a8df",
+          "memory.bin": "d4e0b2ca2fe47932baa9481573026513d22a4702377cbd47ccf2d16292772e6a"
+        },
+        "from_tree": "0474fef2d32ea75729556771af4fbad7fbc86e870b8b7002aac993dd0a1733f2",
+        "max_wait_ns": 602143,
+        "peak": 1,
+        "person": 5,
+        "resume_ns": 12990494,
+        "rows": 1000,
+        "seconds": 40,
+        "sha256": "6f3fa1c16984e2b38a11e49474f78728939b0532de094e837773ffa096a7a0aa",
+        "tag": {
+          "dropped": 8,
+          "features": "d00e3d570a0d1654a44fd55df4bb0c6d684777a67e6ac3119051232eb10b7190",
+          "labels": "49684e0049584c27243042afdf297242bf8c6c9db20708b6728b02f2e456a041",
+          "person": 5,
+          "raw": "4b23f93dfd4fa7b57eb1e525a493835c42aac15ce8bed499b85c5440305464ba",
+          "rows": 119808,
+          "seconds": 2396
+        },
+        "to_tree": "fcb405ee709a74a7cdaf07efdaefe9e7f4c14404d39c4f2cd7c328fd1cc38a7d"
+      }
+    ],
+    "sources": {
+      "research/MOTION_STREAM_PROTOCOL.md": "a7ddbb4240be23b8200049100ddd47db24b0cc89e5f389060a690d93745446da",
+      "research/SCOUT_PROTOCOL.md": "64430edbf5bd9b39778345f0469b466bf5c25b5847a1a73899edcc33dcaa819d",
+      "src/tfcd/data/motion.bin": "3f0c0c30fe128a85a628e58a89d43e4f65de1d351eb7b323356665775906617b",
+      "src/tfcd/data/motion.json": "32c1cf57aa6d06587b90691414a4e1e3aaa8123d37981d1348744b9cd45bfa61",
+      "src/tfcd/field.py": "6c7ea971a7896f937044578716d7bd47501be2f2b849a10eb3eacfc94f5dae1b",
+      "src/tfcd/grove.py": "f541195e8a4e251708dd8db1ab6b024dae6f6924c6cfaf67b255daa03747bead",
+      "src/tfcd/ingest.py": "6d79e9a3d879f5b7f08bf83434a2a844a406410417d9516f50fc3b22fd4bdd29",
+      "src/tfcd/journal.py": "4e4f27c0d182155f693ffb05d6cbe50b9773d6bfc82a65d87b38cb235d785e66",
+      "src/tfcd/landmarks.py": "b94f9bb3200b12401fd72c5c9611120a5949c44c0becc9bb1fc768fd7c8399ec",
+      "src/tfcd/motion_data.py": "b1cd0693ae283afcab4d720ced6df52171bfa98719af6d3c28338ec8ceb69ffe",
+      "src/tfcd/motion_stream.py": "d353e2ab3f931748aa422eab6c24b6b0434616ca8edf0c901c2f4ca2eb661574",
+      "src/tfcd/movement.py": "cc17cb0dbaf5a5a92e2e29d2b1a25554ed3b077c8df2d4b3bf22f025302708cc",
+      "src/tfcd/scout.py": "b9b8b5f21a0998393f917785e0e5552741f8008256383e0f95c7f6ae0066de74",
+      "tools/motion_source.py": "111a8a33ff6e65587a45c38508b1912530cc474601fe06a3aca09ccce2c09e6c",
+      "tools/motion_trial.py": "1c648bead8fd98dcce32eb88093ed4cb246034393e5e80b86f10eb965e8d2225",
+      "tools/natural_source.py": "503ea9c4641ad2fe1a4762ba3f4ac0acf81e509fe554cf44cd00117ea05d8b1c",
+      "tools/scout_eval.py": "87282651ba4d07dec0f25784dadc7fa1d9c1c65ac315d8c7ea193191e4cf85aa"
+    }
+  },
+  "schema": "tfcd.motion.clock.v1",
+  "score": {
+    "confusion": [
+      [
+        1,
+        1,
+        40
+      ],
+      [
+        5,
+        0,
+        6
+      ],
+      [
+        5,
+        4,
+        4
+      ],
+      [
+        5,
+        5,
+        17
+      ]
+    ],
+    "correct": 57,
+    "known": 67,
+    "mixed": 1,
+    "mixed_called": 1,
+    "new": 0,
+    "new_correct": 0,
+    "shared": 67,
+    "shared_correct": 57,
+    "silent": 6,
+    "transfer": 27,
+    "transfer_correct": 17,
+    "unlabelled": 12,
+    "unlabelled_called": 12,
+    "wrong": 4
+  },
+  "source": "6a9b5de1c64ebc64757c2beb588fc87309e71f22d21dd15936a1b632a2786277",
+  "switch": {
+    "high": 29753603,
+    "n": 3,
+    "over": 0,
+    "p50": 29262318,
+    "p99": 29753603,
+    "p999": 29753603,
+    "total": 77112069
+  },
+  "timing": {
+    "entry": {
+      "high": 4231550,
+      "n": 2000,
+      "over": 0,
+      "p50": 1883885,
+      "p99": 2269036,
+      "p999": 2765153,
+      "total": 3789277834
+    },
+    "finish": {
+      "high": 11154208,
+      "n": 2000,
+      "over": 0,
+      "p50": 1990151,
+      "p99": 2955934,
+      "p999": 4890601,
+      "total": 4057837305
+    },
+    "post": {
+      "high": 4112203,
+      "n": 2000,
+      "over": 0,
+      "p50": 1699240,
+      "p99": 2008019,
+      "p999": 2582472,
+      "total": 3422400394
+    },
+    "return": {
+      "high": 4877491,
+      "n": 2000,
+      "over": 0,
+      "p50": 1988772,
+      "p99": 2954116,
+      "p999": 4479701,
+      "total": 4042864913
+    }
+  },
+  "windows": {
+    "calendar_max_abs_delta_ns": 1194500,
+    "frequency": 10000000,
+    "windows_ns": 81392332800,
+    "windows_utc_ns": 81392000000
+  }
+}

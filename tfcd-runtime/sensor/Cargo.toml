@@ -1,0 +1,23 @@
+[package]
+name = "tfcd-imu"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+license = "GPL-3.0-only"
+description = "Fixed-storage reduction of TFCD's 25 Hz acceleration frames"
+publish = false
+
+[lib]
+name = "tfcd_imu"
+crate-type = ["rlib", "staticlib", "cdylib"]
+doctest = false
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+opt-level = 3
+panic = "abort"
+codegen-units = 1
+lto = "thin"
+overflow-checks = true

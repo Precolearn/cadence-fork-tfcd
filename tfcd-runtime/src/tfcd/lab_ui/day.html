@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>觀察日誌 · TFCD</title>
+    <link rel="stylesheet" href="/day.css" />
+    <script defer src="/day.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap across">
+        <a href="/" class="back"
+          ><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path d="M11 5 4 12l7 7M4 12h16" /></svg
+          >TFCD <span>感知實驗室</span></a
+        >
+        <nav aria-label="共用記憶">
+          <a href="/signals.html">我的觀測</a><a href="/motion.html">動作詞典</a
+          ><a href="/roam.html">試走</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="title across">
+        <div>
+          <div class="over"><i></i> 公開加速度紀錄　/　本機重播</div>
+          <h1>觀察日誌</h1>
+          <p>教過以後，回到同一秒看它怎麼改口。</p>
+        </div>
+        <div id="memory">
+          <div><strong id="learned">—</strong> 個詞</div>
+          <div><strong id="samples">—</strong> 筆示範</div>
+          <button type="button" id="refresh">重新讀取</button>
+        </div>
+      </div>
+      <div class="alert" id="warning" hidden role="alert"></div>
+      <section class="actions across" aria-label="控制重播">
+        <div class="across buttons">
+          <button id="ask" type="button" class="main" disabled>看一段，問我</button>
+          <button id="go" type="button" disabled>自主學習</button>
+          <select id="until" aria-label="自主學習停止條件">
+            <option value="teach">學到一筆就停</option>
+            <option value="change">猜錯後改口就停</option>
+            <option value="all">播放到結束</option>
+          </select>
+          <button id="again" type="button" hidden>帶著記憶再看一輪</button>
+        </div>
+        <div class="progress">
+          <div class="across"><span id="who">正在讀取</span><span id="duration">—</span></div>
+          <progress id="progress" aria-label="本輪觀察進度" value="0" max="8278"></progress>
+        </div>
+      </section>
+      <div class="primary">
+        <section class="scope" aria-labelledby="plotName">
+          <div class="across">
+            <h2 id="plotName">三處動作幅度</h2>
+            <span id="source">—</span>
+          </div>
+          <div class="legend">
+            <span>軀幹</span><span>手臂</span><span>腿部</span><span>步行參照為 1</span>
+          </div>
+          <svg id="chart" viewBox="0 0 620 230" role="img" aria-label="最近六十秒相對活動幅度"></svg>
+          <div class="across slider">
+            <button id="minus" aria-label="前一秒">−</button
+            ><input id="sec" aria-label="檢視一秒" type="range" min="1" max="60" value="60" /><button
+              id="plus"
+              aria-label="後一秒"
+            >
+              ＋
+            </button>
+          </div>
+          <div class="values">
+            <span id="at">—</span><strong id="torso"></strong><strong id="arm"></strong
+            ><strong id="leg"></strong>
+          </div>
+          <p id="caption">深色區域標出被選中的最後五秒。</p>
+        </section>
+        <section class="card decision" aria-labelledby="thought">
+          <div class="across">
+            <span id="tag" class="tag">下一步</span><span class="sub" id="time"></span>
+          </div>
+          <div id="statement" role="status" aria-live="polite" aria-atomic="true">
+            <h2 id="thought">我還沒有提問</h2>
+            <p id="context">按「看一段，問我」親自教我，或選「自主學習」讓我問資料標記。</p>
+          </div>
+          <div id="steps" hidden>
+            <div><span>當時猜測</span><strong id="first"></strong></div>
+            <svg width="22" height="20" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+            <div><span>現在重看</span><strong id="last"></strong></div>
+          </div>
+          <p id="basis"></p>
+          <div id="teach" hidden>
+            <div class="across buttons">
+              <button id="public" class="main">用公開標記教</button><button id="skip">跳過</button>
+            </div>
+            <form id="newWord" class="across">
+              <input
+                id="word"
+                aria-label="教一個自訂名稱"
+                placeholder="也可以教自己的詞"
+                autocomplete="off"
+                maxlength="24"
+                required
+                pattern="[a-zA-Z0-9一-鿿]{1,24}"
+              /><button>教這個詞</button>
+            </form>
+          </div>
+          <button id="waiting" hidden>回到待回答的問題</button>
+          <p id="credit" class="sub"></p>
+        </section>
+      </div>
+      <details class="record next" id="outlook" hidden>
+        <summary><span>下一次變化</span> <span id="anticipation"></span></summary>
+        <div class="explanations">
+          <section>
+            <h3 id="stable">此刻</h3>
+            <p id="currentPattern"></p>
+            <div class="signalsStrip" id="recentMasks" role="img"></div>
+          </section>
+          <section>
+            <h3>為什麼這樣猜</h3>
+            <p id="signalReason"></p>
+          </section>
+          <section>
+            <h3>上次預測對了嗎</h3>
+            <p id="signalPrevious"></p>
+          </section>
+        </div>
+        <p class="sub">
+          每欄是一個穩定組合，從上到下為軀幹、手臂、腿部。深色代表達到步行參照的一半，兩秒連續相同才確認。只看當時及更早的紀錄，預測下次變化，時間和動作名稱仍未確定。
+        </p>
+      </details>
+      <details class="record" id="details" hidden>
+        <summary>展開選題、當時的示範和教學後的判斷</summary>
+        <div class="explanations">
+          <section>
+            <h3>為什麼問</h3>
+            <p id="reason"></p>
+          </section>
+          <section>
+            <h3>當時的根據</h3>
+            <p id="evidence"></p>
+          </section>
+          <section>
+            <h3>教完立刻重看</h3>
+            <p id="after"></p>
+          </section>
+        </div>
+        <p class="sub">
+          最近同名距離要小於
+          100，且小於最近異名距離的八成才給名稱。距離不是正確機率。這裡按過去五秒找最近示範，動作詞典另用單秒和九棵樹。
+        </p>
+      </details>
+      <div class="secondary">
+        <section class="card discuss" aria-labelledby="qTitle">
+          <div class="across">
+            <h2 id="qTitle">追問這一筆</h2>
+            <span class="sub">只讀記憶</span>
+          </div>
+          <div id="chat" role="log" aria-live="polite">
+            <p>先選一筆經驗。也可以問我「最近學了什麼」。</p>
+          </div>
+          <div class="shortcuts" aria-label="試問">
+            <button>哪次猜錯</button><button>為什麼</button><button>現在呢</button
+            ><button>如果沒看過那一段呢</button><button>接下來呢</button><button>上次預測對嗎</button
+            ><button>工坊呢</button>
+          </div>
+          <form id="talk" class="across">
+            <input
+              id="q"
+              aria-label="詢問保留的經驗"
+              placeholder="試問「回想跑步」或「你記得什麼」"
+              maxlength="128"
+              required
+              autocomplete="off"
+            /><button class="main">送出</button>
+          </form>
+        </section>
+        <section class="card history" aria-labelledby="historyTitle">
+          <div class="across">
+            <h2 id="historyTitle">最近提問</h2>
+            <label><input id="filter" type="checkbox" /> 只看有教的</label>
+          </div>
+          <div id="items" aria-label="最多保留最近三十二筆"></div>
+          <p class="sub" id="count">最多保留最近 32 次提問。</p>
+        </section>
+      </div>
+      <details id="wordBank" class="record">
+        <summary>共同詞典和資料來源</summary>
+        <div id="words"></div>
+        <p>
+          使用 MHEALTH 第 1 至 3 人的公開加速度資料。每 60
+          秒得到一次提問機會，沒標記也算用掉。跨人保留示範，重新計算額度。切換分頁就會暫停。這裡不會啟用裝置或控制物件。
+        </p>
+        <p>
+          與<a href="/motion.html">動作詞典</a
+          >共用名字。手動更新詞典會取消待回答的舊題。忘記一個詞也會移除引用它的日誌頁。舊日誌備份可能仍有歷史版本。
+        </p>
+      </details>
+      <footer class="across"><span id="version"></span><a href="/workshop.html">自學工坊</a><span>只有模擬器可執行動作</span></footer>
+    </main>
+  </body>
+</html>

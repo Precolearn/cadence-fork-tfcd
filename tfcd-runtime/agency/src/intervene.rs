@@ -10,6 +10,11 @@ pub struct Pair {
     key_a: usize,
     key_b: usize,
     phase: u8,
+    // Use alignment space before the u64s. Rolling windows are 32 blanks and 128 keys.
+    blanks: u8,
+    keys: u8,
+    review_due: bool,
+    null_changes: u32,
     pub starts: u64,
     endpoints: [Eye; 4],
     precise: [bool; 4],
@@ -19,14 +24,40 @@ pub struct Pair {
     returns: [[u64; 2]; 16],
     home: [Eye; 16],
     different_origins: bool,
+    scheduled: bool,
+    wait: u8,
+    after_blank: bool,
     quota_until: u64,
     next_micro: u64,
     latest_probe: u64,
-    predictions: [usize; 4],
+    predictions: [u32; 4],
+    key_changes: [u32; 4],
     pub treatment: u32,
 }
 
 impl Pair {
+    fn nibble(&mut self, draw: Option<extern "C" fn() -> u32>) -> Option<usize> {
+        let v = match draw {
+            Some(source) => source() as usize,
+            None => (self.rng.next() >> 60) as usize,
+        };
+        (v < 16).then_some(v)
+    }
+
+    fn separated(&self) -> bool {
+        self.blanks >= 16
+            && self.keys >= 16
+            && self.null_changes.count_ones() * 8 <= u32::from(self.blanks)
+            && self.key_changes.iter().map(|x| x.count_ones()).sum::<u32>() * 3
+                >= u32::from(self.keys) * 2
+    }
+
+    // A revoked map needs one S2 review after evidence is rebuilt, even if all
+    // cheap one-step links have since been explored. Charge a normal awake tick.
+    pub fn needs_review(&self, progress: f64) -> bool {
+        self.review_due && self.certified() && !self.pending_reset && progress > 0.
+    }
+
     pub fn setup(&mut self, seed: &[u64], spent: u64, treatment: u32) {
         self.rng.seed(seed);
         self.starts = spent;
@@ -42,6 +73,12 @@ impl Pair {
         match self.treatment {
             0 => true,
             1 => self.one.supported,
+            3 => {
+                self.one.supported
+                    && self.two.supported
+                    && self.different_origins
+                    && self.separated()
+            }
             _ => self.one.supported && self.two.supported && self.different_origins,
         }
     }
@@ -105,8 +142,32 @@ impl Pair {
             return;
         }
         self.pending_reset |= self.certified() && shock;
+        if self.treatment == 3 && (self.after_blank || self.phase == 1) {
+            let changed = u32::from(
+                self.previous
+                    .iter()
+                    .zip(x)
+                    .filter(|(a, b)| (*a - *b).abs() > 0.07)
+                    .count()
+                    >= 10,
+            );
+            if self.after_blank {
+                self.null_changes = (self.null_changes << 1) | changed;
+                self.blanks = (self.blanks + 1).min(32);
+                self.after_blank = false;
+            } else {
+                let mut carry = changed;
+                for word in &mut self.key_changes {
+                    let high = *word >> 31;
+                    *word = (*word << 1) | carry;
+                    carry = high;
+                }
+                self.keys = (self.keys + 1).min(128);
+            }
+        }
         if self.phase == 1 {
             let score = self.predictions.map(|candidate| {
+                let candidate = candidate as usize;
                 if candidate == NONE {
                     4
                 } else if matched && candidate == here {
@@ -131,6 +192,11 @@ impl Pair {
             self.two.clear();
             self.returns.fill([0; 2]);
             self.different_origins = false;
+            self.keys = 0;
+            self.blanks = 0;
+            self.null_changes = 0;
+            self.key_changes = [0; 4];
+            self.review_due = self.treatment == 3;
             self.pending_reset = false;
             details[5] = 1;
         }
@@ -167,22 +233,33 @@ impl Pair {
             } else {
                 t >= self.latest_probe + 12
             };
-            if probe && self.starts < MAX_PAIRS {
-                let pair = match draw {
-                    Some(source) => source() as usize,
-                    None => (self.rng.next() >> 60) as usize,
-                };
-                if pair >= 16 {
-                    return None;
+            if (probe || self.scheduled) && self.starts < MAX_PAIRS {
+                // Decide on the delay first. A separate, fresh draw for A,B comes
+                // only AFTER all null observations. Never skip B or a bad outcome.
+                if self.treatment == 3 && !self.scheduled {
+                    self.scheduled = true;
+                    self.wait = (self.nibble(draw)? & 3) as u8;
                 }
+                if self.wait > 0 {
+                    self.wait -= 1;
+                    self.previous = *x;
+                    self.after_blank = true;
+                    details[8] = 3;
+                    details[10] = self.starts;
+                    details[11] = u64::from(self.certified() && !self.pending_reset);
+                    return Some((4, 0));
+                }
+                self.scheduled = false;
+                let pair = self.nibble(draw)?;
                 self.starts += 1;
                 self.latest_probe = t;
-                self.predictions = map.links[here];
+                const _: () = assert!(NONE <= u32::MAX as usize);
+                self.predictions = map.links[here].map(|index| index as u32);
                 self.previous = *x;
                 self.key_a = pair >> 2;
                 self.key_b = pair & 3;
                 for a in 0..4 {
-                    let middle = self.predictions[a];
+                    let middle = self.predictions[a] as usize;
                     let end = if middle == NONE {
                         NONE
                     } else {
@@ -208,6 +285,7 @@ impl Pair {
         details[10] = self.starts;
         details[11] = u64::from(self.certified() && !self.pending_reset);
         let tier = if active {
+            self.review_due = false;
             2
         } else if t < self.quota_until {
             1

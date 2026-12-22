@@ -1,0 +1,28 @@
+[package]
+name = "tfcd-brief"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+license = "GPL-3.0-only"
+description = "One compact receipt request per completed sensor second"
+publish = false
+build = "../edge/build.rs"
+
+[lib]
+name = "tfcd_brief"
+crate-type = ["rlib", "staticlib", "cdylib"]
+doctest = false
+
+[dependencies]
+tfcd-imu = { package = "tfcd-imu-core", path = "../edge/window" }
+tfcd-edge = { package = "tfcd-edge-core", path = "shared" }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+opt-level = 3
+panic = "abort"
+codegen-units = 1
+lto = "thin"
+overflow-checks = true

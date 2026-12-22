@@ -60,6 +60,10 @@ impl Lane {
     pub(crate) fn pending(&self) -> bool {
         self.tail.load(Ordering::Relaxed) < self.head.load(Ordering::Acquire)
     }
+    pub(crate) fn depth(&self) -> u64 {
+        let tail = self.tail.load(Ordering::Relaxed);
+        self.head.load(Ordering::Acquire).saturating_sub(tail)
+    }
 
     /// Safety: unique receiver, no reset for the lifetime of the stream.
     pub(crate) unsafe fn dequeue(&self) -> Option<Event> {

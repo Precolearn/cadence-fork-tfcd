@@ -1,0 +1,9 @@
+[package]
+name = "tfcd-rta"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "GPL-3.0-only"
+
+[dependencies]
+dy-wcet = { git = "https://github.com/DYResearch/dy-wcet", rev = "8bb83ad7699e95a092bb6ed86f3b094ffab40cee", version = "=4.1.6" }

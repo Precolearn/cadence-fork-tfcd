@@ -1,0 +1,92 @@
+#!/usr/bin/env bash
+# Offline after environment setup. All output calculations are fresh. Never operates real hardware.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export PYTHONNOUSERSITE=1 PYTHONPATH="$PWD/src" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$PWD/native/target}"
+start=$SECONDS
+bash tools/check.sh tests examples
+if command -v node >/dev/null; then
+    node --check src/tfcd/lab_ui/listen.js
+    node --experimental-default-type=module --check src/tfcd/lab_ui/vision.js
+    node --check src/tfcd/lab_ui/workshop.js
+    node --check src/tfcd/lab_ui/motion.js
+    node --check src/tfcd/lab_ui/day.js
+    node --check src/tfcd/lab_ui/signals.js
+    node --check src/tfcd/lab_ui/roam.js
+    node --check src/tfcd/lab_ui/life.js
+    node --check src/tfcd/lab_ui/utter.js
+    node --check src/tfcd/lab_ui/relay.js
+    node --check src/tfcd/lab_ui/joint.js
+    node --check src/tfcd/lab_ui/home.js
+    node --check src/tfcd/lab_ui/scene.js
+    node --experimental-default-type=module tools/check_tracker.mjs
+else
+    printf '%s\n' "Node.js unavailable. Skipped JS camera mocks and tracker parity." >&2
+fi
+rust=tools/rta/Cargo.toml
+cargo fmt --manifest-path "$rust" --check
+cargo clippy --manifest-path "$rust" --locked --offline --release --all-targets -- -D warnings
+cargo test --manifest-path "$rust" --locked --offline --release
+scratch=$(mktemp -d)
+trap 'rm -f -- "$scratch/drift.json" && rmdir -- "$scratch"' EXIT
+python tools/check_drift.py --output "$scratch/drift.json"
+python tools/check_mesh.py
+python tools/check_dormant.py
+python tools/check_protected.py
+python tools/check_pulse.py
+python tools/check_delta.py
+python tools/check_glimpse.py
+python tools/check_order.py
+python tools/check_blend.py
+python tools/check_analogy.py
+python tools/check_cutoff.py
+python tools/check_intake.py
+python tools/check_chronicle.py
+python tools/check_selective.py
+python tools/check_joint.py
+python tools/check_circuit.py
+python tools/check_crossing.py
+python tools/check_agent.py
+python tools/check_duration.py
+python tools/check_decimal.py
+python tools/check_pacing.py
+python tools/check_edge.py
+python tools/check_brief.py
+python tools/check_pages.py
+python tools/check_successor.py
+python tools/check_reconfirm.py
+python tools/check_reassess.py
+python examples/try_agent.py
+python examples/try_edge.py
+python examples/try_brief.py
+python examples/try_onboard.py
+python examples/try_classroom.py
+python examples/try_journey.py
+python examples/try_review.py
+python examples/try_reassess.py
+python tools/check_spotcheck.py
+python tools/check_phrase.py
+python tools/check_recollection.py
+python tools/check_compare.py
+python tools/check_challenge.py
+python tools/check_age.py
+python tools/check_workshop.py
+python tools/check_witness.py
+if [[ -n "$(gcc -print-file-name=libasan.so)" && -f "$(gcc -print-file-name=libasan.so)" ]]; then
+    bash tools/check_pulse.sh
+    bash tools/check_delta.sh
+    bash tools/check_age.sh
+    bash tools/check_glimpse.sh
+fi
+python - "$scratch/drift.json" <<'PY'
+import json,sys
+from pathlib import Path
+fresh=json.loads(Path(sys.argv[1]).read_bytes())
+old=json.loads(Path("research/evidence/drift.json").read_bytes())
+for k in ("source_sha256","checked_sha256","founders_sha256","founders","axioms","exact_equalities_and_inequalities"):
+    if fresh[k]!=old[k]:
+        raise ValueError("Lean evidence changed: "+k)
+PY
+python tools/recheck.py "$@"
+printf 'Offline regression finished in %s seconds. Physical approval is a separate measurement.\n' "$((SECONDS-start))"

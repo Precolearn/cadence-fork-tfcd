@@ -1,0 +1,1122 @@
+{
+  "alternate": true,
+  "development": false,
+  "files": {
+    "licenses/gSCAN.txt": "44c48f5a3ef8a5c399bc8df0cc1a6bb4f035b03a86fd3dee241b47efef88af53",
+    "research/GROUNDED_PROTOCOL.md": "03038ca7095af557b87aa265ffc65a07eafd909d11f583d094bf72478548dd13",
+    "research/GROUNDED_RULES.md": "27746ca75d64420d8b76baf5260e50342f9be8a028b2e6067dc9d002781d845f",
+    "src/tfcd/action_trace.py": "f9a14200c05b7d847e0a0cd5889df7c3f952e63ae8fc93a9c3f2603c74c0d76b",
+    "src/tfcd/lesson_store.py": "e94a14cb220598667f822ca87936fae31e03c421efd8be5c2b2a2ab02cbd96d3",
+    "src/tfcd/motor_phrases.py": "fd0b0bf004448f7bae5845235bcb3ec8515709b1226c7f986f4c8a12943afdb8",
+    "src/tfcd/scene_rules.py": "551d12db48e9d11a1716c8dfc8f7a2968056754ce36400d5f29f5a33be4ec312",
+    "src/tfcd/tiles.py": "ce7324260fc655c59c945a72846356eb6f082b90e859dbb2a326b61952bccb43",
+    "tools/grounded_eval.py": "0531214dbd24bb42cd5df0795a0c1a38ca20c880a82b46fefc0f05c72b82c93a",
+    "tools/grounded_source.py": "37aae4f09b353c14a83d132f037224e372127667ad395ff26978ccb544132353"
+  },
+  "python": [
+    3,
+    12,
+    3
+  ],
+  "schema": "tfcd.grounded.v1",
+  "series": {
+    "compositional_splits": {
+      "groups": {
+        "adverb_1": {
+          "duplicate": 0,
+          "long": 2685,
+          "max_steps": 103,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 112880,
+              "earlier": 0,
+              "exact": 0,
+              "later": 0,
+              "long_exact": 0,
+              "n": 112880,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 112880,
+              "wrong": 112880
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 112880,
+              "later": 0,
+              "long_exact": 2685,
+              "n": 112880,
+              "none_cell": 0,
+              "novel_exact": 112499,
+              "reasons": {},
+              "right_cell": 112880,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 33110,
+              "diverged": 7582,
+              "earlier": 538,
+              "exact": 71242,
+              "later": 408,
+              "long_exact": 1862,
+              "n": 112880,
+              "none_cell": 33110,
+              "novel_exact": 71052,
+              "reasons": {
+                "ambiguous": 5587,
+                "no_target": 27523
+              },
+              "right_cell": 71242,
+              "wrong": 8528
+            },
+            "table": {
+              "declined": 112871,
+              "diverged": 0,
+              "earlier": 5,
+              "exact": 4,
+              "later": 0,
+              "long_exact": 0,
+              "n": 112880,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 112871
+              },
+              "right_cell": 112880,
+              "wrong": 5
+            }
+          },
+          "n": 112880,
+          "novel": 112499,
+          "output": {
+            "bytes": 675628,
+            "count": 112880,
+            "data": "e13a1e42a06d8b72df94e651d9a4c004e3e124b2e232c0a2a3ab7a1116880245",
+            "sha256": "fa1e519391dc263ebd9527769f71c8d6d3bcf4d9cfcb65df5dbfdc57963f30e4"
+          },
+          "steps": 3663937,
+          "unknown": 0
+        },
+        "adverb_2": {
+          "duplicate": 0,
+          "long": 2583,
+          "max_steps": 103,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 38582,
+              "earlier": 0,
+              "exact": 0,
+              "later": 0,
+              "long_exact": 0,
+              "n": 38582,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 38582,
+              "wrong": 38582
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 38582,
+              "later": 0,
+              "long_exact": 2583,
+              "n": 38582,
+              "none_cell": 0,
+              "novel_exact": 38582,
+              "reasons": {},
+              "right_cell": 38582,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 11567,
+              "diverged": 2796,
+              "earlier": 76,
+              "exact": 24066,
+              "later": 77,
+              "long_exact": 1845,
+              "n": 38582,
+              "none_cell": 11567,
+              "novel_exact": 24066,
+              "reasons": {
+                "ambiguous": 2005,
+                "no_target": 9562
+              },
+              "right_cell": 24066,
+              "wrong": 2949
+            },
+            "table": {
+              "declined": 38582,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 0,
+              "later": 0,
+              "long_exact": 0,
+              "n": 38582,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 38582
+              },
+              "right_cell": 38582,
+              "wrong": 0
+            }
+          },
+          "n": 38582,
+          "novel": 38582,
+          "output": {
+            "bytes": 306972,
+            "count": 38582,
+            "data": "484014ff4a1d6b519262833ad7504e811a9a3a85934b88c8919388a8ca35522d",
+            "sha256": "8ba76ec4244016ecadd0dec1300d2cba58d691f85895a46217deaaf886767f6a"
+          },
+          "steps": 1623006,
+          "unknown": 0
+        },
+        "contextual": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 73,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 7026,
+              "earlier": 18,
+              "exact": 4416,
+              "later": 0,
+              "long_exact": 0,
+              "n": 11460,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 11460,
+              "wrong": 7044
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 11460,
+              "later": 0,
+              "long_exact": 0,
+              "n": 11460,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 11460,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 6222,
+              "diverged": 1304,
+              "earlier": 61,
+              "exact": 3820,
+              "later": 53,
+              "long_exact": 0,
+              "n": 11460,
+              "none_cell": 6222,
+              "novel_exact": 0,
+              "reasons": {
+                "ambiguous": 1328,
+                "no_target": 4894
+              },
+              "right_cell": 3820,
+              "wrong": 1418
+            },
+            "table": {
+              "declined": 83,
+              "diverged": 0,
+              "earlier": 4536,
+              "exact": 5938,
+              "later": 903,
+              "long_exact": 0,
+              "n": 11460,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 83
+              },
+              "right_cell": 11460,
+              "wrong": 5439
+            }
+          },
+          "n": 11460,
+          "novel": 0,
+          "output": {
+            "bytes": 83488,
+            "count": 11460,
+            "data": "385ff12637f82dbacd98d3a708e02fc55e8a12b15430a51a89b5d72bb2baecdf",
+            "sha256": "069d126850b45055be81ba0d3efccf3ba0a866fc9226cd6bab21790768703954"
+          },
+          "steps": 177651,
+          "unknown": 0
+        },
+        "dev": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 63,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 2130,
+              "earlier": 8,
+              "exact": 1578,
+              "later": 0,
+              "long_exact": 0,
+              "n": 3716,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 3716,
+              "wrong": 2138
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 3716,
+              "later": 0,
+              "long_exact": 0,
+              "n": 3716,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 3716,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 1092,
+              "diverged": 271,
+              "earlier": 16,
+              "exact": 2319,
+              "later": 18,
+              "long_exact": 0,
+              "n": 3716,
+              "none_cell": 1092,
+              "novel_exact": 0,
+              "reasons": {
+                "ambiguous": 191,
+                "no_target": 901
+              },
+              "right_cell": 2319,
+              "wrong": 305
+            },
+            "table": {
+              "declined": 30,
+              "diverged": 0,
+              "earlier": 993,
+              "exact": 2340,
+              "later": 353,
+              "long_exact": 0,
+              "n": 3716,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 30
+              },
+              "right_cell": 3716,
+              "wrong": 1346
+            }
+          },
+          "n": 3716,
+          "novel": 0,
+          "output": {
+            "bytes": 40964,
+            "count": 3716,
+            "data": "5e38143d68523d9632b26f0c6e1bd37591f74680829ab74b1904b831a48df597",
+            "sha256": "be950306e6211afce23b371d5ba28ca66612d3c73c9241319ab1bd8a2a85a359"
+          },
+          "steps": 49407,
+          "unknown": 0
+        },
+        "situational_1": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 73,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 57352,
+              "earlier": 0,
+              "exact": 31290,
+              "later": 0,
+              "long_exact": 0,
+              "n": 88642,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 88642,
+              "wrong": 57352
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 88642,
+              "later": 0,
+              "long_exact": 0,
+              "n": 88642,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 88642,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 25917,
+              "diverged": 5996,
+              "earlier": 544,
+              "exact": 56006,
+              "later": 179,
+              "long_exact": 0,
+              "n": 88642,
+              "none_cell": 25917,
+              "novel_exact": 0,
+              "reasons": {
+                "ambiguous": 4347,
+                "no_target": 21570
+              },
+              "right_cell": 56006,
+              "wrong": 6719
+            },
+            "table": {
+              "declined": 88642,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 0,
+              "later": 0,
+              "long_exact": 0,
+              "n": 88642,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 88642
+              },
+              "right_cell": 88642,
+              "wrong": 0
+            }
+          },
+          "n": 88642,
+          "novel": 0,
+          "output": {
+            "bytes": 488360,
+            "count": 88642,
+            "data": "1f47113e069396ecaf947bb125de76846f9487c079584b0bdcc08d559a56a679",
+            "sha256": "ca2c11589a2144be23baa581e9f6c1be8e90b39c962f433d932692f41d63adc2"
+          },
+          "steps": 1503144,
+          "unknown": 0
+        },
+        "situational_2": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 53,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 9702,
+              "earlier": 44,
+              "exact": 7062,
+              "later": 0,
+              "long_exact": 0,
+              "n": 16808,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 16808,
+              "wrong": 9746
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 16808,
+              "later": 0,
+              "long_exact": 0,
+              "n": 16808,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 16808,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 16808,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 0,
+              "later": 0,
+              "long_exact": 0,
+              "n": 16808,
+              "none_cell": 16808,
+              "novel_exact": 0,
+              "reasons": {
+                "no_target": 16808
+              },
+              "right_cell": 0,
+              "wrong": 0
+            },
+            "table": {
+              "declined": 281,
+              "diverged": 0,
+              "earlier": 4519,
+              "exact": 10732,
+              "later": 1276,
+              "long_exact": 0,
+              "n": 16808,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 281
+              },
+              "right_cell": 16808,
+              "wrong": 5795
+            }
+          },
+          "n": 16808,
+          "novel": 0,
+          "output": {
+            "bytes": 87364,
+            "count": 16808,
+            "data": "8bd289014fa16bcb1e850a388452fb3039f7ef44ca8e4e128e8bbc58e3e32d2b",
+            "sha256": "f443ea67be72b91a59994c35eba249126224abece91be8be35f665754f211f6f"
+          },
+          "steps": 206839,
+          "unknown": 0
+        },
+        "test": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 68,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 10629,
+              "earlier": 73,
+              "exact": 8580,
+              "later": 0,
+              "long_exact": 0,
+              "n": 19282,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 19282,
+              "wrong": 10702
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 19282,
+              "later": 0,
+              "long_exact": 0,
+              "n": 19282,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 19282,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 6138,
+              "diverged": 1474,
+              "earlier": 68,
+              "exact": 11532,
+              "later": 70,
+              "long_exact": 0,
+              "n": 19282,
+              "none_cell": 6138,
+              "novel_exact": 0,
+              "reasons": {
+                "ambiguous": 694,
+                "no_target": 5444
+              },
+              "right_cell": 11532,
+              "wrong": 1612
+            },
+            "table": {
+              "declined": 196,
+              "diverged": 0,
+              "earlier": 7821,
+              "exact": 8646,
+              "later": 2619,
+              "long_exact": 0,
+              "n": 19282,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 196
+              },
+              "right_cell": 19282,
+              "wrong": 10440
+            }
+          },
+          "n": 19282,
+          "novel": 0,
+          "output": {
+            "bytes": 217780,
+            "count": 19282,
+            "data": "ff7bf5e51823b64884422e29bbf178d87f9fe8107f58de4a3b94cb14fd4543bb",
+            "sha256": "b2261c01cbfb928dafd054da9675a57469a01e429656ce8ad0314a94260abbe7"
+          },
+          "steps": 238104,
+          "unknown": 0
+        },
+        "visual": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 63,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 21459,
+              "earlier": 113,
+              "exact": 15864,
+              "later": 0,
+              "long_exact": 0,
+              "n": 37436,
+              "none_cell": 0,
+              "novel_exact": 7932,
+              "reasons": {},
+              "right_cell": 37436,
+              "wrong": 21572
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 37436,
+              "later": 0,
+              "long_exact": 0,
+              "n": 37436,
+              "none_cell": 0,
+              "novel_exact": 18718,
+              "reasons": {},
+              "right_cell": 37436,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 11171,
+              "diverged": 2229,
+              "earlier": 194,
+              "exact": 23684,
+              "later": 158,
+              "long_exact": 0,
+              "n": 37436,
+              "none_cell": 11171,
+              "novel_exact": 11842,
+              "reasons": {
+                "ambiguous": 1520,
+                "no_target": 9651
+              },
+              "right_cell": 23684,
+              "wrong": 2581
+            },
+            "table": {
+              "declined": 18722,
+              "diverged": 0,
+              "earlier": 5024,
+              "exact": 11937,
+              "later": 1753,
+              "long_exact": 0,
+              "n": 37436,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 18722
+              },
+              "right_cell": 37436,
+              "wrong": 6777
+            }
+          },
+          "n": 37436,
+          "novel": 18718,
+          "output": {
+            "bytes": 234508,
+            "count": 37436,
+            "data": "abf49388ed9fb50a08a17f1dbc30d2565af94f48f31a8d5b582795d200f90cc1",
+            "sha256": "00a70e513705a78372c4d614593c20509a10cec7d7376e1e7c19fda9943b5e3e"
+          },
+          "steps": 489245,
+          "unknown": 0
+        },
+        "visual_easier": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 71,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 10777,
+              "earlier": 48,
+              "exact": 7893,
+              "later": 0,
+              "long_exact": 0,
+              "n": 18718,
+              "none_cell": 0,
+              "novel_exact": 7893,
+              "reasons": {},
+              "right_cell": 18718,
+              "wrong": 10825
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 18718,
+              "later": 0,
+              "long_exact": 0,
+              "n": 18718,
+              "none_cell": 0,
+              "novel_exact": 18718,
+              "reasons": {},
+              "right_cell": 18718,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 5471,
+              "diverged": 1239,
+              "earlier": 108,
+              "exact": 11842,
+              "later": 58,
+              "long_exact": 0,
+              "n": 18718,
+              "none_cell": 5471,
+              "novel_exact": 11842,
+              "reasons": {
+                "no_target": 5471
+              },
+              "right_cell": 11842,
+              "wrong": 1405
+            },
+            "table": {
+              "declined": 18718,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 0,
+              "later": 0,
+              "long_exact": 0,
+              "n": 18718,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 18718
+              },
+              "right_cell": 18718,
+              "wrong": 0
+            }
+          },
+          "n": 18718,
+          "novel": 18718,
+          "output": {
+            "bytes": 108396,
+            "count": 18718,
+            "data": "ed381a769c361d33c2e72e2334d00b35db00d569453b2729b6f6c5577d4abb50",
+            "sha256": "57ca04284a315652f61a160815f2d8e253f062510710f4a8cb9d527516d67654"
+          },
+          "steps": 242475,
+          "unknown": 0
+        }
+      },
+      "index": "8ee9492e622865d8b25608093e1d17e5470efefc9d33911745e8c79116f677df",
+      "source": "92228fef0551c5ac1de349c34a91ab714a159bd3f07979bd9704e1a89c7431f9",
+      "training": {
+        "axes": [
+          0
+        ],
+        "force": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "frequency": [
+          1,
+          35537,
+          35583,
+          52109,
+          52311,
+          66229,
+          83333,
+          99590,
+          100550,
+          100648,
+          103116,
+          114518,
+          127332,
+          134813,
+          137485,
+          137485,
+          149787,
+          367933
+        ],
+        "learned": 367933,
+        "max_steps": 73,
+        "model": {
+          "bytes": 667,
+          "sha256": "4b7c4b7e01b9544c5e75306a90024749e6372ae3913b033349551da1bf0e1ed9"
+        },
+        "rejected": {},
+        "reversal": 1,
+        "sentences": 430,
+        "table": {
+          "bytes": 1095825,
+          "sha256": "a4bb48a50355459853b60819df167db6a8a86a9eadcc574ae0c6d94ca44625b2"
+        },
+        "table_rows": 40101,
+        "tokens": 18,
+        "visible": 367925
+      }
+    },
+    "target_length_split": {
+      "groups": {
+        "dev": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 15,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 1821,
+              "later": 0,
+              "long_exact": 0,
+              "n": 1821,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 1821,
+              "wrong": 0
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 1821,
+              "later": 0,
+              "long_exact": 0,
+              "n": 1821,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 1821,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 567,
+              "diverged": 116,
+              "earlier": 2,
+              "exact": 1133,
+              "later": 3,
+              "long_exact": 0,
+              "n": 1821,
+              "none_cell": 567,
+              "novel_exact": 0,
+              "reasons": {
+                "ambiguous": 70,
+                "no_target": 497
+              },
+              "right_cell": 1133,
+              "wrong": 121
+            },
+            "table": {
+              "declined": 94,
+              "diverged": 0,
+              "earlier": 469,
+              "exact": 985,
+              "later": 273,
+              "long_exact": 0,
+              "n": 1821,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 94
+              },
+              "right_cell": 1821,
+              "wrong": 742
+            }
+          },
+          "n": 1821,
+          "novel": 0,
+          "output": {
+            "bytes": 17584,
+            "count": 1821,
+            "data": "18473f5e877435f985d1c5e6f69b58150d5140efadd112e9fa2df390db1e3d85",
+            "sha256": "a41b6cc73e11bb5a4d229b00ee3705eea9495d5f8371c30e9ce648f1e623a132"
+          },
+          "steps": 17619,
+          "unknown": 0
+        },
+        "target_lengths": {
+          "duplicate": 0,
+          "long": 198588,
+          "max_steps": 47,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 198588,
+              "later": 0,
+              "long_exact": 198588,
+              "n": 198588,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 198588,
+              "wrong": 0
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 198588,
+              "later": 0,
+              "long_exact": 198588,
+              "n": 198588,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 198588,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 64926,
+              "diverged": 15413,
+              "earlier": 459,
+              "exact": 117759,
+              "later": 31,
+              "long_exact": 117759,
+              "n": 198588,
+              "none_cell": 64926,
+              "novel_exact": 0,
+              "reasons": {
+                "ambiguous": 9999,
+                "no_target": 54927
+              },
+              "right_cell": 117759,
+              "wrong": 15903
+            },
+            "table": {
+              "declined": 141218,
+              "diverged": 0,
+              "earlier": 57370,
+              "exact": 0,
+              "later": 0,
+              "long_exact": 0,
+              "n": 198588,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 141218
+              },
+              "right_cell": 198588,
+              "wrong": 57370
+            }
+          },
+          "n": 198588,
+          "novel": 0,
+          "output": {
+            "bytes": 1527860,
+            "count": 198588,
+            "data": "c61c8f45fc4d74297aa13ca96b9b3de1457fc56a2db5e72282a42cf1508708d9",
+            "sha256": "6696e09668d111038b92398a039a9779756ce1782e670050b12c8105c401e86b"
+          },
+          "steps": 4567502,
+          "unknown": 0
+        },
+        "test": {
+          "duplicate": 0,
+          "long": 0,
+          "max_steps": 15,
+          "methods": {
+            "basic": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 37784,
+              "later": 0,
+              "long_exact": 0,
+              "n": 37784,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 37784,
+              "wrong": 0
+            },
+            "compose": {
+              "declined": 0,
+              "diverged": 0,
+              "earlier": 0,
+              "exact": 37784,
+              "later": 0,
+              "long_exact": 0,
+              "n": 37784,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {},
+              "right_cell": 37784,
+              "wrong": 0
+            },
+            "fixed": {
+              "declined": 12479,
+              "diverged": 2507,
+              "earlier": 56,
+              "exact": 22627,
+              "later": 115,
+              "long_exact": 0,
+              "n": 37784,
+              "none_cell": 12479,
+              "novel_exact": 0,
+              "reasons": {
+                "ambiguous": 1550,
+                "no_target": 10929
+              },
+              "right_cell": 22627,
+              "wrong": 2678
+            },
+            "table": {
+              "declined": 2358,
+              "diverged": 0,
+              "earlier": 10903,
+              "exact": 18849,
+              "later": 5674,
+              "long_exact": 0,
+              "n": 37784,
+              "none_cell": 0,
+              "novel_exact": 0,
+              "reasons": {
+                "not_stored": 2358
+              },
+              "right_cell": 37784,
+              "wrong": 16577
+            }
+          },
+          "n": 37784,
+          "novel": 0,
+          "output": {
+            "bytes": 358764,
+            "count": 37784,
+            "data": "9b9afe56412121772845f9510bdb43bf1adf83e765f165c70a8b3f93fd3fdcab",
+            "sha256": "7d63e7c3cbd13f5b043ca97f224eca384f7cc17f3d126cf936a3bbbf1911e7b0"
+          },
+          "steps": 365625,
+          "unknown": 0
+        }
+      },
+      "index": "440c238db5fd5ca37aea8f698cf29c33b0e95e6a6b0df374235998aae77f3403",
+      "source": "6c506c9174c29d82aa4907f26d342c49cfce9fe6b970242bebcde8d540a9797c",
+      "training": {
+        "axes": [
+          0
+        ],
+        "force": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "frequency": [
+          22736,
+          22754,
+          22799,
+          22917,
+          35292,
+          54159,
+          57808,
+          60021,
+          60119,
+          60161,
+          63447,
+          81562,
+          81562,
+          180301
+        ],
+        "learned": 180301,
+        "max_steps": 15,
+        "model": {
+          "bytes": 553,
+          "sha256": "bc34b17e25317692534e9cdc5cb958fd6b41d99bf769bc425018b3cca046d22d"
+        },
+        "rejected": {},
+        "reversal": 1,
+        "sentences": 135,
+        "table": {
+          "bytes": 776919,
+          "sha256": "de3ec1c7aed135a86cf56b4db84605be438d4569995a32ec92021ae50d10ecd9"
+        },
+        "table_rows": 32830,
+        "tokens": 14,
+        "visible": 180301
+      }
+    }
+  },
+  "timing_ns": {
+    "compositional_splits": {
+      "adverb_1": {
+        "cpu": 8524009085,
+        "wall": 8050777018
+      },
+      "adverb_2": {
+        "cpu": 3054473687,
+        "wall": 2859159717
+      },
+      "contextual": {
+        "cpu": 807528346,
+        "wall": 755877344
+      },
+      "dev": {
+        "cpu": 268201461,
+        "wall": 251054758
+      },
+      "situational_1": {
+        "cpu": 6450581154,
+        "wall": 6023581731
+      },
+      "situational_2": {
+        "cpu": 1237150988,
+        "wall": 1154243385
+      },
+      "test": {
+        "cpu": 1495831260,
+        "wall": 1395553344
+      },
+      "train": {
+        "cpu": 15951841669,
+        "wall": 15041251751
+      },
+      "visual": {
+        "cpu": 2625415981,
+        "wall": 2469690282
+      },
+      "visual_easier": {
+        "cpu": 1336962513,
+        "wall": 1265795919
+      }
+    },
+    "target_length_split": {
+      "dev": {
+        "cpu": 152689162,
+        "wall": 145101936
+      },
+      "target_lengths": {
+        "cpu": 20286142898,
+        "wall": 19248284695
+      },
+      "test": {
+        "cpu": 3242747328,
+        "wall": 3066483752
+      },
+      "train": {
+        "cpu": 9661352400,
+        "wall": 9163893380
+      }
+    }
+  }
+}

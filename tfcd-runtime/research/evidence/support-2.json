@@ -1,0 +1,8059 @@
+{
+  "files": {
+    "research/SCOUT_PROTOCOL.md": "64430edbf5bd9b39778345f0469b466bf5c25b5847a1a73899edcc33dcaa819d",
+    "research/SUPPORT_PROTOCOL.md": "d0a6c9fcd52d2749031c1f52bfd57ee292f29bcf6c896d77201fb581e5fb8ea7",
+    "src/tfcd/data/motion.bin": "3f0c0c30fe128a85a628e58a89d43e4f65de1d351eb7b323356665775906617b",
+    "src/tfcd/data/motion.json": "32c1cf57aa6d06587b90691414a4e1e3aaa8123d37981d1348744b9cd45bfa61",
+    "src/tfcd/grove.py": "f541195e8a4e251708dd8db1ab6b024dae6f6924c6cfaf67b255daa03747bead",
+    "src/tfcd/landmarks.py": "b94f9bb3200b12401fd72c5c9611120a5949c44c0becc9bb1fc768fd7c8399ec",
+    "src/tfcd/motion_data.py": "b1cd0693ae283afcab4d720ced6df52171bfa98719af6d3c28338ec8ceb69ffe",
+    "src/tfcd/movement.py": "cc17cb0dbaf5a5a92e2e29d2b1a25554ed3b077c8df2d4b3bf22f025302708cc",
+    "src/tfcd/scout.py": "b9b8b5f21a0998393f917785e0e5552741f8008256383e0f95c7f6ae0066de74",
+    "src/tfcd/support.py": "1499606cdb2c4e46bfbe7ca3a3602c4945f5e8e398d039a681c8824561082b86",
+    "tools/motion_source.py": "111a8a33ff6e65587a45c38508b1912530cc474601fe06a3aca09ccce2c09e6c",
+    "tools/natural_source.py": "503ea9c4641ad2fe1a4762ba3f4ac0acf81e509fe554cf44cd00117ea05d8b1c",
+    "tools/scout_eval.py": "87282651ba4d07dec0f25784dadc7fa1d9c1c65ac315d8c7ea193191e4cf85aa",
+    "tools/support_eval.py": "7b5a28c69f7568e1aa04990bf5972330f92c7ff874b8dc6672a1947cb27c92bd"
+  },
+  "groups": {
+    "1": {
+      "people": [
+        {
+          "asked": 0,
+          "person": 4,
+          "revised": "d0089d0443d6e40b3c68ccb54a4a6cae0f041f2171326df9d03cd7601d7aab78",
+          "score": {
+            "both": {
+              "correct": 428,
+              "intrusion": 19,
+              "invalid": 0,
+              "known": 569,
+              "mixed": 24,
+              "mixed_called": 15,
+              "total": 2334,
+              "unknown": 125,
+              "unmarked": 1616,
+              "unmarked_called": 399,
+              "wrong": 9
+            },
+            "near": {
+              "correct": 447,
+              "intrusion": 20,
+              "invalid": 0,
+              "known": 569,
+              "mixed": 24,
+              "mixed_called": 15,
+              "total": 2334,
+              "unknown": 125,
+              "unmarked": 1616,
+              "unmarked_called": 441,
+              "wrong": 17
+            },
+            "raw": {
+              "correct": 514,
+              "intrusion": 124,
+              "invalid": 0,
+              "known": 569,
+              "mixed": 24,
+              "mixed_called": 24,
+              "total": 2334,
+              "unknown": 125,
+              "unmarked": 1616,
+              "unmarked_called": 1497,
+              "wrong": 43
+            },
+            "repeat": {
+              "correct": 480,
+              "intrusion": 82,
+              "invalid": 0,
+              "known": 569,
+              "mixed": 24,
+              "mixed_called": 22,
+              "total": 2334,
+              "unknown": 125,
+              "unmarked": 1616,
+              "unmarked_called": 917,
+              "wrong": 9
+            },
+            "stable": {
+              "correct": 379,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 569,
+              "mixed": 24,
+              "mixed_called": 13,
+              "total": 2334,
+              "unknown": 125,
+              "unmarked": 1616,
+              "unmarked_called": 237,
+              "wrong": 4
+            },
+            "v6": {
+              "correct": 486,
+              "intrusion": 119,
+              "invalid": 0,
+              "known": 569,
+              "mixed": 24,
+              "mixed_called": 20,
+              "total": 2334,
+              "unknown": 125,
+              "unmarked": 1616,
+              "unmarked_called": 1043,
+              "wrong": 21
+            },
+            "v7": {
+              "correct": 387,
+              "intrusion": 91,
+              "invalid": 0,
+              "known": 569,
+              "mixed": 24,
+              "mixed_called": 16,
+              "total": 2334,
+              "unknown": 125,
+              "unmarked": 1616,
+              "unmarked_called": 826,
+              "wrong": 6
+            },
+            "v8": {
+              "correct": 285,
+              "intrusion": 35,
+              "invalid": 0,
+              "known": 569,
+              "mixed": 24,
+              "mixed_called": 13,
+              "total": 2334,
+              "unknown": 125,
+              "unmarked": 1616,
+              "unmarked_called": 609,
+              "wrong": 5
+            },
+            "v9": {
+              "correct": 234,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 569,
+              "mixed": 24,
+              "mixed_called": 9,
+              "total": 2334,
+              "unknown": 125,
+              "unmarked": 1616,
+              "unmarked_called": 305,
+              "wrong": 0
+            }
+          },
+          "trace": "b8517546e3f4868e6259df41886a3227acc0d42a29d6a3c3033ded452dbbc865"
+        },
+        {
+          "asked": 0,
+          "person": 5,
+          "revised": "d0089d0443d6e40b3c68ccb54a4a6cae0f041f2171326df9d03cd7601d7aab78",
+          "score": {
+            "both": {
+              "correct": 359,
+              "intrusion": 37,
+              "invalid": 0,
+              "known": 554,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 2396,
+              "unknown": 115,
+              "unmarked": 1704,
+              "unmarked_called": 1011,
+              "wrong": 1
+            },
+            "near": {
+              "correct": 363,
+              "intrusion": 41,
+              "invalid": 0,
+              "known": 554,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 2396,
+              "unknown": 115,
+              "unmarked": 1704,
+              "unmarked_called": 1043,
+              "wrong": 1
+            },
+            "raw": {
+              "correct": 531,
+              "intrusion": 115,
+              "invalid": 0,
+              "known": 554,
+              "mixed": 23,
+              "mixed_called": 22,
+              "total": 2396,
+              "unknown": 115,
+              "unmarked": 1704,
+              "unmarked_called": 1673,
+              "wrong": 17
+            },
+            "repeat": {
+              "correct": 510,
+              "intrusion": 61,
+              "invalid": 0,
+              "known": 554,
+              "mixed": 23,
+              "mixed_called": 21,
+              "total": 2396,
+              "unknown": 115,
+              "unmarked": 1704,
+              "unmarked_called": 1315,
+              "wrong": 0
+            },
+            "stable": {
+              "correct": 315,
+              "intrusion": 18,
+              "invalid": 0,
+              "known": 554,
+              "mixed": 23,
+              "mixed_called": 10,
+              "total": 2396,
+              "unknown": 115,
+              "unmarked": 1704,
+              "unmarked_called": 860,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 509,
+              "intrusion": 96,
+              "invalid": 0,
+              "known": 554,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 2396,
+              "unknown": 115,
+              "unmarked": 1704,
+              "unmarked_called": 1435,
+              "wrong": 7
+            },
+            "v7": {
+              "correct": 464,
+              "intrusion": 68,
+              "invalid": 0,
+              "known": 554,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 2396,
+              "unknown": 115,
+              "unmarked": 1704,
+              "unmarked_called": 1253,
+              "wrong": 3
+            },
+            "v8": {
+              "correct": 374,
+              "intrusion": 51,
+              "invalid": 0,
+              "known": 554,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 2396,
+              "unknown": 115,
+              "unmarked": 1704,
+              "unmarked_called": 1085,
+              "wrong": 1
+            },
+            "v9": {
+              "correct": 253,
+              "intrusion": 26,
+              "invalid": 0,
+              "known": 554,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2396,
+              "unknown": 115,
+              "unmarked": 1704,
+              "unmarked_called": 292,
+              "wrong": 0
+            }
+          },
+          "trace": "2cc83c5c23ff8fa019e28d99b11751057d835ce978622ad4b57685af79bc9cf6"
+        },
+        {
+          "asked": 0,
+          "person": 6,
+          "revised": "d0089d0443d6e40b3c68ccb54a4a6cae0f041f2171326df9d03cd7601d7aab78",
+          "score": {
+            "both": {
+              "correct": 360,
+              "intrusion": 32,
+              "invalid": 0,
+              "known": 531,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 1966,
+              "unknown": 104,
+              "unmarked": 1308,
+              "unmarked_called": 450,
+              "wrong": 0
+            },
+            "near": {
+              "correct": 378,
+              "intrusion": 34,
+              "invalid": 0,
+              "known": 531,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 1966,
+              "unknown": 104,
+              "unmarked": 1308,
+              "unmarked_called": 488,
+              "wrong": 0
+            },
+            "raw": {
+              "correct": 512,
+              "intrusion": 102,
+              "invalid": 0,
+              "known": 531,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 1966,
+              "unknown": 104,
+              "unmarked": 1308,
+              "unmarked_called": 1191,
+              "wrong": 9
+            },
+            "repeat": {
+              "correct": 494,
+              "intrusion": 56,
+              "invalid": 0,
+              "known": 531,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 1966,
+              "unknown": 104,
+              "unmarked": 1308,
+              "unmarked_called": 768,
+              "wrong": 0
+            },
+            "stable": {
+              "correct": 306,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 531,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 1966,
+              "unknown": 104,
+              "unmarked": 1308,
+              "unmarked_called": 290,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 430,
+              "intrusion": 89,
+              "invalid": 0,
+              "known": 531,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 1966,
+              "unknown": 104,
+              "unmarked": 1308,
+              "unmarked_called": 861,
+              "wrong": 5
+            },
+            "v7": {
+              "correct": 392,
+              "intrusion": 69,
+              "invalid": 0,
+              "known": 531,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 1966,
+              "unknown": 104,
+              "unmarked": 1308,
+              "unmarked_called": 715,
+              "wrong": 5
+            },
+            "v8": {
+              "correct": 344,
+              "intrusion": 37,
+              "invalid": 0,
+              "known": 531,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 1966,
+              "unknown": 104,
+              "unmarked": 1308,
+              "unmarked_called": 562,
+              "wrong": 2
+            },
+            "v9": {
+              "correct": 238,
+              "intrusion": 21,
+              "invalid": 0,
+              "known": 531,
+              "mixed": 23,
+              "mixed_called": 11,
+              "total": 1966,
+              "unknown": 104,
+              "unmarked": 1308,
+              "unmarked_called": 145,
+              "wrong": 2
+            }
+          },
+          "trace": "2f7e15582f531b7ea19e9a8f7d7dd49ce71dc64d3ffe55662a1f782b9fe3d2ba"
+        },
+        {
+          "asked": 0,
+          "person": 7,
+          "revised": "d0089d0443d6e40b3c68ccb54a4a6cae0f041f2171326df9d03cd7601d7aab78",
+          "score": {
+            "both": {
+              "correct": 239,
+              "intrusion": 20,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 30,
+              "mixed_called": 13,
+              "total": 2088,
+              "unknown": 117,
+              "unmarked": 1386,
+              "unmarked_called": 560,
+              "wrong": 5
+            },
+            "near": {
+              "correct": 274,
+              "intrusion": 24,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 30,
+              "mixed_called": 14,
+              "total": 2088,
+              "unknown": 117,
+              "unmarked": 1386,
+              "unmarked_called": 617,
+              "wrong": 5
+            },
+            "raw": {
+              "correct": 490,
+              "intrusion": 116,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 30,
+              "mixed_called": 29,
+              "total": 2088,
+              "unknown": 117,
+              "unmarked": 1386,
+              "unmarked_called": 1295,
+              "wrong": 53
+            },
+            "repeat": {
+              "correct": 458,
+              "intrusion": 75,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 30,
+              "mixed_called": 19,
+              "total": 2088,
+              "unknown": 117,
+              "unmarked": 1386,
+              "unmarked_called": 845,
+              "wrong": 26
+            },
+            "stable": {
+              "correct": 199,
+              "intrusion": 1,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 30,
+              "mixed_called": 4,
+              "total": 2088,
+              "unknown": 117,
+              "unmarked": 1386,
+              "unmarked_called": 424,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 381,
+              "intrusion": 99,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 30,
+              "mixed_called": 23,
+              "total": 2088,
+              "unknown": 117,
+              "unmarked": 1386,
+              "unmarked_called": 924,
+              "wrong": 34
+            },
+            "v7": {
+              "correct": 281,
+              "intrusion": 65,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 30,
+              "mixed_called": 16,
+              "total": 2088,
+              "unknown": 117,
+              "unmarked": 1386,
+              "unmarked_called": 728,
+              "wrong": 24
+            },
+            "v8": {
+              "correct": 198,
+              "intrusion": 16,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 30,
+              "mixed_called": 10,
+              "total": 2088,
+              "unknown": 117,
+              "unmarked": 1386,
+              "unmarked_called": 519,
+              "wrong": 14
+            },
+            "v9": {
+              "correct": 92,
+              "intrusion": 7,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 30,
+              "mixed_called": 5,
+              "total": 2088,
+              "unknown": 117,
+              "unmarked": 1386,
+              "unmarked_called": 199,
+              "wrong": 1
+            }
+          },
+          "trace": "d5934c227a7873ea851188bb69f3af5fcf14f8235ba495e00ab707424376f33e"
+        },
+        {
+          "asked": 0,
+          "person": 8,
+          "revised": "d0089d0443d6e40b3c68ccb54a4a6cae0f041f2171326df9d03cd7601d7aab78",
+          "score": {
+            "both": {
+              "correct": 349,
+              "intrusion": 36,
+              "invalid": 0,
+              "known": 552,
+              "mixed": 25,
+              "mixed_called": 11,
+              "total": 2580,
+              "unknown": 102,
+              "unmarked": 1901,
+              "unmarked_called": 612,
+              "wrong": 0
+            },
+            "near": {
+              "correct": 362,
+              "intrusion": 40,
+              "invalid": 0,
+              "known": 552,
+              "mixed": 25,
+              "mixed_called": 11,
+              "total": 2580,
+              "unknown": 102,
+              "unmarked": 1901,
+              "unmarked_called": 683,
+              "wrong": 0
+            },
+            "raw": {
+              "correct": 495,
+              "intrusion": 102,
+              "invalid": 0,
+              "known": 552,
+              "mixed": 25,
+              "mixed_called": 25,
+              "total": 2580,
+              "unknown": 102,
+              "unmarked": 1901,
+              "unmarked_called": 1827,
+              "wrong": 47
+            },
+            "repeat": {
+              "correct": 488,
+              "intrusion": 45,
+              "invalid": 0,
+              "known": 552,
+              "mixed": 25,
+              "mixed_called": 22,
+              "total": 2580,
+              "unknown": 102,
+              "unmarked": 1901,
+              "unmarked_called": 1231,
+              "wrong": 31
+            },
+            "stable": {
+              "correct": 302,
+              "intrusion": 15,
+              "invalid": 0,
+              "known": 552,
+              "mixed": 25,
+              "mixed_called": 9,
+              "total": 2580,
+              "unknown": 102,
+              "unmarked": 1901,
+              "unmarked_called": 422,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 479,
+              "intrusion": 92,
+              "invalid": 0,
+              "known": 552,
+              "mixed": 25,
+              "mixed_called": 22,
+              "total": 2580,
+              "unknown": 102,
+              "unmarked": 1901,
+              "unmarked_called": 1262,
+              "wrong": 1
+            },
+            "v7": {
+              "correct": 396,
+              "intrusion": 75,
+              "invalid": 0,
+              "known": 552,
+              "mixed": 25,
+              "mixed_called": 16,
+              "total": 2580,
+              "unknown": 102,
+              "unmarked": 1901,
+              "unmarked_called": 877,
+              "wrong": 0
+            },
+            "v8": {
+              "correct": 306,
+              "intrusion": 36,
+              "invalid": 0,
+              "known": 552,
+              "mixed": 25,
+              "mixed_called": 12,
+              "total": 2580,
+              "unknown": 102,
+              "unmarked": 1901,
+              "unmarked_called": 594,
+              "wrong": 0
+            },
+            "v9": {
+              "correct": 132,
+              "intrusion": 15,
+              "invalid": 0,
+              "known": 552,
+              "mixed": 25,
+              "mixed_called": 6,
+              "total": 2580,
+              "unknown": 102,
+              "unmarked": 1901,
+              "unmarked_called": 305,
+              "wrong": 0
+            }
+          },
+          "trace": "95d0c65cb73fe750d00425a6935b9dc4cbdc6d1223d57e62ed104123a8d7b897"
+        },
+        {
+          "asked": 0,
+          "person": 9,
+          "revised": "d0089d0443d6e40b3c68ccb54a4a6cae0f041f2171326df9d03cd7601d7aab78",
+          "score": {
+            "both": {
+              "correct": 410,
+              "intrusion": 28,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 940,
+              "wrong": 0
+            },
+            "near": {
+              "correct": 423,
+              "intrusion": 29,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 994,
+              "wrong": 0
+            },
+            "raw": {
+              "correct": 541,
+              "intrusion": 116,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 1913,
+              "wrong": 19
+            },
+            "repeat": {
+              "correct": 520,
+              "intrusion": 81,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 21,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 1449,
+              "wrong": 0
+            },
+            "stable": {
+              "correct": 351,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 687,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 472,
+              "intrusion": 111,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 1546,
+              "wrong": 14
+            },
+            "v7": {
+              "correct": 443,
+              "intrusion": 79,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 1269,
+              "wrong": 10
+            },
+            "v8": {
+              "correct": 380,
+              "intrusion": 30,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 1027,
+              "wrong": 3
+            },
+            "v9": {
+              "correct": 246,
+              "intrusion": 16,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 8,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 626,
+              "wrong": 0
+            }
+          },
+          "trace": "a36ca6062a41ff2ed7df61ea48820b7d11a5b1c2b06a3ff54873800c19e910a3"
+        },
+        {
+          "asked": 0,
+          "person": 10,
+          "revised": "d0089d0443d6e40b3c68ccb54a4a6cae0f041f2171326df9d03cd7601d7aab78",
+          "score": {
+            "both": {
+              "correct": 371,
+              "intrusion": 18,
+              "invalid": 0,
+              "known": 553,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 1966,
+              "unknown": 108,
+              "unmarked": 1282,
+              "unmarked_called": 703,
+              "wrong": 0
+            },
+            "near": {
+              "correct": 393,
+              "intrusion": 22,
+              "invalid": 0,
+              "known": 553,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 1966,
+              "unknown": 108,
+              "unmarked": 1282,
+              "unmarked_called": 735,
+              "wrong": 0
+            },
+            "raw": {
+              "correct": 526,
+              "intrusion": 104,
+              "invalid": 0,
+              "known": 553,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 1966,
+              "unknown": 108,
+              "unmarked": 1282,
+              "unmarked_called": 1220,
+              "wrong": 23
+            },
+            "repeat": {
+              "correct": 504,
+              "intrusion": 58,
+              "invalid": 0,
+              "known": 553,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 1966,
+              "unknown": 108,
+              "unmarked": 1282,
+              "unmarked_called": 915,
+              "wrong": 5
+            },
+            "stable": {
+              "correct": 315,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 553,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 1966,
+              "unknown": 108,
+              "unmarked": 1282,
+              "unmarked_called": 605,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 488,
+              "intrusion": 83,
+              "invalid": 0,
+              "known": 553,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 1966,
+              "unknown": 108,
+              "unmarked": 1282,
+              "unmarked_called": 996,
+              "wrong": 11
+            },
+            "v7": {
+              "correct": 448,
+              "intrusion": 51,
+              "invalid": 0,
+              "known": 553,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 1966,
+              "unknown": 108,
+              "unmarked": 1282,
+              "unmarked_called": 852,
+              "wrong": 1
+            },
+            "v8": {
+              "correct": 342,
+              "intrusion": 14,
+              "invalid": 0,
+              "known": 553,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 1966,
+              "unknown": 108,
+              "unmarked": 1282,
+              "unmarked_called": 713,
+              "wrong": 1
+            },
+            "v9": {
+              "correct": 238,
+              "intrusion": 3,
+              "invalid": 0,
+              "known": 553,
+              "mixed": 23,
+              "mixed_called": 8,
+              "total": 1966,
+              "unknown": 108,
+              "unmarked": 1282,
+              "unmarked_called": 579,
+              "wrong": 0
+            }
+          },
+          "trace": "ecafcd13c9d9256e15af331ffbe18a5d0212958066417b016d21e6d9a5775cc3"
+        }
+      ],
+      "score": {
+        "both": {
+          "correct": 2516,
+          "intrusion": 190,
+          "invalid": 0,
+          "known": 3876,
+          "mixed": 171,
+          "mixed_called": 94,
+          "total": 16033,
+          "unknown": 787,
+          "unmarked": 11199,
+          "unmarked_called": 4675,
+          "wrong": 15
+        },
+        "near": {
+          "correct": 2640,
+          "intrusion": 210,
+          "invalid": 0,
+          "known": 3876,
+          "mixed": 171,
+          "mixed_called": 98,
+          "total": 16033,
+          "unknown": 787,
+          "unmarked": 11199,
+          "unmarked_called": 5001,
+          "wrong": 23
+        },
+        "raw": {
+          "correct": 3609,
+          "intrusion": 779,
+          "invalid": 0,
+          "known": 3876,
+          "mixed": 171,
+          "mixed_called": 169,
+          "total": 16033,
+          "unknown": 787,
+          "unmarked": 11199,
+          "unmarked_called": 10616,
+          "wrong": 211
+        },
+        "repeat": {
+          "correct": 3454,
+          "intrusion": 458,
+          "invalid": 0,
+          "known": 3876,
+          "mixed": 171,
+          "mixed_called": 145,
+          "total": 16033,
+          "unknown": 787,
+          "unmarked": 11199,
+          "unmarked_called": 7440,
+          "wrong": 71
+        },
+        "stable": {
+          "correct": 2167,
+          "intrusion": 45,
+          "invalid": 0,
+          "known": 3876,
+          "mixed": 171,
+          "mixed_called": 73,
+          "total": 16033,
+          "unknown": 787,
+          "unmarked": 11199,
+          "unmarked_called": 3525,
+          "wrong": 4
+        },
+        "v6": {
+          "correct": 3245,
+          "intrusion": 689,
+          "invalid": 0,
+          "known": 3876,
+          "mixed": 171,
+          "mixed_called": 140,
+          "total": 16033,
+          "unknown": 787,
+          "unmarked": 11199,
+          "unmarked_called": 8067,
+          "wrong": 93
+        },
+        "v7": {
+          "correct": 2811,
+          "intrusion": 498,
+          "invalid": 0,
+          "known": 3876,
+          "mixed": 171,
+          "mixed_called": 116,
+          "total": 16033,
+          "unknown": 787,
+          "unmarked": 11199,
+          "unmarked_called": 6520,
+          "wrong": 49
+        },
+        "v8": {
+          "correct": 2229,
+          "intrusion": 219,
+          "invalid": 0,
+          "known": 3876,
+          "mixed": 171,
+          "mixed_called": 91,
+          "total": 16033,
+          "unknown": 787,
+          "unmarked": 11199,
+          "unmarked_called": 5109,
+          "wrong": 26
+        },
+        "v9": {
+          "correct": 1433,
+          "intrusion": 99,
+          "invalid": 0,
+          "known": 3876,
+          "mixed": 171,
+          "mixed_called": 59,
+          "total": 16033,
+          "unknown": 787,
+          "unmarked": 11199,
+          "unmarked_called": 2451,
+          "wrong": 3
+        }
+      },
+      "teaching": [
+        [
+          1,
+          141,
+          1
+        ],
+        [
+          1,
+          156,
+          1
+        ],
+        [
+          1,
+          171,
+          1
+        ],
+        [
+          1,
+          186,
+          1
+        ],
+        [
+          1,
+          263,
+          2
+        ],
+        [
+          1,
+          278,
+          2
+        ],
+        [
+          1,
+          294,
+          2
+        ],
+        [
+          1,
+          309,
+          2
+        ],
+        [
+          1,
+          386,
+          3
+        ],
+        [
+          1,
+          401,
+          3
+        ],
+        [
+          1,
+          417,
+          3
+        ],
+        [
+          1,
+          432,
+          3
+        ],
+        [
+          1,
+          571,
+          4
+        ],
+        [
+          1,
+          586,
+          4
+        ],
+        [
+          1,
+          601,
+          4
+        ],
+        [
+          1,
+          616,
+          4
+        ],
+        [
+          1,
+          1062,
+          7
+        ],
+        [
+          1,
+          1077,
+          7
+        ],
+        [
+          1,
+          1093,
+          7
+        ],
+        [
+          1,
+          1108,
+          7
+        ],
+        [
+          1,
+          1237,
+          8
+        ],
+        [
+          1,
+          1254,
+          8
+        ],
+        [
+          1,
+          1270,
+          8
+        ],
+        [
+          1,
+          1287,
+          8
+        ],
+        [
+          1,
+          1529,
+          9
+        ],
+        [
+          1,
+          1544,
+          9
+        ],
+        [
+          1,
+          1560,
+          9
+        ],
+        [
+          1,
+          1575,
+          9
+        ],
+        [
+          1,
+          1769,
+          10
+        ],
+        [
+          1,
+          1784,
+          10
+        ],
+        [
+          1,
+          1799,
+          10
+        ],
+        [
+          1,
+          1814,
+          10
+        ],
+        [
+          1,
+          1984,
+          11
+        ],
+        [
+          1,
+          1999,
+          11
+        ],
+        [
+          1,
+          2014,
+          11
+        ],
+        [
+          1,
+          2029,
+          11
+        ],
+        [
+          1,
+          2271,
+          12
+        ],
+        [
+          1,
+          2276,
+          12
+        ],
+        [
+          1,
+          2281,
+          12
+        ],
+        [
+          1,
+          2286,
+          12
+        ],
+        [
+          2,
+          883,
+          1
+        ],
+        [
+          2,
+          898,
+          1
+        ],
+        [
+          2,
+          913,
+          1
+        ],
+        [
+          2,
+          928,
+          1
+        ],
+        [
+          2,
+          1006,
+          2
+        ],
+        [
+          2,
+          1021,
+          2
+        ],
+        [
+          2,
+          1036,
+          2
+        ],
+        [
+          2,
+          1051,
+          2
+        ],
+        [
+          2,
+          1129,
+          3
+        ],
+        [
+          2,
+          1144,
+          3
+        ],
+        [
+          2,
+          1159,
+          3
+        ],
+        [
+          2,
+          1174,
+          3
+        ],
+        [
+          2,
+          1257,
+          4
+        ],
+        [
+          2,
+          1272,
+          4
+        ],
+        [
+          2,
+          1287,
+          4
+        ],
+        [
+          2,
+          1302,
+          4
+        ],
+        [
+          2,
+          1580,
+          7
+        ],
+        [
+          2,
+          1596,
+          7
+        ],
+        [
+          2,
+          1613,
+          7
+        ],
+        [
+          2,
+          1629,
+          7
+        ],
+        [
+          2,
+          1688,
+          8
+        ],
+        [
+          2,
+          1705,
+          8
+        ],
+        [
+          2,
+          1721,
+          8
+        ],
+        [
+          2,
+          1738,
+          8
+        ],
+        [
+          2,
+          2480,
+          9
+        ],
+        [
+          2,
+          2495,
+          9
+        ],
+        [
+          2,
+          2511,
+          9
+        ],
+        [
+          2,
+          2526,
+          9
+        ],
+        [
+          2,
+          1851,
+          10
+        ],
+        [
+          2,
+          1866,
+          10
+        ],
+        [
+          2,
+          1881,
+          10
+        ],
+        [
+          2,
+          1896,
+          10
+        ],
+        [
+          2,
+          2081,
+          11
+        ],
+        [
+          2,
+          2096,
+          11
+        ],
+        [
+          2,
+          2112,
+          11
+        ],
+        [
+          2,
+          2127,
+          11
+        ],
+        [
+          2,
+          2260,
+          12
+        ],
+        [
+          2,
+          2265,
+          12
+        ],
+        [
+          2,
+          2270,
+          12
+        ],
+        [
+          2,
+          2275,
+          12
+        ],
+        [
+          3,
+          100,
+          1
+        ],
+        [
+          3,
+          115,
+          1
+        ],
+        [
+          3,
+          130,
+          1
+        ],
+        [
+          3,
+          145,
+          1
+        ],
+        [
+          3,
+          212,
+          2
+        ],
+        [
+          3,
+          227,
+          2
+        ],
+        [
+          3,
+          243,
+          2
+        ],
+        [
+          3,
+          258,
+          2
+        ],
+        [
+          3,
+          335,
+          3
+        ],
+        [
+          3,
+          350,
+          3
+        ],
+        [
+          3,
+          366,
+          3
+        ],
+        [
+          3,
+          381,
+          3
+        ],
+        [
+          3,
+          499,
+          4
+        ],
+        [
+          3,
+          514,
+          4
+        ],
+        [
+          3,
+          529,
+          4
+        ],
+        [
+          3,
+          544,
+          4
+        ],
+        [
+          3,
+          838,
+          7
+        ],
+        [
+          3,
+          855,
+          7
+        ],
+        [
+          3,
+          871,
+          7
+        ],
+        [
+          3,
+          888,
+          7
+        ],
+        [
+          3,
+          933,
+          8
+        ],
+        [
+          3,
+          949,
+          8
+        ],
+        [
+          3,
+          965,
+          8
+        ],
+        [
+          3,
+          981,
+          8
+        ],
+        [
+          3,
+          1113,
+          9
+        ],
+        [
+          3,
+          1128,
+          9
+        ],
+        [
+          3,
+          1144,
+          9
+        ],
+        [
+          3,
+          1159,
+          9
+        ],
+        [
+          3,
+          1287,
+          10
+        ],
+        [
+          3,
+          1302,
+          10
+        ],
+        [
+          3,
+          1318,
+          10
+        ],
+        [
+          3,
+          1333,
+          10
+        ],
+        [
+          3,
+          1462,
+          11
+        ],
+        [
+          3,
+          1477,
+          11
+        ],
+        [
+          3,
+          1492,
+          11
+        ],
+        [
+          3,
+          1507,
+          11
+        ],
+        [
+          3,
+          1723,
+          12
+        ],
+        [
+          3,
+          1728,
+          12
+        ],
+        [
+          3,
+          1732,
+          12
+        ],
+        [
+          3,
+          1737,
+          12
+        ]
+      ],
+      "trace": "8ab961b61fe78c31dc6175018f2a1be40b59d6827ee0ba9dfee175ae2151affc"
+    },
+    "2": {
+      "people": [
+        {
+          "asked": 0,
+          "person": 4,
+          "revised": "c13eb1bef5cb77a2fc9c022827e900aaf14c481201b7e63928ef7a75b22b653a",
+          "score": {
+            "both": {
+              "correct": 402,
+              "intrusion": 2,
+              "invalid": 0,
+              "known": 568,
+              "mixed": 24,
+              "mixed_called": 15,
+              "total": 2334,
+              "unknown": 126,
+              "unmarked": 1616,
+              "unmarked_called": 463,
+              "wrong": 6
+            },
+            "near": {
+              "correct": 449,
+              "intrusion": 5,
+              "invalid": 0,
+              "known": 568,
+              "mixed": 24,
+              "mixed_called": 18,
+              "total": 2334,
+              "unknown": 126,
+              "unmarked": 1616,
+              "unmarked_called": 509,
+              "wrong": 18
+            },
+            "raw": {
+              "correct": 519,
+              "intrusion": 111,
+              "invalid": 0,
+              "known": 568,
+              "mixed": 24,
+              "mixed_called": 23,
+              "total": 2334,
+              "unknown": 126,
+              "unmarked": 1616,
+              "unmarked_called": 1518,
+              "wrong": 41
+            },
+            "repeat": {
+              "correct": 490,
+              "intrusion": 33,
+              "invalid": 0,
+              "known": 568,
+              "mixed": 24,
+              "mixed_called": 22,
+              "total": 2334,
+              "unknown": 126,
+              "unmarked": 1616,
+              "unmarked_called": 916,
+              "wrong": 10
+            },
+            "stable": {
+              "correct": 362,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 568,
+              "mixed": 24,
+              "mixed_called": 14,
+              "total": 2334,
+              "unknown": 126,
+              "unmarked": 1616,
+              "unmarked_called": 291,
+              "wrong": 1
+            },
+            "v6": {
+              "correct": 431,
+              "intrusion": 26,
+              "invalid": 0,
+              "known": 568,
+              "mixed": 24,
+              "mixed_called": 17,
+              "total": 2334,
+              "unknown": 126,
+              "unmarked": 1616,
+              "unmarked_called": 968,
+              "wrong": 13
+            },
+            "v7": {
+              "correct": 376,
+              "intrusion": 14,
+              "invalid": 0,
+              "known": 568,
+              "mixed": 24,
+              "mixed_called": 15,
+              "total": 2334,
+              "unknown": 126,
+              "unmarked": 1616,
+              "unmarked_called": 719,
+              "wrong": 1
+            },
+            "v8": {
+              "correct": 276,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 568,
+              "mixed": 24,
+              "mixed_called": 11,
+              "total": 2334,
+              "unknown": 126,
+              "unmarked": 1616,
+              "unmarked_called": 476,
+              "wrong": 1
+            },
+            "v9": {
+              "correct": 203,
+              "intrusion": 8,
+              "invalid": 0,
+              "known": 568,
+              "mixed": 24,
+              "mixed_called": 11,
+              "total": 2334,
+              "unknown": 126,
+              "unmarked": 1616,
+              "unmarked_called": 280,
+              "wrong": 0
+            }
+          },
+          "trace": "bd38781c8d7daf513bc1376d99b63fc80ba76fe67c604a17bd3dbc8b73e358d1"
+        },
+        {
+          "asked": 0,
+          "person": 5,
+          "revised": "c13eb1bef5cb77a2fc9c022827e900aaf14c481201b7e63928ef7a75b22b653a",
+          "score": {
+            "both": {
+              "correct": 319,
+              "intrusion": 6,
+              "invalid": 0,
+              "known": 558,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2396,
+              "unknown": 111,
+              "unmarked": 1704,
+              "unmarked_called": 950,
+              "wrong": 8
+            },
+            "near": {
+              "correct": 325,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 558,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2396,
+              "unknown": 111,
+              "unmarked": 1704,
+              "unmarked_called": 967,
+              "wrong": 9
+            },
+            "raw": {
+              "correct": 521,
+              "intrusion": 107,
+              "invalid": 0,
+              "known": 558,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 2396,
+              "unknown": 111,
+              "unmarked": 1704,
+              "unmarked_called": 1659,
+              "wrong": 32
+            },
+            "repeat": {
+              "correct": 492,
+              "intrusion": 57,
+              "invalid": 0,
+              "known": 558,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 2396,
+              "unknown": 111,
+              "unmarked": 1704,
+              "unmarked_called": 1223,
+              "wrong": 5
+            },
+            "stable": {
+              "correct": 264,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 558,
+              "mixed": 23,
+              "mixed_called": 9,
+              "total": 2396,
+              "unknown": 111,
+              "unmarked": 1704,
+              "unmarked_called": 807,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 494,
+              "intrusion": 32,
+              "invalid": 0,
+              "known": 558,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 2396,
+              "unknown": 111,
+              "unmarked": 1704,
+              "unmarked_called": 1307,
+              "wrong": 25
+            },
+            "v7": {
+              "correct": 460,
+              "intrusion": 16,
+              "invalid": 0,
+              "known": 558,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 2396,
+              "unknown": 111,
+              "unmarked": 1704,
+              "unmarked_called": 1025,
+              "wrong": 18
+            },
+            "v8": {
+              "correct": 344,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 558,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2396,
+              "unknown": 111,
+              "unmarked": 1704,
+              "unmarked_called": 827,
+              "wrong": 8
+            },
+            "v9": {
+              "correct": 204,
+              "intrusion": 7,
+              "invalid": 0,
+              "known": 558,
+              "mixed": 23,
+              "mixed_called": 6,
+              "total": 2396,
+              "unknown": 111,
+              "unmarked": 1704,
+              "unmarked_called": 137,
+              "wrong": 4
+            }
+          },
+          "trace": "36965b675b582ecafc02b096e0be899649ab48469f05ef1e3973fa2c1c46dfaf"
+        },
+        {
+          "asked": 0,
+          "person": 6,
+          "revised": "c13eb1bef5cb77a2fc9c022827e900aaf14c481201b7e63928ef7a75b22b653a",
+          "score": {
+            "both": {
+              "correct": 331,
+              "intrusion": 7,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 1966,
+              "unknown": 86,
+              "unmarked": 1308,
+              "unmarked_called": 430,
+              "wrong": 10
+            },
+            "near": {
+              "correct": 362,
+              "intrusion": 9,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 1966,
+              "unknown": 86,
+              "unmarked": 1308,
+              "unmarked_called": 450,
+              "wrong": 10
+            },
+            "raw": {
+              "correct": 454,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 1966,
+              "unknown": 86,
+              "unmarked": 1308,
+              "unmarked_called": 1246,
+              "wrong": 85
+            },
+            "repeat": {
+              "correct": 422,
+              "intrusion": 34,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 1966,
+              "unknown": 86,
+              "unmarked": 1308,
+              "unmarked_called": 771,
+              "wrong": 45
+            },
+            "stable": {
+              "correct": 253,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 7,
+              "total": 1966,
+              "unknown": 86,
+              "unmarked": 1308,
+              "unmarked_called": 267,
+              "wrong": 1
+            },
+            "v6": {
+              "correct": 411,
+              "intrusion": 15,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 1966,
+              "unknown": 86,
+              "unmarked": 1308,
+              "unmarked_called": 856,
+              "wrong": 26
+            },
+            "v7": {
+              "correct": 364,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 1966,
+              "unknown": 86,
+              "unmarked": 1308,
+              "unmarked_called": 695,
+              "wrong": 17
+            },
+            "v8": {
+              "correct": 302,
+              "intrusion": 8,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 1966,
+              "unknown": 86,
+              "unmarked": 1308,
+              "unmarked_called": 469,
+              "wrong": 5
+            },
+            "v9": {
+              "correct": 175,
+              "intrusion": 7,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 8,
+              "total": 1966,
+              "unknown": 86,
+              "unmarked": 1308,
+              "unmarked_called": 152,
+              "wrong": 4
+            }
+          },
+          "trace": "39cbe384db7e4edc68f474f6d25de456b5985285612bd57cd7741f7ec107c461"
+        },
+        {
+          "asked": 0,
+          "person": 7,
+          "revised": "c13eb1bef5cb77a2fc9c022827e900aaf14c481201b7e63928ef7a75b22b653a",
+          "score": {
+            "both": {
+              "correct": 236,
+              "intrusion": 2,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 30,
+              "mixed_called": 14,
+              "total": 2088,
+              "unknown": 110,
+              "unmarked": 1386,
+              "unmarked_called": 548,
+              "wrong": 14
+            },
+            "near": {
+              "correct": 240,
+              "intrusion": 4,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 30,
+              "mixed_called": 15,
+              "total": 2088,
+              "unknown": 110,
+              "unmarked": 1386,
+              "unmarked_called": 575,
+              "wrong": 16
+            },
+            "raw": {
+              "correct": 486,
+              "intrusion": 81,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 30,
+              "mixed_called": 29,
+              "total": 2088,
+              "unknown": 110,
+              "unmarked": 1386,
+              "unmarked_called": 1313,
+              "wrong": 62
+            },
+            "repeat": {
+              "correct": 445,
+              "intrusion": 32,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 30,
+              "mixed_called": 22,
+              "total": 2088,
+              "unknown": 110,
+              "unmarked": 1386,
+              "unmarked_called": 857,
+              "wrong": 23
+            },
+            "stable": {
+              "correct": 180,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 30,
+              "mixed_called": 10,
+              "total": 2088,
+              "unknown": 110,
+              "unmarked": 1386,
+              "unmarked_called": 396,
+              "wrong": 2
+            },
+            "v6": {
+              "correct": 451,
+              "intrusion": 21,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 30,
+              "mixed_called": 24,
+              "total": 2088,
+              "unknown": 110,
+              "unmarked": 1386,
+              "unmarked_called": 974,
+              "wrong": 40
+            },
+            "v7": {
+              "correct": 315,
+              "intrusion": 9,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 30,
+              "mixed_called": 19,
+              "total": 2088,
+              "unknown": 110,
+              "unmarked": 1386,
+              "unmarked_called": 785,
+              "wrong": 25
+            },
+            "v8": {
+              "correct": 155,
+              "intrusion": 7,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 30,
+              "mixed_called": 13,
+              "total": 2088,
+              "unknown": 110,
+              "unmarked": 1386,
+              "unmarked_called": 501,
+              "wrong": 18
+            },
+            "v9": {
+              "correct": 92,
+              "intrusion": 4,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 30,
+              "mixed_called": 10,
+              "total": 2088,
+              "unknown": 110,
+              "unmarked": 1386,
+              "unmarked_called": 253,
+              "wrong": 15
+            }
+          },
+          "trace": "ddd290c8eb13bfb12307a971d9c3772272cab10e3caa0641eaab217f88c030b2"
+        },
+        {
+          "asked": 0,
+          "person": 8,
+          "revised": "c13eb1bef5cb77a2fc9c022827e900aaf14c481201b7e63928ef7a75b22b653a",
+          "score": {
+            "both": {
+              "correct": 303,
+              "intrusion": 8,
+              "invalid": 0,
+              "known": 544,
+              "mixed": 25,
+              "mixed_called": 10,
+              "total": 2580,
+              "unknown": 110,
+              "unmarked": 1901,
+              "unmarked_called": 559,
+              "wrong": 22
+            },
+            "near": {
+              "correct": 313,
+              "intrusion": 12,
+              "invalid": 0,
+              "known": 544,
+              "mixed": 25,
+              "mixed_called": 11,
+              "total": 2580,
+              "unknown": 110,
+              "unmarked": 1901,
+              "unmarked_called": 623,
+              "wrong": 22
+            },
+            "raw": {
+              "correct": 496,
+              "intrusion": 81,
+              "invalid": 0,
+              "known": 544,
+              "mixed": 25,
+              "mixed_called": 23,
+              "total": 2580,
+              "unknown": 110,
+              "unmarked": 1901,
+              "unmarked_called": 1788,
+              "wrong": 46
+            },
+            "repeat": {
+              "correct": 463,
+              "intrusion": 29,
+              "invalid": 0,
+              "known": 544,
+              "mixed": 25,
+              "mixed_called": 16,
+              "total": 2580,
+              "unknown": 110,
+              "unmarked": 1901,
+              "unmarked_called": 1159,
+              "wrong": 15
+            },
+            "stable": {
+              "correct": 229,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 544,
+              "mixed": 25,
+              "mixed_called": 7,
+              "total": 2580,
+              "unknown": 110,
+              "unmarked": 1901,
+              "unmarked_called": 356,
+              "wrong": 4
+            },
+            "v6": {
+              "correct": 473,
+              "intrusion": 22,
+              "invalid": 0,
+              "known": 544,
+              "mixed": 25,
+              "mixed_called": 19,
+              "total": 2580,
+              "unknown": 110,
+              "unmarked": 1901,
+              "unmarked_called": 1272,
+              "wrong": 37
+            },
+            "v7": {
+              "correct": 380,
+              "intrusion": 10,
+              "invalid": 0,
+              "known": 544,
+              "mixed": 25,
+              "mixed_called": 14,
+              "total": 2580,
+              "unknown": 110,
+              "unmarked": 1901,
+              "unmarked_called": 811,
+              "wrong": 27
+            },
+            "v8": {
+              "correct": 284,
+              "intrusion": 8,
+              "invalid": 0,
+              "known": 544,
+              "mixed": 25,
+              "mixed_called": 9,
+              "total": 2580,
+              "unknown": 110,
+              "unmarked": 1901,
+              "unmarked_called": 534,
+              "wrong": 17
+            },
+            "v9": {
+              "correct": 201,
+              "intrusion": 5,
+              "invalid": 0,
+              "known": 544,
+              "mixed": 25,
+              "mixed_called": 6,
+              "total": 2580,
+              "unknown": 110,
+              "unmarked": 1901,
+              "unmarked_called": 273,
+              "wrong": 5
+            }
+          },
+          "trace": "93ad7564abf0f3291e6c22adb1d69f13097f9c30f7be4353fe9d2183bb6692c6"
+        },
+        {
+          "asked": 0,
+          "person": 9,
+          "revised": "c13eb1bef5cb77a2fc9c022827e900aaf14c481201b7e63928ef7a75b22b653a",
+          "score": {
+            "both": {
+              "correct": 418,
+              "intrusion": 1,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 11,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 820,
+              "wrong": 0
+            },
+            "near": {
+              "correct": 429,
+              "intrusion": 3,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 880,
+              "wrong": 0
+            },
+            "raw": {
+              "correct": 541,
+              "intrusion": 95,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 21,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 1898,
+              "wrong": 19
+            },
+            "repeat": {
+              "correct": 522,
+              "intrusion": 61,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 1312,
+              "wrong": 0
+            },
+            "stable": {
+              "correct": 358,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 11,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 577,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 525,
+              "intrusion": 36,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 1426,
+              "wrong": 12
+            },
+            "v7": {
+              "correct": 455,
+              "intrusion": 27,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 990,
+              "wrong": 9
+            },
+            "v8": {
+              "correct": 388,
+              "intrusion": 24,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 513,
+              "wrong": 6
+            },
+            "v9": {
+              "correct": 245,
+              "intrusion": 20,
+              "invalid": 0,
+              "known": 562,
+              "mixed": 23,
+              "mixed_called": 9,
+              "total": 2703,
+              "unknown": 116,
+              "unmarked": 2002,
+              "unmarked_called": 231,
+              "wrong": 4
+            }
+          },
+          "trace": "2e8a96419cfc600b4bc2906db5ebec12225860592bfdf27817050af120b01160"
+        },
+        {
+          "asked": 0,
+          "person": 10,
+          "revised": "c13eb1bef5cb77a2fc9c022827e900aaf14c481201b7e63928ef7a75b22b653a",
+          "score": {
+            "both": {
+              "correct": 383,
+              "intrusion": 18,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 1966,
+              "unknown": 110,
+              "unmarked": 1282,
+              "unmarked_called": 647,
+              "wrong": 3
+            },
+            "near": {
+              "correct": 396,
+              "intrusion": 20,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 1966,
+              "unknown": 110,
+              "unmarked": 1282,
+              "unmarked_called": 708,
+              "wrong": 3
+            },
+            "raw": {
+              "correct": 535,
+              "intrusion": 106,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 1966,
+              "unknown": 110,
+              "unmarked": 1282,
+              "unmarked_called": 1240,
+              "wrong": 16
+            },
+            "repeat": {
+              "correct": 521,
+              "intrusion": 81,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 1966,
+              "unknown": 110,
+              "unmarked": 1282,
+              "unmarked_called": 895,
+              "wrong": 1
+            },
+            "stable": {
+              "correct": 324,
+              "intrusion": 1,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 23,
+              "mixed_called": 11,
+              "total": 1966,
+              "unknown": 110,
+              "unmarked": 1282,
+              "unmarked_called": 489,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 504,
+              "intrusion": 56,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 1966,
+              "unknown": 110,
+              "unmarked": 1282,
+              "unmarked_called": 956,
+              "wrong": 14
+            },
+            "v7": {
+              "correct": 403,
+              "intrusion": 28,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 1966,
+              "unknown": 110,
+              "unmarked": 1282,
+              "unmarked_called": 759,
+              "wrong": 8
+            },
+            "v8": {
+              "correct": 280,
+              "intrusion": 26,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 1966,
+              "unknown": 110,
+              "unmarked": 1282,
+              "unmarked_called": 569,
+              "wrong": 4
+            },
+            "v9": {
+              "correct": 202,
+              "intrusion": 19,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 23,
+              "mixed_called": 7,
+              "total": 1966,
+              "unknown": 110,
+              "unmarked": 1282,
+              "unmarked_called": 275,
+              "wrong": 2
+            }
+          },
+          "trace": "8de30d2499ae2b5095c260953f486fe205b17c4384bb3c838ce409ef20ea90ef"
+        }
+      ],
+      "score": {
+        "both": {
+          "correct": 2392,
+          "intrusion": 44,
+          "invalid": 0,
+          "known": 3894,
+          "mixed": 171,
+          "mixed_called": 88,
+          "total": 16033,
+          "unknown": 769,
+          "unmarked": 11199,
+          "unmarked_called": 4417,
+          "wrong": 63
+        },
+        "near": {
+          "correct": 2514,
+          "intrusion": 64,
+          "invalid": 0,
+          "known": 3894,
+          "mixed": 171,
+          "mixed_called": 98,
+          "total": 16033,
+          "unknown": 769,
+          "unmarked": 11199,
+          "unmarked_called": 4712,
+          "wrong": 78
+        },
+        "raw": {
+          "correct": 3552,
+          "intrusion": 661,
+          "invalid": 0,
+          "known": 3894,
+          "mixed": 171,
+          "mixed_called": 165,
+          "total": 16033,
+          "unknown": 769,
+          "unmarked": 11199,
+          "unmarked_called": 10662,
+          "wrong": 301
+        },
+        "repeat": {
+          "correct": 3355,
+          "intrusion": 327,
+          "invalid": 0,
+          "known": 3894,
+          "mixed": 171,
+          "mixed_called": 134,
+          "total": 16033,
+          "unknown": 769,
+          "unmarked": 11199,
+          "unmarked_called": 7133,
+          "wrong": 99
+        },
+        "stable": {
+          "correct": 1970,
+          "intrusion": 1,
+          "invalid": 0,
+          "known": 3894,
+          "mixed": 171,
+          "mixed_called": 69,
+          "total": 16033,
+          "unknown": 769,
+          "unmarked": 11199,
+          "unmarked_called": 3183,
+          "wrong": 8
+        },
+        "v6": {
+          "correct": 3289,
+          "intrusion": 208,
+          "invalid": 0,
+          "known": 3894,
+          "mixed": 171,
+          "mixed_called": 131,
+          "total": 16033,
+          "unknown": 769,
+          "unmarked": 11199,
+          "unmarked_called": 7759,
+          "wrong": 167
+        },
+        "v7": {
+          "correct": 2753,
+          "intrusion": 115,
+          "invalid": 0,
+          "known": 3894,
+          "mixed": 171,
+          "mixed_called": 111,
+          "total": 16033,
+          "unknown": 769,
+          "unmarked": 11199,
+          "unmarked_called": 5784,
+          "wrong": 105
+        },
+        "v8": {
+          "correct": 2029,
+          "intrusion": 95,
+          "invalid": 0,
+          "known": 3894,
+          "mixed": 171,
+          "mixed_called": 84,
+          "total": 16033,
+          "unknown": 769,
+          "unmarked": 11199,
+          "unmarked_called": 3889,
+          "wrong": 59
+        },
+        "v9": {
+          "correct": 1322,
+          "intrusion": 70,
+          "invalid": 0,
+          "known": 3894,
+          "mixed": 171,
+          "mixed_called": 57,
+          "total": 16033,
+          "unknown": 769,
+          "unmarked": 11199,
+          "unmarked_called": 1601,
+          "wrong": 34
+        }
+      },
+      "teaching": [
+        [
+          1,
+          141,
+          1
+        ],
+        [
+          1,
+          156,
+          1
+        ],
+        [
+          1,
+          171,
+          1
+        ],
+        [
+          1,
+          186,
+          1
+        ],
+        [
+          1,
+          263,
+          2
+        ],
+        [
+          1,
+          278,
+          2
+        ],
+        [
+          1,
+          294,
+          2
+        ],
+        [
+          1,
+          309,
+          2
+        ],
+        [
+          1,
+          386,
+          3
+        ],
+        [
+          1,
+          401,
+          3
+        ],
+        [
+          1,
+          417,
+          3
+        ],
+        [
+          1,
+          432,
+          3
+        ],
+        [
+          1,
+          571,
+          4
+        ],
+        [
+          1,
+          586,
+          4
+        ],
+        [
+          1,
+          601,
+          4
+        ],
+        [
+          1,
+          616,
+          4
+        ],
+        [
+          1,
+          3151,
+          5
+        ],
+        [
+          1,
+          3166,
+          5
+        ],
+        [
+          1,
+          3182,
+          5
+        ],
+        [
+          1,
+          3197,
+          5
+        ],
+        [
+          1,
+          755,
+          6
+        ],
+        [
+          1,
+          770,
+          6
+        ],
+        [
+          1,
+          785,
+          6
+        ],
+        [
+          1,
+          800,
+          6
+        ],
+        [
+          1,
+          1529,
+          9
+        ],
+        [
+          1,
+          1544,
+          9
+        ],
+        [
+          1,
+          1560,
+          9
+        ],
+        [
+          1,
+          1575,
+          9
+        ],
+        [
+          1,
+          1769,
+          10
+        ],
+        [
+          1,
+          1784,
+          10
+        ],
+        [
+          1,
+          1799,
+          10
+        ],
+        [
+          1,
+          1814,
+          10
+        ],
+        [
+          1,
+          1984,
+          11
+        ],
+        [
+          1,
+          1999,
+          11
+        ],
+        [
+          1,
+          2014,
+          11
+        ],
+        [
+          1,
+          2029,
+          11
+        ],
+        [
+          1,
+          2271,
+          12
+        ],
+        [
+          1,
+          2276,
+          12
+        ],
+        [
+          1,
+          2281,
+          12
+        ],
+        [
+          1,
+          2286,
+          12
+        ],
+        [
+          2,
+          883,
+          1
+        ],
+        [
+          2,
+          898,
+          1
+        ],
+        [
+          2,
+          913,
+          1
+        ],
+        [
+          2,
+          928,
+          1
+        ],
+        [
+          2,
+          1006,
+          2
+        ],
+        [
+          2,
+          1021,
+          2
+        ],
+        [
+          2,
+          1036,
+          2
+        ],
+        [
+          2,
+          1051,
+          2
+        ],
+        [
+          2,
+          1129,
+          3
+        ],
+        [
+          2,
+          1144,
+          3
+        ],
+        [
+          2,
+          1159,
+          3
+        ],
+        [
+          2,
+          1174,
+          3
+        ],
+        [
+          2,
+          1257,
+          4
+        ],
+        [
+          2,
+          1272,
+          4
+        ],
+        [
+          2,
+          1287,
+          4
+        ],
+        [
+          2,
+          1302,
+          4
+        ],
+        [
+          2,
+          299,
+          5
+        ],
+        [
+          2,
+          314,
+          5
+        ],
+        [
+          2,
+          330,
+          5
+        ],
+        [
+          2,
+          345,
+          5
+        ],
+        [
+          2,
+          1436,
+          6
+        ],
+        [
+          2,
+          1452,
+          6
+        ],
+        [
+          2,
+          1467,
+          6
+        ],
+        [
+          2,
+          1483,
+          6
+        ],
+        [
+          2,
+          2480,
+          9
+        ],
+        [
+          2,
+          2495,
+          9
+        ],
+        [
+          2,
+          2511,
+          9
+        ],
+        [
+          2,
+          2526,
+          9
+        ],
+        [
+          2,
+          1851,
+          10
+        ],
+        [
+          2,
+          1866,
+          10
+        ],
+        [
+          2,
+          1881,
+          10
+        ],
+        [
+          2,
+          1896,
+          10
+        ],
+        [
+          2,
+          2081,
+          11
+        ],
+        [
+          2,
+          2096,
+          11
+        ],
+        [
+          2,
+          2112,
+          11
+        ],
+        [
+          2,
+          2127,
+          11
+        ],
+        [
+          2,
+          2260,
+          12
+        ],
+        [
+          2,
+          2265,
+          12
+        ],
+        [
+          2,
+          2270,
+          12
+        ],
+        [
+          2,
+          2275,
+          12
+        ],
+        [
+          3,
+          100,
+          1
+        ],
+        [
+          3,
+          115,
+          1
+        ],
+        [
+          3,
+          130,
+          1
+        ],
+        [
+          3,
+          145,
+          1
+        ],
+        [
+          3,
+          212,
+          2
+        ],
+        [
+          3,
+          227,
+          2
+        ],
+        [
+          3,
+          243,
+          2
+        ],
+        [
+          3,
+          258,
+          2
+        ],
+        [
+          3,
+          335,
+          3
+        ],
+        [
+          3,
+          350,
+          3
+        ],
+        [
+          3,
+          366,
+          3
+        ],
+        [
+          3,
+          381,
+          3
+        ],
+        [
+          3,
+          499,
+          4
+        ],
+        [
+          3,
+          514,
+          4
+        ],
+        [
+          3,
+          529,
+          4
+        ],
+        [
+          3,
+          544,
+          4
+        ],
+        [
+          3,
+          2358,
+          5
+        ],
+        [
+          3,
+          2373,
+          5
+        ],
+        [
+          3,
+          2388,
+          5
+        ],
+        [
+          3,
+          2403,
+          5
+        ],
+        [
+          3,
+          717,
+          6
+        ],
+        [
+          3,
+          733,
+          6
+        ],
+        [
+          3,
+          749,
+          6
+        ],
+        [
+          3,
+          765,
+          6
+        ],
+        [
+          3,
+          1113,
+          9
+        ],
+        [
+          3,
+          1128,
+          9
+        ],
+        [
+          3,
+          1144,
+          9
+        ],
+        [
+          3,
+          1159,
+          9
+        ],
+        [
+          3,
+          1287,
+          10
+        ],
+        [
+          3,
+          1302,
+          10
+        ],
+        [
+          3,
+          1318,
+          10
+        ],
+        [
+          3,
+          1333,
+          10
+        ],
+        [
+          3,
+          1462,
+          11
+        ],
+        [
+          3,
+          1477,
+          11
+        ],
+        [
+          3,
+          1492,
+          11
+        ],
+        [
+          3,
+          1507,
+          11
+        ],
+        [
+          3,
+          1723,
+          12
+        ],
+        [
+          3,
+          1728,
+          12
+        ],
+        [
+          3,
+          1732,
+          12
+        ],
+        [
+          3,
+          1737,
+          12
+        ]
+      ],
+      "trace": "47743675d7923c2c39d3c0bfa9b737361d6390fd75bcb4fcb993ddd6793d83d8"
+    },
+    "3": {
+      "people": [
+        {
+          "asked": 0,
+          "person": 4,
+          "revised": "3a0953c73d4aa4f3b346d3f3ae60a63a75e054acaf9dfcc9ff7857a247067b28",
+          "score": {
+            "both": {
+              "correct": 333,
+              "intrusion": 10,
+              "invalid": 0,
+              "known": 574,
+              "mixed": 24,
+              "mixed_called": 14,
+              "total": 2334,
+              "unknown": 120,
+              "unmarked": 1616,
+              "unmarked_called": 442,
+              "wrong": 1
+            },
+            "near": {
+              "correct": 405,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 574,
+              "mixed": 24,
+              "mixed_called": 16,
+              "total": 2334,
+              "unknown": 120,
+              "unmarked": 1616,
+              "unmarked_called": 471,
+              "wrong": 3
+            },
+            "raw": {
+              "correct": 518,
+              "intrusion": 120,
+              "invalid": 0,
+              "known": 574,
+              "mixed": 24,
+              "mixed_called": 24,
+              "total": 2334,
+              "unknown": 120,
+              "unmarked": 1616,
+              "unmarked_called": 1575,
+              "wrong": 55
+            },
+            "repeat": {
+              "correct": 469,
+              "intrusion": 114,
+              "invalid": 0,
+              "known": 574,
+              "mixed": 24,
+              "mixed_called": 23,
+              "total": 2334,
+              "unknown": 120,
+              "unmarked": 1616,
+              "unmarked_called": 951,
+              "wrong": 7
+            },
+            "stable": {
+              "correct": 260,
+              "intrusion": 2,
+              "invalid": 0,
+              "known": 574,
+              "mixed": 24,
+              "mixed_called": 13,
+              "total": 2334,
+              "unknown": 120,
+              "unmarked": 1616,
+              "unmarked_called": 243,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 407,
+              "intrusion": 95,
+              "invalid": 0,
+              "known": 574,
+              "mixed": 24,
+              "mixed_called": 17,
+              "total": 2334,
+              "unknown": 120,
+              "unmarked": 1616,
+              "unmarked_called": 1225,
+              "wrong": 29
+            },
+            "v7": {
+              "correct": 322,
+              "intrusion": 62,
+              "invalid": 0,
+              "known": 574,
+              "mixed": 24,
+              "mixed_called": 15,
+              "total": 2334,
+              "unknown": 120,
+              "unmarked": 1616,
+              "unmarked_called": 892,
+              "wrong": 9
+            },
+            "v8": {
+              "correct": 279,
+              "intrusion": 27,
+              "invalid": 0,
+              "known": 574,
+              "mixed": 24,
+              "mixed_called": 14,
+              "total": 2334,
+              "unknown": 120,
+              "unmarked": 1616,
+              "unmarked_called": 626,
+              "wrong": 3
+            },
+            "v9": {
+              "correct": 148,
+              "intrusion": 21,
+              "invalid": 0,
+              "known": 574,
+              "mixed": 24,
+              "mixed_called": 10,
+              "total": 2334,
+              "unknown": 120,
+              "unmarked": 1616,
+              "unmarked_called": 387,
+              "wrong": 2
+            }
+          },
+          "trace": "cd644576e9f306fc05dd8fd0e5e0676ba29eb1047ec46c8c9c0b6e415ba044ee"
+        },
+        {
+          "asked": 0,
+          "person": 5,
+          "revised": "3a0953c73d4aa4f3b346d3f3ae60a63a75e054acaf9dfcc9ff7857a247067b28",
+          "score": {
+            "both": {
+              "correct": 308,
+              "intrusion": 3,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2396,
+              "unknown": 120,
+              "unmarked": 1704,
+              "unmarked_called": 1001,
+              "wrong": 10
+            },
+            "near": {
+              "correct": 315,
+              "intrusion": 7,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2396,
+              "unknown": 120,
+              "unmarked": 1704,
+              "unmarked_called": 1039,
+              "wrong": 10
+            },
+            "raw": {
+              "correct": 500,
+              "intrusion": 119,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 2396,
+              "unknown": 120,
+              "unmarked": 1704,
+              "unmarked_called": 1688,
+              "wrong": 46
+            },
+            "repeat": {
+              "correct": 463,
+              "intrusion": 104,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 21,
+              "total": 2396,
+              "unknown": 120,
+              "unmarked": 1704,
+              "unmarked_called": 1293,
+              "wrong": 10
+            },
+            "stable": {
+              "correct": 252,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 10,
+              "total": 2396,
+              "unknown": 120,
+              "unmarked": 1704,
+              "unmarked_called": 818,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 473,
+              "intrusion": 56,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 2396,
+              "unknown": 120,
+              "unmarked": 1704,
+              "unmarked_called": 1490,
+              "wrong": 39
+            },
+            "v7": {
+              "correct": 370,
+              "intrusion": 48,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 2396,
+              "unknown": 120,
+              "unmarked": 1704,
+              "unmarked_called": 1283,
+              "wrong": 34
+            },
+            "v8": {
+              "correct": 279,
+              "intrusion": 38,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 10,
+              "total": 2396,
+              "unknown": 120,
+              "unmarked": 1704,
+              "unmarked_called": 1077,
+              "wrong": 27
+            },
+            "v9": {
+              "correct": 184,
+              "intrusion": 37,
+              "invalid": 0,
+              "known": 549,
+              "mixed": 23,
+              "mixed_called": 10,
+              "total": 2396,
+              "unknown": 120,
+              "unmarked": 1704,
+              "unmarked_called": 899,
+              "wrong": 20
+            }
+          },
+          "trace": "bcdaa7dae712a638410bed8e627f5d2bfc091a85024693a387d0707968f74391"
+        },
+        {
+          "asked": 0,
+          "person": 6,
+          "revised": "3a0953c73d4aa4f3b346d3f3ae60a63a75e054acaf9dfcc9ff7857a247067b28",
+          "score": {
+            "both": {
+              "correct": 328,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 513,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 1966,
+              "unknown": 122,
+              "unmarked": 1308,
+              "unmarked_called": 427,
+              "wrong": 11
+            },
+            "near": {
+              "correct": 329,
+              "intrusion": 5,
+              "invalid": 0,
+              "known": 513,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 1966,
+              "unknown": 122,
+              "unmarked": 1308,
+              "unmarked_called": 452,
+              "wrong": 11
+            },
+            "raw": {
+              "correct": 406,
+              "intrusion": 122,
+              "invalid": 0,
+              "known": 513,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 1966,
+              "unknown": 122,
+              "unmarked": 1308,
+              "unmarked_called": 1262,
+              "wrong": 96
+            },
+            "repeat": {
+              "correct": 369,
+              "intrusion": 110,
+              "invalid": 0,
+              "known": 513,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 1966,
+              "unknown": 122,
+              "unmarked": 1308,
+              "unmarked_called": 789,
+              "wrong": 47
+            },
+            "stable": {
+              "correct": 256,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 513,
+              "mixed": 23,
+              "mixed_called": 9,
+              "total": 1966,
+              "unknown": 122,
+              "unmarked": 1308,
+              "unmarked_called": 259,
+              "wrong": 1
+            },
+            "v6": {
+              "correct": 392,
+              "intrusion": 106,
+              "invalid": 0,
+              "known": 513,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 1966,
+              "unknown": 122,
+              "unmarked": 1308,
+              "unmarked_called": 987,
+              "wrong": 36
+            },
+            "v7": {
+              "correct": 354,
+              "intrusion": 76,
+              "invalid": 0,
+              "known": 513,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 1966,
+              "unknown": 122,
+              "unmarked": 1308,
+              "unmarked_called": 771,
+              "wrong": 29
+            },
+            "v8": {
+              "correct": 278,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 513,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 1966,
+              "unknown": 122,
+              "unmarked": 1308,
+              "unmarked_called": 506,
+              "wrong": 23
+            },
+            "v9": {
+              "correct": 162,
+              "intrusion": 9,
+              "invalid": 0,
+              "known": 513,
+              "mixed": 23,
+              "mixed_called": 11,
+              "total": 1966,
+              "unknown": 122,
+              "unmarked": 1308,
+              "unmarked_called": 342,
+              "wrong": 12
+            }
+          },
+          "trace": "050a1b3f9253d3cedd43bbd2cb1f9d062f38f3517e9b40e25674b541a0dd7557"
+        },
+        {
+          "asked": 0,
+          "person": 7,
+          "revised": "3a0953c73d4aa4f3b346d3f3ae60a63a75e054acaf9dfcc9ff7857a247067b28",
+          "score": {
+            "both": {
+              "correct": 264,
+              "intrusion": 14,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 30,
+              "mixed_called": 18,
+              "total": 2088,
+              "unknown": 121,
+              "unmarked": 1386,
+              "unmarked_called": 582,
+              "wrong": 21
+            },
+            "near": {
+              "correct": 269,
+              "intrusion": 14,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 30,
+              "mixed_called": 19,
+              "total": 2088,
+              "unknown": 121,
+              "unmarked": 1386,
+              "unmarked_called": 625,
+              "wrong": 24
+            },
+            "raw": {
+              "correct": 435,
+              "intrusion": 121,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 30,
+              "mixed_called": 29,
+              "total": 2088,
+              "unknown": 121,
+              "unmarked": 1386,
+              "unmarked_called": 1353,
+              "wrong": 111
+            },
+            "repeat": {
+              "correct": 380,
+              "intrusion": 121,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 30,
+              "mixed_called": 24,
+              "total": 2088,
+              "unknown": 121,
+              "unmarked": 1386,
+              "unmarked_called": 844,
+              "wrong": 57
+            },
+            "stable": {
+              "correct": 208,
+              "intrusion": 6,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 30,
+              "mixed_called": 13,
+              "total": 2088,
+              "unknown": 121,
+              "unmarked": 1386,
+              "unmarked_called": 401,
+              "wrong": 3
+            },
+            "v6": {
+              "correct": 304,
+              "intrusion": 118,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 30,
+              "mixed_called": 25,
+              "total": 2088,
+              "unknown": 121,
+              "unmarked": 1386,
+              "unmarked_called": 1018,
+              "wrong": 76
+            },
+            "v7": {
+              "correct": 259,
+              "intrusion": 97,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 30,
+              "mixed_called": 21,
+              "total": 2088,
+              "unknown": 121,
+              "unmarked": 1386,
+              "unmarked_called": 754,
+              "wrong": 55
+            },
+            "v8": {
+              "correct": 188,
+              "intrusion": 36,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 30,
+              "mixed_called": 13,
+              "total": 2088,
+              "unknown": 121,
+              "unmarked": 1386,
+              "unmarked_called": 458,
+              "wrong": 16
+            },
+            "v9": {
+              "correct": 120,
+              "intrusion": 23,
+              "invalid": 0,
+              "known": 551,
+              "mixed": 30,
+              "mixed_called": 7,
+              "total": 2088,
+              "unknown": 121,
+              "unmarked": 1386,
+              "unmarked_called": 309,
+              "wrong": 4
+            }
+          },
+          "trace": "f2d2bb9783860deb047886f52f996710828fad77d35338c88ccc9c1bf8b5837e"
+        },
+        {
+          "asked": 0,
+          "person": 8,
+          "revised": "3a0953c73d4aa4f3b346d3f3ae60a63a75e054acaf9dfcc9ff7857a247067b28",
+          "score": {
+            "both": {
+              "correct": 308,
+              "intrusion": 2,
+              "invalid": 0,
+              "known": 534,
+              "mixed": 25,
+              "mixed_called": 13,
+              "total": 2580,
+              "unknown": 120,
+              "unmarked": 1901,
+              "unmarked_called": 514,
+              "wrong": 22
+            },
+            "near": {
+              "correct": 341,
+              "intrusion": 9,
+              "invalid": 0,
+              "known": 534,
+              "mixed": 25,
+              "mixed_called": 15,
+              "total": 2580,
+              "unknown": 120,
+              "unmarked": 1901,
+              "unmarked_called": 619,
+              "wrong": 22
+            },
+            "raw": {
+              "correct": 484,
+              "intrusion": 105,
+              "invalid": 0,
+              "known": 534,
+              "mixed": 25,
+              "mixed_called": 25,
+              "total": 2580,
+              "unknown": 120,
+              "unmarked": 1901,
+              "unmarked_called": 1828,
+              "wrong": 47
+            },
+            "repeat": {
+              "correct": 447,
+              "intrusion": 88,
+              "invalid": 0,
+              "known": 534,
+              "mixed": 25,
+              "mixed_called": 20,
+              "total": 2580,
+              "unknown": 120,
+              "unmarked": 1901,
+              "unmarked_called": 1187,
+              "wrong": 10
+            },
+            "stable": {
+              "correct": 255,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 534,
+              "mixed": 25,
+              "mixed_called": 10,
+              "total": 2580,
+              "unknown": 120,
+              "unmarked": 1901,
+              "unmarked_called": 324,
+              "wrong": 4
+            },
+            "v6": {
+              "correct": 397,
+              "intrusion": 70,
+              "invalid": 0,
+              "known": 534,
+              "mixed": 25,
+              "mixed_called": 17,
+              "total": 2580,
+              "unknown": 120,
+              "unmarked": 1901,
+              "unmarked_called": 1311,
+              "wrong": 34
+            },
+            "v7": {
+              "correct": 329,
+              "intrusion": 61,
+              "invalid": 0,
+              "known": 534,
+              "mixed": 25,
+              "mixed_called": 16,
+              "total": 2580,
+              "unknown": 120,
+              "unmarked": 1901,
+              "unmarked_called": 1000,
+              "wrong": 26
+            },
+            "v8": {
+              "correct": 273,
+              "intrusion": 59,
+              "invalid": 0,
+              "known": 534,
+              "mixed": 25,
+              "mixed_called": 13,
+              "total": 2580,
+              "unknown": 120,
+              "unmarked": 1901,
+              "unmarked_called": 728,
+              "wrong": 17
+            },
+            "v9": {
+              "correct": 154,
+              "intrusion": 56,
+              "invalid": 0,
+              "known": 534,
+              "mixed": 25,
+              "mixed_called": 8,
+              "total": 2580,
+              "unknown": 120,
+              "unmarked": 1901,
+              "unmarked_called": 505,
+              "wrong": 10
+            }
+          },
+          "trace": "d05c40180d1ad68ca67a04a85fdef7937492b691c217a872a519c4de23dbae25"
+        },
+        {
+          "asked": 0,
+          "person": 9,
+          "revised": "3a0953c73d4aa4f3b346d3f3ae60a63a75e054acaf9dfcc9ff7857a247067b28",
+          "score": {
+            "both": {
+              "correct": 409,
+              "intrusion": 3,
+              "invalid": 0,
+              "known": 557,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 2703,
+              "unknown": 121,
+              "unmarked": 2002,
+              "unmarked_called": 903,
+              "wrong": 0
+            },
+            "near": {
+              "correct": 419,
+              "intrusion": 3,
+              "invalid": 0,
+              "known": 557,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 2703,
+              "unknown": 121,
+              "unmarked": 2002,
+              "unmarked_called": 976,
+              "wrong": 0
+            },
+            "raw": {
+              "correct": 451,
+              "intrusion": 121,
+              "invalid": 0,
+              "known": 557,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 2703,
+              "unknown": 121,
+              "unmarked": 2002,
+              "unmarked_called": 1960,
+              "wrong": 95
+            },
+            "repeat": {
+              "correct": 410,
+              "intrusion": 106,
+              "invalid": 0,
+              "known": 557,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 2703,
+              "unknown": 121,
+              "unmarked": 2002,
+              "unmarked_called": 1430,
+              "wrong": 45
+            },
+            "stable": {
+              "correct": 353,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 557,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2703,
+              "unknown": 121,
+              "unmarked": 2002,
+              "unmarked_called": 624,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 432,
+              "intrusion": 62,
+              "invalid": 0,
+              "known": 557,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 2703,
+              "unknown": 121,
+              "unmarked": 2002,
+              "unmarked_called": 1564,
+              "wrong": 37
+            },
+            "v7": {
+              "correct": 387,
+              "intrusion": 59,
+              "invalid": 0,
+              "known": 557,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 2703,
+              "unknown": 121,
+              "unmarked": 2002,
+              "unmarked_called": 1265,
+              "wrong": 24
+            },
+            "v8": {
+              "correct": 308,
+              "intrusion": 53,
+              "invalid": 0,
+              "known": 557,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2703,
+              "unknown": 121,
+              "unmarked": 2002,
+              "unmarked_called": 919,
+              "wrong": 23
+            },
+            "v9": {
+              "correct": 204,
+              "intrusion": 52,
+              "invalid": 0,
+              "known": 557,
+              "mixed": 23,
+              "mixed_called": 11,
+              "total": 2703,
+              "unknown": 121,
+              "unmarked": 2002,
+              "unmarked_called": 640,
+              "wrong": 13
+            }
+          },
+          "trace": "e27a5395d6c566654b894d2a82d5605b66000d56cda1b96bb8586e2a924dd17c"
+        },
+        {
+          "asked": 0,
+          "person": 10,
+          "revised": "3a0953c73d4aa4f3b346d3f3ae60a63a75e054acaf9dfcc9ff7857a247067b28",
+          "score": {
+            "both": {
+              "correct": 334,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 541,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 1966,
+              "unknown": 120,
+              "unmarked": 1282,
+              "unmarked_called": 677,
+              "wrong": 8
+            },
+            "near": {
+              "correct": 350,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 541,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 1966,
+              "unknown": 120,
+              "unmarked": 1282,
+              "unmarked_called": 712,
+              "wrong": 9
+            },
+            "raw": {
+              "correct": 464,
+              "intrusion": 120,
+              "invalid": 0,
+              "known": 541,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 1966,
+              "unknown": 120,
+              "unmarked": 1282,
+              "unmarked_called": 1261,
+              "wrong": 76
+            },
+            "repeat": {
+              "correct": 420,
+              "intrusion": 120,
+              "invalid": 0,
+              "known": 541,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 1966,
+              "unknown": 120,
+              "unmarked": 1282,
+              "unmarked_called": 931,
+              "wrong": 29
+            },
+            "stable": {
+              "correct": 253,
+              "intrusion": 1,
+              "invalid": 0,
+              "known": 541,
+              "mixed": 23,
+              "mixed_called": 10,
+              "total": 1966,
+              "unknown": 120,
+              "unmarked": 1282,
+              "unmarked_called": 575,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 440,
+              "intrusion": 118,
+              "invalid": 0,
+              "known": 541,
+              "mixed": 23,
+              "mixed_called": 21,
+              "total": 1966,
+              "unknown": 120,
+              "unmarked": 1282,
+              "unmarked_called": 1065,
+              "wrong": 53
+            },
+            "v7": {
+              "correct": 388,
+              "intrusion": 88,
+              "invalid": 0,
+              "known": 541,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 1966,
+              "unknown": 120,
+              "unmarked": 1282,
+              "unmarked_called": 908,
+              "wrong": 39
+            },
+            "v8": {
+              "correct": 294,
+              "intrusion": 23,
+              "invalid": 0,
+              "known": 541,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 1966,
+              "unknown": 120,
+              "unmarked": 1282,
+              "unmarked_called": 656,
+              "wrong": 26
+            },
+            "v9": {
+              "correct": 180,
+              "intrusion": 11,
+              "invalid": 0,
+              "known": 541,
+              "mixed": 23,
+              "mixed_called": 6,
+              "total": 1966,
+              "unknown": 120,
+              "unmarked": 1282,
+              "unmarked_called": 494,
+              "wrong": 17
+            }
+          },
+          "trace": "086a4a8187d7f786440726f10f58a7542dd66240f39f772416b99c64a0319dd5"
+        }
+      ],
+      "score": {
+        "both": {
+          "correct": 2284,
+          "intrusion": 43,
+          "invalid": 0,
+          "known": 3819,
+          "mixed": 171,
+          "mixed_called": 98,
+          "total": 16033,
+          "unknown": 844,
+          "unmarked": 11199,
+          "unmarked_called": 4546,
+          "wrong": 73
+        },
+        "near": {
+          "correct": 2428,
+          "intrusion": 60,
+          "invalid": 0,
+          "known": 3819,
+          "mixed": 171,
+          "mixed_called": 104,
+          "total": 16033,
+          "unknown": 844,
+          "unmarked": 11199,
+          "unmarked_called": 4894,
+          "wrong": 79
+        },
+        "raw": {
+          "correct": 3258,
+          "intrusion": 828,
+          "invalid": 0,
+          "known": 3819,
+          "mixed": 171,
+          "mixed_called": 170,
+          "total": 16033,
+          "unknown": 844,
+          "unmarked": 11199,
+          "unmarked_called": 10927,
+          "wrong": 526
+        },
+        "repeat": {
+          "correct": 2958,
+          "intrusion": 763,
+          "invalid": 0,
+          "known": 3819,
+          "mixed": 171,
+          "mixed_called": 142,
+          "total": 16033,
+          "unknown": 844,
+          "unmarked": 11199,
+          "unmarked_called": 7425,
+          "wrong": 205
+        },
+        "stable": {
+          "correct": 1837,
+          "intrusion": 9,
+          "invalid": 0,
+          "known": 3819,
+          "mixed": 171,
+          "mixed_called": 77,
+          "total": 16033,
+          "unknown": 844,
+          "unmarked": 11199,
+          "unmarked_called": 3244,
+          "wrong": 8
+        },
+        "v6": {
+          "correct": 2845,
+          "intrusion": 625,
+          "invalid": 0,
+          "known": 3819,
+          "mixed": 171,
+          "mixed_called": 137,
+          "total": 16033,
+          "unknown": 844,
+          "unmarked": 11199,
+          "unmarked_called": 8660,
+          "wrong": 304
+        },
+        "v7": {
+          "correct": 2409,
+          "intrusion": 491,
+          "invalid": 0,
+          "known": 3819,
+          "mixed": 171,
+          "mixed_called": 123,
+          "total": 16033,
+          "unknown": 844,
+          "unmarked": 11199,
+          "unmarked_called": 6873,
+          "wrong": 216
+        },
+        "v8": {
+          "correct": 1899,
+          "intrusion": 247,
+          "invalid": 0,
+          "known": 3819,
+          "mixed": 171,
+          "mixed_called": 93,
+          "total": 16033,
+          "unknown": 844,
+          "unmarked": 11199,
+          "unmarked_called": 4970,
+          "wrong": 135
+        },
+        "v9": {
+          "correct": 1152,
+          "intrusion": 209,
+          "invalid": 0,
+          "known": 3819,
+          "mixed": 171,
+          "mixed_called": 63,
+          "total": 16033,
+          "unknown": 844,
+          "unmarked": 11199,
+          "unmarked_called": 3576,
+          "wrong": 78
+        }
+      },
+      "teaching": [
+        [
+          1,
+          141,
+          1
+        ],
+        [
+          1,
+          156,
+          1
+        ],
+        [
+          1,
+          171,
+          1
+        ],
+        [
+          1,
+          186,
+          1
+        ],
+        [
+          1,
+          263,
+          2
+        ],
+        [
+          1,
+          278,
+          2
+        ],
+        [
+          1,
+          294,
+          2
+        ],
+        [
+          1,
+          309,
+          2
+        ],
+        [
+          1,
+          386,
+          3
+        ],
+        [
+          1,
+          401,
+          3
+        ],
+        [
+          1,
+          417,
+          3
+        ],
+        [
+          1,
+          432,
+          3
+        ],
+        [
+          1,
+          571,
+          4
+        ],
+        [
+          1,
+          586,
+          4
+        ],
+        [
+          1,
+          601,
+          4
+        ],
+        [
+          1,
+          616,
+          4
+        ],
+        [
+          1,
+          3151,
+          5
+        ],
+        [
+          1,
+          3166,
+          5
+        ],
+        [
+          1,
+          3182,
+          5
+        ],
+        [
+          1,
+          3197,
+          5
+        ],
+        [
+          1,
+          755,
+          6
+        ],
+        [
+          1,
+          770,
+          6
+        ],
+        [
+          1,
+          785,
+          6
+        ],
+        [
+          1,
+          800,
+          6
+        ],
+        [
+          1,
+          1062,
+          7
+        ],
+        [
+          1,
+          1077,
+          7
+        ],
+        [
+          1,
+          1093,
+          7
+        ],
+        [
+          1,
+          1108,
+          7
+        ],
+        [
+          1,
+          1237,
+          8
+        ],
+        [
+          1,
+          1254,
+          8
+        ],
+        [
+          1,
+          1270,
+          8
+        ],
+        [
+          1,
+          1287,
+          8
+        ],
+        [
+          1,
+          1984,
+          11
+        ],
+        [
+          1,
+          1999,
+          11
+        ],
+        [
+          1,
+          2014,
+          11
+        ],
+        [
+          1,
+          2029,
+          11
+        ],
+        [
+          1,
+          2271,
+          12
+        ],
+        [
+          1,
+          2276,
+          12
+        ],
+        [
+          1,
+          2281,
+          12
+        ],
+        [
+          1,
+          2286,
+          12
+        ],
+        [
+          2,
+          883,
+          1
+        ],
+        [
+          2,
+          898,
+          1
+        ],
+        [
+          2,
+          913,
+          1
+        ],
+        [
+          2,
+          928,
+          1
+        ],
+        [
+          2,
+          1006,
+          2
+        ],
+        [
+          2,
+          1021,
+          2
+        ],
+        [
+          2,
+          1036,
+          2
+        ],
+        [
+          2,
+          1051,
+          2
+        ],
+        [
+          2,
+          1129,
+          3
+        ],
+        [
+          2,
+          1144,
+          3
+        ],
+        [
+          2,
+          1159,
+          3
+        ],
+        [
+          2,
+          1174,
+          3
+        ],
+        [
+          2,
+          1257,
+          4
+        ],
+        [
+          2,
+          1272,
+          4
+        ],
+        [
+          2,
+          1287,
+          4
+        ],
+        [
+          2,
+          1302,
+          4
+        ],
+        [
+          2,
+          299,
+          5
+        ],
+        [
+          2,
+          314,
+          5
+        ],
+        [
+          2,
+          330,
+          5
+        ],
+        [
+          2,
+          345,
+          5
+        ],
+        [
+          2,
+          1436,
+          6
+        ],
+        [
+          2,
+          1452,
+          6
+        ],
+        [
+          2,
+          1467,
+          6
+        ],
+        [
+          2,
+          1483,
+          6
+        ],
+        [
+          2,
+          1580,
+          7
+        ],
+        [
+          2,
+          1596,
+          7
+        ],
+        [
+          2,
+          1613,
+          7
+        ],
+        [
+          2,
+          1629,
+          7
+        ],
+        [
+          2,
+          1688,
+          8
+        ],
+        [
+          2,
+          1705,
+          8
+        ],
+        [
+          2,
+          1721,
+          8
+        ],
+        [
+          2,
+          1738,
+          8
+        ],
+        [
+          2,
+          2081,
+          11
+        ],
+        [
+          2,
+          2096,
+          11
+        ],
+        [
+          2,
+          2112,
+          11
+        ],
+        [
+          2,
+          2127,
+          11
+        ],
+        [
+          2,
+          2260,
+          12
+        ],
+        [
+          2,
+          2265,
+          12
+        ],
+        [
+          2,
+          2270,
+          12
+        ],
+        [
+          2,
+          2275,
+          12
+        ],
+        [
+          3,
+          100,
+          1
+        ],
+        [
+          3,
+          115,
+          1
+        ],
+        [
+          3,
+          130,
+          1
+        ],
+        [
+          3,
+          145,
+          1
+        ],
+        [
+          3,
+          212,
+          2
+        ],
+        [
+          3,
+          227,
+          2
+        ],
+        [
+          3,
+          243,
+          2
+        ],
+        [
+          3,
+          258,
+          2
+        ],
+        [
+          3,
+          335,
+          3
+        ],
+        [
+          3,
+          350,
+          3
+        ],
+        [
+          3,
+          366,
+          3
+        ],
+        [
+          3,
+          381,
+          3
+        ],
+        [
+          3,
+          499,
+          4
+        ],
+        [
+          3,
+          514,
+          4
+        ],
+        [
+          3,
+          529,
+          4
+        ],
+        [
+          3,
+          544,
+          4
+        ],
+        [
+          3,
+          2358,
+          5
+        ],
+        [
+          3,
+          2373,
+          5
+        ],
+        [
+          3,
+          2388,
+          5
+        ],
+        [
+          3,
+          2403,
+          5
+        ],
+        [
+          3,
+          717,
+          6
+        ],
+        [
+          3,
+          733,
+          6
+        ],
+        [
+          3,
+          749,
+          6
+        ],
+        [
+          3,
+          765,
+          6
+        ],
+        [
+          3,
+          838,
+          7
+        ],
+        [
+          3,
+          855,
+          7
+        ],
+        [
+          3,
+          871,
+          7
+        ],
+        [
+          3,
+          888,
+          7
+        ],
+        [
+          3,
+          933,
+          8
+        ],
+        [
+          3,
+          949,
+          8
+        ],
+        [
+          3,
+          965,
+          8
+        ],
+        [
+          3,
+          981,
+          8
+        ],
+        [
+          3,
+          1462,
+          11
+        ],
+        [
+          3,
+          1477,
+          11
+        ],
+        [
+          3,
+          1492,
+          11
+        ],
+        [
+          3,
+          1507,
+          11
+        ],
+        [
+          3,
+          1723,
+          12
+        ],
+        [
+          3,
+          1728,
+          12
+        ],
+        [
+          3,
+          1732,
+          12
+        ],
+        [
+          3,
+          1737,
+          12
+        ]
+      ],
+      "trace": "17b94f3a665a73feb7d790bcf8ae5e06662711eb841b0faa95f7624c79026e47"
+    },
+    "4": {
+      "people": [
+        {
+          "asked": 0,
+          "person": 4,
+          "revised": "0243fa8e6324be7c475ebb168fb6f4580af5f88a25cf959f4968829fb0c843c0",
+          "score": {
+            "both": {
+              "correct": 429,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 614,
+              "mixed": 24,
+              "mixed_called": 19,
+              "total": 2334,
+              "unknown": 80,
+              "unmarked": 1616,
+              "unmarked_called": 506,
+              "wrong": 1
+            },
+            "near": {
+              "correct": 506,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 614,
+              "mixed": 24,
+              "mixed_called": 21,
+              "total": 2334,
+              "unknown": 80,
+              "unmarked": 1616,
+              "unmarked_called": 566,
+              "wrong": 1
+            },
+            "raw": {
+              "correct": 574,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 614,
+              "mixed": 24,
+              "mixed_called": 24,
+              "total": 2334,
+              "unknown": 80,
+              "unmarked": 1616,
+              "unmarked_called": 1570,
+              "wrong": 39
+            },
+            "repeat": {
+              "correct": 539,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 614,
+              "mixed": 24,
+              "mixed_called": 24,
+              "total": 2334,
+              "unknown": 80,
+              "unmarked": 1616,
+              "unmarked_called": 921,
+              "wrong": 5
+            },
+            "stable": {
+              "correct": 357,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 614,
+              "mixed": 24,
+              "mixed_called": 19,
+              "total": 2334,
+              "unknown": 80,
+              "unmarked": 1616,
+              "unmarked_called": 300,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 468,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 614,
+              "mixed": 24,
+              "mixed_called": 19,
+              "total": 2334,
+              "unknown": 80,
+              "unmarked": 1616,
+              "unmarked_called": 1151,
+              "wrong": 22
+            },
+            "v7": {
+              "correct": 390,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 614,
+              "mixed": 24,
+              "mixed_called": 18,
+              "total": 2334,
+              "unknown": 80,
+              "unmarked": 1616,
+              "unmarked_called": 847,
+              "wrong": 7
+            },
+            "v8": {
+              "correct": 333,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 614,
+              "mixed": 24,
+              "mixed_called": 16,
+              "total": 2334,
+              "unknown": 80,
+              "unmarked": 1616,
+              "unmarked_called": 562,
+              "wrong": 3
+            },
+            "v9": {
+              "correct": 229,
+              "intrusion": 75,
+              "invalid": 0,
+              "known": 614,
+              "mixed": 24,
+              "mixed_called": 13,
+              "total": 2334,
+              "unknown": 80,
+              "unmarked": 1616,
+              "unmarked_called": 325,
+              "wrong": 2
+            }
+          },
+          "trace": "7a034b1b06624a5a79beb7311e05d35b2dd50809fc2f3d9448a112b94fd065e9"
+        },
+        {
+          "asked": 0,
+          "person": 5,
+          "revised": "0243fa8e6324be7c475ebb168fb6f4580af5f88a25cf959f4968829fb0c843c0",
+          "score": {
+            "both": {
+              "correct": 398,
+              "intrusion": 75,
+              "invalid": 0,
+              "known": 589,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 2396,
+              "unknown": 80,
+              "unmarked": 1704,
+              "unmarked_called": 1044,
+              "wrong": 10
+            },
+            "near": {
+              "correct": 407,
+              "intrusion": 75,
+              "invalid": 0,
+              "known": 589,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 2396,
+              "unknown": 80,
+              "unmarked": 1704,
+              "unmarked_called": 1082,
+              "wrong": 10
+            },
+            "raw": {
+              "correct": 535,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 589,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 2396,
+              "unknown": 80,
+              "unmarked": 1704,
+              "unmarked_called": 1686,
+              "wrong": 51
+            },
+            "repeat": {
+              "correct": 491,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 589,
+              "mixed": 23,
+              "mixed_called": 22,
+              "total": 2396,
+              "unknown": 80,
+              "unmarked": 1704,
+              "unmarked_called": 1294,
+              "wrong": 10
+            },
+            "stable": {
+              "correct": 338,
+              "intrusion": 72,
+              "invalid": 0,
+              "known": 589,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 2396,
+              "unknown": 80,
+              "unmarked": 1704,
+              "unmarked_called": 880,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 513,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 589,
+              "mixed": 23,
+              "mixed_called": 22,
+              "total": 2396,
+              "unknown": 80,
+              "unmarked": 1704,
+              "unmarked_called": 1486,
+              "wrong": 44
+            },
+            "v7": {
+              "correct": 408,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 589,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 2396,
+              "unknown": 80,
+              "unmarked": 1704,
+              "unmarked_called": 1297,
+              "wrong": 30
+            },
+            "v8": {
+              "correct": 304,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 589,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 2396,
+              "unknown": 80,
+              "unmarked": 1704,
+              "unmarked_called": 1081,
+              "wrong": 23
+            },
+            "v9": {
+              "correct": 207,
+              "intrusion": 68,
+              "invalid": 0,
+              "known": 589,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2396,
+              "unknown": 80,
+              "unmarked": 1704,
+              "unmarked_called": 939,
+              "wrong": 18
+            }
+          },
+          "trace": "485db6b1296076bb78e2b85f37d8e877d119a246d1308beb91aba2c953679a60"
+        },
+        {
+          "asked": 0,
+          "person": 6,
+          "revised": "0243fa8e6324be7c475ebb168fb6f4580af5f88a25cf959f4968829fb0c843c0",
+          "score": {
+            "both": {
+              "correct": 398,
+              "intrusion": 64,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1308,
+              "unmarked_called": 468,
+              "wrong": 10
+            },
+            "near": {
+              "correct": 399,
+              "intrusion": 64,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1308,
+              "unmarked_called": 492,
+              "wrong": 11
+            },
+            "raw": {
+              "correct": 452,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1308,
+              "unmarked_called": 1262,
+              "wrong": 93
+            },
+            "repeat": {
+              "correct": 416,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1308,
+              "unmarked_called": 770,
+              "wrong": 46
+            },
+            "stable": {
+              "correct": 343,
+              "intrusion": 54,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1308,
+              "unmarked_called": 289,
+              "wrong": 1
+            },
+            "v6": {
+              "correct": 441,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1308,
+              "unmarked_called": 947,
+              "wrong": 35
+            },
+            "v7": {
+              "correct": 407,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1308,
+              "unmarked_called": 717,
+              "wrong": 27
+            },
+            "v8": {
+              "correct": 326,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1308,
+              "unmarked_called": 446,
+              "wrong": 20
+            },
+            "v9": {
+              "correct": 217,
+              "intrusion": 62,
+              "invalid": 0,
+              "known": 555,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1308,
+              "unmarked_called": 308,
+              "wrong": 16
+            }
+          },
+          "trace": "1029bc37525e69cd3547f8bd031da67c1b6a6adf08f5ad8f86c4e4c7ca7ec82d"
+        },
+        {
+          "asked": 0,
+          "person": 7,
+          "revised": "0243fa8e6324be7c475ebb168fb6f4580af5f88a25cf959f4968829fb0c843c0",
+          "score": {
+            "both": {
+              "correct": 346,
+              "intrusion": 79,
+              "invalid": 0,
+              "known": 592,
+              "mixed": 30,
+              "mixed_called": 19,
+              "total": 2088,
+              "unknown": 80,
+              "unmarked": 1386,
+              "unmarked_called": 623,
+              "wrong": 11
+            },
+            "near": {
+              "correct": 364,
+              "intrusion": 79,
+              "invalid": 0,
+              "known": 592,
+              "mixed": 30,
+              "mixed_called": 20,
+              "total": 2088,
+              "unknown": 80,
+              "unmarked": 1386,
+              "unmarked_called": 668,
+              "wrong": 12
+            },
+            "raw": {
+              "correct": 528,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 592,
+              "mixed": 30,
+              "mixed_called": 29,
+              "total": 2088,
+              "unknown": 80,
+              "unmarked": 1386,
+              "unmarked_called": 1343,
+              "wrong": 58
+            },
+            "repeat": {
+              "correct": 476,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 592,
+              "mixed": 30,
+              "mixed_called": 24,
+              "total": 2088,
+              "unknown": 80,
+              "unmarked": 1386,
+              "unmarked_called": 810,
+              "wrong": 9
+            },
+            "stable": {
+              "correct": 277,
+              "intrusion": 78,
+              "invalid": 0,
+              "known": 592,
+              "mixed": 30,
+              "mixed_called": 16,
+              "total": 2088,
+              "unknown": 80,
+              "unmarked": 1386,
+              "unmarked_called": 448,
+              "wrong": 3
+            },
+            "v6": {
+              "correct": 379,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 592,
+              "mixed": 30,
+              "mixed_called": 24,
+              "total": 2088,
+              "unknown": 80,
+              "unmarked": 1386,
+              "unmarked_called": 957,
+              "wrong": 37
+            },
+            "v7": {
+              "correct": 305,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 592,
+              "mixed": 30,
+              "mixed_called": 21,
+              "total": 2088,
+              "unknown": 80,
+              "unmarked": 1386,
+              "unmarked_called": 716,
+              "wrong": 23
+            },
+            "v8": {
+              "correct": 219,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 592,
+              "mixed": 30,
+              "mixed_called": 17,
+              "total": 2088,
+              "unknown": 80,
+              "unmarked": 1386,
+              "unmarked_called": 440,
+              "wrong": 13
+            },
+            "v9": {
+              "correct": 181,
+              "intrusion": 66,
+              "invalid": 0,
+              "known": 592,
+              "mixed": 30,
+              "mixed_called": 8,
+              "total": 2088,
+              "unknown": 80,
+              "unmarked": 1386,
+              "unmarked_called": 322,
+              "wrong": 4
+            }
+          },
+          "trace": "ba45d4f1e992056fc8a228e8821fe817cd6be795c8ec54bcded8f04de4ffe4f8"
+        },
+        {
+          "asked": 0,
+          "person": 8,
+          "revised": "0243fa8e6324be7c475ebb168fb6f4580af5f88a25cf959f4968829fb0c843c0",
+          "score": {
+            "both": {
+              "correct": 306,
+              "intrusion": 65,
+              "invalid": 0,
+              "known": 575,
+              "mixed": 25,
+              "mixed_called": 15,
+              "total": 2580,
+              "unknown": 79,
+              "unmarked": 1901,
+              "unmarked_called": 584,
+              "wrong": 22
+            },
+            "near": {
+              "correct": 342,
+              "intrusion": 65,
+              "invalid": 0,
+              "known": 575,
+              "mixed": 25,
+              "mixed_called": 16,
+              "total": 2580,
+              "unknown": 79,
+              "unmarked": 1901,
+              "unmarked_called": 706,
+              "wrong": 23
+            },
+            "raw": {
+              "correct": 478,
+              "intrusion": 79,
+              "invalid": 0,
+              "known": 575,
+              "mixed": 25,
+              "mixed_called": 24,
+              "total": 2580,
+              "unknown": 79,
+              "unmarked": 1901,
+              "unmarked_called": 1842,
+              "wrong": 94
+            },
+            "repeat": {
+              "correct": 435,
+              "intrusion": 79,
+              "invalid": 0,
+              "known": 575,
+              "mixed": 25,
+              "mixed_called": 20,
+              "total": 2580,
+              "unknown": 79,
+              "unmarked": 1901,
+              "unmarked_called": 1176,
+              "wrong": 52
+            },
+            "stable": {
+              "correct": 250,
+              "intrusion": 52,
+              "invalid": 0,
+              "known": 575,
+              "mixed": 25,
+              "mixed_called": 12,
+              "total": 2580,
+              "unknown": 79,
+              "unmarked": 1901,
+              "unmarked_called": 363,
+              "wrong": 4
+            },
+            "v6": {
+              "correct": 380,
+              "intrusion": 79,
+              "invalid": 0,
+              "known": 575,
+              "mixed": 25,
+              "mixed_called": 19,
+              "total": 2580,
+              "unknown": 79,
+              "unmarked": 1901,
+              "unmarked_called": 1276,
+              "wrong": 63
+            },
+            "v7": {
+              "correct": 306,
+              "intrusion": 79,
+              "invalid": 0,
+              "known": 575,
+              "mixed": 25,
+              "mixed_called": 16,
+              "total": 2580,
+              "unknown": 79,
+              "unmarked": 1901,
+              "unmarked_called": 932,
+              "wrong": 34
+            },
+            "v8": {
+              "correct": 257,
+              "intrusion": 79,
+              "invalid": 0,
+              "known": 575,
+              "mixed": 25,
+              "mixed_called": 13,
+              "total": 2580,
+              "unknown": 79,
+              "unmarked": 1901,
+              "unmarked_called": 631,
+              "wrong": 18
+            },
+            "v9": {
+              "correct": 160,
+              "intrusion": 63,
+              "invalid": 0,
+              "known": 575,
+              "mixed": 25,
+              "mixed_called": 6,
+              "total": 2580,
+              "unknown": 79,
+              "unmarked": 1901,
+              "unmarked_called": 448,
+              "wrong": 14
+            }
+          },
+          "trace": "007619db8280df3c4d06fed3579903871e60b44006791e53d89fe605c56f190f"
+        },
+        {
+          "asked": 0,
+          "person": 9,
+          "revised": "0243fa8e6324be7c475ebb168fb6f4580af5f88a25cf959f4968829fb0c843c0",
+          "score": {
+            "both": {
+              "correct": 416,
+              "intrusion": 79,
+              "invalid": 0,
+              "known": 596,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 2703,
+              "unknown": 82,
+              "unmarked": 2002,
+              "unmarked_called": 954,
+              "wrong": 0
+            },
+            "near": {
+              "correct": 436,
+              "intrusion": 79,
+              "invalid": 0,
+              "known": 596,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 2703,
+              "unknown": 82,
+              "unmarked": 2002,
+              "unmarked_called": 1020,
+              "wrong": 0
+            },
+            "raw": {
+              "correct": 469,
+              "intrusion": 82,
+              "invalid": 0,
+              "known": 596,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 2703,
+              "unknown": 82,
+              "unmarked": 2002,
+              "unmarked_called": 1954,
+              "wrong": 114
+            },
+            "repeat": {
+              "correct": 417,
+              "intrusion": 82,
+              "invalid": 0,
+              "known": 596,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 2703,
+              "unknown": 82,
+              "unmarked": 2002,
+              "unmarked_called": 1433,
+              "wrong": 51
+            },
+            "stable": {
+              "correct": 355,
+              "intrusion": 76,
+              "invalid": 0,
+              "known": 596,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 2703,
+              "unknown": 82,
+              "unmarked": 2002,
+              "unmarked_called": 674,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 436,
+              "intrusion": 82,
+              "invalid": 0,
+              "known": 596,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 2703,
+              "unknown": 82,
+              "unmarked": 2002,
+              "unmarked_called": 1575,
+              "wrong": 48
+            },
+            "v7": {
+              "correct": 379,
+              "intrusion": 82,
+              "invalid": 0,
+              "known": 596,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 2703,
+              "unknown": 82,
+              "unmarked": 2002,
+              "unmarked_called": 1291,
+              "wrong": 28
+            },
+            "v8": {
+              "correct": 302,
+              "intrusion": 82,
+              "invalid": 0,
+              "known": 596,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 2703,
+              "unknown": 82,
+              "unmarked": 2002,
+              "unmarked_called": 909,
+              "wrong": 22
+            },
+            "v9": {
+              "correct": 214,
+              "intrusion": 66,
+              "invalid": 0,
+              "known": 596,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 2703,
+              "unknown": 82,
+              "unmarked": 2002,
+              "unmarked_called": 667,
+              "wrong": 15
+            }
+          },
+          "trace": "ec12812a00860d971ea5913c770a79207cbeea2ce1e9a0d171c0f98eb9c7d6ef"
+        },
+        {
+          "asked": 0,
+          "person": 10,
+          "revised": "0243fa8e6324be7c475ebb168fb6f4580af5f88a25cf959f4968829fb0c843c0",
+          "score": {
+            "both": {
+              "correct": 385,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 581,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1282,
+              "unmarked_called": 748,
+              "wrong": 9
+            },
+            "near": {
+              "correct": 409,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 581,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1282,
+              "unmarked_called": 781,
+              "wrong": 9
+            },
+            "raw": {
+              "correct": 510,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 581,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1282,
+              "unmarked_called": 1255,
+              "wrong": 65
+            },
+            "repeat": {
+              "correct": 472,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 581,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1282,
+              "unmarked_called": 912,
+              "wrong": 28
+            },
+            "stable": {
+              "correct": 313,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 581,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1282,
+              "unmarked_called": 637,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 477,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 581,
+              "mixed": 23,
+              "mixed_called": 21,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1282,
+              "unmarked_called": 1021,
+              "wrong": 47
+            },
+            "v7": {
+              "correct": 431,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 581,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1282,
+              "unmarked_called": 858,
+              "wrong": 38
+            },
+            "v8": {
+              "correct": 326,
+              "intrusion": 80,
+              "invalid": 0,
+              "known": 581,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1282,
+              "unmarked_called": 646,
+              "wrong": 22
+            },
+            "v9": {
+              "correct": 202,
+              "intrusion": 61,
+              "invalid": 0,
+              "known": 581,
+              "mixed": 23,
+              "mixed_called": 10,
+              "total": 1966,
+              "unknown": 80,
+              "unmarked": 1282,
+              "unmarked_called": 434,
+              "wrong": 16
+            }
+          },
+          "trace": "9d09f0f21d798f653651473560b17c62adc7934cf76428eed5b904e798734f8f"
+        }
+      ],
+      "score": {
+        "both": {
+          "correct": 2678,
+          "intrusion": 522,
+          "invalid": 0,
+          "known": 4102,
+          "mixed": 171,
+          "mixed_called": 123,
+          "total": 16033,
+          "unknown": 561,
+          "unmarked": 11199,
+          "unmarked_called": 4927,
+          "wrong": 63
+        },
+        "near": {
+          "correct": 2863,
+          "intrusion": 522,
+          "invalid": 0,
+          "known": 4102,
+          "mixed": 171,
+          "mixed_called": 130,
+          "total": 16033,
+          "unknown": 561,
+          "unmarked": 11199,
+          "unmarked_called": 5315,
+          "wrong": 66
+        },
+        "raw": {
+          "correct": 3546,
+          "intrusion": 561,
+          "invalid": 0,
+          "known": 4102,
+          "mixed": 171,
+          "mixed_called": 169,
+          "total": 16033,
+          "unknown": 561,
+          "unmarked": 11199,
+          "unmarked_called": 10912,
+          "wrong": 514
+        },
+        "repeat": {
+          "correct": 3246,
+          "intrusion": 561,
+          "invalid": 0,
+          "known": 4102,
+          "mixed": 171,
+          "mixed_called": 147,
+          "total": 16033,
+          "unknown": 561,
+          "unmarked": 11199,
+          "unmarked_called": 7316,
+          "wrong": 201
+        },
+        "stable": {
+          "correct": 2233,
+          "intrusion": 492,
+          "invalid": 0,
+          "known": 4102,
+          "mixed": 171,
+          "mixed_called": 108,
+          "total": 16033,
+          "unknown": 561,
+          "unmarked": 11199,
+          "unmarked_called": 3591,
+          "wrong": 8
+        },
+        "v6": {
+          "correct": 3094,
+          "intrusion": 561,
+          "invalid": 0,
+          "known": 4102,
+          "mixed": 171,
+          "mixed_called": 144,
+          "total": 16033,
+          "unknown": 561,
+          "unmarked": 11199,
+          "unmarked_called": 8413,
+          "wrong": 296
+        },
+        "v7": {
+          "correct": 2626,
+          "intrusion": 561,
+          "invalid": 0,
+          "known": 4102,
+          "mixed": 171,
+          "mixed_called": 131,
+          "total": 16033,
+          "unknown": 561,
+          "unmarked": 11199,
+          "unmarked_called": 6658,
+          "wrong": 187
+        },
+        "v8": {
+          "correct": 2067,
+          "intrusion": 561,
+          "invalid": 0,
+          "known": 4102,
+          "mixed": 171,
+          "mixed_called": 109,
+          "total": 16033,
+          "unknown": 561,
+          "unmarked": 11199,
+          "unmarked_called": 4715,
+          "wrong": 121
+        },
+        "v9": {
+          "correct": 1410,
+          "intrusion": 461,
+          "invalid": 0,
+          "known": 4102,
+          "mixed": 171,
+          "mixed_called": 73,
+          "total": 16033,
+          "unknown": 561,
+          "unmarked": 11199,
+          "unmarked_called": 3443,
+          "wrong": 85
+        }
+      },
+      "teaching": [
+        [
+          1,
+          141,
+          1
+        ],
+        [
+          1,
+          156,
+          1
+        ],
+        [
+          1,
+          171,
+          1
+        ],
+        [
+          1,
+          186,
+          1
+        ],
+        [
+          1,
+          263,
+          2
+        ],
+        [
+          1,
+          278,
+          2
+        ],
+        [
+          1,
+          294,
+          2
+        ],
+        [
+          1,
+          309,
+          2
+        ],
+        [
+          1,
+          386,
+          3
+        ],
+        [
+          1,
+          401,
+          3
+        ],
+        [
+          1,
+          417,
+          3
+        ],
+        [
+          1,
+          432,
+          3
+        ],
+        [
+          1,
+          571,
+          4
+        ],
+        [
+          1,
+          586,
+          4
+        ],
+        [
+          1,
+          601,
+          4
+        ],
+        [
+          1,
+          616,
+          4
+        ],
+        [
+          1,
+          3151,
+          5
+        ],
+        [
+          1,
+          3166,
+          5
+        ],
+        [
+          1,
+          3182,
+          5
+        ],
+        [
+          1,
+          3197,
+          5
+        ],
+        [
+          1,
+          755,
+          6
+        ],
+        [
+          1,
+          770,
+          6
+        ],
+        [
+          1,
+          785,
+          6
+        ],
+        [
+          1,
+          800,
+          6
+        ],
+        [
+          1,
+          1062,
+          7
+        ],
+        [
+          1,
+          1077,
+          7
+        ],
+        [
+          1,
+          1093,
+          7
+        ],
+        [
+          1,
+          1108,
+          7
+        ],
+        [
+          1,
+          1237,
+          8
+        ],
+        [
+          1,
+          1254,
+          8
+        ],
+        [
+          1,
+          1270,
+          8
+        ],
+        [
+          1,
+          1287,
+          8
+        ],
+        [
+          1,
+          1529,
+          9
+        ],
+        [
+          1,
+          1544,
+          9
+        ],
+        [
+          1,
+          1560,
+          9
+        ],
+        [
+          1,
+          1575,
+          9
+        ],
+        [
+          1,
+          1769,
+          10
+        ],
+        [
+          1,
+          1784,
+          10
+        ],
+        [
+          1,
+          1799,
+          10
+        ],
+        [
+          1,
+          1814,
+          10
+        ],
+        [
+          2,
+          883,
+          1
+        ],
+        [
+          2,
+          898,
+          1
+        ],
+        [
+          2,
+          913,
+          1
+        ],
+        [
+          2,
+          928,
+          1
+        ],
+        [
+          2,
+          1006,
+          2
+        ],
+        [
+          2,
+          1021,
+          2
+        ],
+        [
+          2,
+          1036,
+          2
+        ],
+        [
+          2,
+          1051,
+          2
+        ],
+        [
+          2,
+          1129,
+          3
+        ],
+        [
+          2,
+          1144,
+          3
+        ],
+        [
+          2,
+          1159,
+          3
+        ],
+        [
+          2,
+          1174,
+          3
+        ],
+        [
+          2,
+          1257,
+          4
+        ],
+        [
+          2,
+          1272,
+          4
+        ],
+        [
+          2,
+          1287,
+          4
+        ],
+        [
+          2,
+          1302,
+          4
+        ],
+        [
+          2,
+          299,
+          5
+        ],
+        [
+          2,
+          314,
+          5
+        ],
+        [
+          2,
+          330,
+          5
+        ],
+        [
+          2,
+          345,
+          5
+        ],
+        [
+          2,
+          1436,
+          6
+        ],
+        [
+          2,
+          1452,
+          6
+        ],
+        [
+          2,
+          1467,
+          6
+        ],
+        [
+          2,
+          1483,
+          6
+        ],
+        [
+          2,
+          1580,
+          7
+        ],
+        [
+          2,
+          1596,
+          7
+        ],
+        [
+          2,
+          1613,
+          7
+        ],
+        [
+          2,
+          1629,
+          7
+        ],
+        [
+          2,
+          1688,
+          8
+        ],
+        [
+          2,
+          1705,
+          8
+        ],
+        [
+          2,
+          1721,
+          8
+        ],
+        [
+          2,
+          1738,
+          8
+        ],
+        [
+          2,
+          2480,
+          9
+        ],
+        [
+          2,
+          2495,
+          9
+        ],
+        [
+          2,
+          2511,
+          9
+        ],
+        [
+          2,
+          2526,
+          9
+        ],
+        [
+          2,
+          1851,
+          10
+        ],
+        [
+          2,
+          1866,
+          10
+        ],
+        [
+          2,
+          1881,
+          10
+        ],
+        [
+          2,
+          1896,
+          10
+        ],
+        [
+          3,
+          100,
+          1
+        ],
+        [
+          3,
+          115,
+          1
+        ],
+        [
+          3,
+          130,
+          1
+        ],
+        [
+          3,
+          145,
+          1
+        ],
+        [
+          3,
+          212,
+          2
+        ],
+        [
+          3,
+          227,
+          2
+        ],
+        [
+          3,
+          243,
+          2
+        ],
+        [
+          3,
+          258,
+          2
+        ],
+        [
+          3,
+          335,
+          3
+        ],
+        [
+          3,
+          350,
+          3
+        ],
+        [
+          3,
+          366,
+          3
+        ],
+        [
+          3,
+          381,
+          3
+        ],
+        [
+          3,
+          499,
+          4
+        ],
+        [
+          3,
+          514,
+          4
+        ],
+        [
+          3,
+          529,
+          4
+        ],
+        [
+          3,
+          544,
+          4
+        ],
+        [
+          3,
+          2358,
+          5
+        ],
+        [
+          3,
+          2373,
+          5
+        ],
+        [
+          3,
+          2388,
+          5
+        ],
+        [
+          3,
+          2403,
+          5
+        ],
+        [
+          3,
+          717,
+          6
+        ],
+        [
+          3,
+          733,
+          6
+        ],
+        [
+          3,
+          749,
+          6
+        ],
+        [
+          3,
+          765,
+          6
+        ],
+        [
+          3,
+          838,
+          7
+        ],
+        [
+          3,
+          855,
+          7
+        ],
+        [
+          3,
+          871,
+          7
+        ],
+        [
+          3,
+          888,
+          7
+        ],
+        [
+          3,
+          933,
+          8
+        ],
+        [
+          3,
+          949,
+          8
+        ],
+        [
+          3,
+          965,
+          8
+        ],
+        [
+          3,
+          981,
+          8
+        ],
+        [
+          3,
+          1113,
+          9
+        ],
+        [
+          3,
+          1128,
+          9
+        ],
+        [
+          3,
+          1144,
+          9
+        ],
+        [
+          3,
+          1159,
+          9
+        ],
+        [
+          3,
+          1287,
+          10
+        ],
+        [
+          3,
+          1302,
+          10
+        ],
+        [
+          3,
+          1318,
+          10
+        ],
+        [
+          3,
+          1333,
+          10
+        ]
+      ],
+      "trace": "d5af27d23f131c1d58f1c4f9b55dfac28b5ef532640084d58d2f305cbf39ba4f"
+    },
+    "active": {
+      "people": [
+        {
+          "asked": 116,
+          "person": 4,
+          "revised": "28029e2e29e6bdd135e946ec2003c10e93d437031cb2fa2dbbb99166b888ed2c",
+          "score": {
+            "both": {
+              "correct": 271,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 650,
+              "mixed": 24,
+              "mixed_called": 10,
+              "total": 2334,
+              "unknown": 44,
+              "unmarked": 1616,
+              "unmarked_called": 92,
+              "wrong": 27
+            },
+            "near": {
+              "correct": 325,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 650,
+              "mixed": 24,
+              "mixed_called": 10,
+              "total": 2334,
+              "unknown": 44,
+              "unmarked": 1616,
+              "unmarked_called": 132,
+              "wrong": 39
+            },
+            "raw": {
+              "correct": 466,
+              "intrusion": 41,
+              "invalid": 0,
+              "known": 650,
+              "mixed": 24,
+              "mixed_called": 24,
+              "total": 2334,
+              "unknown": 44,
+              "unmarked": 1616,
+              "unmarked_called": 1427,
+              "wrong": 152
+            },
+            "repeat": {
+              "correct": 384,
+              "intrusion": 18,
+              "invalid": 0,
+              "known": 650,
+              "mixed": 24,
+              "mixed_called": 15,
+              "total": 2334,
+              "unknown": 44,
+              "unmarked": 1616,
+              "unmarked_called": 815,
+              "wrong": 72
+            },
+            "stable": {
+              "correct": 191,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 650,
+              "mixed": 24,
+              "mixed_called": 7,
+              "total": 2334,
+              "unknown": 44,
+              "unmarked": 1616,
+              "unmarked_called": 61,
+              "wrong": 15
+            },
+            "v6": {
+              "correct": 377,
+              "intrusion": 19,
+              "invalid": 0,
+              "known": 650,
+              "mixed": 24,
+              "mixed_called": 18,
+              "total": 2334,
+              "unknown": 44,
+              "unmarked": 1616,
+              "unmarked_called": 636,
+              "wrong": 72
+            },
+            "v7": {
+              "correct": 294,
+              "intrusion": 12,
+              "invalid": 0,
+              "known": 650,
+              "mixed": 24,
+              "mixed_called": 15,
+              "total": 2334,
+              "unknown": 44,
+              "unmarked": 1616,
+              "unmarked_called": 385,
+              "wrong": 42
+            },
+            "v8": {
+              "correct": 172,
+              "intrusion": 7,
+              "invalid": 0,
+              "known": 650,
+              "mixed": 24,
+              "mixed_called": 6,
+              "total": 2334,
+              "unknown": 44,
+              "unmarked": 1616,
+              "unmarked_called": 225,
+              "wrong": 22
+            },
+            "v9": {
+              "correct": 85,
+              "intrusion": 2,
+              "invalid": 0,
+              "known": 650,
+              "mixed": 24,
+              "mixed_called": 3,
+              "total": 2334,
+              "unknown": 44,
+              "unmarked": 1616,
+              "unmarked_called": 72,
+              "wrong": 11
+            }
+          },
+          "trace": "ba844de734fc20dd70b79862ea9e8fb27810dc2b58bc8507d76b98ab2bc4df7d"
+        },
+        {
+          "asked": 119,
+          "person": 5,
+          "revised": "dc123f7f4885240c9ff5e2bd92dd4c03c2aed509f07b832815ff8c96208536ff",
+          "score": {
+            "both": {
+              "correct": 421,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 669,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 2396,
+              "unknown": 0,
+              "unmarked": 1704,
+              "unmarked_called": 481,
+              "wrong": 5
+            },
+            "near": {
+              "correct": 467,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 669,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 2396,
+              "unknown": 0,
+              "unmarked": 1704,
+              "unmarked_called": 802,
+              "wrong": 10
+            },
+            "raw": {
+              "correct": 574,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 669,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 2396,
+              "unknown": 0,
+              "unmarked": 1704,
+              "unmarked_called": 1461,
+              "wrong": 67
+            },
+            "repeat": {
+              "correct": 481,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 669,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 2396,
+              "unknown": 0,
+              "unmarked": 1704,
+              "unmarked_called": 812,
+              "wrong": 16
+            },
+            "stable": {
+              "correct": 315,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 669,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 2396,
+              "unknown": 0,
+              "unmarked": 1704,
+              "unmarked_called": 268,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 487,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 669,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 2396,
+              "unknown": 0,
+              "unmarked": 1704,
+              "unmarked_called": 714,
+              "wrong": 27
+            },
+            "v7": {
+              "correct": 415,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 669,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 2396,
+              "unknown": 0,
+              "unmarked": 1704,
+              "unmarked_called": 356,
+              "wrong": 18
+            },
+            "v8": {
+              "correct": 318,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 669,
+              "mixed": 23,
+              "mixed_called": 11,
+              "total": 2396,
+              "unknown": 0,
+              "unmarked": 1704,
+              "unmarked_called": 245,
+              "wrong": 9
+            },
+            "v9": {
+              "correct": 170,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 669,
+              "mixed": 23,
+              "mixed_called": 6,
+              "total": 2396,
+              "unknown": 0,
+              "unmarked": 1704,
+              "unmarked_called": 124,
+              "wrong": 1
+            }
+          },
+          "trace": "681eacfdb95be138807de5708a4ebeb0daed9424451a5c2b9a9a03640a00a310"
+        },
+        {
+          "asked": 98,
+          "person": 6,
+          "revised": "b61cd16e924986146c424fc99d2ae528e32b8157f71089e2ea3908b6310efc88",
+          "score": {
+            "both": {
+              "correct": 466,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 635,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1308,
+              "unmarked_called": 497,
+              "wrong": 1
+            },
+            "near": {
+              "correct": 491,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 635,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1308,
+              "unmarked_called": 571,
+              "wrong": 1
+            },
+            "raw": {
+              "correct": 593,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 635,
+              "mixed": 23,
+              "mixed_called": 22,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1308,
+              "unmarked_called": 1243,
+              "wrong": 34
+            },
+            "repeat": {
+              "correct": 535,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 635,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1308,
+              "unmarked_called": 748,
+              "wrong": 4
+            },
+            "stable": {
+              "correct": 389,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 635,
+              "mixed": 23,
+              "mixed_called": 14,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1308,
+              "unmarked_called": 342,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 533,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 635,
+              "mixed": 23,
+              "mixed_called": 18,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1308,
+              "unmarked_called": 816,
+              "wrong": 20
+            },
+            "v7": {
+              "correct": 478,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 635,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1308,
+              "unmarked_called": 502,
+              "wrong": 10
+            },
+            "v8": {
+              "correct": 394,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 635,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1308,
+              "unmarked_called": 310,
+              "wrong": 7
+            },
+            "v9": {
+              "correct": 288,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 635,
+              "mixed": 23,
+              "mixed_called": 9,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1308,
+              "unmarked_called": 130,
+              "wrong": 4
+            }
+          },
+          "trace": "d608a9da4589e3fc78a08f65cebe96d6d84ee70b7c942ef4d9e887227e0385b4"
+        },
+        {
+          "asked": 104,
+          "person": 7,
+          "revised": "e223cf191e88c6e0cc627c3cc2d05d729d83e33e42812e7d6c0e9dc9c9288102",
+          "score": {
+            "both": {
+              "correct": 483,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 672,
+              "mixed": 30,
+              "mixed_called": 21,
+              "total": 2088,
+              "unknown": 0,
+              "unmarked": 1386,
+              "unmarked_called": 524,
+              "wrong": 7
+            },
+            "near": {
+              "correct": 520,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 672,
+              "mixed": 30,
+              "mixed_called": 22,
+              "total": 2088,
+              "unknown": 0,
+              "unmarked": 1386,
+              "unmarked_called": 652,
+              "wrong": 8
+            },
+            "raw": {
+              "correct": 615,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 672,
+              "mixed": 30,
+              "mixed_called": 30,
+              "total": 2088,
+              "unknown": 0,
+              "unmarked": 1386,
+              "unmarked_called": 1321,
+              "wrong": 46
+            },
+            "repeat": {
+              "correct": 554,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 672,
+              "mixed": 30,
+              "mixed_called": 16,
+              "total": 2088,
+              "unknown": 0,
+              "unmarked": 1386,
+              "unmarked_called": 760,
+              "wrong": 8
+            },
+            "stable": {
+              "correct": 381,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 672,
+              "mixed": 30,
+              "mixed_called": 8,
+              "total": 2088,
+              "unknown": 0,
+              "unmarked": 1386,
+              "unmarked_called": 344,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 572,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 672,
+              "mixed": 30,
+              "mixed_called": 25,
+              "total": 2088,
+              "unknown": 0,
+              "unmarked": 1386,
+              "unmarked_called": 842,
+              "wrong": 25
+            },
+            "v7": {
+              "correct": 514,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 672,
+              "mixed": 30,
+              "mixed_called": 18,
+              "total": 2088,
+              "unknown": 0,
+              "unmarked": 1386,
+              "unmarked_called": 581,
+              "wrong": 12
+            },
+            "v8": {
+              "correct": 439,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 672,
+              "mixed": 30,
+              "mixed_called": 16,
+              "total": 2088,
+              "unknown": 0,
+              "unmarked": 1386,
+              "unmarked_called": 394,
+              "wrong": 7
+            },
+            "v9": {
+              "correct": 252,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 672,
+              "mixed": 30,
+              "mixed_called": 4,
+              "total": 2088,
+              "unknown": 0,
+              "unmarked": 1386,
+              "unmarked_called": 154,
+              "wrong": 2
+            }
+          },
+          "trace": "6c3697c35d7c75e27dd804f674a135883b8feffba6fdb22e2093272885b16b19"
+        },
+        {
+          "asked": 129,
+          "person": 8,
+          "revised": "d3b2d799c4def9bf4cc1081c59bab96b5bbbf612922f705c4f5041eeb0a991c7",
+          "score": {
+            "both": {
+              "correct": 484,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 654,
+              "mixed": 25,
+              "mixed_called": 16,
+              "total": 2580,
+              "unknown": 0,
+              "unmarked": 1901,
+              "unmarked_called": 781,
+              "wrong": 17
+            },
+            "near": {
+              "correct": 509,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 654,
+              "mixed": 25,
+              "mixed_called": 16,
+              "total": 2580,
+              "unknown": 0,
+              "unmarked": 1901,
+              "unmarked_called": 911,
+              "wrong": 20
+            },
+            "raw": {
+              "correct": 575,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 654,
+              "mixed": 25,
+              "mixed_called": 23,
+              "total": 2580,
+              "unknown": 0,
+              "unmarked": 1901,
+              "unmarked_called": 1775,
+              "wrong": 72
+            },
+            "repeat": {
+              "correct": 527,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 654,
+              "mixed": 25,
+              "mixed_called": 20,
+              "total": 2580,
+              "unknown": 0,
+              "unmarked": 1901,
+              "unmarked_called": 1150,
+              "wrong": 40
+            },
+            "stable": {
+              "correct": 413,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 654,
+              "mixed": 25,
+              "mixed_called": 13,
+              "total": 2580,
+              "unknown": 0,
+              "unmarked": 1901,
+              "unmarked_called": 545,
+              "wrong": 5
+            },
+            "v6": {
+              "correct": 540,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 654,
+              "mixed": 25,
+              "mixed_called": 22,
+              "total": 2580,
+              "unknown": 0,
+              "unmarked": 1901,
+              "unmarked_called": 1185,
+              "wrong": 46
+            },
+            "v7": {
+              "correct": 507,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 654,
+              "mixed": 25,
+              "mixed_called": 20,
+              "total": 2580,
+              "unknown": 0,
+              "unmarked": 1901,
+              "unmarked_called": 872,
+              "wrong": 36
+            },
+            "v8": {
+              "correct": 456,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 654,
+              "mixed": 25,
+              "mixed_called": 15,
+              "total": 2580,
+              "unknown": 0,
+              "unmarked": 1901,
+              "unmarked_called": 573,
+              "wrong": 13
+            },
+            "v9": {
+              "correct": 321,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 654,
+              "mixed": 25,
+              "mixed_called": 10,
+              "total": 2580,
+              "unknown": 0,
+              "unmarked": 1901,
+              "unmarked_called": 271,
+              "wrong": 2
+            }
+          },
+          "trace": "7066dee33a9cc94455b1322a4527f8964b64f2263a679f312d4c2e1516a3969f"
+        },
+        {
+          "asked": 135,
+          "person": 9,
+          "revised": "df05ba67c68a8aca9bde59ba711d88a11e2954a4d7f95f82d23bb3d0386bbe3b",
+          "score": {
+            "both": {
+              "correct": 593,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 678,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 2703,
+              "unknown": 0,
+              "unmarked": 2002,
+              "unmarked_called": 681,
+              "wrong": 6
+            },
+            "near": {
+              "correct": 606,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 678,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 2703,
+              "unknown": 0,
+              "unmarked": 2002,
+              "unmarked_called": 771,
+              "wrong": 7
+            },
+            "raw": {
+              "correct": 634,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 678,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 2703,
+              "unknown": 0,
+              "unmarked": 2002,
+              "unmarked_called": 1779,
+              "wrong": 43
+            },
+            "repeat": {
+              "correct": 568,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 678,
+              "mixed": 23,
+              "mixed_called": 21,
+              "total": 2703,
+              "unknown": 0,
+              "unmarked": 2002,
+              "unmarked_called": 1115,
+              "wrong": 4
+            },
+            "stable": {
+              "correct": 501,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 678,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 2703,
+              "unknown": 0,
+              "unmarked": 2002,
+              "unmarked_called": 461,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 612,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 678,
+              "mixed": 23,
+              "mixed_called": 22,
+              "total": 2703,
+              "unknown": 0,
+              "unmarked": 2002,
+              "unmarked_called": 1140,
+              "wrong": 26
+            },
+            "v7": {
+              "correct": 584,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 678,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 2703,
+              "unknown": 0,
+              "unmarked": 2002,
+              "unmarked_called": 835,
+              "wrong": 14
+            },
+            "v8": {
+              "correct": 531,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 678,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 2703,
+              "unknown": 0,
+              "unmarked": 2002,
+              "unmarked_called": 625,
+              "wrong": 2
+            },
+            "v9": {
+              "correct": 417,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 678,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 2703,
+              "unknown": 0,
+              "unmarked": 2002,
+              "unmarked_called": 352,
+              "wrong": 1
+            }
+          },
+          "trace": "aa77dc576e9dabff290ab3da82e7cd7f3f7c7af42b3c5ad68dcbf3a8cf7e90a4"
+        },
+        {
+          "asked": 98,
+          "person": 10,
+          "revised": "c9bc8f088c04c914d6d9a84a8c73b8737dd10ae914eb7960e624e34e740db716",
+          "score": {
+            "both": {
+              "correct": 494,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 661,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1282,
+              "unmarked_called": 317,
+              "wrong": 1
+            },
+            "near": {
+              "correct": 523,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 661,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1282,
+              "unmarked_called": 499,
+              "wrong": 2
+            },
+            "raw": {
+              "correct": 618,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 661,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1282,
+              "unmarked_called": 1122,
+              "wrong": 36
+            },
+            "repeat": {
+              "correct": 558,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 661,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1282,
+              "unmarked_called": 627,
+              "wrong": 3
+            },
+            "stable": {
+              "correct": 400,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 661,
+              "mixed": 23,
+              "mixed_called": 12,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1282,
+              "unmarked_called": 179,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 568,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 661,
+              "mixed": 23,
+              "mixed_called": 20,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1282,
+              "unmarked_called": 568,
+              "wrong": 18
+            },
+            "v7": {
+              "correct": 488,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 661,
+              "mixed": 23,
+              "mixed_called": 16,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1282,
+              "unmarked_called": 346,
+              "wrong": 12
+            },
+            "v8": {
+              "correct": 404,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 661,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1282,
+              "unmarked_called": 201,
+              "wrong": 3
+            },
+            "v9": {
+              "correct": 231,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 661,
+              "mixed": 23,
+              "mixed_called": 10,
+              "total": 1966,
+              "unknown": 0,
+              "unmarked": 1282,
+              "unmarked_called": 74,
+              "wrong": 1
+            }
+          },
+          "trace": "5b9b815fd53af34106e34ac41ee38ee1ae13a36a7c00264f5f83cf67187db0c5"
+        }
+      ],
+      "score": {
+        "both": {
+          "correct": 3212,
+          "intrusion": 0,
+          "invalid": 0,
+          "known": 4619,
+          "mixed": 171,
+          "mixed_called": 110,
+          "total": 16033,
+          "unknown": 44,
+          "unmarked": 11199,
+          "unmarked_called": 3373,
+          "wrong": 64
+        },
+        "near": {
+          "correct": 3441,
+          "intrusion": 0,
+          "invalid": 0,
+          "known": 4619,
+          "mixed": 171,
+          "mixed_called": 116,
+          "total": 16033,
+          "unknown": 44,
+          "unmarked": 11199,
+          "unmarked_called": 4338,
+          "wrong": 87
+        },
+        "raw": {
+          "correct": 4075,
+          "intrusion": 41,
+          "invalid": 0,
+          "known": 4619,
+          "mixed": 171,
+          "mixed_called": 168,
+          "total": 16033,
+          "unknown": 44,
+          "unmarked": 11199,
+          "unmarked_called": 10128,
+          "wrong": 450
+        },
+        "repeat": {
+          "correct": 3607,
+          "intrusion": 18,
+          "invalid": 0,
+          "known": 4619,
+          "mixed": 171,
+          "mixed_called": 126,
+          "total": 16033,
+          "unknown": 44,
+          "unmarked": 11199,
+          "unmarked_called": 6027,
+          "wrong": 147
+        },
+        "stable": {
+          "correct": 2590,
+          "intrusion": 0,
+          "invalid": 0,
+          "known": 4619,
+          "mixed": 171,
+          "mixed_called": 82,
+          "total": 16033,
+          "unknown": 44,
+          "unmarked": 11199,
+          "unmarked_called": 2200,
+          "wrong": 20
+        },
+        "v6": {
+          "correct": 3689,
+          "intrusion": 19,
+          "invalid": 0,
+          "known": 4619,
+          "mixed": 171,
+          "mixed_called": 145,
+          "total": 16033,
+          "unknown": 44,
+          "unmarked": 11199,
+          "unmarked_called": 5901,
+          "wrong": 234
+        },
+        "v7": {
+          "correct": 3280,
+          "intrusion": 12,
+          "invalid": 0,
+          "known": 4619,
+          "mixed": 171,
+          "mixed_called": 120,
+          "total": 16033,
+          "unknown": 44,
+          "unmarked": 11199,
+          "unmarked_called": 3877,
+          "wrong": 144
+        },
+        "v8": {
+          "correct": 2714,
+          "intrusion": 7,
+          "invalid": 0,
+          "known": 4619,
+          "mixed": 171,
+          "mixed_called": 91,
+          "total": 16033,
+          "unknown": 44,
+          "unmarked": 11199,
+          "unmarked_called": 2573,
+          "wrong": 63
+        },
+        "v9": {
+          "correct": 1764,
+          "intrusion": 2,
+          "invalid": 0,
+          "known": 4619,
+          "mixed": 171,
+          "mixed_called": 55,
+          "total": 16033,
+          "unknown": 44,
+          "unmarked": 11199,
+          "unmarked_called": 1177,
+          "wrong": 22
+        }
+      },
+      "teaching": [],
+      "trace": "04cbf0e0f1b37a93ec0be3b62929085839b399fba59df58417456a0755dc30d1"
+    },
+    "development": {
+      "people": [
+        {
+          "asked": 161,
+          "person": 1,
+          "revised": "579ef3fd345e817bb311648dd99cb8d138eb8bade9661a9bae7dd7eb12ba22d2",
+          "score": {
+            "both": {
+              "correct": 250,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 595,
+              "mixed": 23,
+              "mixed_called": 3,
+              "total": 3225,
+              "unknown": 97,
+              "unmarked": 2510,
+              "unmarked_called": 150,
+              "wrong": 4
+            },
+            "near": {
+              "correct": 306,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 595,
+              "mixed": 23,
+              "mixed_called": 5,
+              "total": 3225,
+              "unknown": 97,
+              "unmarked": 2510,
+              "unmarked_called": 242,
+              "wrong": 9
+            },
+            "raw": {
+              "correct": 455,
+              "intrusion": 66,
+              "invalid": 0,
+              "known": 595,
+              "mixed": 23,
+              "mixed_called": 21,
+              "total": 3225,
+              "unknown": 97,
+              "unmarked": 2510,
+              "unmarked_called": 2193,
+              "wrong": 93
+            },
+            "repeat": {
+              "correct": 388,
+              "intrusion": 31,
+              "invalid": 0,
+              "known": 595,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 3225,
+              "unknown": 97,
+              "unmarked": 2510,
+              "unmarked_called": 1303,
+              "wrong": 39
+            },
+            "stable": {
+              "correct": 200,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 595,
+              "mixed": 23,
+              "mixed_called": 2,
+              "total": 3225,
+              "unknown": 97,
+              "unmarked": 2510,
+              "unmarked_called": 77,
+              "wrong": 0
+            },
+            "v6": {
+              "correct": 328,
+              "intrusion": 12,
+              "invalid": 0,
+              "known": 595,
+              "mixed": 23,
+              "mixed_called": 8,
+              "total": 3225,
+              "unknown": 97,
+              "unmarked": 2510,
+              "unmarked_called": 973,
+              "wrong": 39
+            },
+            "v7": {
+              "correct": 283,
+              "intrusion": 5,
+              "invalid": 0,
+              "known": 595,
+              "mixed": 23,
+              "mixed_called": 7,
+              "total": 3225,
+              "unknown": 97,
+              "unmarked": 2510,
+              "unmarked_called": 532,
+              "wrong": 8
+            },
+            "v8": {
+              "correct": 224,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 595,
+              "mixed": 23,
+              "mixed_called": 5,
+              "total": 3225,
+              "unknown": 97,
+              "unmarked": 2510,
+              "unmarked_called": 265,
+              "wrong": 0
+            },
+            "v9": {
+              "correct": 143,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 595,
+              "mixed": 23,
+              "mixed_called": 3,
+              "total": 3225,
+              "unknown": 97,
+              "unmarked": 2510,
+              "unmarked_called": 91,
+              "wrong": 0
+            }
+          },
+          "trace": "3b44fee7890e7f1298a39e0f72c29595660b518e0b450dc22199c2d81ae4f112"
+        },
+        {
+          "asked": 130,
+          "person": 2,
+          "revised": "8efc4614ffe2d35e4a8ba8e2a92fd95ea295962728ada9f869d1f6b99ef7a5d1",
+          "score": {
+            "both": {
+              "correct": 335,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 698,
+              "mixed": 24,
+              "mixed_called": 13,
+              "total": 2611,
+              "unknown": 0,
+              "unmarked": 1889,
+              "unmarked_called": 571,
+              "wrong": 12
+            },
+            "near": {
+              "correct": 368,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 698,
+              "mixed": 24,
+              "mixed_called": 16,
+              "total": 2611,
+              "unknown": 0,
+              "unmarked": 1889,
+              "unmarked_called": 695,
+              "wrong": 16
+            },
+            "raw": {
+              "correct": 551,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 698,
+              "mixed": 24,
+              "mixed_called": 23,
+              "total": 2611,
+              "unknown": 0,
+              "unmarked": 1889,
+              "unmarked_called": 1737,
+              "wrong": 113
+            },
+            "repeat": {
+              "correct": 442,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 698,
+              "mixed": 24,
+              "mixed_called": 18,
+              "total": 2611,
+              "unknown": 0,
+              "unmarked": 1889,
+              "unmarked_called": 1146,
+              "wrong": 25
+            },
+            "stable": {
+              "correct": 230,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 698,
+              "mixed": 24,
+              "mixed_called": 11,
+              "total": 2611,
+              "unknown": 0,
+              "unmarked": 1889,
+              "unmarked_called": 381,
+              "wrong": 3
+            },
+            "v6": {
+              "correct": 450,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 698,
+              "mixed": 24,
+              "mixed_called": 16,
+              "total": 2611,
+              "unknown": 0,
+              "unmarked": 1889,
+              "unmarked_called": 1016,
+              "wrong": 40
+            },
+            "v7": {
+              "correct": 369,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 698,
+              "mixed": 24,
+              "mixed_called": 12,
+              "total": 2611,
+              "unknown": 0,
+              "unmarked": 1889,
+              "unmarked_called": 682,
+              "wrong": 15
+            },
+            "v8": {
+              "correct": 256,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 698,
+              "mixed": 24,
+              "mixed_called": 10,
+              "total": 2611,
+              "unknown": 0,
+              "unmarked": 1889,
+              "unmarked_called": 333,
+              "wrong": 2
+            },
+            "v9": {
+              "correct": 144,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 698,
+              "mixed": 24,
+              "mixed_called": 5,
+              "total": 2611,
+              "unknown": 0,
+              "unmarked": 1889,
+              "unmarked_called": 117,
+              "wrong": 1
+            }
+          },
+          "trace": "e8cb326fdb5223db1dcf2222c29e9ef3faa04a615d419d7ff47a0725707bec9b"
+        },
+        {
+          "asked": 122,
+          "person": 3,
+          "revised": "850666e947f058160344b1a8905f3489a92036992edb5a337a0f959f2a654306",
+          "score": {
+            "both": {
+              "correct": 481,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 697,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 2442,
+              "unknown": 0,
+              "unmarked": 1722,
+              "unmarked_called": 566,
+              "wrong": 17
+            },
+            "near": {
+              "correct": 521,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 697,
+              "mixed": 23,
+              "mixed_called": 17,
+              "total": 2442,
+              "unknown": 0,
+              "unmarked": 1722,
+              "unmarked_called": 655,
+              "wrong": 24
+            },
+            "raw": {
+              "correct": 611,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 697,
+              "mixed": 23,
+              "mixed_called": 23,
+              "total": 2442,
+              "unknown": 0,
+              "unmarked": 1722,
+              "unmarked_called": 1555,
+              "wrong": 71
+            },
+            "repeat": {
+              "correct": 554,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 697,
+              "mixed": 23,
+              "mixed_called": 21,
+              "total": 2442,
+              "unknown": 0,
+              "unmarked": 1722,
+              "unmarked_called": 931,
+              "wrong": 29
+            },
+            "stable": {
+              "correct": 390,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 697,
+              "mixed": 23,
+              "mixed_called": 13,
+              "total": 2442,
+              "unknown": 0,
+              "unmarked": 1722,
+              "unmarked_called": 405,
+              "wrong": 10
+            },
+            "v6": {
+              "correct": 555,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 697,
+              "mixed": 23,
+              "mixed_called": 19,
+              "total": 2442,
+              "unknown": 0,
+              "unmarked": 1722,
+              "unmarked_called": 957,
+              "wrong": 38
+            },
+            "v7": {
+              "correct": 465,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 697,
+              "mixed": 23,
+              "mixed_called": 15,
+              "total": 2442,
+              "unknown": 0,
+              "unmarked": 1722,
+              "unmarked_called": 699,
+              "wrong": 13
+            },
+            "v8": {
+              "correct": 317,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 697,
+              "mixed": 23,
+              "mixed_called": 10,
+              "total": 2442,
+              "unknown": 0,
+              "unmarked": 1722,
+              "unmarked_called": 442,
+              "wrong": 4
+            },
+            "v9": {
+              "correct": 170,
+              "intrusion": 0,
+              "invalid": 0,
+              "known": 697,
+              "mixed": 23,
+              "mixed_called": 3,
+              "total": 2442,
+              "unknown": 0,
+              "unmarked": 1722,
+              "unmarked_called": 263,
+              "wrong": 3
+            }
+          },
+          "trace": "9c07363f17419a41aff9115ad293c2bc8843e701968f47e23e5c4e84c06b8d43"
+        }
+      ],
+      "score": {
+        "both": {
+          "correct": 1066,
+          "intrusion": 0,
+          "invalid": 0,
+          "known": 1990,
+          "mixed": 70,
+          "mixed_called": 31,
+          "total": 8278,
+          "unknown": 97,
+          "unmarked": 6121,
+          "unmarked_called": 1287,
+          "wrong": 33
+        },
+        "near": {
+          "correct": 1195,
+          "intrusion": 0,
+          "invalid": 0,
+          "known": 1990,
+          "mixed": 70,
+          "mixed_called": 38,
+          "total": 8278,
+          "unknown": 97,
+          "unmarked": 6121,
+          "unmarked_called": 1592,
+          "wrong": 49
+        },
+        "raw": {
+          "correct": 1617,
+          "intrusion": 66,
+          "invalid": 0,
+          "known": 1990,
+          "mixed": 70,
+          "mixed_called": 67,
+          "total": 8278,
+          "unknown": 97,
+          "unmarked": 6121,
+          "unmarked_called": 5485,
+          "wrong": 277
+        },
+        "repeat": {
+          "correct": 1384,
+          "intrusion": 31,
+          "invalid": 0,
+          "known": 1990,
+          "mixed": 70,
+          "mixed_called": 52,
+          "total": 8278,
+          "unknown": 97,
+          "unmarked": 6121,
+          "unmarked_called": 3380,
+          "wrong": 93
+        },
+        "stable": {
+          "correct": 820,
+          "intrusion": 0,
+          "invalid": 0,
+          "known": 1990,
+          "mixed": 70,
+          "mixed_called": 26,
+          "total": 8278,
+          "unknown": 97,
+          "unmarked": 6121,
+          "unmarked_called": 863,
+          "wrong": 13
+        },
+        "v6": {
+          "correct": 1333,
+          "intrusion": 12,
+          "invalid": 0,
+          "known": 1990,
+          "mixed": 70,
+          "mixed_called": 43,
+          "total": 8278,
+          "unknown": 97,
+          "unmarked": 6121,
+          "unmarked_called": 2946,
+          "wrong": 117
+        },
+        "v7": {
+          "correct": 1117,
+          "intrusion": 5,
+          "invalid": 0,
+          "known": 1990,
+          "mixed": 70,
+          "mixed_called": 34,
+          "total": 8278,
+          "unknown": 97,
+          "unmarked": 6121,
+          "unmarked_called": 1913,
+          "wrong": 36
+        },
+        "v8": {
+          "correct": 797,
+          "intrusion": 0,
+          "invalid": 0,
+          "known": 1990,
+          "mixed": 70,
+          "mixed_called": 25,
+          "total": 8278,
+          "unknown": 97,
+          "unmarked": 6121,
+          "unmarked_called": 1040,
+          "wrong": 6
+        },
+        "v9": {
+          "correct": 457,
+          "intrusion": 0,
+          "invalid": 0,
+          "known": 1990,
+          "mixed": 70,
+          "mixed_called": 11,
+          "total": 8278,
+          "unknown": 97,
+          "unmarked": 6121,
+          "unmarked_called": 471,
+          "wrong": 4
+        }
+      },
+      "teaching": [],
+      "trace": "7b77c38e88c0416cfcc8f5707b015d25cd59344adb9384a01c3a4479271e59b1"
+    }
+  },
+  "inputs": [
+    "073d09861e8b22e7d39022db551cb5b727632dc0b497ced33020a4df8a9ea14f",
+    "0d7f29a3d3b9a81cd3f5986a58b6603b7bd8af308e4fa55a4c0596959946d2e5"
+  ],
+  "rules": [
+    "raw",
+    "v6",
+    "v7",
+    "v8",
+    "v9",
+    "repeat",
+    "near",
+    "both",
+    "stable"
+  ],
+  "schema": "tfcd.motion.support.v1",
+  "withheld": {
+    "both": {
+      "correct": 9870,
+      "intrusion": 799,
+      "invalid": 0,
+      "known": 15691,
+      "mixed": 684,
+      "mixed_called": 403,
+      "total": 64132,
+      "unknown": 2961,
+      "unmarked": 44796,
+      "unmarked_called": 18565,
+      "wrong": 214
+    },
+    "near": {
+      "correct": 10445,
+      "intrusion": 856,
+      "invalid": 0,
+      "known": 15691,
+      "mixed": 684,
+      "mixed_called": 430,
+      "total": 64132,
+      "unknown": 2961,
+      "unmarked": 44796,
+      "unmarked_called": 19922,
+      "wrong": 246
+    },
+    "raw": {
+      "correct": 13965,
+      "intrusion": 2829,
+      "invalid": 0,
+      "known": 15691,
+      "mixed": 684,
+      "mixed_called": 673,
+      "total": 64132,
+      "unknown": 2961,
+      "unmarked": 44796,
+      "unmarked_called": 43117,
+      "wrong": 1552
+    },
+    "repeat": {
+      "correct": 13013,
+      "intrusion": 2109,
+      "invalid": 0,
+      "known": 15691,
+      "mixed": 684,
+      "mixed_called": 568,
+      "total": 64132,
+      "unknown": 2961,
+      "unmarked": 44796,
+      "unmarked_called": 29314,
+      "wrong": 576
+    },
+    "stable": {
+      "correct": 8207,
+      "intrusion": 547,
+      "invalid": 0,
+      "known": 15691,
+      "mixed": 684,
+      "mixed_called": 327,
+      "total": 64132,
+      "unknown": 2961,
+      "unmarked": 44796,
+      "unmarked_called": 13543,
+      "wrong": 28
+    },
+    "v6": {
+      "correct": 12473,
+      "intrusion": 2083,
+      "invalid": 0,
+      "known": 15691,
+      "mixed": 684,
+      "mixed_called": 552,
+      "total": 64132,
+      "unknown": 2961,
+      "unmarked": 44796,
+      "unmarked_called": 32899,
+      "wrong": 860
+    },
+    "v7": {
+      "correct": 10599,
+      "intrusion": 1665,
+      "invalid": 0,
+      "known": 15691,
+      "mixed": 684,
+      "mixed_called": 481,
+      "total": 64132,
+      "unknown": 2961,
+      "unmarked": 44796,
+      "unmarked_called": 25835,
+      "wrong": 557
+    },
+    "v8": {
+      "correct": 8224,
+      "intrusion": 1122,
+      "invalid": 0,
+      "known": 15691,
+      "mixed": 684,
+      "mixed_called": 377,
+      "total": 64132,
+      "unknown": 2961,
+      "unmarked": 44796,
+      "unmarked_called": 18683,
+      "wrong": 341
+    },
+    "v9": {
+      "correct": 5317,
+      "intrusion": 839,
+      "invalid": 0,
+      "known": 15691,
+      "mixed": 684,
+      "mixed_called": 252,
+      "total": 64132,
+      "unknown": 2961,
+      "unmarked": 44796,
+      "unmarked_called": 11071,
+      "wrong": 200
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "assumptions": "Rule is represented, with zero or one inconsistent answer per term. Proof of abstract update and consensus only. Does not verify the Python program, sensor truth, path safety, or coverage.",
+  "axioms": {
+    "TFCD.orderCategories": "propext, Classical.choice, Quot.sound",
+    "TFCD.orderCombined": "propext, Classical.choice, Quot.sound",
+    "TFCD.orderConsensus": "propext, Classical.choice, Quot.sound",
+    "TFCD.orderMustCheck": "propext, Classical.choice, Quot.sound",
+    "TFCD.orderRemedy": "propext, Classical.choice, Quot.sound",
+    "TFCD.orderRetained": "propext, Classical.choice, Quot.sound"
+  },
+  "checked_sha256": "3214078e98f1518688d7923d00ddb94c5f789b5dcdd54f1eef7d4f39f4474acd",
+  "exact_equalities_and_inequalities": 63,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "python": {
+    "pattern_review.py": "a9ac7ece184abda7deb4604158d567edd6d4d964e3c1572fef429e252e0f18f4",
+    "patterns.py": "4687a4b32fdc5775ca88f15a9158f29b93ed2f9700c842ee7c4e195134029a0c"
+  },
+  "schema": "tfcd.order.proof.v1",
+  "source_sha256": "95c64c9edc69bb008c5ed14cb317f1091823e6cedf64a9d68ba621720b9c5f63"
+}

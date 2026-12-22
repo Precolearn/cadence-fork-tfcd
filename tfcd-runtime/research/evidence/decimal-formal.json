@@ -1,0 +1,26 @@
+{
+  "axioms": {
+    "TFCD.decimalSafe": "propext, Classical.choice, Quot.sound",
+    "TFCD.keepSide": "propext, Quot.sound",
+    "TFCD.nearChoice": "propext, Classical.choice, Quot.sound",
+    "TFCD.nearestGrid": "propext, Classical.choice, Quot.sound",
+    "TFCD.strictPrefix": "propext, Classical.choice, Quot.sound",
+    "TFCD.terminalBound": "propext, Classical.choice, Quot.sound",
+    "TFCD.tiesEven": "propext, Classical.choice, Quot.sound",
+    "TFCD.upperSide": "propext, Quot.sound"
+  },
+  "cases": 156,
+  "checked_sha256": "864c179ce1d0f19a5980a608dc06d530cccab9a55b84c447ea0ad9c98fc34fa7",
+  "exact_equalities_and_inequalities": 12,
+  "files": {
+    "codec/src/lib.rs": "464da650ed2dd9a52ebe96042fb527716e6593e91d8c91143e4493b12a08c4a2",
+    "codec/tfcd_decimal.h": "25cdc4671c75da04aa6f221a0aca2df272fa086812de8c04bd933cfb0f3625ca",
+    "src/tfcd/decimal_input.py": "627e7fda52de283e04f2f981785c903a1c0814fc7b34addedb1dc0047b85aa92",
+    "src/tfcd/imu.py": "1468effbd5d8c8216766fd4ea8224573de29c5944bb4214b39a5354e666ffdb6"
+  },
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.decimal-proof.v1",
+  "scope": "Rational rounding bounds, tie parity, perturbation inequalities and intermediate ranges. Does not prove parser language, FFI or correct binary64 conversions.",
+  "source_sha256": "e3157ebef693a30f47dc8c47c304682df79da3ac7c7653c5a8aa1b110e121059"
+}

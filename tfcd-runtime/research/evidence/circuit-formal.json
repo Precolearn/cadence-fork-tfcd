@@ -1,0 +1,22 @@
+{
+  "axioms": {
+    "TFCD.changedPositions": "propext, Classical.choice, Quot.sound",
+    "TFCD.onePulse": "propext, Classical.choice, Quot.sound",
+    "TFCD.outdatedDirection": "",
+    "TFCD.passiveAmbiguity": "propext, Classical.choice, Quot.sound",
+    "TFCD.safePrediction": "",
+    "TFCD.symmetricXor": ""
+  },
+  "cases": 960,
+  "checked_sha256": "1e71ffbf0caa955328eea81b77bf8242bee3c0787804c092b441f3c59cc14d5c",
+  "exact_equalities_and_inequalities": 960,
+  "files": {
+    "circuits.py": "8a7ec600566cdf79d481ea3ea7c2888a265e2c419629043917a700e86bf7de69",
+    "joint_rules.py": "d62db73bea033f5b2bf170fffdb41ee3652a93f63fb2fd1c0e42ad12d23f50e7"
+  },
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.circuit.proof.v1",
+  "scope": "Single deterministic output, fixed other inputs and reliable readings of the complete state. Separation by clamping a candidate output. Goal validity requires the true mechanism to remain included. Exhaustive Python/Lean checks of the three-bit simulator only.",
+  "source_sha256": "74d8b8bf79133dd2be19d5ff6b2e156e5a6c516940c8c49595b420d80e81ba28"
+}

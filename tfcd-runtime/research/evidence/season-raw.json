@@ -1,0 +1,2346 @@
+{
+  "clock": {
+    "beats": 480,
+    "calendar_max_abs_delta_ns": 890800,
+    "clockwork_ns": 28800048720210,
+    "console": "a5b242a9ca2ace9f64079ee8083a9cf7bf144c462df6269fd2451f421e98ee35",
+    "frequency": 10000000,
+    "host": "90882255acb57ee3cb3e94869149a45465e9fca990c827176aca794ea66bc029",
+    "max_abs_ns": 23021306,
+    "maximum_ns": 22755473,
+    "minimum_ns": -23021306,
+    "overhead_ns": 2864046490,
+    "windows_ns": 28802912766700,
+    "windows_utc_ns": 28802912000000
+  },
+  "complete": true,
+  "contract": {
+    "config": {
+      "beat": 60,
+      "parts": 32,
+      "period": 1000000000,
+      "seconds": 28800,
+      "seed": 61031,
+      "span": 900,
+      "total": 28800
+    },
+    "pid": 66943,
+    "pilot": false,
+    "runtime": {
+      "src/tfcd/lab.py": "03520a0e1941ae0c89fb512e1857eddbe5f2839745aeba4ca06146a0d0183b84",
+      "src/tfcd/libtfcd_ans.so": "d946a301a61cc5ac1eea36e69011cbaa6d7d1f2066dc2e5c4f66f99ac8927b9a",
+      "src/tfcd/life.py": "1bf69c56ff9d0a33e8322d425182ee624b7f15de76b927129256e984aead1226"
+    },
+    "schema": "tfcd.season.v1",
+    "sources": {
+      "research/SEASON_PROTOCOL.md": "422614fff9b6867f1e71b6226ba801b2ec0b31067c0e9a383cb3d6f87b62cea4",
+      "research/SEASON_RAW_PROTOCOL.md": "66596f91d27b597b0355e1635703f7f01bfb806b3f19d3cbd2b288344c0679fc",
+      "src/tfcd/continuity.py": "c545f7b441c66a9a53b242fb6ab10804a931eff2feeabf0d35d96fdcafa9f1fa",
+      "src/tfcd/induction.py": "550d4ce567e18358604671ac129619a57ff8def9e4c290983a638899eb217901",
+      "src/tfcd/intervention.py": "819b3533783de7285e9fe668d21cdb6c5f503e8e0f34e63819b2dec504d31216",
+      "src/tfcd/journal.py": "4e4f27c0d182155f693ffb05d6cbe50b9773d6bfc82a65d87b38cb235d785e66",
+      "src/tfcd/materials.py": "20486404f069f1615d38a77b3fb09362a176956bfc9ab80cc6919abba2ca996d",
+      "src/tfcd/recipes.py": "c724e75b6e3a1eca9cf18c94c5f5e741fe7f49aaa623fae335f4879ed2301884",
+      "src/tfcd/relations.py": "e5ec83597eb2c7c8c4f3be581e84f874e881389327d4363eab7cdb19f63389ae",
+      "src/tfcd/seasons.py": "292066a9110e889811694e6d304dc00525bc67795243688ed376d6b49f4e377c",
+      "src/tfcd/stations.py": "afdc861b12991c298cfa9f327f6111d7229e25c35cfc5c7ee18e6fc29c6d662f",
+      "src/tfcd/workrooms.py": "30ceed3b4b2153e482d02aac27b5afcc89d4af04484bf442eea39cd086ace4e4",
+      "src/tfcd/workshop.py": "52482c52bba49cf45c06620741250b1e708d83728000f680d44be2e40d5e5f72",
+      "src/tfcd/worlds.py": "175a6ea47a4513843485e2b4e16c1e717a0a6af899e3663975fa47a2337f2601",
+      "tools/season_eval.py": "c7e18041849e47f801c2b9aec6adb74e4c9b7d8b5ee2f97fc5c57e5d867a4188",
+      "tools/season_raw.py": "7316e5f5ec751005abd5ac6c15665beed5e0208855ccb9925745154312ab6094",
+      "tools/season_run.py": "22ab56fb966a9be786799a6ef06f7ee771fe8e632cb422c5e9d466e4e94a5dfb",
+      "tools/station_trace.py": "bac144bd1e4bdd23f5a3653941635613459088f44967402538ed8256e079c2ed"
+    },
+    "start": 31310395282069
+  },
+  "elapsed_ns": 28800048720210,
+  "lanes": {
+    "F": {
+      "asked": {
+        "abstain": 6,
+        "correct": 1897,
+        "false_no": 6,
+        "false_yes": 2,
+        "longer": 9
+      },
+      "belief": {
+        "correct": 83842,
+        "stale": 2060,
+        "uncertain": 498
+      },
+      "cases": [
+        {
+          "answer": "依已記錄的條件，在這個限制下，從空白開始無法取得「月暈」。",
+          "question": "工坊如果沒有星點還能做月暈嗎",
+          "slot": 1950,
+          "verdict": "false_no"
+        },
+        {
+          "answer": "依光學室的記錄，可按「微光 → 星點 → 虹光 → 光束」取得。操作前還要核對當下條件。",
+          "question": "工坊如果沒有日輪還能做光束嗎",
+          "slot": 4650,
+          "verdict": "longer"
+        },
+        {
+          "answer": "依水庭的記錄，可按「霧氣 → 雨滴」取得。操作前還要核對當下條件。",
+          "question": "工坊如果沒有湧泉還能做雨滴嗎",
+          "slot": 6465,
+          "verdict": "false_yes"
+        },
+        {
+          "answer": "依光學室的記錄，可按「微光 → 日輪 → 折光」取得。操作前還要核對當下條件。",
+          "question": "工坊如果沒有月暈還能做折光嗎",
+          "slot": 7395,
+          "verdict": "longer"
+        }
+      ],
+      "changes": [
+        {
+          "at": 600,
+          "cause": "blocked",
+          "correct_ns": 12037899060,
+          "corrected": 12,
+          "detect_ns": 7035425143,
+          "detected": 7,
+          "first": true,
+          "lamp": 7,
+          "place": "track",
+          "version": 1
+        },
+        {
+          "at": 1050,
+          "cause": "review",
+          "correct_ns": 37052206869,
+          "corrected": 37,
+          "detect_ns": 31049379821,
+          "detected": 31,
+          "first": true,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 1
+        },
+        {
+          "at": 1500,
+          "cause": "review",
+          "correct_ns": 168046072764,
+          "corrected": 168,
+          "detect_ns": 162091255865,
+          "detected": 162,
+          "first": true,
+          "lamp": 5,
+          "place": "gear",
+          "version": 2
+        },
+        {
+          "at": 1950,
+          "cause": "revisit",
+          "correct_ns": 13116079766,
+          "corrected": 13,
+          "detect_ns": 10089427466,
+          "detected": 10,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 2
+        },
+        {
+          "at": 2400,
+          "cause": "revisit",
+          "correct_ns": 22044383457,
+          "corrected": 22,
+          "detect_ns": 21051471484,
+          "detected": 21,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 2
+        },
+        {
+          "at": 2850,
+          "cause": "revisit",
+          "correct_ns": 34099332834,
+          "corrected": 34,
+          "detect_ns": 29045605872,
+          "detected": 29,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 3
+        },
+        {
+          "at": 3300,
+          "cause": "revisit",
+          "correct_ns": 59049860274,
+          "corrected": 59,
+          "detect_ns": 54097767595,
+          "detected": 54,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 3
+        },
+        {
+          "at": 3750,
+          "cause": "revisit",
+          "correct_ns": 29056558471,
+          "corrected": 29,
+          "detect_ns": 23062519686,
+          "detected": 23,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 3
+        },
+        {
+          "at": 4200,
+          "cause": "revisit",
+          "correct_ns": 53057674406,
+          "corrected": 53,
+          "detect_ns": 50052660561,
+          "detected": 50,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 4
+        },
+        {
+          "at": 4650,
+          "cause": "revisit",
+          "correct_ns": 25090533077,
+          "corrected": 25,
+          "detect_ns": 22084840237,
+          "detected": 22,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 4
+        },
+        {
+          "at": 5100,
+          "cause": "revisit",
+          "correct_ns": 3061747355,
+          "corrected": 3,
+          "detect_ns": 2050567495,
+          "detected": 2,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 4
+        },
+        {
+          "at": 5550,
+          "cause": "review",
+          "correct_ns": 20049795014,
+          "corrected": 20,
+          "detect_ns": 14060394494,
+          "detected": 14,
+          "first": true,
+          "lamp": 0,
+          "place": "gear",
+          "version": 5
+        },
+        {
+          "at": 6000,
+          "cause": "blocked",
+          "correct_ns": 76066501735,
+          "corrected": 76,
+          "detect_ns": 70053710118,
+          "detected": 70,
+          "first": true,
+          "lamp": 6,
+          "place": "track",
+          "version": 5
+        },
+        {
+          "at": 6450,
+          "cause": "blocked",
+          "correct_ns": 40056283504,
+          "corrected": 40,
+          "detect_ns": 38056713442,
+          "detected": 38,
+          "first": true,
+          "lamp": 0,
+          "place": "tanks",
+          "version": 5
+        },
+        {
+          "at": 6900,
+          "cause": "review",
+          "correct_ns": 170044175077,
+          "corrected": 170,
+          "detect_ns": 165051697570,
+          "detected": 165,
+          "first": false,
+          "lamp": 0,
+          "place": "gear",
+          "version": 6
+        },
+        {
+          "at": 7350,
+          "cause": "review",
+          "correct_ns": 102023925757,
+          "corrected": 102,
+          "detect_ns": 97042850179,
+          "detected": 97,
+          "first": false,
+          "lamp": 6,
+          "place": "track",
+          "version": 6
+        },
+        {
+          "at": 7800,
+          "cause": "review",
+          "correct_ns": 3051489127,
+          "corrected": 3,
+          "detect_ns": 1060895547,
+          "detected": 1,
+          "first": false,
+          "lamp": 0,
+          "place": "tanks",
+          "version": 6
+        },
+        {
+          "at": 8250,
+          "cause": "revisit",
+          "correct_ns": 14052953805,
+          "corrected": 14,
+          "detect_ns": 9062795389,
+          "detected": 9,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 7
+        },
+        {
+          "at": 8700,
+          "cause": "revisit",
+          "correct_ns": 8045319973,
+          "corrected": 8,
+          "detect_ns": 3051674064,
+          "detected": 3,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 7
+        },
+        {
+          "at": 9150,
+          "cause": "revisit",
+          "correct_ns": 26072096359,
+          "corrected": 26,
+          "detect_ns": 20048471768,
+          "detected": 20,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 7
+        },
+        {
+          "at": 9600,
+          "cause": "revisit",
+          "correct_ns": 38054355970,
+          "corrected": 38,
+          "detect_ns": 35054436128,
+          "detected": 35,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 8
+        },
+        {
+          "at": 10050,
+          "cause": "revisit",
+          "correct_ns": 21090600035,
+          "corrected": 21,
+          "detect_ns": 18056677439,
+          "detected": 18,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 8
+        },
+        {
+          "at": 10500,
+          "cause": "revisit",
+          "correct_ns": 40052554367,
+          "corrected": 40,
+          "detect_ns": 39059091466,
+          "detected": 39,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 8
+        },
+        {
+          "at": 10950,
+          "cause": "revisit",
+          "correct_ns": 28046887860,
+          "corrected": 28,
+          "detect_ns": 23057497477,
+          "detected": 23,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 9
+        },
+        {
+          "at": 11400,
+          "cause": "revisit",
+          "correct_ns": 22066339504,
+          "corrected": 22,
+          "detect_ns": 17069754784,
+          "detected": 17,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 9
+        },
+        {
+          "at": 11850,
+          "cause": "revisit",
+          "correct_ns": 40060353695,
+          "corrected": 40,
+          "detect_ns": 34052265358,
+          "detected": 34,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 9
+        },
+        {
+          "at": 12300,
+          "cause": "revisit",
+          "correct_ns": 14059701549,
+          "corrected": 14,
+          "detect_ns": 11075041965,
+          "detected": 11,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 10
+        },
+        {
+          "at": 12750,
+          "cause": "revisit",
+          "correct_ns": 8057476230,
+          "corrected": 8,
+          "detect_ns": 5067189742,
+          "detected": 5,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 10
+        },
+        {
+          "at": 13200,
+          "cause": "review",
+          "correct_ns": 23063263980,
+          "corrected": 23,
+          "detect_ns": 21066365511,
+          "detected": 21,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 10
+        },
+        {
+          "at": 13650,
+          "cause": "blocked",
+          "correct_ns": 15063054953,
+          "corrected": 15,
+          "detect_ns": 10055146778,
+          "detected": 10,
+          "first": true,
+          "lamp": 2,
+          "place": "gear",
+          "version": 11
+        },
+        {
+          "at": 14100,
+          "cause": "blocked",
+          "correct_ns": 7060522418,
+          "corrected": 7,
+          "detect_ns": 2054682808,
+          "detected": 2,
+          "first": true,
+          "lamp": 0,
+          "place": "track",
+          "version": 11
+        },
+        {
+          "at": 14550,
+          "cause": "blocked",
+          "correct_ns": 34009652124,
+          "corrected": 34,
+          "detect_ns": 32011626406,
+          "detected": 32,
+          "first": true,
+          "lamp": 7,
+          "place": "tanks",
+          "version": 11
+        },
+        {
+          "at": 15000,
+          "cause": "review",
+          "correct_ns": 49055863433,
+          "corrected": 49,
+          "detect_ns": 44062827289,
+          "detected": 44,
+          "first": false,
+          "lamp": 2,
+          "place": "gear",
+          "version": 12
+        },
+        {
+          "at": 15450,
+          "cause": "review",
+          "correct_ns": 10075683685,
+          "corrected": 10,
+          "detect_ns": 5034550074,
+          "detected": 5,
+          "first": false,
+          "lamp": 0,
+          "place": "track",
+          "version": 12
+        },
+        {
+          "at": 15900,
+          "cause": "review",
+          "correct_ns": 20068760357,
+          "corrected": 20,
+          "detect_ns": 18065126697,
+          "detected": 18,
+          "first": false,
+          "lamp": 7,
+          "place": "tanks",
+          "version": 12
+        },
+        {
+          "at": 16350,
+          "cause": "review",
+          "correct_ns": 25075024734,
+          "corrected": 25,
+          "detect_ns": 20016848268,
+          "detected": 20,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 13
+        },
+        {
+          "at": 16800,
+          "cause": "blocked",
+          "correct_ns": 7019505415,
+          "corrected": 7,
+          "detect_ns": 2042865479,
+          "detected": 2,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 13
+        },
+        {
+          "at": 17250,
+          "cause": "revisit",
+          "correct_ns": 11060181765,
+          "corrected": 11,
+          "detect_ns": 5017234534,
+          "detected": 5,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 13
+        },
+        {
+          "at": 17700,
+          "cause": "revisit",
+          "correct_ns": 34047324102,
+          "corrected": 34,
+          "detect_ns": 31065937975,
+          "detected": 31,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 14
+        },
+        {
+          "at": 18150,
+          "cause": "revisit",
+          "correct_ns": 28082501254,
+          "corrected": 28,
+          "detect_ns": 25036102182,
+          "detected": 25,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 14
+        },
+        {
+          "at": 18600,
+          "cause": "revisit",
+          "correct_ns": 16066189815,
+          "corrected": 16,
+          "detect_ns": 15056475448,
+          "detected": 15,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 14
+        },
+        {
+          "at": 19050,
+          "cause": "review",
+          "correct_ns": 28049220007,
+          "corrected": 28,
+          "detect_ns": 23067300364,
+          "detected": 23,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 15
+        },
+        {
+          "at": 19500,
+          "cause": "revisit",
+          "correct_ns": 9060023569,
+          "corrected": 9,
+          "detect_ns": 4041905909,
+          "detected": 4,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 15
+        },
+        {
+          "at": 19950,
+          "cause": "revisit",
+          "correct_ns": 23118220703,
+          "corrected": 23,
+          "detect_ns": 17015080477,
+          "detected": 17,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 15
+        },
+        {
+          "at": 20400,
+          "cause": "revisit",
+          "correct_ns": 11111562401,
+          "corrected": 11,
+          "detect_ns": 8056249912,
+          "detected": 8,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 16
+        },
+        {
+          "at": 20850,
+          "cause": "revisit",
+          "correct_ns": 40046588521,
+          "corrected": 40,
+          "detect_ns": 37055682065,
+          "detected": 37,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 16
+        },
+        {
+          "at": 21300,
+          "cause": "revisit",
+          "correct_ns": 28048817043,
+          "corrected": 28,
+          "detect_ns": 27065854452,
+          "detected": 27,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 16
+        },
+        {
+          "at": 21750,
+          "cause": "blocked",
+          "correct_ns": 12053884112,
+          "corrected": 12,
+          "detect_ns": 6060322657,
+          "detected": 6,
+          "first": true,
+          "lamp": 4,
+          "place": "gear",
+          "version": 17
+        },
+        {
+          "at": 22200,
+          "cause": "blocked",
+          "correct_ns": 40059812825,
+          "corrected": 40,
+          "detect_ns": 35097198198,
+          "detected": 35,
+          "first": true,
+          "lamp": 3,
+          "place": "track",
+          "version": 17
+        },
+        {
+          "at": 22650,
+          "cause": "blocked",
+          "correct_ns": 16038478567,
+          "corrected": 16,
+          "detect_ns": 10049160319,
+          "detected": 10,
+          "first": true,
+          "lamp": 3,
+          "place": "tanks",
+          "version": 17
+        },
+        {
+          "at": 23100,
+          "cause": "review",
+          "correct_ns": 193047074958,
+          "corrected": 193,
+          "detect_ns": 188048997124,
+          "detected": 188,
+          "first": false,
+          "lamp": 4,
+          "place": "gear",
+          "version": 18
+        },
+        {
+          "at": 23550,
+          "cause": "review",
+          "correct_ns": 166033868121,
+          "corrected": 166,
+          "detect_ns": 160034081410,
+          "detected": 160,
+          "first": false,
+          "lamp": 3,
+          "place": "track",
+          "version": 18
+        },
+        {
+          "at": 24000,
+          "cause": "review",
+          "correct_ns": 226044619793,
+          "corrected": 226,
+          "detect_ns": 224045550773,
+          "detected": 224,
+          "first": false,
+          "lamp": 3,
+          "place": "tanks",
+          "version": 18
+        },
+        {
+          "at": 24450,
+          "cause": "revisit",
+          "correct_ns": 6045192855,
+          "corrected": 6,
+          "detect_ns": 1053685599,
+          "detected": 1,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 19
+        },
+        {
+          "at": 24900,
+          "cause": "blocked",
+          "correct_ns": 8058061899,
+          "corrected": 8,
+          "detect_ns": 3054725741,
+          "detected": 3,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 19
+        },
+        {
+          "at": 25350,
+          "cause": "revisit",
+          "correct_ns": 19055778170,
+          "corrected": 19,
+          "detect_ns": 13078402877,
+          "detected": 13,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 19
+        },
+        {
+          "at": 25800,
+          "cause": "revisit",
+          "correct_ns": 19062648183,
+          "corrected": 19,
+          "detect_ns": 16058396779,
+          "detected": 16,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 20
+        },
+        {
+          "at": 26250,
+          "cause": "revisit",
+          "correct_ns": 41069557487,
+          "corrected": 41,
+          "detect_ns": 38054754329,
+          "detected": 38,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 20
+        },
+        {
+          "at": 26700,
+          "cause": "revisit",
+          "correct_ns": 11060852072,
+          "corrected": 11,
+          "detect_ns": 10048124573,
+          "detected": 10,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 20
+        },
+        {
+          "at": 27150,
+          "cause": "blocked",
+          "correct_ns": 5078426790,
+          "corrected": 5,
+          "detect_ns": 62168028,
+          "detected": 0,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 21
+        }
+      ],
+      "conditions": {
+        "correct": {
+          "correct": 177024
+        },
+        "stale": {
+          "correct": 5332,
+          "false_no": 246,
+          "false_yes": 499,
+          "longer": 643
+        },
+        "uncertain": {
+          "abstain": 398,
+          "correct": 176,
+          "longer": 2
+        }
+      },
+      "finish": {
+        "high": 2224192577,
+        "low": 4965272,
+        "n": 28800,
+        "p50": 58570458,
+        "p95": 103408419,
+        "p999": 236378903,
+        "total": 1755125753561
+      },
+      "offline": {
+        "abstain": 398,
+        "correct": 182532,
+        "false_no": 246,
+        "false_yes": 499,
+        "longer": 645
+      },
+      "onset": {
+        "again": {
+          "correct_ns": {
+            "high": 226044619793,
+            "low": 3051489127,
+            "n": 48,
+            "p50": 23063263980,
+            "p95": 170044175077,
+            "p999": 226044619793,
+            "total": 1830959210060
+          },
+          "corrected": {
+            "high": 226,
+            "low": 3,
+            "n": 48,
+            "p50": 23,
+            "p95": 170,
+            "p999": 226,
+            "total": 1828
+          },
+          "detect_ns": {
+            "high": 224045550773,
+            "low": 62168028,
+            "n": 48,
+            "p50": 20016848268,
+            "p95": 165051697570,
+            "p999": 224045550773,
+            "total": 1645650493141
+          },
+          "detected": {
+            "high": 224,
+            "low": 0,
+            "n": 48,
+            "p50": 20,
+            "p95": 165,
+            "p999": 224,
+            "total": 1643
+          },
+          "n": 48,
+          "restricted": 1643,
+          "source": {
+            "blocked": 3,
+            "review": 12,
+            "revisit": 33
+          },
+          "unobserved": 0,
+          "unresolved": 0
+        },
+        "both": {
+          "correct_ns": {
+            "high": 226044619793,
+            "low": 3051489127,
+            "n": 60,
+            "p50": 23063263980,
+            "p95": 168046072764,
+            "p999": 226044619793,
+            "total": 2308553374005
+          },
+          "corrected": {
+            "high": 226,
+            "low": 3,
+            "n": 60,
+            "p50": 23,
+            "p95": 168,
+            "p999": 226,
+            "total": 2305
+          },
+          "detect_ns": {
+            "high": 224045550773,
+            "low": 62168028,
+            "n": 60,
+            "p50": 20016848268,
+            "p95": 162091255865,
+            "p999": 224045550773,
+            "total": 2063325509190
+          },
+          "detected": {
+            "high": 224,
+            "low": 0,
+            "n": 60,
+            "p50": 20,
+            "p95": 162,
+            "p999": 224,
+            "total": 2060
+          },
+          "n": 60,
+          "restricted": 2060,
+          "source": {
+            "blocked": 12,
+            "review": 15,
+            "revisit": 33
+          },
+          "unobserved": 0,
+          "unresolved": 0
+        },
+        "first": {
+          "correct_ns": {
+            "high": 168046072764,
+            "low": 7060522418,
+            "n": 12,
+            "p50": 20049795014,
+            "p95": 168046072764,
+            "p999": 168046072764,
+            "total": 477594163945
+          },
+          "corrected": {
+            "high": 168,
+            "low": 7,
+            "n": 12,
+            "p50": 20,
+            "p95": 168,
+            "p999": 168,
+            "total": 477
+          },
+          "detect_ns": {
+            "high": 162091255865,
+            "low": 2054682808,
+            "n": 12,
+            "p50": 14060394494,
+            "p95": 162091255865,
+            "p999": 162091255865,
+            "total": 417675016049
+          },
+          "detected": {
+            "high": 162,
+            "low": 2,
+            "n": 12,
+            "p50": 14,
+            "p95": 162,
+            "p999": 162,
+            "total": 417
+          },
+          "n": 12,
+          "restricted": 417,
+          "source": {
+            "blocked": 9,
+            "review": 3
+          },
+          "unobserved": 0,
+          "unresolved": 0
+        }
+      },
+      "total": {
+        "decisions": 28800,
+        "delivered": {
+          "gear": 2779,
+          "tanks": 2779,
+          "track": 2779
+        },
+        "durable": 855741203,
+        "end": "0385a589d53b80ec3bbe032e833c3dd32756d5dd6e9d80dbb2f2dc3c61153a88",
+        "incomplete": 0,
+        "inspections": 8335,
+        "labels": {
+          "blocked": 12,
+          "local": 281,
+          "make": 20095,
+          "name": 24,
+          "review": 6325,
+          "revisit": 2010,
+          "split": 53
+        },
+        "learned": [
+          8,
+          8,
+          8
+        ],
+        "orders": "3d595ce29ad5c230ebfcc14a83944b0fc8a123ab9e734171dc53215f51a9c002",
+        "orientation": {
+          "high": 710,
+          "low": 266,
+          "n": 5208,
+          "p50": 358,
+          "p95": 399,
+          "p999": 539,
+          "total": 1872324
+        },
+        "partial": 12,
+        "peak": 22512,
+        "recall": 8231,
+        "requests": 358,
+        "reserved": 9374400,
+        "restored": 31,
+        "revisions": 60,
+        "short": 4498,
+        "tasks": 8337,
+        "turns": 28800,
+        "walk": {
+          "high": 7,
+          "low": 0,
+          "n": 20095,
+          "p50": 3,
+          "p95": 6,
+          "p999": 7,
+          "total": 59885
+        },
+        "withdrawn": 82,
+        "writes": 39277
+      }
+    },
+    "R": {
+      "asked": {
+        "abstain": 7,
+        "correct": 1893,
+        "false_no": 5,
+        "false_yes": 4,
+        "longer": 11
+      },
+      "belief": {
+        "correct": 82071,
+        "stale": 3791,
+        "uncertain": 538
+      },
+      "cases": [
+        {
+          "answer": "依已記錄的條件，在這個限制下，從空白開始無法取得「月暈」。",
+          "question": "工坊如果沒有星點還能做月暈嗎",
+          "slot": 1950,
+          "verdict": "false_no"
+        },
+        {
+          "answer": "依水庭的記錄，可按「霧氣 → 潮汐 → 水紋 → 浪花」取得。操作前還要核對當下條件。",
+          "question": "工坊如果沒有露珠還能做浪花嗎",
+          "slot": 3810,
+          "verdict": "false_yes"
+        },
+        {
+          "answer": "依光學室的記錄，可按「微光 → 星點 → 虹光 → 光束」取得。操作前還要核對當下條件。",
+          "question": "工坊如果沒有日輪還能做光束嗎",
+          "slot": 4650,
+          "verdict": "longer"
+        },
+        {
+          "answer": "依水庭的記錄，可按「霧氣 → 雨滴」取得。操作前還要核對當下條件。",
+          "question": "工坊如果沒有湧泉還能做雨滴嗎",
+          "slot": 6465,
+          "verdict": "false_yes"
+        }
+      ],
+      "changes": [
+        {
+          "at": 600,
+          "cause": "blocked",
+          "correct_ns": 12050306405,
+          "corrected": 12,
+          "detect_ns": 7025638561,
+          "detected": 7,
+          "first": true,
+          "lamp": 7,
+          "place": "track",
+          "version": 1
+        },
+        {
+          "at": 1050,
+          "cause": "review",
+          "correct_ns": 37045693045,
+          "corrected": 37,
+          "detect_ns": 31038695765,
+          "detected": 31,
+          "first": true,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 1
+        },
+        {
+          "at": 1500,
+          "cause": "review",
+          "correct_ns": 168052762836,
+          "corrected": 168,
+          "detect_ns": 162102437474,
+          "detected": 162,
+          "first": true,
+          "lamp": 5,
+          "place": "gear",
+          "version": 2
+        },
+        {
+          "at": 1950,
+          "cause": "review",
+          "correct_ns": 12116033799,
+          "corrected": 12,
+          "detect_ns": 6041542935,
+          "detected": 6,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 2
+        },
+        {
+          "at": 2400,
+          "cause": "review",
+          "correct_ns": 117049496620,
+          "corrected": 117,
+          "detect_ns": 115051044655,
+          "detected": 115,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 2
+        },
+        {
+          "at": 2850,
+          "cause": "review",
+          "correct_ns": 20052989061,
+          "corrected": 20,
+          "detect_ns": 15049465521,
+          "detected": 15,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 3
+        },
+        {
+          "at": 3300,
+          "cause": "blocked",
+          "correct_ns": 69056544237,
+          "corrected": 69,
+          "detect_ns": 64065489556,
+          "detected": 64,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 3
+        },
+        {
+          "at": 3750,
+          "cause": "blocked",
+          "correct_ns": 95050589567,
+          "corrected": 95,
+          "detect_ns": 90057297033,
+          "detected": 90,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 3
+        },
+        {
+          "at": 4200,
+          "cause": "review",
+          "correct_ns": 29049010708,
+          "corrected": 29,
+          "detect_ns": 23048778602,
+          "detected": 23,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 4
+        },
+        {
+          "at": 4650,
+          "cause": "review",
+          "correct_ns": 90073000251,
+          "corrected": 90,
+          "detect_ns": 84057778021,
+          "detected": 84,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 4
+        },
+        {
+          "at": 5100,
+          "cause": "review",
+          "correct_ns": 173060825435,
+          "corrected": 173,
+          "detect_ns": 171059708127,
+          "detected": 171,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 4
+        },
+        {
+          "at": 5550,
+          "cause": "blocked",
+          "correct_ns": 48056392489,
+          "corrected": 48,
+          "detect_ns": 42055154494,
+          "detected": 42,
+          "first": true,
+          "lamp": 0,
+          "place": "gear",
+          "version": 5
+        },
+        {
+          "at": 6000,
+          "cause": "review",
+          "correct_ns": 6095090472,
+          "corrected": 6,
+          "detect_ns": 65699804,
+          "detected": 0,
+          "first": true,
+          "lamp": 6,
+          "place": "track",
+          "version": 5
+        },
+        {
+          "at": 6450,
+          "cause": "blocked",
+          "correct_ns": 59072983453,
+          "corrected": 59,
+          "detect_ns": 57073701852,
+          "detected": 57,
+          "first": true,
+          "lamp": 0,
+          "place": "tanks",
+          "version": 5
+        },
+        {
+          "at": 6900,
+          "cause": "review",
+          "correct_ns": 126061868479,
+          "corrected": 126,
+          "detect_ns": 121076181385,
+          "detected": 121,
+          "first": false,
+          "lamp": 0,
+          "place": "gear",
+          "version": 6
+        },
+        {
+          "at": 7350,
+          "cause": "review",
+          "correct_ns": 154050090083,
+          "corrected": 154,
+          "detect_ns": 149044238481,
+          "detected": 149,
+          "first": false,
+          "lamp": 6,
+          "place": "track",
+          "version": 6
+        },
+        {
+          "at": 7800,
+          "cause": "review",
+          "correct_ns": 137044991084,
+          "corrected": 137,
+          "detect_ns": 135046899377,
+          "detected": 135,
+          "first": false,
+          "lamp": 0,
+          "place": "tanks",
+          "version": 6
+        },
+        {
+          "at": 8250,
+          "cause": "review",
+          "correct_ns": 8062153016,
+          "corrected": 8,
+          "detect_ns": 3052354951,
+          "detected": 3,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 7
+        },
+        {
+          "at": 8700,
+          "cause": "blocked",
+          "correct_ns": 33052245123,
+          "corrected": 33,
+          "detect_ns": 28099420616,
+          "detected": 28,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 7
+        },
+        {
+          "at": 9150,
+          "cause": "blocked",
+          "correct_ns": 55089230637,
+          "corrected": 55,
+          "detect_ns": 50029505669,
+          "detected": 50,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 7
+        },
+        {
+          "at": 9600,
+          "cause": "review",
+          "correct_ns": 124065236378,
+          "corrected": 124,
+          "detect_ns": 118070816231,
+          "detected": 118,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 8
+        },
+        {
+          "at": 10050,
+          "cause": "review",
+          "correct_ns": 90059785168,
+          "corrected": 90,
+          "detect_ns": 84056900954,
+          "detected": 84,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 8
+        },
+        {
+          "at": 10500,
+          "cause": "review",
+          "correct_ns": 72056630451,
+          "corrected": 72,
+          "detect_ns": 70068541295,
+          "detected": 70,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 8
+        },
+        {
+          "at": 10950,
+          "cause": "blocked",
+          "correct_ns": 64057877680,
+          "corrected": 64,
+          "detect_ns": 59058022927,
+          "detected": 59,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 9
+        },
+        {
+          "at": 11400,
+          "cause": "review",
+          "correct_ns": 13020677617,
+          "corrected": 13,
+          "detect_ns": 8062105909,
+          "detected": 8,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 9
+        },
+        {
+          "at": 11850,
+          "cause": "review",
+          "correct_ns": 20070071190,
+          "corrected": 20,
+          "detect_ns": 14072207330,
+          "detected": 14,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 9
+        },
+        {
+          "at": 12300,
+          "cause": "review",
+          "correct_ns": 177062749571,
+          "corrected": 177,
+          "detect_ns": 171055120387,
+          "detected": 171,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 10
+        },
+        {
+          "at": 12750,
+          "cause": "review",
+          "correct_ns": 170107761428,
+          "corrected": 170,
+          "detect_ns": 164086757930,
+          "detected": 164,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 10
+        },
+        {
+          "at": 13200,
+          "cause": "review",
+          "correct_ns": 105061695360,
+          "corrected": 105,
+          "detect_ns": 103054076153,
+          "detected": 103,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 10
+        },
+        {
+          "at": 13650,
+          "cause": "blocked",
+          "correct_ns": 31055453849,
+          "corrected": 31,
+          "detect_ns": 26058720280,
+          "detected": 26,
+          "first": true,
+          "lamp": 2,
+          "place": "gear",
+          "version": 11
+        },
+        {
+          "at": 14100,
+          "cause": "blocked",
+          "correct_ns": 47047778652,
+          "corrected": 47,
+          "detect_ns": 42081135892,
+          "detected": 42,
+          "first": true,
+          "lamp": 0,
+          "place": "track",
+          "version": 11
+        },
+        {
+          "at": 14550,
+          "cause": "blocked",
+          "correct_ns": 24043741474,
+          "corrected": 24,
+          "detect_ns": 22022050359,
+          "detected": 22,
+          "first": true,
+          "lamp": 7,
+          "place": "tanks",
+          "version": 11
+        },
+        {
+          "at": 15000,
+          "cause": "review",
+          "correct_ns": 88086803745,
+          "corrected": 88,
+          "detect_ns": 83046899611,
+          "detected": 83,
+          "first": false,
+          "lamp": 2,
+          "place": "gear",
+          "version": 12
+        },
+        {
+          "at": 15450,
+          "cause": "review",
+          "correct_ns": 113092077851,
+          "corrected": 113,
+          "detect_ns": 108025152866,
+          "detected": 108,
+          "first": false,
+          "lamp": 0,
+          "place": "track",
+          "version": 12
+        },
+        {
+          "at": 15900,
+          "cause": "review",
+          "correct_ns": 7094863563,
+          "corrected": 7,
+          "detect_ns": 5008626564,
+          "detected": 5,
+          "first": false,
+          "lamp": 7,
+          "place": "tanks",
+          "version": 12
+        },
+        {
+          "at": 16350,
+          "cause": "blocked",
+          "correct_ns": 43008026366,
+          "corrected": 43,
+          "detect_ns": 38080926389,
+          "detected": 38,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 13
+        },
+        {
+          "at": 16800,
+          "cause": "blocked",
+          "correct_ns": 27070851227,
+          "corrected": 27,
+          "detect_ns": 22055646112,
+          "detected": 22,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 13
+        },
+        {
+          "at": 17250,
+          "cause": "blocked",
+          "correct_ns": 31014474639,
+          "corrected": 31,
+          "detect_ns": 26113876176,
+          "detected": 26,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 13
+        },
+        {
+          "at": 17700,
+          "cause": "review",
+          "correct_ns": 57039740777,
+          "corrected": 57,
+          "detect_ns": 51063689854,
+          "detected": 51,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 14
+        },
+        {
+          "at": 18150,
+          "cause": "review",
+          "correct_ns": 153043257211,
+          "corrected": 153,
+          "detect_ns": 147047134512,
+          "detected": 147,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 14
+        },
+        {
+          "at": 18600,
+          "cause": "review",
+          "correct_ns": 197062141431,
+          "corrected": 197,
+          "detect_ns": 195058121847,
+          "detected": 195,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 14
+        },
+        {
+          "at": 19050,
+          "cause": "blocked",
+          "correct_ns": 65050509896,
+          "corrected": 65,
+          "detect_ns": 60058102593,
+          "detected": 60,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 15
+        },
+        {
+          "at": 19500,
+          "cause": "blocked",
+          "correct_ns": 59007366711,
+          "corrected": 59,
+          "detect_ns": 54084611563,
+          "detected": 54,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 15
+        },
+        {
+          "at": 19950,
+          "cause": "blocked",
+          "correct_ns": 63011029246,
+          "corrected": 63,
+          "detect_ns": 58053442445,
+          "detected": 58,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 15
+        },
+        {
+          "at": 20400,
+          "cause": "review",
+          "correct_ns": 95066518569,
+          "corrected": 95,
+          "detect_ns": 89059959242,
+          "detected": 89,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 16
+        },
+        {
+          "at": 20850,
+          "cause": "review",
+          "correct_ns": 59114232877,
+          "corrected": 59,
+          "detect_ns": 53045194436,
+          "detected": 53,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 16
+        },
+        {
+          "at": 21300,
+          "cause": "review",
+          "correct_ns": 46111274270,
+          "corrected": 46,
+          "detect_ns": 44041349263,
+          "detected": 44,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 16
+        },
+        {
+          "at": 21750,
+          "cause": "blocked",
+          "correct_ns": 34061599429,
+          "corrected": 34,
+          "detect_ns": 28076036404,
+          "detected": 28,
+          "first": true,
+          "lamp": 4,
+          "place": "gear",
+          "version": 17
+        },
+        {
+          "at": 22200,
+          "cause": "blocked",
+          "correct_ns": 36102198231,
+          "corrected": 36,
+          "detect_ns": 31055376902,
+          "detected": 31,
+          "first": true,
+          "lamp": 3,
+          "place": "track",
+          "version": 17
+        },
+        {
+          "at": 22650,
+          "cause": "blocked",
+          "correct_ns": 9053057953,
+          "corrected": 9,
+          "detect_ns": 3048695192,
+          "detected": 3,
+          "first": true,
+          "lamp": 3,
+          "place": "tanks",
+          "version": 17
+        },
+        {
+          "at": 23100,
+          "cause": "review",
+          "correct_ns": 51057268000,
+          "corrected": 51,
+          "detect_ns": 46050049701,
+          "detected": 46,
+          "first": false,
+          "lamp": 4,
+          "place": "gear",
+          "version": 18
+        },
+        {
+          "at": 23550,
+          "cause": "review",
+          "correct_ns": 27042785369,
+          "corrected": 27,
+          "detect_ns": 21043473354,
+          "detected": 21,
+          "first": false,
+          "lamp": 3,
+          "place": "track",
+          "version": 18
+        },
+        {
+          "at": 24000,
+          "cause": "review",
+          "correct_ns": 22082827915,
+          "corrected": 22,
+          "detect_ns": 20082175983,
+          "detected": 20,
+          "first": false,
+          "lamp": 3,
+          "place": "tanks",
+          "version": 18
+        },
+        {
+          "at": 24450,
+          "cause": "review",
+          "correct_ns": 29046855271,
+          "corrected": 29,
+          "detect_ns": 24053454500,
+          "detected": 24,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 19
+        },
+        {
+          "at": 24900,
+          "cause": "blocked",
+          "correct_ns": 21060093664,
+          "corrected": 21,
+          "detect_ns": 16058336808,
+          "detected": 16,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 19
+        },
+        {
+          "at": 25350,
+          "cause": "blocked",
+          "correct_ns": 27048226911,
+          "corrected": 27,
+          "detect_ns": 22062844892,
+          "detected": 22,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 19
+        },
+        {
+          "at": 25800,
+          "cause": "review",
+          "correct_ns": 70060972546,
+          "corrected": 70,
+          "detect_ns": 64056889681,
+          "detected": 64,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 20
+        },
+        {
+          "at": 26250,
+          "cause": "review",
+          "correct_ns": 132071925285,
+          "corrected": 132,
+          "detect_ns": 126060583790,
+          "detected": 126,
+          "first": false,
+          "lamp": 7,
+          "place": "track",
+          "version": 20
+        },
+        {
+          "at": 26700,
+          "cause": "review",
+          "correct_ns": 39077009048,
+          "corrected": 39,
+          "detect_ns": 37076719840,
+          "detected": 37,
+          "first": false,
+          "lamp": 1,
+          "place": "tanks",
+          "version": 20
+        },
+        {
+          "at": 27150,
+          "cause": "blocked",
+          "correct_ns": 91059648721,
+          "corrected": 91,
+          "detect_ns": 86068329679,
+          "detected": 86,
+          "first": false,
+          "lamp": 5,
+          "place": "gear",
+          "version": 21
+        }
+      ],
+      "conditions": {
+        "correct": {
+          "correct": 173312
+        },
+        "stale": {
+          "correct": 7787,
+          "false_no": 383,
+          "false_yes": 580,
+          "longer": 914
+        },
+        "uncertain": {
+          "abstain": 479,
+          "correct": 819,
+          "longer": 46
+        }
+      },
+      "finish": {
+        "high": 1847464164,
+        "low": 4274309,
+        "n": 28800,
+        "p50": 58582544,
+        "p95": 103601886,
+        "p999": 241691661,
+        "total": 1755170724417
+      },
+      "offline": {
+        "abstain": 479,
+        "correct": 181918,
+        "false_no": 383,
+        "false_yes": 580,
+        "longer": 960
+      },
+      "onset": {
+        "again": {
+          "correct_ns": {
+            "high": 197062141431,
+            "low": 7094863563,
+            "n": 48,
+            "p50": 63011029246,
+            "p95": 173060825435,
+            "p999": 197062141431,
+            "total": 3567912334052
+          },
+          "corrected": {
+            "high": 197,
+            "low": 7,
+            "n": 48,
+            "p50": 63,
+            "p95": 173,
+            "p999": 197,
+            "total": 3565
+          },
+          "detect_ns": {
+            "high": 195058121847,
+            "low": 3052354951,
+            "n": 48,
+            "p50": 58053442445,
+            "p95": 171055120387,
+            "p999": 195058121847,
+            "total": 3342819845746
+          },
+          "detected": {
+            "high": 195,
+            "low": 3,
+            "n": 48,
+            "p50": 58,
+            "p95": 171,
+            "p999": 195,
+            "total": 3340
+          },
+          "n": 48,
+          "restricted": 3340,
+          "source": {
+            "blocked": 14,
+            "review": 34
+          },
+          "unobserved": 0,
+          "unresolved": 0
+        },
+        "both": {
+          "correct_ns": {
+            "high": 197062141431,
+            "low": 6095090472,
+            "n": 60,
+            "p50": 55089230637,
+            "p95": 170107761428,
+            "p999": 197062141431,
+            "total": 4079649392340
+          },
+          "corrected": {
+            "high": 197,
+            "low": 6,
+            "n": 60,
+            "p50": 55,
+            "p95": 170,
+            "p999": 197,
+            "total": 4076
+          },
+          "detect_ns": {
+            "high": 195058121847,
+            "low": 65699804,
+            "n": 60,
+            "p50": 50029505669,
+            "p95": 164086757930,
+            "p999": 195058121847,
+            "total": 3794523188725
+          },
+          "detected": {
+            "high": 195,
+            "low": 0,
+            "n": 60,
+            "p50": 50,
+            "p95": 164,
+            "p999": 195,
+            "total": 3791
+          },
+          "n": 60,
+          "restricted": 3791,
+          "source": {
+            "blocked": 23,
+            "review": 37
+          },
+          "unobserved": 0,
+          "unresolved": 0
+        },
+        "first": {
+          "correct_ns": {
+            "high": 168052762836,
+            "low": 6095090472,
+            "n": 12,
+            "p50": 34061599429,
+            "p95": 168052762836,
+            "p999": 168052762836,
+            "total": 511737058288
+          },
+          "corrected": {
+            "high": 168,
+            "low": 6,
+            "n": 12,
+            "p50": 34,
+            "p95": 168,
+            "p999": 168,
+            "total": 511
+          },
+          "detect_ns": {
+            "high": 162102437474,
+            "low": 65699804,
+            "n": 12,
+            "p50": 28076036404,
+            "p95": 162102437474,
+            "p999": 162102437474,
+            "total": 451703342979
+          },
+          "detected": {
+            "high": 162,
+            "low": 0,
+            "n": 12,
+            "p50": 28,
+            "p95": 162,
+            "p999": 162,
+            "total": 451
+          },
+          "n": 12,
+          "restricted": 451,
+          "source": {
+            "blocked": 9,
+            "review": 3
+          },
+          "unobserved": 0,
+          "unresolved": 0
+        }
+      },
+      "total": {
+        "decisions": 28800,
+        "delivered": {
+          "gear": 2770,
+          "tanks": 2770,
+          "track": 2773
+        },
+        "durable": 857968088,
+        "end": "4e86a821af05ab0d9215cd60b8f301fccba39659ea05b2e1f62731ac52655641",
+        "incomplete": 0,
+        "inspections": 8310,
+        "labels": {
+          "blocked": 23,
+          "local": 315,
+          "make": 20069,
+          "name": 24,
+          "review": 8310,
+          "split": 59
+        },
+        "learned": [
+          8,
+          8,
+          8
+        ],
+        "orders": "3996d9e72e7578895f24d54ffa5a8c603ce255ce8195bf0c5c1fcfd3965b3417",
+        "orientation": {
+          "high": 686,
+          "low": 276,
+          "n": 5202,
+          "p50": 357,
+          "p95": 397,
+          "p999": 558,
+          "total": 1868796
+        },
+        "partial": 8,
+        "peak": 22591,
+        "recall": 8207,
+        "requests": 398,
+        "reserved": 9363600,
+        "restored": 31,
+        "revisions": 60,
+        "short": 4417,
+        "tasks": 8313,
+        "turns": 28800,
+        "walk": {
+          "high": 7,
+          "low": 0,
+          "n": 20069,
+          "p50": 3,
+          "p95": 6,
+          "p999": 7,
+          "total": 59671
+        },
+        "withdrawn": 82,
+        "writes": 39265
+      }
+    }
+  },
+  "launch_to_ready": {
+    "high": 21528173,
+    "low": 7497397,
+    "n": 32,
+    "p50": 16022890,
+    "p95": 20517943,
+    "p999": 21528173,
+    "total": 525549740
+  },
+  "paired": {
+    "again": {
+      "difference_slots": -1697,
+      "faster": 37,
+      "n": 48,
+      "same": 0,
+      "slower": 11
+    },
+    "both": {
+      "difference_slots": -1731,
+      "faster": 42,
+      "n": 60,
+      "same": 3,
+      "slower": 15
+    },
+    "first": {
+      "difference_slots": -34,
+      "faster": 5,
+      "n": 12,
+      "same": 3,
+      "slower": 4
+    }
+  },
+  "parts": 32,
+  "proofs": [
+    {
+      "F.xz": "11841e9a46552354f5e08349e3c8e60d639e8ff9c91cde0fa259b606ab5813f5",
+      "R.xz": "95a763cb76e8ad92d9fe5a821266cb9d576ae0dd50edd8d87ae682fcc8c19e77",
+      "closed.json": "084b3cf230f48899820535792c40c17b0d7d975b870b730081caefd382569d7d",
+      "opened.json": "1ac5e5c640ef88defb5efa35b9900c5e3c460f98f590556a8a1051807822fc9b",
+      "slots.jsonl": "a9da8899d0cede2ea5c7a7c98eed4975d20e04c8528413ab6728862f65d16dc9"
+    },
+    {
+      "F.xz": "2631172873a57ac3a6e969bbf64dce254a57ce2fbbd91ce675d5fea5b716e905",
+      "R.xz": "fe021e9d3918c71686b604fe6dac7b3fab7e4220b46568c2a38ec6404e705b8b",
+      "closed.json": "6b5907cdf4eb361913b81141085dc08a1cafeaae094bfacadb1dee491eaa8ab7",
+      "opened.json": "d69dded9e13bfbfb5377454047c5f4fcf9c50bf52b8faa3142a30bd9d4f09e82",
+      "slots.jsonl": "2971ebcf74796ef7c4fd39dfc5170e0094e059edbcc8f1fdcb33a06fb600f098"
+    },
+    {
+      "F.xz": "80ad54eff1e10b5f6536920c406d16a14d04b57a85205b063e8bbcf18143f53d",
+      "R.xz": "ebdf41baab86b0b5194241d73a1e6ad94b35441fa83bf6239893946421462d5c",
+      "closed.json": "79bbed611bbd73c2eef1fb505b039de643eb75df679baa90f5d240ca9c318bbe",
+      "opened.json": "7d33b5f1b823a79f2b8a171d3ec8574c1b49eaf59b616f5b217ea908c6e0ebc1",
+      "slots.jsonl": "5cc06bc7b922f951edbc8f5b254e0b87d96c67bffff65f4643d14491321ff078"
+    },
+    {
+      "F.xz": "96b641efcb17a34acb1312c952b552e20e80ff3bea99738dcb43319278345a56",
+      "R.xz": "2324d091c1dfd5e6dea35f96ec046cb393af9901088c5a654db85dccfd4c50a2",
+      "closed.json": "ff5aa651f095cc62182c848bc051d7f4efd1af411786befc03c865a79d64cce5",
+      "opened.json": "85fa923949f2ce4027b0a6514f8f1e21acf2682bf7b59cb0fb44f5514d954fcd",
+      "slots.jsonl": "ac7677a2b227fe280074ac56ba6db7df37fd85657f114d22eb32f55f4cef15f7"
+    },
+    {
+      "F.xz": "fe477ad977628a7ece003c1bbc4ad5b1f5b72d146a1c6e171f4a15ede8fe654e",
+      "R.xz": "59a1845e2ca58a570b787d268e139b4560b45e96d75129519b4db4fac4752135",
+      "closed.json": "ba709abdcd3651d092544263fde3df700b82d265026a29b431807eed6312026b",
+      "opened.json": "5d7fdf5a263fc6e7de9f98b076f223bd9547d8a3f3378722f41f00c070f120b5",
+      "slots.jsonl": "d2fbf34885129e7018ac1809142f73b4ca28c5dc0e2aca8d4feec18223bd734e"
+    },
+    {
+      "F.xz": "a45497605bd3a50558124a8d827ef144bcecfeec2dc2fdccaa4d57fbb52c917c",
+      "R.xz": "718eaf26ee00fc8d0ab9215efea5facdaecade0bb8dbe033d4f077f54227bf69",
+      "closed.json": "072413ff46f4e9ce744457979da111d34b612a54feda509beb9499426cf6dd0f",
+      "opened.json": "8163107c977245cf22c98fe0bef5426901951020d023e49863226bfa2a6fba72",
+      "slots.jsonl": "d9fdfae878f7326974ee99862c7b9fbb8a29280adb5fada57c7ae3df2c3f7f14"
+    },
+    {
+      "F.xz": "6e092a588695c82a959170c32ee5ac45d4d7cab90df5754593eee86f92fb549e",
+      "R.xz": "56a8a52ca651b3223d1ecb1ee61e3cab8669194a21c2cee31351c60200daaf4b",
+      "closed.json": "6d705e6c344f2b4696a885c8a40e7bc30b6bdd6e8255452b9cf9a58e9af99925",
+      "opened.json": "da066ce41da430558b529f4a03143a255e5994f8360c31650c4fd8a9ace8d975",
+      "slots.jsonl": "2953f471377b0b446ba4644ab310a498e82b9dee02319b7e8442577e2e2f0456"
+    },
+    {
+      "F.xz": "11b27c9e7a90401317be4346816a8cef763e4acd874e1f5a0e59bf8000b4da4e",
+      "R.xz": "7c40997957d0df45f232593727d401c652a5db67db5ae2ad864150c0a96e5872",
+      "closed.json": "d9787b23c45272ff7d2f0cf625ac3e2df3be7c586603deedc221c43fdf71f5f2",
+      "opened.json": "8db72485ba96c4c15bab35e9d06a042a90ec06e17ac05ec79c43b2ce0a42189e",
+      "slots.jsonl": "df0c5867003646031c914ab7ae84e26abd3249058764ea2629d8e2935c964bab"
+    },
+    {
+      "F.xz": "81ddcf03a361f7cf06ac5460423cf41b3cbfb68345508e38258c621a13c9808e",
+      "R.xz": "eac8567540275f8ad3bd9e5e9f8c39a3bf0e08b1261c001446b2235559eff55a",
+      "closed.json": "b53ec0ac93b15b1d90a74a67b293d6d938e745a938e5e27a87406d8f5518ec16",
+      "opened.json": "f30ef7e872d17d2a032a305b98b5b028a6ab98757cf887a99b548a4d4329d34d",
+      "slots.jsonl": "40b3280fe65dc4697b379c29d050d99015af82f991b6e6fe630c4e9af80a09b6"
+    },
+    {
+      "F.xz": "83b8ee36bcc810e750a9adda5664738b1391bedfb1fcc09cb4bb8a87ba9595e9",
+      "R.xz": "5f5a857f63cc56f4186d8b780ce2b24e577d3ff57822a19a827980daa9b88bab",
+      "closed.json": "13bd6d1dca2a86a23fd71ad2f62020f65e418a128664811ec16793e0185fba9d",
+      "opened.json": "bd3a5560efca15156d5d155939e49e318c5840e4ffac02900b88e88cbdbc8b21",
+      "slots.jsonl": "ba1c36d5c9f5c679fe2bb827e60ba74df7f05ebf1458a6e57de282905797a3ed"
+    },
+    {
+      "F.xz": "42fd5b0fe0fa55480be4d04581ece9b04dec10ab5ca68eda6a75bf7efdd7e267",
+      "R.xz": "6791e3ded4cf23baeba03623d400bbf9079940d68021f2aebd44f34ca7214a78",
+      "closed.json": "b2aa0ccbb431ac6c9e28e7abc189cdc680ba1e5d3f381100100e8cc68c03dff5",
+      "opened.json": "ba02580f7c467eb04aba20599088fa799dd44fa31807e6d390d42143aca78a92",
+      "slots.jsonl": "26a0415874b1e0a90048b23075f5c235fc02f2739619d38f79f6bd17cbc1106b"
+    },
+    {
+      "F.xz": "139bbc99b0509b21748895f03fd86214840aeafb02f4b060ee15bb56141dac77",
+      "R.xz": "e219c7adb0b093243569554b4a0bf576460fae46333caa6cfdab598ead314df5",
+      "closed.json": "f2c365111f9d15588beb3a71edf2f293e4d0327650850e454cad846a2e9c77c5",
+      "opened.json": "2da77384a85547a4bcb8764c9f5bcb7b84053a9118dfcd6b624b00a71c77b30d",
+      "slots.jsonl": "657572885d354c143f82f2ca2fb1d95cae268f4233e4906c485d32836464b5b5"
+    },
+    {
+      "F.xz": "04f25d87e25e85a43ed0b10ce25e9b79a053dd26ba30167c813159ffc41262fa",
+      "R.xz": "2c82b5d9e4135403461f6bb08f9cea13abff16bc3e92cc9ffcc4f6375686047f",
+      "closed.json": "18d256bc73eb6424d9b21873fd968dac8874a99cf73c7e60e4d2d0e455ba4a6c",
+      "opened.json": "8288a927541734af12a5d04a00fcc862dbe7f57efcc61a521c3d91d9c5a4122d",
+      "slots.jsonl": "b745ea7492ffdb38ce3ff12e0a966c291b37d18a348947e1b5c44fc60cdbb72b"
+    },
+    {
+      "F.xz": "c9e9e0117512b9c6020ec6259aa710dfcfc183bddfc817c9431125426f5c12ef",
+      "R.xz": "c89424c397b2bfc56f057c7a105a0d6c489420422e6f663085df32a9d1e09288",
+      "closed.json": "1e641ba4487e584f9da784c8d4e65ab1289ba32d7bb3ba65d98396dd71f07cf7",
+      "opened.json": "639c6cbb52486ccddd6927290f40c629874f4bd916688c7038182b375b439f83",
+      "slots.jsonl": "7ba74360ab872bf9c767cdea615e80098f8376ade6f03a9303e1b744f91b434f"
+    },
+    {
+      "F.xz": "d9f20393147063ae7697d531c1b043d6f8058a61963a5e1ad260f88ee44c45ea",
+      "R.xz": "d12f69b749adb80321db158338e3b12bd52806a85c5701f7e91deb177923ad92",
+      "closed.json": "f536db1bf7189398e40723dffd3c9681437cfa8f413a93cbb3d3a906567ed03c",
+      "opened.json": "1444f8c9a7fe16ec7a6ba6c7b28c6d48b51ca93f124090e82d1f4a717e64a649",
+      "slots.jsonl": "50f2b87c0f1b26476626160bc0909138808fa5db3fbb4ac58f8a6ac319209a59"
+    },
+    {
+      "F.xz": "868ee4a10b3ac5e4d26f26ed167d02b3ee7e341a314e2479c5734c1b622f1902",
+      "R.xz": "715c86bbaa98ea742bcfe5ed0a255cd99419b7bafc03c636ca26b8c1500cf93f",
+      "closed.json": "feb9174dc32a29b5e72f900a95430538dd161e7da13e1eb099494a27ba5a8259",
+      "opened.json": "b85279c08f7e20dba188c0c7bfed59cf3c8f043a88d0d854667c9b66e1735ee5",
+      "slots.jsonl": "47530a0d800458194644983f6dc8606bd2f52b9d9a97ad9e6ad3f062716c7ebf"
+    },
+    {
+      "F.xz": "256ddcb3d10702b9ab48bcbe2776d28137622ace9bf48c3436ee17e28be8e297",
+      "R.xz": "805947fc3f0b92557a410e1f7d47fa4c68c62b6996baaa1b5909f419f7c1e8b3",
+      "closed.json": "a8cd3df9965cd2ae8bb8726e28892a0e2cd2fa0ec0a62227eba8baa468413fa5",
+      "opened.json": "6432ba60840058820df17f63258efc497473e407bb63fb364140e43f3d33c357",
+      "slots.jsonl": "e323aeeb8cacf75c29608051b45308d7427bae3cccdc7d7a349eb42966f4a217"
+    },
+    {
+      "F.xz": "6ffd9c6d537b95d36cfccccedcd69548517d2087a3b887d555ee84d25974b417",
+      "R.xz": "8caf5b2c3be9dd34d6d85c0dd86688b4fb84550707db0d908dec32cbba0b13fd",
+      "closed.json": "e8e5b92d89ae642e1a0b1d4b80c99315fbf18d081248e9231906f2e61b44e320",
+      "opened.json": "64fab390333b40e2a137b9d61f115a028062f1c666f14c9c6a4aa1e608a9e20f",
+      "slots.jsonl": "5b97426a90ee53cad771055d254becc541591fe7b0a464a6a7fd59100d62f62f"
+    },
+    {
+      "F.xz": "74a446f516d73d95d9f7791f5cf67e44a3653ec20ae7373c653c2761beecf9a9",
+      "R.xz": "98815277e34376299d43855c76524511dee85f4c15e6202a970510ca27245128",
+      "closed.json": "216a07460788b44b5d1bbe3f497a96075eb1188ef0958d4621e88f3fa1ff4fb3",
+      "opened.json": "d108a1f4e71331f88a43a418a24409eadfd4592cd7585516aec7072199138d0a",
+      "slots.jsonl": "c0f2603907be5d21ee33ebb01fd2ed45e7843a967682eda8546947fb4731d8c3"
+    },
+    {
+      "F.xz": "b531bcae3695ae204e25c3903e75aefb5051054bd04691afac1226621b37ce3c",
+      "R.xz": "c945ce46de27591c40c3db91a97554d948359f1520cdd481d5f550068d5e5ba1",
+      "closed.json": "edf1996bc2c4388a15fed9da8a1171aa8285569e4f66af2f6f6c5bf881cadf4e",
+      "opened.json": "5f09f5386ffd522e8c2ecb20a0d781ef29854e2de962d4eb2c617e727c8627c4",
+      "slots.jsonl": "73270616d08fce52e3d92c07ae0ca596a5b7f30562b57316e1639faa4e91f726"
+    },
+    {
+      "F.xz": "67abee6a682a020a621a79940579809217c9cd8a4e5792a794defeb7be231b11",
+      "R.xz": "557764b30b8508e8fff1f27349d1688fa4f56c6c632ea952294461918f401492",
+      "closed.json": "1225a054d6d0ff5d924a8a714dfca8d5b0721aa48f56eef65d66fd7930c94ab8",
+      "opened.json": "2f9c0830b7682a30fed5e825ea765709ddea43e2b604109cccd1240c1285ed39",
+      "slots.jsonl": "721dc8410b2ff28de90cd8b6578ef0cd7cc112f5957473625ff082747af08b2c"
+    },
+    {
+      "F.xz": "8274cc60f945c2d9c554a9c74bf070bd02e74e2059fc3a960abd1d27adcb9476",
+      "R.xz": "8c54824515f575e05d0800e7f965a3271ddbe0a8c0d66d3996bda7d4c43348c4",
+      "closed.json": "84899d5a95e9f7071ba38c0da4bb1e0c87620625de0579fd6f2a78999239cde2",
+      "opened.json": "44c15a4272695606e03bce17dd19d328ff6cafa4abef3ae20364e60864248c1b",
+      "slots.jsonl": "8b95ebc39cb161ca42f3d189340a34b0eff1faa978db20009bcd83a8506de4dc"
+    },
+    {
+      "F.xz": "341866682ce52e719f1e2332909a35a80315f3b9498f878d80d9db22da84ea54",
+      "R.xz": "dc011e0fefaffc0f9e695b3f1272be267d1cf86ceb7e6bdf08d0c7449ae0f07a",
+      "closed.json": "c7bd5eab38c72be4b60c5811cb1a66530ac6d44a9af111081d395fd98837b7c9",
+      "opened.json": "39c38b255b2e13a1b1b6a30185b9cce4e81c2a9e48c66e1b15625da8704a2bd7",
+      "slots.jsonl": "13817cc763fda9e0c7b202fddc93523bf39680d8296041114e4739cae3084eb9"
+    },
+    {
+      "F.xz": "e0fe863ad91b3462940ec3e2042cc8263b8bc039c7e6e62965d581dc403af116",
+      "R.xz": "0b0b566366fd3271e4db020acd296ca94cb89c6cae90cd52037dd2b0535eae64",
+      "closed.json": "5df166de8149c8de842b4f274db39876048aa2676123d89adb66fd8c48d51af4",
+      "opened.json": "f9fc869c1c5632f2710684c32f2fc66a742a4df6db76ac8e14a587da77b90bb4",
+      "slots.jsonl": "a0be18b662b01437ca0ac91c1600fe24fd2c5083585274c176a87d59d3bddf07"
+    },
+    {
+      "F.xz": "b9226f34c096fa6a66bd4bea76d8f92968a7dc31e63f124b7f1b39c1ec32a7ec",
+      "R.xz": "4f1fd95d77406e6eb79689207323fb98a38f319a46f27abade5dbba8ac5284e1",
+      "closed.json": "2a57cc64a21290ec0b0c4daf6f06ca451110ad96d1d7c63993c62dfaa213aac8",
+      "opened.json": "5e70b797e3f8723a524a21a75529cedf3831a2b279649566b2a8e9eb4fc3e770",
+      "slots.jsonl": "9aeb501a1f3cf729595a1dce466733d3493f40208800bc86e43434ea99771576"
+    },
+    {
+      "F.xz": "6bab7ddffe0d5d18654f6264bce5c310441935abefae98a21f036b420e1f27fe",
+      "R.xz": "76f9bc6f42e25f9cea4cdb4de6022356fba35dd08d23baaa685888dcfbe69369",
+      "closed.json": "05b8c8c2049422e94aa76664df1eca23e50101445486a93786d08ec8a904a4de",
+      "opened.json": "69b6a42e202584837356edf79719d9318f157188a64ecfcd0d7b915bd33d9f29",
+      "slots.jsonl": "4f6630ffbfc9e7eeda7ecbd980c0d7fdbef06e1ff3c06c26fbbc3bd38935a684"
+    },
+    {
+      "F.xz": "638845576660ca045473c4f5bfa668c166243bb1d760e201e8cb475987403904",
+      "R.xz": "73e44f83be9a799991c958fedd00e3a79d858601b80f077289c8ca8e6a8a74e8",
+      "closed.json": "37fbddd793ca0c52fb1c0c8caa4981cc81404649c46e44ad0f8c202b91f32625",
+      "opened.json": "44e66b69ea9cc2b795f6f6584c392ff6719b4afb72ea5922b4efce1394e9cfc9",
+      "slots.jsonl": "709253942ae26c9033896982b46ca11379f04a2f4cd3d2903f845382315ea9be"
+    },
+    {
+      "F.xz": "f9157f2c4b778e76a6c75ed3f6db93e4a425c71f294f0cb8395692df59d8a23e",
+      "R.xz": "01b9bb76cc9c3f4bf5c3e8080878c2d5c7dc56a2e13c708d7f5fbddec41ddda2",
+      "closed.json": "d864e479210a4269f994581976a6195b18e9c7c79c7ed58a7ceb0c38ccd3d7dc",
+      "opened.json": "6d61a359186b77f4e7b0d8c15e29854e082a167cea2af4778e83f9f82abca42c",
+      "slots.jsonl": "e4ff89fe3b191d266276e01e326232e7f89aadad39f04ea2ae4787780c01070c"
+    },
+    {
+      "F.xz": "77749a6c40189db28ba9865c46c148202b01909867d9f48c3878efd32ede7404",
+      "R.xz": "bced75e601a6a70f52ab18a9a0de1f93b29ea675bdb7bf8fdfbfd767dc0e5c84",
+      "closed.json": "77dc3c6dbf206c9b8f46f78d663bccaed1721747967f73327f025b7ab406770b",
+      "opened.json": "39a90afa99c272034e8985c49bf5537c626ba196f9272615d961daf556f66d83",
+      "slots.jsonl": "5afdcdd97c45954218c246735cfd8c24dc1e8a29c8fde0c40c5ed844108a024b"
+    },
+    {
+      "F.xz": "afdbf15a9585e95d2306508a326e6fe47cd593783e6bb3932606f36921caf922",
+      "R.xz": "af738fe72338d8a6d92e8f6eda93bcf65b2c4d0beda00e455361ae62967209df",
+      "closed.json": "314101943b61d237d8ed3fbb918430cb4341e24abc3b4afc6b1957578f5e1870",
+      "opened.json": "e0d3b1d46a51092a8b53a2185e0a20c690cad529120301ce4c77b6ba026f9d09",
+      "slots.jsonl": "d062e73065a75bd1665526c6a56201c93573e007de53796e02610e21665caf4e"
+    },
+    {
+      "F.xz": "e068f2e580f69e47ac0ac2069e3e49aff6837e4c0468669d1430ee7426b30332",
+      "R.xz": "9d1f57c9148c62606bb8718456ab2c8a8a903733080530a7390f45a94b83e1cb",
+      "closed.json": "6faeca4665e871e94c6552c2367d3c67550e8bdcb363182fd77e029cffe82eed",
+      "opened.json": "31e45d81cf34e0344a0f36f39fc0c40119d5694a1d1b1f3894ec608069161808",
+      "slots.jsonl": "971e916c3b641c8dce5f11fa1aec7f5af239f875f8b3668c2b1f69e5be2a428f"
+    },
+    {
+      "F.xz": "71a011c12141a0d85f2c43e9fc89fd84c312f1c9cb5068da3aa59b82f3354f2a",
+      "R.xz": "05cf64e6e7131fa970ddb507c32d4d91de4468796dc2ed820c885b6feab6b5e1",
+      "closed.json": "fc64b0cc82c2f3fbca68bdce114d69b949c46d04874b480719aafde168049b6c",
+      "opened.json": "970879dd86f9a8871d2bda68f311deb09b121adddafc65994578b2b8bd32d898",
+      "slots.jsonl": "82ef35c54427c8a3dcfcb1fb8dd9ce8d4623801fdae36bf44d3939b9ac49d2e3"
+    }
+  ],
+  "samples": 28800,
+  "schema": "tfcd.season.summary.v1",
+  "timing": {
+    "cpu": {
+      "high": 201182596,
+      "late": 0,
+      "low": 1342090,
+      "n": 28800,
+      "p50": 14445951,
+      "p95": 30423455,
+      "p999": 51001210,
+      "total": 442739811287
+    },
+    "entry": {
+      "high": 1225137831,
+      "late": 1,
+      "low": 6787,
+      "n": 28800,
+      "p50": 42157893,
+      "p95": 81432466,
+      "p999": 103206901,
+      "total": 1179505499687
+    },
+    "finish": {
+      "high": 2224192577,
+      "late": 5,
+      "low": 8844805,
+      "n": 28800,
+      "p50": 64462843,
+      "p95": 108868141,
+      "p999": 278836074,
+      "total": 1915806823133
+    },
+    "stored": {
+      "high": 2225074647,
+      "late": 5,
+      "low": 9215174,
+      "n": 28800,
+      "p50": 65076941,
+      "p95": 109690100,
+      "p999": 279544252,
+      "total": 1935686250881
+    }
+  }
+}

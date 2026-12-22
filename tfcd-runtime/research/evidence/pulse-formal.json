@@ -1,0 +1,20 @@
+{
+  "assumptions": "Squared distances of valid quantized signatures. The bound uses a lower bound on the distance to each other class. No claim about the C compiler, the sensor, timing or the truth of the recognized label.",
+  "axioms": {
+    "TFCD.pulseCoordinate": "propext, Classical.choice, Quot.sound",
+    "TFCD.pulseDistance": "propext, Classical.choice, Quot.sound",
+    "TFCD.pulseRange": "propext, Classical.choice, Quot.sound",
+    "TFCD.pulseSkip": "propext, Classical.choice, Quot.sound"
+  },
+  "checked_sha256": "5b6be54c9b9357a172fdbcbf3d9c7ff29729ebc789aecbeb78fce68f9f6f9f2f",
+  "exact_equalities_and_inequalities": 3,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "native": {
+    "pulse.c": "1ea7009c86f3c647923a8221aacbc10679765c6b7c7d46637d272d5ad9247f52",
+    "pulse_audit.c": "d1066e01073c40461a758116489df5d92f6a116162402ffeeeb67968fa4eea85",
+    "tfcd_pulse.h": "af686d73f7f06ce07386a288bda629d1621fdde6e091752f8831a1d202cdb2a7"
+  },
+  "schema": "tfcd.pulse.lean.v1",
+  "source_sha256": "b206c93448bee27a9195e902146f84d4f1e042e87cc0d7a667d7254b299c80d8"
+}

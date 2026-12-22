@@ -1,0 +1,24 @@
+{
+  "axioms": {
+    "TFCD.boundedByQuota": "propext, Quot.sound",
+    "TFCD.commonEffect": "propext, Quot.sound",
+    "TFCD.limitedWalk": "propext, Quot.sound",
+    "TFCD.mismatchAtStart": "propext",
+    "TFCD.oneToOneTransfer": "",
+    "TFCD.sharedEnd": "",
+    "TFCD.stopAtFirstError": "propext",
+    "TFCD.verifiedWalk": "propext, Quot.sound"
+  },
+  "cases": 432,
+  "checked_sha256": "5e7b770759551b498d69819b666ea7ee252767f61f4efa7e1ae94d7e11bfeb37",
+  "exact_equalities_and_inequalities": 432,
+  "files": {
+    "circuits.py": "8a7ec600566cdf79d481ea3ea7c2888a265e2c419629043917a700e86bf7de69",
+    "light_route.py": "f05969679abb21c434fdddd32a2cc4f2bcbd3fd4e41d50c4dd18922015094eab"
+  },
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.transfer-proof.v1",
+  "scope": "Abstract deterministic trajectories with complete feedback, reliable comparisons and one command per step. Compliance with a predicted path requires the actual mechanism to be included in the version space. Finite checks on observations for the six interactive parity configurations only.",
+  "source_sha256": "4fe72f859983d1f1708d6b7eed3ae8a80d1c6d0d0e34d65289f8f023256e49fe"
+}

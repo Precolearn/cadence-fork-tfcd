@@ -25,6 +25,14 @@ The calibration in data/isa.json contains selected, tokenized definition
 and name pairs derived from WordNet via the NLTK distribution.
 See WordNet-3.0.txt. The optional English table is supplied separately.
 
+Free Spoken Digit Dataset, Zohar Jackson and contributors, v1.0.10
+https://github.com/Jakobovski/free-spoken-digit-dataset/tree/d6938f9bf1545aa66d8489fc9f1385a7abd64282
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+The optional research scripts convert isolated recordings to acoustic
+features and measure recognition and simulated paths under new word aliases.
+The distribution includes prediction records and synthetic example tones.
+It includes no original recordings or learned acoustic templates.
+
 WISDM Smartphone and Smartwatch Activity and Biometrics Dataset, Gary Weiss,
 UCI Machine Learning Repository, dataset 507, CC BY 4.0
 https://archive.ics.uci.edu/dataset/507/
@@ -49,3 +57,71 @@ Recompile with the host compiler and replacement libc development files
 to relink the helpers. Preserve these notices, provide corresponding source
 and satisfy relinking requirements before distributing binary builds.
 The wheel is intended for private local use on matching Linux hosts.
+
+The derived linear readout data/activity.bin was trained by tools/har_eval.py
+from the total acceleration training split only. data/replay.bin contains six
+short UCI HAR test clips for live local replay, not for training. For each class
+we joined its first four consecutive windows, removed overlaps and rounded
+to 1/4096 g. There is no recording from the operator's devices.
+Reyes-Ortiz, J., Anguita, D., Ghio, A., Oneto, L., & Parra, X. (2013).
+Human Activity Recognition Using Smartphones [Dataset]. UCI Machine Learning Repository.
+https://doi.org/10.24432/C54S4K · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+The readout and held-out metrics are new TFCD experiments. No endorsement is implied.
+Qwen2.5-0.5B-Instruct-GGUF is optional, Apache 2.0, separately obtained and not bundled.
+
+The separate data/pocket.bin readout was trained with tools/pocket_eval.py
+on only the B_Accelerometer_data training subset (subjects 1 to 12) of
+MotionSense, Mohammad Malekzadeh et al., 2018. See licenses/MotionSense.txt.
+https://github.com/mmalekzadeh/motion-sense/tree/261cb0d60611a049ab38127738e42cc510ed50f4
+No MotionSense participant files or demographic data are distributed.
+
+The word-memory file data/words.bin and example accelerations data/clips.bin
+derive from Altun, K. and Barshan, B. (2013), Daily and Sports Activities,
+UCI Machine Learning Repository, https://doi.org/10.24432/C5C59F
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+tools/grounding_eval.py generates the Chinese names, cross-sensor mappings,
+and held-person accelerometer examples, quantized to 1/128 source units.
+tools/field_eval.py also derives data/field.bin from the same CC BY 4.0
+source. It stores 47 transformed features per site, for six movements of
+participant 1. It contains no complete accelerometer time series.
+No endorsement by the dataset authors or institution is implied.
+
+PAMAP2 Physical Activity Monitoring. Reiss, A. (2012). UCI Machine Learning Repository.
+https://doi.org/10.24432/C5NW2H
+MHEALTH. Banos, O., Garcia, R., and Saez, A. (2014). UCI Machine Learning Repository.
+https://doi.org/10.24432/C5TW22
+Both datasets are licensed under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+tools/motion_source.py derives data/motion.json (112 transformed reference
+examples from PAMAP2 Protocol, four calibration vectors from MHEALTH subjects
+1 to 3) and data/motion.bin (one-second acceleration statistics and activity
+labels for these three MHEALTH participants). Changes include resampling,
+quantization, derived features, translated names and merged staircase labels.
+tools/listen_example.py also derives data/listen.bin from the first 1,024
+seconds of MHEALTH subject 1 via tools/listen_source.py. The example retains
+resampled and quantized three-site accelerations at 25 Hz, with synthetic
+relative timestamps and packet flags. It includes no activity labels.
+MHEALTH cardiac measurements are excluded. No endorsement is implied.
+
+Individual Household Electric Power Consumption, Georges Hebrail and Alice Berard.
+UCI Machine Learning Repository. https://doi.org/10.24432/C58K54
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+tools/household_source.py derives data/electric.bin from three sub-meters.
+The derivative holds one compressed byte per minute for positive readings
+and missingness. It omits calendar timestamps and measured magnitudes.
+
+Power Consumption of Tetouan City. Salam, A. and El Hibaoui, A. (2018).
+UCI Machine Learning Repository. https://doi.org/10.24432/C5B034
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+tools/city_source.py replaces present zone measurements with indicators of
+an increase since the previous ten-minute sample, excluding weather values.
+No endorsement by any author or institution is implied.
+
+The offline scene classroom (data/scene_cards.json) uses selected commands,
+visible grids and demonstration actions from the train and development portions
+of groundedSCAN, a dataset by Laura Ruis and colleagues. No test items are
+included. Source revision 29d2247dff8f060f81910092a3bc01eef6874ff7
+https://github.com/LauraRuis/groundedSCAN
+https://arxiv.org/abs/2003.05161
+Copyright (c) 2021 LauraRuis. See the upstream MIT license in gSCAN.txt.
+Tools recode words, positions, three visual features and elementary actions.
+No endorsement or authorship of this adaptation is implied.

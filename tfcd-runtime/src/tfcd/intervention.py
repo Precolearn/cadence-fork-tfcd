@@ -57,11 +57,17 @@ class Interventions:
     _lib: ct.CDLL
 
     def __init__(
-        self, seed: int, *, spent: int = 0, randomize: bool = True, library: Path = LIBRARY
+        self,
+        seed: int,
+        *,
+        spent: int = 0,
+        randomize: bool = True,
+        library: Path = LIBRARY,
+        null_windows: bool = False,
     ) -> None:
-        if type(randomize) is not bool:
+        if type(randomize) is not bool or type(null_windows) is not bool:
             raise ValueError("randomization switch must be explicit")
-        self._initialize(seed, spent, library, 2)
+        self._initialize(seed, spent, library, 3 if null_windows else 2)
         if randomize:
             self._lib.tfcd_ans_tick_random.argtypes = [ct.c_void_p] * 3 + [_DRAW]
             self._randomize = True

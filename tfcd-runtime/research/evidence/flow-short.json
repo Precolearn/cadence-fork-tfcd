@@ -1,0 +1,642 @@
+{
+  "clock": {
+    "over": 0,
+    "parts": [
+      {
+        "difference_ns": 2379100,
+        "host_minus_guest_ns": -578593,
+        "over": [],
+        "pairs": 5,
+        "person": 4,
+        "target_ns": 75000000000,
+        "windows_ns": 75002379100,
+        "worst_ns": 8071300
+      },
+      {
+        "difference_ns": 550700,
+        "host_minus_guest_ns": 413176,
+        "over": [],
+        "pairs": 5,
+        "person": 5,
+        "target_ns": 75000000000,
+        "windows_ns": 75000550700,
+        "worst_ns": 441500
+      }
+    ],
+    "summary": {
+      "calendar_max_abs_delta_ns": 1383700,
+      "frequency": 10000000,
+      "windows_ns": 181922333400,
+      "windows_utc_ns": 181921000000
+    },
+    "target_ns": 150000000000,
+    "windows_ns": 150002929800
+  },
+  "config": {
+    "beat": 15,
+    "delay": 3,
+    "people": [
+      4,
+      5
+    ],
+    "pilot": true,
+    "rate": 25
+  },
+  "log": "433364d30607ab2783e7e939d601ce3d07fe63f0a3a476a8f93f75c25f00acb6",
+  "origin": "0d7f29a3d3b9a81cd3f5986a58b6603b7bd8af308e4fa55a4c0596959946d2e5",
+  "parts": [
+    {
+      "disk_bytes": 726,
+      "exit_ns": 34815519,
+      "first_ns": 272876655,
+      "input": "6f353bc6c09d20a1d682735f930a47f27bf8dd5fe846efb36ae13c28cd2a67b2",
+      "measure": {
+        "complete": {
+          "high": 11651312,
+          "n": 90,
+          "over": 0,
+          "p50": 2798484,
+          "p99": 11651312,
+          "p999": 11651312,
+          "total": 287258293
+        },
+        "post": {
+          "high": 6069539,
+          "n": 2250,
+          "over": 0,
+          "p50": 1823038,
+          "p99": 3293430,
+          "p999": 3462232,
+          "total": 4340644938
+        },
+        "result": {
+          "high": 11651312,
+          "n": 90,
+          "over": 0,
+          "p50": 2798484,
+          "p99": 11651312,
+          "p999": 11651312,
+          "total": 281235823
+        },
+        "teaching": {
+          "high": 5695578,
+          "n": 1,
+          "over": 0,
+          "p50": 5695578,
+          "p99": 5695578,
+          "p999": 5695578,
+          "total": 5695578
+        },
+        "written": {
+          "high": 6105958,
+          "n": 2250,
+          "over": 0,
+          "p50": 1856608,
+          "p99": 3339652,
+          "p999": 3493747,
+          "total": 4417117352
+        }
+      },
+      "n": 2250,
+      "person": 4,
+      "save_ns": 5343615,
+      "whole_ns": 90377251150
+    },
+    {
+      "disk_bytes": 1040,
+      "exit_ns": 33165165,
+      "first_ns": 187322161,
+      "input": "6756b624c1b1f79637e5583b04c52b7616113bb96e3153cd5e2499bec5e37bf3",
+      "measure": {
+        "complete": {
+          "high": 20761513,
+          "n": 90,
+          "over": 0,
+          "p50": 2788559,
+          "p99": 20761513,
+          "p999": 20761513,
+          "total": 284660336
+        },
+        "post": {
+          "high": 8684499,
+          "n": 2250,
+          "over": 0,
+          "p50": 1840039,
+          "p99": 3240796,
+          "p999": 3301513,
+          "total": 4317905957
+        },
+        "result": {
+          "high": 20761513,
+          "n": 90,
+          "over": 0,
+          "p50": 2780887,
+          "p99": 20761513,
+          "p999": 20761513,
+          "total": 279601438
+        },
+        "teaching": {
+          "high": 5004111,
+          "n": 1,
+          "over": 0,
+          "p50": 5004111,
+          "p99": 5004111,
+          "p999": 5004111,
+          "total": 5004111
+        },
+        "written": {
+          "high": 8718871,
+          "n": 2250,
+          "over": 0,
+          "p50": 1871174,
+          "p99": 3276790,
+          "p999": 3460779,
+          "total": 4394302813
+        }
+      },
+      "n": 2250,
+      "person": 5,
+      "save_ns": 5376126,
+      "whole_ns": 90293553424
+    }
+  ],
+  "program": "b18acd289b07b2ff555a5baf3039ba7a80e931a9e362bb7cf02afbfa56faa69f",
+  "record": "698b63ed156bad7285d50b6fe94bec43acf565e06c59f58ee1c3c110f15e64c2",
+  "schema": "tfcd.flow.v1",
+  "snapshot": "607b9b80ee72ba7f0e50b004ae955c106e1f4988718fbe0021f38ff5cdc25007",
+  "source": {
+    "research/FLOW_PROTOCOL.md": "6a7f2cb042fd89c88b36f866f63e025513eb139ee0b3adca61ca01f654077627",
+    "research/SCOUT_PROTOCOL.md": "64430edbf5bd9b39778345f0469b466bf5c25b5847a1a73899edcc33dcaa819d",
+    "src/tfcd/data/motion.bin": "3f0c0c30fe128a85a628e58a89d43e4f65de1d351eb7b323356665775906617b",
+    "src/tfcd/data/motion.json": "32c1cf57aa6d06587b90691414a4e1e3aaa8123d37981d1348744b9cd45bfa61",
+    "src/tfcd/grove.py": "f541195e8a4e251708dd8db1ab6b024dae6f6924c6cfaf67b255daa03747bead",
+    "src/tfcd/landmarks.py": "b94f9bb3200b12401fd72c5c9611120a5949c44c0becc9bb1fc768fd7c8399ec",
+    "src/tfcd/motion_data.py": "b1cd0693ae283afcab4d720ced6df52171bfa98719af6d3c28338ec8ceb69ffe",
+    "src/tfcd/movement.py": "cc17cb0dbaf5a5a92e2e29d2b1a25554ed3b077c8df2d4b3bf22f025302708cc",
+    "src/tfcd/scout.py": "b9b8b5f21a0998393f917785e0e5552741f8008256383e0f95c7f6ae0066de74",
+    "tools/flow_trial.py": "297c9782d8a3c942cceba0736fa4e90ba6ac313299f73583a228ce1179fcf144",
+    "tools/motion_source.py": "111a8a33ff6e65587a45c38508b1912530cc474601fe06a3aca09ccce2c09e6c",
+    "tools/motion_trial.py": "1c648bead8fd98dcce32eb88093ed4cb246034393e5e80b86f10eb965e8d2225",
+    "tools/natural_source.py": "503ea9c4641ad2fe1a4762ba3f4ac0acf81e509fe554cf44cd00117ea05d8b1c",
+    "tools/observer_recovery.py": "b53b091270f487601eea98761da419b4e81ef6d67640497521be03ff39643b0e",
+    "tools/scout_eval.py": "87282651ba4d07dec0f25784dadc7fa1d9c1c65ac315d8c7ea193191e4cf85aa"
+  },
+  "strategies": {
+    "delayed": {
+      "lessons": "e2c3f452deb25d6802b1495b022b18c934dcf18099f196477c97158d62fb06c9",
+      "parts": [
+        {
+          "known": [],
+          "paid": 85,
+          "person": 4,
+          "retained": 0,
+          "score": {
+            "abstain": 27,
+            "asked": 1,
+            "baseline_right": 2,
+            "changes": 5,
+            "correct": 0,
+            "five_consistent": 0,
+            "labelled": 27,
+            "mixed": 1,
+            "mixed_called": 0,
+            "nearest_correct": 0,
+            "nearest_none": 27,
+            "new_names": 0,
+            "predicted": 4,
+            "received": 0,
+            "right": 2,
+            "saved": 4,
+            "seconds": 90,
+            "seen": 0,
+            "short_delay": 0,
+            "starts": 1,
+            "unknown_called": 0,
+            "unmarked": 62,
+            "unmarked_called": 0,
+            "waiting": 3,
+            "wrong": 0
+          },
+          "spent": 1
+        },
+        {
+          "known": [
+            "站立"
+          ],
+          "paid": 170,
+          "person": 5,
+          "retained": 1,
+          "score": {
+            "abstain": 58,
+            "asked": 1,
+            "baseline_right": 0,
+            "changes": 2,
+            "correct": 0,
+            "five_consistent": 1,
+            "labelled": 58,
+            "mixed": 2,
+            "mixed_called": 0,
+            "nearest_correct": 4,
+            "nearest_none": 38,
+            "new_names": 1,
+            "predicted": 2,
+            "received": 1,
+            "right": 0,
+            "saved": 3,
+            "seconds": 90,
+            "seen": 4,
+            "short_delay": 0,
+            "starts": 1,
+            "unknown_called": 0,
+            "unmarked": 30,
+            "unmarked_called": 0,
+            "waiting": 3,
+            "wrong": 0
+          },
+          "spent": 2
+        }
+      ],
+      "total": {
+        "abstain": 85,
+        "asked": 2,
+        "baseline_right": 2,
+        "changes": 7,
+        "correct": 0,
+        "five_consistent": 1,
+        "labelled": 85,
+        "mixed": 3,
+        "mixed_called": 0,
+        "nearest_correct": 4,
+        "nearest_none": 65,
+        "new_names": 1,
+        "predicted": 6,
+        "received": 1,
+        "right": 2,
+        "saved": 7,
+        "seconds": 180,
+        "seen": 4,
+        "short_delay": 0,
+        "starts": 2,
+        "unknown_called": 0,
+        "unmarked": 92,
+        "unmarked_called": 0,
+        "waiting": 6,
+        "wrong": 0
+      }
+    },
+    "fixed": {
+      "lessons": "bae3acbf5f530c51dc60d82a06de0776c95ea998d50c6a7e5741c8c8b8c01577",
+      "parts": [
+        {
+          "known": [],
+          "paid": 85,
+          "person": 4,
+          "retained": 0,
+          "score": {
+            "abstain": 27,
+            "asked": 1,
+            "baseline_right": 0,
+            "changes": 0,
+            "correct": 0,
+            "five_consistent": 0,
+            "labelled": 27,
+            "mixed": 1,
+            "mixed_called": 0,
+            "nearest_correct": 0,
+            "nearest_none": 27,
+            "new_names": 0,
+            "predicted": 0,
+            "received": 0,
+            "right": 0,
+            "saved": 3,
+            "seconds": 90,
+            "seen": 0,
+            "short_delay": 0,
+            "starts": 0,
+            "unknown_called": 0,
+            "unmarked": 62,
+            "unmarked_called": 0,
+            "waiting": 3,
+            "wrong": 0
+          },
+          "spent": 1
+        },
+        {
+          "known": [
+            "站立"
+          ],
+          "paid": 170,
+          "person": 5,
+          "retained": 1,
+          "score": {
+            "abstain": 58,
+            "asked": 1,
+            "baseline_right": 0,
+            "changes": 0,
+            "correct": 0,
+            "five_consistent": 1,
+            "labelled": 58,
+            "mixed": 2,
+            "mixed_called": 0,
+            "nearest_correct": 4,
+            "nearest_none": 38,
+            "new_names": 1,
+            "predicted": 0,
+            "received": 1,
+            "right": 0,
+            "saved": 3,
+            "seconds": 90,
+            "seen": 4,
+            "short_delay": 0,
+            "starts": 0,
+            "unknown_called": 0,
+            "unmarked": 30,
+            "unmarked_called": 0,
+            "waiting": 3,
+            "wrong": 0
+          },
+          "spent": 2
+        }
+      ],
+      "total": {
+        "abstain": 85,
+        "asked": 2,
+        "baseline_right": 0,
+        "changes": 0,
+        "correct": 0,
+        "five_consistent": 1,
+        "labelled": 85,
+        "mixed": 3,
+        "mixed_called": 0,
+        "nearest_correct": 4,
+        "nearest_none": 65,
+        "new_names": 1,
+        "predicted": 0,
+        "received": 1,
+        "right": 0,
+        "saved": 6,
+        "seconds": 180,
+        "seen": 4,
+        "short_delay": 0,
+        "starts": 0,
+        "unknown_called": 0,
+        "unmarked": 92,
+        "unmarked_called": 0,
+        "waiting": 6,
+        "wrong": 0
+      }
+    },
+    "immediate_fixed": {
+      "lessons": "98ed59c8e1452041c96ab19c922920b18c648f0ebbf09a0359f7a079c82301cf",
+      "parts": [
+        {
+          "known": [],
+          "paid": 90,
+          "person": 4,
+          "retained": 0,
+          "score": {
+            "abstain": 27,
+            "asked": 1,
+            "baseline_right": 0,
+            "changes": 0,
+            "correct": 0,
+            "five_consistent": 0,
+            "labelled": 27,
+            "mixed": 1,
+            "mixed_called": 0,
+            "nearest_correct": 0,
+            "nearest_none": 27,
+            "new_names": 0,
+            "predicted": 0,
+            "received": 0,
+            "right": 0,
+            "saved": 3,
+            "seconds": 90,
+            "seen": 0,
+            "short_delay": 0,
+            "starts": 0,
+            "unknown_called": 0,
+            "unmarked": 62,
+            "unmarked_called": 0,
+            "waiting": 0,
+            "wrong": 0
+          },
+          "spent": 1
+        },
+        {
+          "known": [
+            "坐姿",
+            "站立"
+          ],
+          "paid": 180,
+          "person": 5,
+          "retained": 2,
+          "score": {
+            "abstain": 58,
+            "asked": 2,
+            "baseline_right": 0,
+            "changes": 0,
+            "correct": 0,
+            "five_consistent": 2,
+            "labelled": 58,
+            "mixed": 2,
+            "mixed_called": 0,
+            "nearest_correct": 12,
+            "nearest_none": 30,
+            "new_names": 2,
+            "predicted": 0,
+            "received": 2,
+            "right": 0,
+            "saved": 4,
+            "seconds": 90,
+            "seen": 12,
+            "short_delay": 0,
+            "starts": 0,
+            "unknown_called": 0,
+            "unmarked": 30,
+            "unmarked_called": 0,
+            "waiting": 0,
+            "wrong": 0
+          },
+          "spent": 3
+        }
+      ],
+      "total": {
+        "abstain": 85,
+        "asked": 3,
+        "baseline_right": 0,
+        "changes": 0,
+        "correct": 0,
+        "five_consistent": 2,
+        "labelled": 85,
+        "mixed": 3,
+        "mixed_called": 0,
+        "nearest_correct": 12,
+        "nearest_none": 57,
+        "new_names": 2,
+        "predicted": 0,
+        "received": 2,
+        "right": 0,
+        "saved": 7,
+        "seconds": 180,
+        "seen": 12,
+        "short_delay": 0,
+        "starts": 0,
+        "unknown_called": 0,
+        "unmarked": 92,
+        "unmarked_called": 0,
+        "waiting": 0,
+        "wrong": 0
+      }
+    },
+    "instant": {
+      "lessons": "0619fd7d6c7a02faf3442d87d141a54741b522db8ee07c7b317350233772eebe",
+      "parts": [
+        {
+          "known": [],
+          "paid": 90,
+          "person": 4,
+          "retained": 0,
+          "score": {
+            "abstain": 27,
+            "asked": 1,
+            "baseline_right": 0,
+            "changes": 0,
+            "correct": 0,
+            "five_consistent": 0,
+            "labelled": 27,
+            "mixed": 1,
+            "mixed_called": 0,
+            "nearest_correct": 0,
+            "nearest_none": 27,
+            "new_names": 0,
+            "predicted": 0,
+            "received": 0,
+            "right": 0,
+            "saved": 4,
+            "seconds": 90,
+            "seen": 0,
+            "short_delay": 0,
+            "starts": 0,
+            "unknown_called": 0,
+            "unmarked": 62,
+            "unmarked_called": 0,
+            "waiting": 0,
+            "wrong": 0
+          },
+          "spent": 1
+        },
+        {
+          "known": [
+            "站立"
+          ],
+          "paid": 180,
+          "person": 5,
+          "retained": 1,
+          "score": {
+            "abstain": 58,
+            "asked": 1,
+            "baseline_right": 0,
+            "changes": 0,
+            "correct": 0,
+            "five_consistent": 1,
+            "labelled": 58,
+            "mixed": 2,
+            "mixed_called": 0,
+            "nearest_correct": 12,
+            "nearest_none": 30,
+            "new_names": 1,
+            "predicted": 0,
+            "received": 1,
+            "right": 0,
+            "saved": 3,
+            "seconds": 90,
+            "seen": 12,
+            "short_delay": 0,
+            "starts": 0,
+            "unknown_called": 0,
+            "unmarked": 30,
+            "unmarked_called": 0,
+            "waiting": 0,
+            "wrong": 0
+          },
+          "spent": 2
+        }
+      ],
+      "total": {
+        "abstain": 85,
+        "asked": 2,
+        "baseline_right": 0,
+        "changes": 0,
+        "correct": 0,
+        "five_consistent": 1,
+        "labelled": 85,
+        "mixed": 3,
+        "mixed_called": 0,
+        "nearest_correct": 12,
+        "nearest_none": 57,
+        "new_names": 1,
+        "predicted": 0,
+        "received": 1,
+        "right": 0,
+        "saved": 7,
+        "seconds": 180,
+        "seen": 12,
+        "short_delay": 0,
+        "starts": 0,
+        "unknown_called": 0,
+        "unmarked": 92,
+        "unmarked_called": 0,
+        "waiting": 0,
+        "wrong": 0
+      }
+    }
+  },
+  "timing": {
+    "complete": {
+      "high": 20761513,
+      "n": 180,
+      "over": 0,
+      "p50": 2788848,
+      "p99": 11651312,
+      "p999": 20761513,
+      "total": 571918629
+    },
+    "post": {
+      "high": 8684499,
+      "n": 4500,
+      "over": 0,
+      "p50": 1837116,
+      "p99": 3279001,
+      "p999": 3436728,
+      "total": 8658550895
+    },
+    "result": {
+      "high": 20761513,
+      "n": 180,
+      "over": 0,
+      "p50": 2788559,
+      "p99": 11651312,
+      "p999": 20761513,
+      "total": 560837261
+    },
+    "teaching": {
+      "high": 5695578,
+      "n": 2,
+      "over": 0,
+      "p50": 5004111,
+      "p99": 5695578,
+      "p999": 5695578,
+      "total": 10699689
+    },
+    "written": {
+      "high": 8718871,
+      "n": 4500,
+      "over": 0,
+      "p50": 1868530,
+      "p99": 3317673,
+      "p999": 3471108,
+      "total": 8811420165
+    }
+  }
+}

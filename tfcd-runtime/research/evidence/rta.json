@@ -1,0 +1,16 @@
+{
+  "assumptions": [
+    "One fixed-priority core with an aggregate higher-priority IRQ stream",
+    "Each job is charged the entire bounded bus, DMA and cache interference cost",
+    "Measured envelopes, jitter and minimum separations remain valid under deployment load"
+  ],
+  "deadline_us": 1000,
+  "measurement_assisted": true,
+  "reason": "supply ABBA, timerlat, aggregate IRQ and bus evidence",
+  "refusal": 1,
+  "response_us": null,
+  "solver_revision": "8bb83ad7699e95a092bb6ed86f3b094ffab40cee",
+  "sources": {},
+  "static_wcet": false,
+  "status": "BLOCKED"
+}

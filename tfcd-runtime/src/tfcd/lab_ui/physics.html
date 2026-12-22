@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="token" content="__NONCE__">
+<title>滑車與電路 · TFCD 物理實驗</title>
+<link rel="stylesheet" href="/physics.css">
+<script defer src="/physics.js"></script>
+</head>
+<body>
+<header><div class="shell top"><a href="/" class="home"><span aria-hidden="true">←</span> TFCD <b>感知實驗室</b></a><span class="mode">本機模擬 · 無實體控制</span></div></header>
+<main class="shell">
+<div class="intro">
+<div><p class="index">08 &nbsp; / &nbsp; PHYSICS</p><h1>滑車與電路</h1></div>
+<span id="proof">正在讀取本機記憶</span>
+</div>
+<ol class="steps" aria-label="實驗進度">
+<li><span>01</span>觀察</li><li><span>02</span>校準</li><li><span>03</span>學詞</li><li><span>04</span>換裝置</li>
+</ol>
+<p id="error" role="alert" hidden>這份記憶可能已更新。<button id="reload">重新讀取</button></p>
+<section id="learn" aria-label="實驗步驟">
+<div class="panel">
+<div class="copy"><p class="tag" id="tag">01 / 觀察滑車</p>
+<h2 id="heading">光看速度，能知道車有多重嗎？</h2>
+<p id="explain">讓它試著推動滑車。它只看得到送出的指令和量得的速度，還不知道每次能推多用力。</p>
+<button class="accent" id="advance" disabled>觀察 40 步 →</button>
+<p class="mini" id="cost">每步 0.1 秒，模擬資料會留在本機。</p>
+</div>
+<figure id="apparatus">
+<svg viewBox="0 0 530 300" role="img" aria-label="滑車連著阻尼器。致動器施力在滑車上，另有獨立的已知參考力。">
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".95" fill="#87c1ae" opacity=".3"/></pattern>
+<linearGradient id="surface" x2="0" y2="1"><stop stop-color="#b9ebd2"/><stop offset="1" stop-color="#7cc6aa"/></linearGradient>
+<marker id="mint" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#91edc0"/></marker>
+<marker id="gold" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#ffbf76"/></marker>
+</defs>
+<rect width="530" height="300" fill="url(#dots)"/>
+<g fill="none" stroke="#80aea0" stroke-width="2" stroke-linecap="round">
+<path d="M47 230H483M47 238H483M62 124V230M56 124V230M50 124V230"/>
+<path d="M62 167H109M110 144V190H165V144ZM146 146V188M147 167H209"/>
+<path d="M137 144V104M137 104H98" stroke-dasharray="3 5"/>
+<path d="M210 123V66M347 123V66" stroke-dasharray="4 6"/>
+</g>
+<rect x="204" y="130" width="155" height="74" rx="9" fill="url(#surface)"/>
+<rect x="192" y="194" width="179" height="13" rx="3" fill="#579a85"/>
+<path d="M199 199H365" stroke="#93d4b7" stroke-width="2"/>
+<g fill="#153b34" stroke="#bcebd8"><circle cx="228" cy="214" r="16" stroke-width="4"/><circle cx="335" cy="214" r="16" stroke-width="4"/>
+<circle cx="228" cy="214" r="5"/><circle cx="335" cy="214" r="5"/></g>
+<path d="M361 145H476" stroke="#91edc0" stroke-width="3.5" marker-end="url(#mint)"/>
+<path d="M361 185H444" stroke="#ffbf76" stroke-width="3.5" stroke-dasharray="6 4" marker-end="url(#gold)"/>
+<path d="M210 82H347" stroke="#91edc0" stroke-width="1.5" marker-end="url(#mint)"/>
+<g font-size="16"><text x="257" y="66" fill="#bdffdb">速度</text><text x="282" y="173" text-anchor="middle" font-size="21" font-weight="700" fill="#19493c">質量 ？</text>
+<text x="366" y="127" fill="#91edc0">驅動力</text><text x="389" y="212" fill="#ffcf96">參考力</text>
+<text x="78" y="91" fill="#bfdfd4">阻尼器</text><text x="266" y="272" text-anchor="middle" fill="#afcfc2" font-size="14" letter-spacing="2">滑車模擬裝置</text></g>
+</svg>
+</figure>
+<figure hidden id="learning-graph"><figcaption id="learning-title">滑車速度</figcaption><div id="sample-graph"></div><div class="key"><span>速度 m/s</span></div></figure>
+</div>
+</section>
+<section id="concepts" hidden aria-labelledby="what">
+<p class="tag">03 / 四個個別示範</p>
+<h2 id="what" tabindex="-1">每個詞改變了什麼？</h2>
+<p>分別替滑車切換一個模組，從切換前後的量測估計倍率或延遲。第三欄是使用相同方程時的類比。</p>
+<table><thead><tr><th>詞</th><th>滑車</th><th>電路</th><th>改變幅度</th></tr></thead><tbody id="meaning"></tbody></table>
+</section>
+<section id="transfer" hidden aria-labelledby="challenge">
+<div class="copy"><p class="tag">04 / 未見過的組合</p>
+<h2 id="challenge">改成電路，還能預測嗎？</h2>
+<p>選兩個詞。它只量過未修改的電路，這兩個詞從未一起教過。</p>
+<form id="predict">
+<div class="choice"><label>第一個詞<select id="first"></select></label><span aria-hidden="true">＋</span><label>第二個詞<select id="second"></select></label></div>
+<button type="submit" class="accent">先預測電壓 →</button>
+</form>
+<form id="check" hidden>
+<label>預測後選擇測試條件<select id="condition"><option value="same">接線相容</option><option value="changed">暗中換線</option><option value="late">第 13 步加上負載</option></select></label>
+<button type="submit" class="contrast">取得 40 步量測</button>
+</form>
+</div>
+<div class="visual">
+<div id="empty"><span aria-hidden="true">V</span>選好兩個詞，就能看到電壓隨時間的變化。</div>
+<figure id="forecast-graph" hidden>
+<figcaption id="test-name"></figcaption><div id="predicted"></div>
+<div class="key"><span>預測 V</span><span class="band">含感測誤差</span><span id="observed" hidden>模擬量測 V</span></div>
+<div class="cursor"><label for="frame">檢視步數</label><input id="frame" type="range" min="0" max="40" value="40"><output id="values" for="frame"></output></div>
+</figure>
+<p id="result" role="status"></p>
+</div>
+</section>
+<details id="notebook" hidden><summary>查看滑車量測、參數範圍與假設</summary>
+<div class="plots"><figure><figcaption>只啟用原驅動</figcaption><div id="passive"></div></figure>
+<figure id="additional" hidden><figcaption id="chosen"></figcaption><div id="active"></div></figure></div>
+<p id="rates"></p>
+<p id="ranges"></p>
+<p>假設滑車速度與電路電壓都遵循同一種一階方程，延遲為整數步，感測誤差不超過 0.0001。若沒有已知的參考力，質量、推力增益和阻力係數同時加倍也會產生相同軌跡。</p>
+</details>
+<footer>本機記憶會保留校準與最近 12 次測試。在<a href="/#reason">主畫面的對話區</a>輸入「物理 霖」或「物理 上次」可以回想。這項模擬沒有使用實機電表。</footer>
+<div role="status" id="notice" class="visually-hidden"></div>
+</main></body></html>

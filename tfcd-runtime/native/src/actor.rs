@@ -108,6 +108,33 @@ impl Actor {
         result
     }
 
+    /// Frozen, explicitly cued diagnostic. Never consumes feedback or exchanges a snapshot.
+    pub(crate) fn recall(&self, model: &Model, x: &[f64; 4], context: usize) -> Option<usize> {
+        if self.staged
+            || self.detached
+            || context >= self.count
+            || self.snapshot.serial == 0
+            || !x.iter().all(|v| v.is_finite() && v.abs() <= 128.)
+        {
+            return None;
+        }
+        let mut state = Point::ZERO;
+        let mut key = [0.; 16];
+        if !model.infer(
+            x,
+            &self.snapshot.weights,
+            &model.basis,
+            &mut key,
+            &mut state,
+        ) {
+            return None;
+        }
+        let v = self.votes(context, &key, true);
+        Some(usize::from(
+            v[1] + 0.12 * state.fired[1] > v[0] + 0.12 * state.fired[0],
+        ))
+    }
+
     fn feedback(&mut self, reward: bool, enabled: bool) -> bool {
         let a = self.last_action;
         let wrong = if reward {
@@ -320,5 +347,94 @@ impl Actor {
         self.expected += 1;
         self.staged = false;
         0
+    }
+}
+
+impl Actor {
+    pub(crate) fn transfer(
+        &mut self,
+        w: &mut crate::checkpoint::Wire<'_>,
+    ) -> Option<(u64, u64, u64, usize)> {
+        if self.detached || self.staged {
+            return None;
+        }
+        w.number(&mut self.expected, (1u64 << 63) - 1)?;
+        w.word(&mut self.sealed_at)?;
+        w.word(&mut self.lease)?;
+        w.word(&mut self.last_release)?;
+        w.number(&mut self.last_action, 1)?;
+        w.number(&mut self.count, 8)?;
+        w.number(&mut self.context, 7)?;
+        if self.expected < 2
+            || self.lease == 0
+            || self.last_release == 0
+            || self.last_release > self.sealed_at
+            || self.context >= self.count
+        {
+            return None;
+        }
+        if self.group_size != 0 && (self.group_size != 1 << 63 || !self.uses_teacher) {
+            return None;
+        }
+        self.group_size = 1 << 63;
+        self.uses_teacher = true;
+        w.number(&mut self.last_serial, self.expected - 1)?;
+        self.snapshot.transfer(w)?;
+        if self.snapshot.serial != self.last_serial
+            || (self.last_serial != 0
+                && (self.snapshot.observed >= self.expected - 1
+                    || self.snapshot.release_ns == 0
+                    || self.snapshot.release_ns >= self.last_release))
+        {
+            return None;
+        }
+        for n in &mut self.positive {
+            w.number(n, self.expected)?;
+        }
+        for row in &mut self.hot {
+            row.transfer(w)?;
+        }
+        self.fallback.transfer(w)?;
+        w.number(&mut self.ans.mode, 2)?;
+        w.number(&mut self.ans.age, 9)?;
+        w.number(&mut self.ans.charge, 18)?;
+        w.number(&mut self.ans.cool, 3)?;
+        if !matches!(
+            (self.ans.mode, self.ans.age, self.ans.cool),
+            (0, 0, _) | (1, 1..=9, 0) | (2, 1..=2, 0)
+        ) {
+            return None;
+        }
+        w.finite(core::slice::from_mut(&mut self.fast), 3.)?;
+        w.finite(core::slice::from_mut(&mut self.slow), 3.)?;
+        w.finite(&mut self.last_key, 1.0000001)?;
+        w.finite(&mut self.last_x, 128.)?;
+        w.finite(&mut self.last_votes, 8.)?;
+        Some((
+            self.expected,
+            self.last_release,
+            self.last_serial,
+            self.count,
+        ))
+    }
+}
+
+impl Hot {
+    pub(crate) fn transfer(&mut self, w: &mut crate::checkpoint::Wire<'_>) -> Option<()> {
+        w.number(&mut self.size, 24)?;
+        w.number(&mut self.next, 23)?;
+        if self.size < 24 && self.next != self.size {
+            return None;
+        }
+        for (i, (x, d)) in self.obs.iter_mut().zip(&mut self.decisions).enumerate() {
+            w.finite(x, 1.0000001)?;
+            let mut code = (*d + 2) as u64;
+            w.number(&mut code, 4)?;
+            *d = code as i8 - 2;
+            if (i < self.size) == (*d == 0) {
+                return None;
+            }
+        }
+        Some(())
     }
 }

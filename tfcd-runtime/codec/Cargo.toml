@@ -1,0 +1,23 @@
+[package]
+name = "tfcd-decimal"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+license = "GPL-3.0-only"
+description = "Fixed-layout recognition of decimal accelerometer records"
+publish = false
+
+[lib]
+name = "tfcd_decimal"
+crate-type = ["rlib", "staticlib", "cdylib"]
+doctest = false
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+opt-level = 3
+panic = "abort"
+codegen-units = 1
+lto = "thin"
+overflow-checks = true

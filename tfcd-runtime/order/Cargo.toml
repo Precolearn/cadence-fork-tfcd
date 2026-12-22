@@ -1,0 +1,26 @@
+[package]
+name = "tfcd-order"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+license = "GPL-3.0-only"
+description = "Recognize the four IMU fields in any order without rewriting values"
+publish = false
+
+[lib]
+name = "tfcd_order"
+crate-type = ["rlib", "staticlib", "cdylib"]
+doctest = false
+
+[dependencies]
+tfcd-decimal = { package = "tfcd-decimal-core", path = "decoder" }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+opt-level = 3
+panic = "abort"
+codegen-units = 1
+lto = "thin"
+overflow-checks = true

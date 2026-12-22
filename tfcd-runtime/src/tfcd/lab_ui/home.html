@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>TFCD · 自主學習</title>
+    <link rel="stylesheet" href="/life.css" />
+    <link rel="stylesheet" href="/home.css" />
+    <script defer src="/home.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell row">
+        <a href="#top" class="back" aria-label="TFCD 自主學習">
+          <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true">
+            <path d="m18 3 13 8v14l-13 8-13-8V11zm0 30V19L5 11m13 8 13-8" />
+            <circle cx="5" cy="11" r="2.8" />
+            <circle cx="31" cy="11" r="2.8" />
+            <circle cx="18" cy="19" r="2.8" />
+            <circle cx="18" cy="33" r="2.8" />
+          </svg>
+          TFCD<span>本機研究版</span></a
+        >
+        <nav>
+          <a href="/listen.html">感測與預測</a><a href="#task">指定任務</a><a href="#record">學習紀錄</a
+          ><a href="/">全部實驗 ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main id="top" class="shell">
+      <div class="row heading">
+        <div>
+          <h1>自主學習</h1>
+          <p>從觀察裡找順序，向模擬教師學句型，再用三盞燈把句子做出來。</p>
+        </div>
+        <div class="actions">
+          <a id="classroom" href="/scene.html" hidden>場景學習 ↗</a>
+          <div id="local"><i></i>只在本機模擬</div>
+        </div>
+      </div>
+      <div id="notice" role="alert" hidden></div>
+      <div class="hero">
+        <section class="choice card">
+          <div class="row">
+            <span class="cap" id="now">下一步</span><button class="link" id="load">重讀記憶</button>
+          </div>
+          <h2 id="intent">正在讀取本機紀錄</h2>
+          <p id="why"></p>
+          <div id="cue" hidden></div>
+          <div class="actions starter">
+            <button class="primary" id="startAuto">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m6 4 13 8-13 8z" /></svg
+              >自學到試走
+            </button>
+            <button id="stopAuto" hidden>暫停自學</button><button id="once">做一步</button>
+          </div>
+          <p class="small">
+            每輪最多 64
+            步，完成一次句子試走或遇到不符就停。會使用公開紀錄或已接收的資料，並在模擬器探索、試按與存檔。
+          </p>
+          <div id="feedback" role="status">第一次可直接按「自學到試走」。</div>
+        </section>
+        <section id="scope" class="instrument">
+          <div class="row">
+            <div>
+              <div id="scopeKind" class="cap">三燈模擬器</div>
+              <h2 id="scopeTitle">還沒有實測</h2>
+            </div>
+            <span id="stamp" class="tag">待觀察</span>
+          </div>
+          <div id="scene">
+            <svg viewBox="0 0 548 166" role="img" aria-label="A、B、C 三個位置與觀察到的燈號" id="panel">
+              <defs>
+                <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+                  <circle cx="8" cy="8" r="0.9" fill="#45817a" stroke="none" />
+                </pattern>
+              </defs>
+              <rect
+                x="1"
+                y="1"
+                width="546"
+                height="164"
+                rx="14"
+                fill="url(#dots)"
+                stroke="none"
+                opacity="0.48"
+              />
+              <g class="wire">
+                <path d="M103 92v39h342V92m-171 0v39" />
+                <circle r="4" cx="103" cy="131" />
+                <circle r="4" cx="274" cy="131" />
+                <circle r="4" cx="445" cy="131" />
+              </g>
+              <g id="lamps"></g>
+            </svg>
+          </div>
+          <div id="sceneExplanation" class="row">
+            <span id="observed">燈號順序 A、B、C</span><span id="expected"></span>
+          </div>
+          <div class="replay" id="replay" hidden>
+            <button id="prev" aria-label="前一個狀態">←</button
+            ><input type="range" id="position" min="0" max="1" value="0" aria-label="試走第幾步" /><button
+              id="next"
+              aria-label="下一個狀態"
+            >
+              →
+            </button>
+            <span id="location"></span>
+          </div>
+          <p id="sceneNote"></p>
+        </section>
+      </div>
+      <ol id="pipeline" aria-label="目前保留的學習進度">
+        <li>
+          <a href="#memory"
+            ><span>01　觀察</span><b id="sourceScore">—</b
+            ><small id="sourceDetail">找出有實例的順序</small></a
+          >
+        </li>
+        <li>
+          <a href="#language"
+            ><span>02　學語</span><b id="teacherScore">—</b
+            ><small id="teacherDetail">向模擬教師請教</small></a
+          >
+        </li>
+        <li>
+          <a href="#station"
+            ><span>03　辨別</span><b id="lampScore">—</b
+            ><small id="lampDetail">判斷哪一盞是輸出</small></a
+          >
+        </li>
+        <li>
+          <a href="#record"
+            ><span>04　試走</span><b id="runScore">—</b><small id="runDetail">逐步對照推測</small></a
+          >
+        </li>
+      </ol>
+      <div class="desk">
+        <section class="card" id="task">
+          <div class="row">
+            <h2>換你出題</h2>
+            <button class="link" id="lastTask">沿用上次</button>
+          </div>
+          <p>選一句它能讀的話，或輸入用已學名稱組合的新句子。</p>
+          <div id="suggestions" class="chips"></div>
+          <form id="compose">
+            <label class="sr" for="sentence">要試走的句子</label>
+            <input
+              type="text"
+              id="sentence"
+              placeholder="先讓它找出一段順序"
+              maxlength="32"
+              autocomplete="off"
+              required
+            />
+            <button class="primary" id="planButton">只做推演</button>
+          </form>
+          <details id="constraints">
+            <summary>設定起點、終點和按鍵限制</summary>
+            <div class="settings">
+              <label
+                >起點<input
+                  type="text"
+                  maxlength="3"
+                  id="from"
+                  value="???"
+                  pattern="[01?]{3}"
+                  required
+                  form="compose"
+              /></label>
+              <label
+                >終點<input
+                  type="text"
+                  maxlength="3"
+                  id="to"
+                  value="???"
+                  pattern="[01?]{3}"
+                  required
+                  form="compose"
+              /></label>
+              <label
+                >試走時不按<select id="skip">
+                  <option value="">不限</option>
+                  <option value="0">A</option>
+                  <option value="1">B</option>
+                  <option value="2">C</option>
+                </select></label
+              >
+              <label
+                >最多按幾次<input
+                  id="quota"
+                  type="number"
+                  min="0"
+                  max="16"
+                  value="16"
+                  required
+                  form="compose"
+              /></label>
+            </div>
+            <div class="row">
+              <p class="small">
+                按 A、B、C 排列。1 是亮，0 是熄，? 不限。<br />例如 00? 表示 A、B 都要熄，C 不限。
+              </p>
+              <button id="resetTask">恢復預設</button>
+            </div>
+          </details>
+          <div id="report" hidden>
+            <div class="row">
+              <h3 id="taskName"></h3>
+              <span id="mode"></span>
+            </div>
+            <p id="resultText" role="status"></p>
+            <div id="evidence"></div>
+            <div class="actions" id="approval" hidden>
+              <button id="accept" class="primary">確認在模擬器試走</button
+              ><button id="cancel">取消</button>
+            </div>
+          </div>
+        </section>
+        <section class="card" id="questions">
+          <h2>問它</h2>
+          <div class="chips" id="topics">
+            <button>為什麼</button><button>進度</button><button>上次</button><button>反例</button
+            ><button>代價</button>
+          </div>
+          <form id="question">
+            <input
+              aria-label="問題"
+              type="text"
+              id="ask"
+              required
+              maxlength="128"
+              autocomplete="off"
+              placeholder="例如「你學會了什麼」"
+            /><button>提問</button>
+          </form>
+          <div class="speech" role="status" id="response">
+            可以問目前的進度、上次的結果，也可以在「如果」之後加上學過的句子。
+          </div>
+          <p class="small" id="version"></p>
+        </section>
+      </div>
+      <div class="records">
+        <section class="card" id="memory">
+          <div class="row">
+            <h2>從資料找順序</h2>
+            <a href="/life.html">自主研習 ↗</a>
+          </div>
+          <p id="where"></p>
+          <div id="strip"></div>
+          <p class="small" id="notation">相同字母表示狀態相同，每一段獨立對應。</p>
+          <div id="proofs"></div>
+          <form id="rename" hidden>
+            <label>選擇順序<select id="pattern"></select></label
+            ><label
+              >取個名字<input
+                type="text"
+                id="newName"
+                maxlength="12"
+                autocomplete="off"
+                placeholder="例如交替"
+                required /></label
+            ><button id="remember">記住</button>
+          </form>
+          <p class="small" id="nameResult" role="status"></p>
+          <p class="small" id="otherTrial"></p>
+        </section>
+        <section class="card" id="language">
+          <div class="row">
+            <h2>從動作學說法</h2>
+            <a href="/utter.html">從示範學語 ↗</a>
+          </div>
+          <p id="rules"></p>
+          <div id="examples"></div>
+          <p class="small" id="tutor"></p>
+        </section>
+        <section class="card" id="station">
+          <div class="row">
+            <h2>接線還一樣嗎</h2>
+            <a href="/joint.html">主動感知 ↗</a>
+          </div>
+          <p id="causeInfo"></p>
+          <p id="diagnostic"></p>
+          <div class="actions"><button id="verify">複查接線</button></div>
+          <details>
+            <summary>暗中改變模擬器</summary>
+            <p class="small">
+              改接會保留相同的觀察規律，只換輸出的位置。反轉會改變規律。兩種操作都不告訴學習器。再試舊句子，檢查它何時會停下。
+            </p>
+            <div class="actions">
+              <button id="redirect">改接輸出</button><button id="reverse">反轉亮暗</button>
+            </div>
+          </details>
+          <p class="small" role="status" id="setting"></p>
+        </section>
+        <section class="card" id="record">
+          <div class="row">
+            <h2>試走紀錄</h2>
+            <span class="cap">保留最近 8 次</span>
+          </div>
+          <div id="archive"></div>
+          <p class="small" id="bill"></p>
+        </section>
+      </div>
+      <footer>
+        <span id="saved"></span><span><a href="/">感知實驗室</a>　<a href="#top">回頂端 ↑</a></span>
+      </footer>
+    </main>
+  </body>
+</html>

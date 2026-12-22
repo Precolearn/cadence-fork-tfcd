@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>從觀察到行動 · TFCD</title>
+    <link rel="stylesheet" href="/day.css" />
+    <link rel="stylesheet" href="/roam.css" />
+    <script defer src="/roam.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap across">
+        <a href="/" class="back"
+          ><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 4 12l7 7M4 12h16" /></svg
+          >TFCD <span>感知實驗室</span></a
+        >
+        <nav aria-label="其他實驗">
+          <a href="/signals.html">我的觀測</a><a href="/day.html">公開日誌</a
+          ><a href="/workshop.html">自學工坊</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="title across">
+        <div>
+          <div class="over"><i></i> 自選問題　/　本機模擬</div>
+          <h1>從觀察到行動</h1>
+          <p>從身體活動中學一個詞，再試著把它走出來。</p>
+        </div>
+        <div id="memory">
+          <span><strong id="wordCount">—</strong> 個詞</span
+          ><span><strong id="samples">—</strong> 次回答</span
+          ><span><strong id="trips">—</strong> 次完成</span> <button id="reload">重讀</button>
+        </div>
+      </div>
+      <div class="across actions">
+        <div class="across buttons">
+          <button class="main" id="run" aria-pressed="false">開始自學</button>
+          <select id="distance" aria-label="自學到哪裡停止">
+            <option value="1">試走 1 次</option>
+            <option value="3">試走 3 次</option>
+            <option value="6">試走 6 次</option>
+            <option value="12">試走 12 次</option>
+          </select>
+          <button id="once">只做一步</button>
+        </div>
+        <p id="feedback" role="status">讀取本機記憶中…</p>
+      </div>
+      <div id="alert" role="alert" hidden></div>
+      <div class="stage">
+        <section class="scope theater" aria-labelledby="headline">
+          <div class="across">
+            <span id="source">公開活動紀錄</span>
+            <div class="mode">
+              <button id="seeCard" aria-pressed="true">看提問</button
+              ><button id="seeTrail" aria-pressed="false">看試走</button>
+            </div>
+          </div>
+          <div id="frame">
+            <h2 id="headline">正在讀取</h2>
+            <p id="detail"></p>
+            <div id="illustration"></div>
+            <div id="states"></div>
+          </div>
+          <p id="legend"></p>
+        </section>
+        <section class="card tutor">
+          <div class="across">
+            <h2>教一個詞</h2>
+            <button class="subtle" id="navAdd" aria-expanded="false">＋ 新詞</button>
+          </div>
+          <div id="terms" aria-label="儲存詞與示範詞"></div>
+          <form hidden id="addition" class="line">
+            <input
+              id="custom"
+              maxlength="12"
+              pattern="[a-zA-Z0-9一-鿿]{1,12}"
+              aria-label="新詞名稱"
+              placeholder="中英文或數字，最多 12 字"
+              required
+              autocomplete="off"
+            /><button>出題</button>
+          </form>
+          <div class="across shelf"><strong id="term"></strong><span id="level"></span></div>
+          <progress id="learned" max="24" value="0" aria-label="本詞已回答題數"></progress>
+          <p id="summary"></p>
+          <div id="response">
+            <button id="teacher" class="main">請示範者回答</button><button id="yes">符合</button
+            ><button id="no">不符合</button>
+          </div>
+          <p class="sub" id="tip"></p>
+          <details id="explanations">
+            <summary>它還在考慮哪些意思</summary>
+            <ul id="options"></ul>
+          </details>
+        </section>
+      </div>
+      <div class="stage pair">
+        <section class="card plan">
+          <div class="across">
+            <h2>安排一次試走</h2>
+            <a href="#log">看紀錄 ↓</a>
+          </div>
+          <form id="planner">
+            <div class="pairing">
+              <strong id="lead"></strong
+              ><select aria-label="兩個詞的關係" id="logic">
+                <option value="and">且符合</option>
+                <option value="not">但不符合</option>
+              </select>
+              <select aria-label="第二個詞" id="second"></select>
+            </div>
+            <div class="row">
+              <label>模擬環境<select id="world"></select></label>
+              <label>順序來源<select id="copy" aria-describedby="personal"></select></label>
+            </div>
+            <details id="barrier">
+              <summary>設定一個禁區</summary>
+              <div class="line">
+                <label><input id="avoid" type="checkbox" /> 避開座標</label
+                ><select aria-label="禁區第一軸" id="ax"></select
+                ><select aria-label="禁區第二軸" id="ay"></select>
+              </div>
+              <p class="sub">排除計畫經過的格點。觀測環境和走錯時仍可能到達。</p>
+            </details>
+            <p id="personal" class="sub"></p>
+            <div class="actionLine">
+              <button id="go" class="main">到模擬器試走</button><span id="why"></span>
+            </div>
+          </form>
+        </section>
+        <section class="card conversation">
+          <h2>問它怎麼知道</h2>
+          <p id="reply" aria-live="polite"></p>
+          <div id="prompts"></div>
+          <form class="line" id="ask">
+            <input
+              id="query"
+              placeholder="例如 ABA 或 拿掉第1筆呢"
+              required
+              maxlength="128"
+              aria-label="詢問目前這個詞"
+              autocomplete="off"
+            /><button>送出</button>
+          </form>
+        </section>
+      </div>
+      <section class="card" id="log">
+        <div class="across">
+          <h2>試走紀錄</h2>
+          <span class="sub" id="historyCount"></span>
+        </div>
+        <div id="trails"></div>
+      </section>
+      <details class="card" id="evidence">
+        <summary id="evidenceLabel">核對與修改教學</summary>
+        <p>
+          選擇一筆查看原始順序，再改答或移除。橘色標出一組彼此矛盾的回答。標示「可核對」的單筆若移除，至少一個解釋能成立，哪一題有誤仍待你確認。
+        </p>
+        <div id="lessons"></div>
+        <div id="proposal" hidden>
+          <p id="revision"></p>
+          <button id="flip">改成相反答案</button><button id="drop">移除這筆</button
+          ><button id="cancel">不改了</button>
+        </div>
+        <details id="forgetBox">
+          <summary>忘記目前的詞</summary>
+          <p id="warning"></p>
+          <form class="line" id="removal">
+            <input
+              required
+              id="confirmation"
+              maxlength="12"
+              placeholder="輸入完整詞名"
+              autocomplete="off"
+              aria-label="確認忘記的詞"
+            /><button>確認忘記</button>
+          </form>
+        </details>
+      </details>
+      <details class="card" id="guide">
+        <summary>操作範圍與記憶方式</summary>
+        <p>
+          「開始自學」使用五個腳本示範者。系統自己從第一人的 164 種公開活動順序選題，得到是或否後，從 594
+          種候選中找出相容的意思。每詞最多問 24
+          題，接著換環境試走。切換分頁或按暫停，已經送出的這一步仍會完成。手動教過的詞不再交給腳本續教。
+        </p>
+        <p>
+          感測資料來自 MHEALTH 第一人。字母只表示狀態是否相同，沒有固定部位含義。手動命名最多 8
+          詞，包含示範詞。有正例、有反例、沒有矛盾，且容許一筆標錯的解釋都同意才安排試走。意思不在候選內或錯兩筆以上，仍可能判斷錯誤。
+        </p>
+        <p>
+          只控制三個模擬器。每一步會核對實際位置，首次不符就停，已走出的步驟不會撤回。重啟後需要重新觀察環境。位置和按鍵不代表實體安全性。
+        </p>
+        <p>
+          若選用<a href="/signals.html">我的觀測</a
+          >，只比對最近同一段三至七次狀態的重複順序。試走會留下該順序和路徑，清除個人觀測不會一併清除試走。最近
+          12
+          次保留逐步紀錄，更早的只保留次數和走過的順序。忘記詞會移除目前記憶裡引用該詞的試走，舊備份可能仍有紀錄。
+        </p>
+      </details>
+      <footer class="across"><span id="version"></span><span>本機記憶　·　實體致動關閉</span></footer>
+    </main>
+  </body>
+</html>

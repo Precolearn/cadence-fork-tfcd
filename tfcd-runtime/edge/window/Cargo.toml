@@ -1,0 +1,15 @@
+# Use an rlib dependency only. The standalone crate also exports final
+# no_std C libraries, which cannot be linked with a test profile's unwinder.
+[package]
+name = "tfcd-imu-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+license = "GPL-3.0-only"
+publish = false
+
+[lib]
+name = "tfcd_imu"
+path = "../../sensor/src/lib.rs"
+crate-type = ["rlib"]
+doctest = false

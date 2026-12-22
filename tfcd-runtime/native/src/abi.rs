@@ -189,6 +189,17 @@ pub unsafe extern "C" fn tfcd_pending(shared: *const c_void) -> i32 {
 }
 
 /// # Safety
+/// The single consumer owns the initialized lane. Exact at quiescence only.
+#[no_mangle]
+pub unsafe extern "C" fn tfcd_queue_depth(shared: *const c_void) -> u64 {
+    let p = shared.cast::<Lane>();
+    if !valid(p) {
+        return u64::MAX;
+    }
+    unsafe { (*p).depth() }
+}
+
+/// # Safety
 /// Exclusive background storage. Same array as in tfcd_microstep.
 /// Exposed for exact offline playback of interleaved replay and observation events.
 #[no_mangle]
@@ -211,4 +222,40 @@ pub unsafe extern "C" fn tfcd_rehearse(
         }
     }
     state
+}
+
+/// # Safety
+/// Quiescent actor, one immutable certified model and four doubles. Offline recall only.
+#[no_mangle]
+pub unsafe extern "C" fn tfcd_recall(
+    foreground: *const c_void,
+    model: *const Model,
+    x: *const f64,
+    context: u32,
+) -> i32 {
+    let a = foreground.cast::<Actor>();
+    if !valid(a) || !valid(model) || !valid(x) {
+        return -1;
+    }
+    unsafe { (*a).recall(&*model, &*x.cast::<[f64; 4]>(), context as usize) }
+        .map_or(-1, |k| k as i32)
+}
+
+/// # Safety
+/// One exclusive teacher and three disjoint writable u64 words. Opt in only at creation.
+#[no_mangle]
+pub unsafe extern "C" fn tfcd_filter(background: *mut c_void, enable: u32, out: *mut u64) -> i32 {
+    let b = background.cast::<Teacher>();
+    if !valid(b) || !valid(out) || enable > 1 {
+        return -1;
+    }
+    if enable == 1 && !unsafe { (*b).enable_filter() } {
+        return -1;
+    }
+    let g = unsafe { &(*b).guard };
+    unsafe {
+        out.cast::<[u64; 3]>()
+            .write([u64::from(g.enabled), g.accepted, g.withheld])
+    }
+    0
 }

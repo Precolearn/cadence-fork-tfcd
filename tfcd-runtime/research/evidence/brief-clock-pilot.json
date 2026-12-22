@@ -1,0 +1,752 @@
+{
+  "end": "b0f7be85241aa38ba46290802d7c9ca2d0710745eafb2499df34f1c66391df26",
+  "parts": [
+    {
+      "attempt": 1,
+      "entry": {
+        "absolute": 1,
+        "additions": 2529,
+        "base": 0,
+        "batches": 41,
+        "bytes": 275,
+        "changes": 7,
+        "clock": {
+          "host_cpu_ns": 612624000,
+          "source_cpu_ns": 98271541,
+          "start": [
+            86492042149376,
+            82857693304108,
+            1797903733835062741,
+            86492042151387
+          ],
+          "state_bytes": 152,
+          "stop": [
+            86532075793239,
+            82895181710015,
+            1797903773277355023,
+            86532075795486
+          ]
+        },
+        "commits": 9,
+        "early": 28,
+        "elapsed_ns": 40033641852,
+        "end": "78df52f23f4e63345c96a50933baee16272d248447118f1d2934a3f28a9a736a",
+        "files": {
+          "brief.bin": "4f6ccaca98ae53462ca9ae988713cb69381be9cb82f89e9acbbc0490ff90c752",
+          "frame.xz": "7de8898ddaa59c81439b34bdba67f06fe70cdb96af7630d759bd1aaf1b1564b8",
+          "output.xz": "c7e1643297b04abdba13e9c788cc403f721e12bc18fa639f53fec283001deba5",
+          "received.xz": "1599a2eff16d6a152c649523a7465f7ddab5ea54b1024f88c23fb0c85e0e151e",
+          "state.bin": "e7f351800c7d20026dfeae5ebfb4d08d289f9cd89d6a66c8bc7f3250fd166983",
+          "timing.json": "32f31c3684bbb9320140f5b1e72e2d5685ee21665fcb3032d896144ce489b20f"
+        },
+        "frames": 1000,
+        "key": "m1",
+        "latency": {
+          "all": {
+            "late": 0,
+            "longest": 0,
+            "n": 40,
+            "p": [
+              652042,
+              5272916,
+              8031904,
+              8031904,
+              8031904
+            ],
+            "total_ns": 66348072
+          },
+          "batch_processing": {
+            "late": 0,
+            "longest": 0,
+            "n": 40,
+            "p": [
+              652042,
+              5272916,
+              8031904,
+              8031904,
+              8031904
+            ],
+            "total_ns": 66348072
+          },
+          "change": {
+            "late": 0,
+            "longest": 0,
+            "n": 7,
+            "p": [
+              5044832,
+              6000685,
+              6000685,
+              6000685,
+              6000685
+            ],
+            "total_ns": 34775069
+          },
+          "completion": {
+            "late": 0,
+            "longest": 0,
+            "n": 1000,
+            "p": [
+              262134,
+              325218,
+              382831,
+              414955,
+              442522
+            ],
+            "total_ns": 257861833
+          },
+          "durable": {
+            "late": 31,
+            "longest": 11,
+            "n": 40,
+            "p": [
+              2005144193,
+              9006000685,
+              11003782993,
+              11003782993,
+              11003782993
+            ],
+            "total_ns": 134197178155
+          },
+          "first": {
+            "late": 0,
+            "longest": 0,
+            "n": 1,
+            "p": [
+              8031904,
+              8031904,
+              8031904,
+              8031904,
+              8031904
+            ],
+            "total_ns": 8031904
+          },
+          "frontend": {
+            "late": 0,
+            "longest": 0,
+            "n": 1000,
+            "p": [
+              18149,
+              22814,
+              29460,
+              75742,
+              100063
+            ],
+            "total_ns": 18810693
+          },
+          "held": {
+            "n": 0
+          },
+          "immediate": {
+            "late": 0,
+            "longest": 0,
+            "n": 40,
+            "p": [
+              652042,
+              5272916,
+              8031904,
+              8031904,
+              8031904
+            ],
+            "total_ns": 66348072
+          },
+          "planned": {
+            "late": 0,
+            "longest": 0,
+            "n": 40,
+            "p": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total_ns": 0
+          },
+          "practice": {
+            "n": 0
+          },
+          "release": {
+            "late": 0,
+            "longest": 0,
+            "n": 1000,
+            "p": [
+              243827,
+              305156,
+              363223,
+              394032,
+              425099
+            ],
+            "total_ns": 239051140
+          },
+          "return_time": {
+            "late": 0,
+            "longest": 0,
+            "n": 1000,
+            "p": [
+              263148,
+              327578,
+              382831,
+              442522,
+              447326
+            ],
+            "total_ns": 259312039
+          },
+          "send": {
+            "late": 0,
+            "longest": 0,
+            "n": 41,
+            "p": [
+              35032,
+              45106,
+              53199,
+              53199,
+              53199
+            ],
+            "total_ns": 1495312
+          },
+          "transport": {
+            "late": 0,
+            "longest": 0,
+            "n": 40,
+            "p": [
+              373526,
+              4939876,
+              7821855,
+              7821855,
+              7821855
+            ],
+            "total_ns": 56188304
+          }
+        },
+        "seconds": 40,
+        "segments": 1,
+        "short": 39,
+        "slots": 40,
+        "start": "649fd3fb572f4639b56dcc38de38cf323536a2b3f043307006bb99509946fa91",
+        "steps": 0,
+        "waits": 2000
+      }
+    },
+    {
+      "attempt": 1,
+      "entry": {
+        "absolute": 1,
+        "additions": 2805,
+        "base": 41,
+        "batches": 41,
+        "bytes": 275,
+        "changes": 3,
+        "clock": {
+          "host_cpu_ns": 637227000,
+          "source_cpu_ns": 145502977,
+          "start": [
+            86532799562099,
+            82895865374061,
+            1797903773961018892,
+            86532799563498
+          ],
+          "state_bytes": 152,
+          "stop": [
+            86572867476203,
+            82933657243552,
+            1797903811752888459,
+            86572867478603
+          ]
+        },
+        "commits": 7,
+        "early": 18,
+        "elapsed_ns": 40067912705,
+        "end": "b0f7be85241aa38ba46290802d7c9ca2d0710745eafb2499df34f1c66391df26",
+        "files": {
+          "brief.bin": "96320d41bf0f95be50be5a62d79e70a9d2d7b8b0ac55a9cf44c0c2b2cd84b885",
+          "frame.xz": "1a0b710004e1763e88e1cdb50f147b64b7f42107ae94080e00c9dd01db9fca72",
+          "output.xz": "181ccfadcf3ebbceac8d4d9b71e0d4e07bf1e36439c113ea9a57cd70c8fdbd50",
+          "received.xz": "5891ce5c86fe2e7ca806bc4f46f1ef875562145042695b6129648e0a4d140af2",
+          "state.bin": "daa33fd7053859c9eb40a360e8be70265b1f114dc04141302645fa9059a4aed6",
+          "timing.json": "70a4c22270ca17b093576fa71fe0131f74bde7fb13f8ab96c2db82ac307e4f98"
+        },
+        "frames": 1000,
+        "key": "p1",
+        "latency": {
+          "all": {
+            "late": 0,
+            "longest": 0,
+            "n": 40,
+            "p": [
+              736087,
+              7582214,
+              10397743,
+              10397743,
+              10397743
+            ],
+            "total_ns": 70646618
+          },
+          "batch_processing": {
+            "late": 0,
+            "longest": 0,
+            "n": 40,
+            "p": [
+              736087,
+              7582214,
+              10397743,
+              10397743,
+              10397743
+            ],
+            "total_ns": 70646618
+          },
+          "change": {
+            "late": 0,
+            "longest": 0,
+            "n": 3,
+            "p": [
+              9042292,
+              10397743,
+              10397743,
+              10397743,
+              10397743
+            ],
+            "total_ns": 24752798
+          },
+          "completion": {
+            "late": 0,
+            "longest": 0,
+            "n": 1000,
+            "p": [
+              289994,
+              427471,
+              575032,
+              1518191,
+              2013752
+            ],
+            "total_ns": 310419020
+          },
+          "durable": {
+            "late": 34,
+            "longest": 11,
+            "n": 40,
+            "p": [
+              3009042292,
+              10007582214,
+              11007582214,
+              11007582214,
+              11007582214
+            ],
+            "total_ns": 162330134719
+          },
+          "first": {
+            "late": 0,
+            "longest": 0,
+            "n": 1,
+            "p": [
+              5479392,
+              5479392,
+              5479392,
+              5479392,
+              5479392
+            ],
+            "total_ns": 5479392
+          },
+          "frontend": {
+            "late": 0,
+            "longest": 0,
+            "n": 1000,
+            "p": [
+              22029,
+              44579,
+              55147,
+              86962,
+              289677
+            ],
+            "total_ns": 27035427
+          },
+          "held": {
+            "n": 0
+          },
+          "immediate": {
+            "late": 0,
+            "longest": 0,
+            "n": 40,
+            "p": [
+              736087,
+              7582214,
+              10397743,
+              10397743,
+              10397743
+            ],
+            "total_ns": 70646618
+          },
+          "planned": {
+            "late": 0,
+            "longest": 0,
+            "n": 40,
+            "p": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total_ns": 0
+          },
+          "practice": {
+            "n": 0
+          },
+          "release": {
+            "late": 0,
+            "longest": 0,
+            "n": 1000,
+            "p": [
+              265944,
+              385710,
+              518494,
+              1487157,
+              1993644
+            ],
+            "total_ns": 283383593
+          },
+          "return_time": {
+            "late": 0,
+            "longest": 0,
+            "n": 1000,
+            "p": [
+              292252,
+              431862,
+              575032,
+              1518191,
+              2013752
+            ],
+            "total_ns": 312355191
+          },
+          "send": {
+            "late": 0,
+            "longest": 0,
+            "n": 41,
+            "p": [
+              40073,
+              78140,
+              136486,
+              136486,
+              136486
+            ],
+            "total_ns": 1984180
+          },
+          "transport": {
+            "late": 0,
+            "longest": 0,
+            "n": 40,
+            "p": [
+              434287,
+              7214227,
+              10070828,
+              10070828,
+              10070828
+            ],
+            "total_ns": 58285305
+          }
+        },
+        "seconds": 40,
+        "segments": 1,
+        "short": 39,
+        "slots": 40,
+        "start": "78df52f23f4e63345c96a50933baee16272d248447118f1d2934a3f28a9a736a",
+        "steps": 0,
+        "waits": 2000
+      }
+    }
+  ],
+  "plan": {
+    "files": {
+      "brief/Cargo.lock": "7c31c7f91da0f8a439cfe26ca4823a37a8ed75609be24a27827e52f2a6410e6a",
+      "brief/Cargo.toml": "0a69c291efb8ed4bb8ee05867a61e483d7f02aab3876a9e2aea67fb50562d020",
+      "brief/emit.c": "17c632bda0f54f73b7e33f5f2729e8bef9e8e24007bac9a27cda88b1a4be6fe4",
+      "brief/shared/Cargo.toml": "02e8849b7ada3b737171963e8c438e851c0625783fba5fd383a26970195fa541",
+      "brief/smoke.c": "956986ab5cd74f6a590297d5901323786ccbb4dacc2b609ce88790101df97e3c",
+      "brief/src/device.rs": "39b42c7e1c9f3bdf95722cf4d2b1e70bd937197bcdbf1ae5e9b17e6b83409a7e",
+      "brief/src/lib.rs": "111bd537bf6f5a06c8f7859b266094eb87b0ca2c3a38e84fdf7f5bde03eea8da",
+      "brief/tfcd_brief.h": "b6c1ff0d513fd78cb7cf03b7b1cb9f73c99d5f6805de28b68bda8791451b7b39",
+      "edge/src/device.rs": "647200fb18de65192e696cbfa7a24815d3f1124b6c85cd5d0ebb2051b011f1fa",
+      "edge/src/lib.rs": "e5b898596b2ff31fd83f1a5dfd6d35486301ce36573358dde6cce7bd0f54198e",
+      "edge/tfcd_edge.h": "9ab744da4f8f599a404ea9b1913e103772f0b789b2805d030460aa264ed2010a",
+      "research/AGENT_PROTOCOL.md": "51a97d7a882c2ce58ea920c34eb366bccd4c85c933ac407e77f2245e4c672ff0",
+      "research/BRIEF_PROTOCOL.md": "5a1567b60a2e73b60d95f7d798ceb8a363989ecc8dbdb8ceb49c0077d3aca34c",
+      "research/EDGE_CLOCK_PROTOCOL.md": "72940143b9f180fda8fd7ee97d3e3792083d33bce7d91ffe5f812a165474c0cb",
+      "research/LISTEN_PROTOCOL.md": "965249519ef7a52dec03005107b86f05e08bfcea274a057ca334d6a029e6172d",
+      "research/PACKED_MEMORY_PROTOCOL.md": "0649242174c602723a33debf6660970bcd3a165ab68648f365d4bafb8b93b146",
+      "research/PAGES_PROTOCOL.md": "3373468b4e94bcb8e17a56967b869cc12a1e37258c962aa6062679fea7f66367",
+      "research/TIMING_PROTOCOL.md": "a140607f1aba175c9d566fc2c9026eb54197d5980208ea0047f5879da0c85b43",
+      "sensor/Cargo.toml": "eaa73179585d4e7afb20f314d6f5715c0ff31443da29e8bfab922386b05eef02",
+      "sensor/build.rs": "ed349f6b625c84e3e946bea25e640c5ed9de1349e8d1f8c670b88b8a7e6ee3f8",
+      "sensor/src/lib.rs": "7f818c7a846f25e6cb6ab83a06b24039d9913f5a3437977b5a571ffbb84659b7",
+      "sensor/tfcd_imu.h": "7c10a6ea37891b61a09a8de3bae4263cb904198fe0fd1c2251b0ffc9a32e0b0b",
+      "src/tfcd/agent.py": "01961b33553f34ec563df4ab743b8a1526a1f7b0ec59a46e10f49e369aeb0641",
+      "src/tfcd/analogy.py": "9f0c470283918a37c2c8aa07ba81a96c2678fca36111a3a7f1eb3f43762b6f93",
+      "src/tfcd/blend.py": "1ccfe6bd4019e88d3cfff827db0183f9a7c262299c287a0a9f641fe5c7405136",
+      "src/tfcd/brief.py": "4c53b7ab52e9b91ec13f7ddacf6c1779cabd5eff0536ee40b2c6637fd5595e2b",
+      "src/tfcd/brief_cli.py": "940d9392fee1243c272d43ac3312a1f92fb6765c203d8551f6d961c5f14779e9",
+      "src/tfcd/brief_receiver.py": "0abbb044ea3f4d0c4cd87ce43401945d83a0912eabddf4123aa4555079f14bea",
+      "src/tfcd/chronicle.py": "17aa6dab7be8e4312a9a34ad73bf21fc1990743c60a4b0ea13800bcbe3850edc",
+      "src/tfcd/chronicle_cli.py": "97bdc3372aa3e9c158a1ad8d8bd86d7293a821d8116868e70b84416cbc59f727",
+      "src/tfcd/chronicle_room.py": "76ed78203888d23cfc4ae9386155b8bb81b954146cad35c50d009ea462772768",
+      "src/tfcd/circuit_lesson.py": "34ae59272ae62fab3b1a81b9139cedd1fb0c29d658d48fd8c0d0389800c263ec",
+      "src/tfcd/circuit_room.py": "0e1af201b8572c0df2127a72324116d1de06ed6d8318bc53733f43159b210004",
+      "src/tfcd/circuits.py": "8a7ec600566cdf79d481ea3ea7c2888a265e2c419629043917a700e86bf7de69",
+      "src/tfcd/continuity.py": "c545f7b441c66a9a53b242fb6ab10804a931eff2feeabf0d35d96fdcafa9f1fa",
+      "src/tfcd/cross_room.py": "51807e5060a098e7d1a9b4e66dac5bc1273367a22aeb33d0f7bdededbf3f6cd6",
+      "src/tfcd/crossing.py": "4b37d88b66748d476d0c5d60f4502a76dbe262c66fc126a6c9d90da664fb6dc8",
+      "src/tfcd/cutoff.py": "ba4a1b8b1e3f0c667c511e377d0932d9f157ef1e62f01964a4527477c0c84dc5",
+      "src/tfcd/data/electric.bin": "7a7857efe31ceae45cb721a2aa9666e6d4a09afdda2a901606234ba5ef14998b",
+      "src/tfcd/duration.py": "a6131e09c62279a34d14aedd780df0f5a336a0256c7dfbb72e6c53bc75b751d7",
+      "src/tfcd/edge.py": "633873162b33f0dec0a5b238be962825a3272f4c1c7e50acd24a1a966294e6ea",
+      "src/tfcd/experience.py": "1aeadf06ad50ef0f5e28ee2c495d9d54e8b3e869619d4996e6c6b653b4125f05",
+      "src/tfcd/field.py": "6c7ea971a7896f937044578716d7bd47501be2f2b849a10eb3eacfc94f5dae1b",
+      "src/tfcd/home.py": "69ebe85d26937d8b4cc3447af00235c0144b77e3a91f3b672a7fa2bce9fb726e",
+      "src/tfcd/imu.py": "1468effbd5d8c8216766fd4ea8224573de29c5944bb4214b39a5354e666ffdb6",
+      "src/tfcd/ingest.py": "6d79e9a3d879f5b7f08bf83434a2a844a406410417d9516f50fc3b22fd4bdd29",
+      "src/tfcd/intake.py": "4ad56eb61ea48528da679e3e16e5c3acd39f937bb52b8ee0ecc4e010084e3103",
+      "src/tfcd/intervals.py": "e7855639d0c795a3bc9eaed887617ce65c89f1a439018c821424888da0a89b1f",
+      "src/tfcd/intervention.py": "819b3533783de7285e9fe668d21cdb6c5f503e8e0f34e63819b2dec504d31216",
+      "src/tfcd/journal.py": "4e4f27c0d182155f693ffb05d6cbe50b9773d6bfc82a65d87b38cb235d785e66",
+      "src/tfcd/lab.py": "f9c95a10073adf90f0d58c1fe89bbfbe4ad0d767d6463ba0a98454c530e15151",
+      "src/tfcd/life.py": "84c15489f158403afdd90789d6c6c0dafd2dd856e426e302e26af35e8e19618f",
+      "src/tfcd/life_feed.py": "5255bec3c76080a81004f7fab556ae0e8f2cbafc0244cef04c3dc66156cfd177",
+      "src/tfcd/life_room.py": "73c4ccc100a9138a6f8892bcc1c8569417643febcaf79d967b31a81b31666767",
+      "src/tfcd/light_route.py": "f05969679abb21c434fdddd32a2cc4f2bcbd3fd4e41d50c4dd18922015094eab",
+      "src/tfcd/living.py": "30dddf5ceb79d3b47fd1d87e8616e075ade63473f0b8bedaa9476b1328bbcb92",
+      "src/tfcd/living_dialog.py": "703d7d296146252cc59a33a000b145d41d05b42e8c89b75c3d688b0b62de0125",
+      "src/tfcd/monitor.py": "7b12fb72be5773350d69fd88fb7bfc18434a5d4f6c1755a4f879f2cac0479b70",
+      "src/tfcd/motifs.py": "caa33a3dea07554ac1e8da3b0716699cb5e9484f4da04645e00a955fd2ddb37b",
+      "src/tfcd/motion_stream.py": "d353e2ab3f931748aa422eab6c24b6b0434616ca8edf0c901c2f4ca2eb661574",
+      "src/tfcd/movement.py": "cc17cb0dbaf5a5a92e2e29d2b1a25554ed3b077c8df2d4b3bf22f025302708cc",
+      "src/tfcd/pacing.py": "afa516677724296d7002279b44bb5f2c6bd9bb2147462b2125e6df8363dda311",
+      "src/tfcd/page_cli.py": "5c404a725eb38ccb9ebdbcba0a6f6bd0ed2bc3d76546693738ee95842ea681f8",
+      "src/tfcd/page_codes.py": "ee3b84a4b905b3119fc4df8ebb3bd2eca38682dd004e7d7e9e7e7ff51fcba7f1",
+      "src/tfcd/page_room.py": "ee2ae99ded09393a6573a090ba203da53c45d9c471429f4e66896b296727b2a2",
+      "src/tfcd/pages.py": "9fccd73a7dcdaaa0548a16e5abb4b1ee9367040cc874d7aeaa781abf83163ee8",
+      "src/tfcd/patterns.py": "4687a4b32fdc5775ca88f15a9158f29b93ed2f9700c842ee7c4e195134029a0c",
+      "src/tfcd/play.py": "ba6c7d8de4434436d50d792a008ec43b2855230bb638bc8c6c7124db4fa40365",
+      "src/tfcd/play_space.py": "ca44086505b245b8b7acde1d5111fb5b45d754de1292c7531d675617cba82e5a",
+      "src/tfcd/rest.py": "7cd5a7a3e44e3d05461f4decb6dd848653f0961ffe56ff4effff7a6f4a3bcfdc",
+      "src/tfcd/rhythm.py": "dcbf46c0beadb8a83d772ef17c2b5fc3a401936680f867998d4d72b637eb4028",
+      "src/tfcd/timing.py": "5a8071d6a55a1ffbfe792f71d535028ac4b994b9d58bab40bd93ddf91ad443d1",
+      "src/tfcd/timing_cli.py": "3789930c9699b9062b52a0689de425638783fd9ec8276387fa8953fa9fe94ad7",
+      "src/tfcd/timing_room.py": "db01762f2dc2bb2edf7b3f67b416a5305241df0df0692c6f5e00b701e2e3fc52",
+      "src/tfcd/utter_room.py": "133ce195b968ec6bd4c997960b5d22c13426c4dfe7aa06571f5145c3bdca64d7",
+      "src/tfcd/utter_view.py": "65e6d820841fada66f66a96a6b7efe7a87c5714252174dff0648ee61706570f9",
+      "src/tfcd/utterance.py": "e20a7b95d7637da9ad9fcfd85372edc67442d3d1e7eb2c717c0d19f2439d872b",
+      "tests/test_brief.py": "338b03569aef3e1e8cd0ebf0192c96cf88879b2f1df6d6c988ea1630196c7c19",
+      "tools/agent_offline.py": "5263e8de01c42f7b5fe4dea7115aa4b4f1a3c2c29f436d9e1a9dd09f833bf624",
+      "tools/agent_replay.py": "2b28662eee0e73b9f13fe0b9f0861c63ec32518cc0db28bd2423135f0fe0ef64",
+      "tools/agent_restart.py": "f9afc23d39d33e56502a230932ecc9656764afcd4d33b5dae5f3e1b04fbb71f8",
+      "tools/agent_stream.py": "3d25d48e9cd9d927bfb13ddfacbf8cf2a9dc78040bc2f8fd83467ba08ed7668a",
+      "tools/brief_clock.py": "5780a143b86153620eaf259dd65c63f63ada989a0177a283ef4e72524e64452b",
+      "tools/brief_offline.py": "06db55681fa085904d123111b7f79b644b834261dc50524bbd6eb05fb0888734",
+      "tools/brief_reference.py": "2ede6e1d6e2487be64e430a491669e25c92d9d7e07bea648ea3e979b774a7180",
+      "tools/check_brief.sh": "c771f5345dc8aae1dfb30860c656c922182e68126737ebb04a4a15362b6a8e8a",
+      "tools/chronicle_eval.py": "051b1242c747661611a7eabfbf331f7d471f3a9fe46fa57ca054ba2d53794e8c",
+      "tools/circuit_reference.py": "2808a0936a73ea5989fd634c34e4440ebffdef2c6711defc67ae45cf903cf864",
+      "tools/crossing_reference.py": "c75ac3728689c5b16af81e8f8f4f71288924c3e7f20215c9a203ac750c44300c",
+      "tools/edge_clock.py": "4573c545329bb0b79ad0a97e25e77f8d6be0dbcb96d9b714ea835ece431dfab0",
+      "tools/edge_clock_audit.py": "cef0dd21b108b498a7f8005e66c342c44726b23bab8a17c5347d7532c85b156e",
+      "tools/edge_clock_run.sh": "621b0d9e666642e5983551a14ff547731b8731f310b35403cf3d9ae3016156fe",
+      "tools/edge_offline.py": "45d84a3de5e4a3d82f15982dcc992b95995d11c011328a5699c58470167cf079",
+      "tools/edge_reference.py": "d0db28e98634f1d4fb12fc4ec330c6b5ecc282b90ae042687d39b9703885be3d",
+      "tools/listen_clock.py": "5f79b99325bad9f655b0cb029bae828337773268dfaf8aacb7f37e348f44bd17",
+      "tools/listen_source.py": "d8a21cddfd18ec3148020f87ebb33f09a1b2e2f25a6313baaec5e46342d5c638",
+      "tools/motion_source.py": "111a8a33ff6e65587a45c38508b1912530cc474601fe06a3aca09ccce2c09e6c",
+      "tools/motion_trial.py": "1c648bead8fd98dcce32eb88093ed4cb246034393e5e80b86f10eb965e8d2225",
+      "tools/natural_source.py": "503ea9c4641ad2fe1a4762ba3f4ac0acf81e509fe554cf44cd00117ea05d8b1c",
+      "tools/observer_recovery.py": "b53b091270f487601eea98761da419b4e81ef6d67640497521be03ff39643b0e",
+      "tools/pages_curve.py": "29e540b64c190f51b611c0225ee49416fc8ce74eb8b2f9cfdd23d1e2ea8672a5",
+      "tools/pages_eval.py": "8e2e87b34b8df5dc34e1047c517347a2995973d2ca67e376045a330c2c49818a",
+      "tools/timing_eval.py": "6aab6345a0b73f36f9e39750d6fa70ec169f4a8c868cfd5cc7b1f17df4e0679f",
+      "tools/timing_reference.py": "9f435302ea6fe0d87f404332322046a926c022626f7a62392e575539971978f6",
+      "tools/timing_stream.py": "c4026d8b902d89ffc05de7e8fb94c85f710bc5c3adc148c1cf4c060cd34cf3ab"
+    },
+    "input": "8e1af12f036f3760644e7a8ab7a9555fb7b38b970b95ee51414d21a0946091d9",
+    "pace_ns": 40000000,
+    "prior": null,
+    "schema": "tfcd.brief.clock.v1",
+    "sequence": [
+      "m1",
+      "p1"
+    ],
+    "stage": "pilot"
+  },
+  "summary": {
+    "all": {
+      "late": 0,
+      "longest": 0,
+      "n": 80,
+      "p": [
+        690367,
+        6000685,
+        10397743,
+        10397743,
+        10397743
+      ],
+      "total_ns": 136994690
+    },
+    "batch_processing": {
+      "late": 0,
+      "longest": 0,
+      "n": 80,
+      "p": [
+        690367,
+        6000685,
+        10397743,
+        10397743,
+        10397743
+      ],
+      "total_ns": 136994690
+    },
+    "change": {
+      "late": 0,
+      "longest": 0,
+      "n": 10,
+      "p": [
+        5144193,
+        10397743,
+        10397743,
+        10397743,
+        10397743
+      ],
+      "total_ns": 59527867
+    },
+    "completion": {
+      "late": 0,
+      "longest": 0,
+      "n": 2000,
+      "p": [
+        277345,
+        382223,
+        505343,
+        710242,
+        2013752
+      ],
+      "total_ns": 568280853
+    },
+    "durable": {
+      "late": 65,
+      "longest": 11,
+      "n": 80,
+      "p": [
+        3005144193,
+        10005762322,
+        11007582214,
+        11007582214,
+        11007582214
+      ],
+      "total_ns": 296527312874
+    },
+    "first": {
+      "late": 0,
+      "longest": 0,
+      "n": 2,
+      "p": [
+        5479392,
+        8031904,
+        8031904,
+        8031904,
+        8031904
+      ],
+      "total_ns": 13511296
+    },
+    "frontend": {
+      "late": 0,
+      "longest": 0,
+      "n": 2000,
+      "p": [
+        20209,
+        41340,
+        51771,
+        86962,
+        289677
+      ],
+      "total_ns": 45846120
+    },
+    "held": {
+      "n": 0
+    },
+    "immediate": {
+      "late": 0,
+      "longest": 0,
+      "n": 80,
+      "p": [
+        690367,
+        6000685,
+        10397743,
+        10397743,
+        10397743
+      ],
+      "total_ns": 136994690
+    },
+    "planned": {
+      "late": 0,
+      "longest": 0,
+      "n": 80,
+      "p": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total_ns": 0
+    },
+    "practice": {
+      "n": 0
+    },
+    "release": {
+      "late": 0,
+      "longest": 0,
+      "n": 2000,
+      "p": [
+        256593,
+        350036,
+        467817,
+        689152,
+        1993644
+      ],
+      "total_ns": 522434733
+    },
+    "return_time": {
+      "late": 0,
+      "longest": 0,
+      "n": 2000,
+      "p": [
+        278171,
+        385289,
+        511390,
+        710242,
+        2013752
+      ],
+      "total_ns": 571667230
+    },
+    "send": {
+      "late": 0,
+      "longest": 0,
+      "n": 82,
+      "p": [
+        36662,
+        71738,
+        136486,
+        136486,
+        136486
+      ],
+      "total_ns": 3479492
+    },
+    "transport": {
+      "late": 0,
+      "longest": 0,
+      "n": 80,
+      "p": [
+        407565,
+        5751599,
+        10070828,
+        10070828,
+        10070828
+      ],
+      "total_ns": 114473609
+    }
+  }
+}

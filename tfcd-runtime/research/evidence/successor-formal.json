@@ -1,0 +1,29 @@
+{
+  "axioms": {
+    "TFCD.bestLevel": "propext, Classical.choice, Quot.sound",
+    "TFCD.bestPredecessor": "propext, Quot.sound",
+    "TFCD.isolatedFault": "propext, Quot.sound",
+    "TFCD.nextLevel": "propext, Classical.choice, Quot.sound",
+    "TFCD.normalizedRenewal": "propext, Quot.sound",
+    "TFCD.omittedLevel": "propext, Classical.choice, Quot.sound",
+    "TFCD.repeatFlip": "",
+    "TFCD.repeatSubstitution": ""
+  },
+  "cases": [
+    2,
+    60,
+    1064,
+    15600
+  ],
+  "checked_sha256": "6e10a87e8e29f4dd9a0592ad58e0bd15d6808246a7aef8b8dc9d2c653811a5dc",
+  "exact_equalities_and_inequalities": 6,
+  "files": {
+    "src/tfcd/successor.py": "21236b52e376cb9ac42b845128d9e35ee780384aa8869dd7382be022ac6dc20d",
+    "tools/check_successor.py": "eec687ba892b75b63a24d459fc5882b9a87a090bc37a4a37fcd47d9f6c4c4346"
+  },
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.successor.proof.v1",
+  "scope": "Cost identities for admissible explanations, a single isolated reward fault at a sufficient lead, and conditional repeat transformations. Exhaustive finite tests through four explanations. No proof of sensor reliability or future predictions.",
+  "source_sha256": "439364604dcd409f771c1a35f507e4f6478a6a53c784ace5a689848712e446ad"
+}

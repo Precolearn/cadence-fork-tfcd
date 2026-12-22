@@ -1,0 +1,471 @@
+{
+  "clock": "CLOCK_MONOTONIC_RAW",
+  "core": 2,
+  "features": {
+    "dsads": {
+      "decision_mismatch": 0,
+      "maximum": 6.217248937900877e-15,
+      "n": 6840,
+      "reference_fallbacks": 0
+    },
+    "pocket": {
+      "decision_mismatch": 0,
+      "maximum": 5.329070518200751e-15,
+      "n": 7369,
+      "reference_fallbacks": 0
+    },
+    "waist": {
+      "decision_mismatch": 0,
+      "maximum": 4.440892098500626e-15,
+      "n": 10299,
+      "reference_fallbacks": 0
+    }
+  },
+  "hashes": [
+    "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+    "0bf7446dd2e6aca6f7a6ea55012c7e3d7a43887c34c6d05d480473f3216ee07b",
+    "f42ad7744ecf14151c9fa3a86dfb5b24de9d7cb7ffe956ef5de242983459c77e"
+  ],
+  "joules": null,
+  "matched": true,
+  "names": [
+    "numpy",
+    "native",
+    "numpy_reduced",
+    "native_reduced"
+  ],
+  "order": [
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      2,
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ]
+  ],
+  "protocol": "research/COMPUTE_PROTOCOL.md",
+  "schema": "tfcd.compute.v1",
+  "signal_binary": "db1b50fef44e1552a80ec2cf1560f817d6e6abbcbea85ffc2f191de9d4d5f781",
+  "tasks": {
+    "dsads": {
+      "equal": true,
+      "modes": {
+        "native": {
+          "answers": {
+            "accepted_correct": 1153,
+            "answered": 1220,
+            "calls": 6840,
+            "correct": 1731,
+            "n": 2280,
+            "predictions": "31c5b8a604dd0efdf021f11f20c7b6a3f75aba8f5019f84a1fd57a9752b3d6d4"
+          },
+          "max_ns": 1664916,
+          "max_p999_ns": 1394649,
+          "median_cpu_ns": 776602356.0,
+          "median_p50_ns": 311022.0,
+          "relative_cpu": 0.3358101018159714,
+          "trials": [
+            {
+              "cpu_ns": 759761519,
+              "p50": 306280,
+              "p99": 781636,
+              "p999": 1304261,
+              "wall_ns": 759773261,
+              "worst": 1586152
+            },
+            {
+              "cpu_ns": 775808521,
+              "p50": 312702,
+              "p99": 732078,
+              "p999": 915216,
+              "wall_ns": 775811622,
+              "worst": 1591137
+            },
+            {
+              "cpu_ns": 818080725,
+              "p50": 313779,
+              "p99": 1069807,
+              "p999": 1394649,
+              "wall_ns": 818101169,
+              "worst": 1664916
+            },
+            {
+              "cpu_ns": 777396191,
+              "p50": 309342,
+              "p99": 780439,
+              "p999": 1068097,
+              "wall_ns": 777398800,
+              "worst": 1506244
+            }
+          ]
+        },
+        "native_reduced": {
+          "answers": {
+            "accepted_correct": 1402,
+            "answered": 1707,
+            "calls": 3696,
+            "correct": 1698,
+            "n": 2280,
+            "predictions": "521da8b364821d83a68e4312a549850cd9deb523bf70c33061162684fab8f722"
+          },
+          "max_ns": 11143992,
+          "max_p999_ns": 10613255,
+          "median_cpu_ns": 419584660.5,
+          "median_p50_ns": 114985.0,
+          "relative_cpu": 0.1814323205104013,
+          "trials": [
+            {
+              "cpu_ns": 492911755,
+              "p50": 120193,
+              "p99": 739910,
+              "p999": 10613255,
+              "wall_ns": 492955771,
+              "worst": 11143992
+            },
+            {
+              "cpu_ns": 407032812,
+              "p50": 114541,
+              "p99": 493574,
+              "p999": 775678,
+              "wall_ns": 407051633,
+              "worst": 1126352
+            },
+            {
+              "cpu_ns": 414314803,
+              "p50": 115429,
+              "p99": 523222,
+              "p999": 809954,
+              "wall_ns": 414363378,
+              "worst": 896693
+            },
+            {
+              "cpu_ns": 424854518,
+              "p50": 113998,
+              "p99": 761424,
+              "p999": 1368469,
+              "wall_ns": 424858061,
+              "worst": 2102264
+            }
+          ]
+        },
+        "numpy": {
+          "answers": {
+            "accepted_correct": 1153,
+            "answered": 1220,
+            "calls": 6840,
+            "correct": 1731,
+            "n": 2280,
+            "predictions": "31c5b8a604dd0efdf021f11f20c7b6a3f75aba8f5019f84a1fd57a9752b3d6d4"
+          },
+          "max_ns": 3340304,
+          "max_p999_ns": 2665277,
+          "median_cpu_ns": 2312623568.5,
+          "median_p50_ns": 925978.5,
+          "relative_cpu": 1.0,
+          "trials": [
+            {
+              "cpu_ns": 2282798280,
+              "p50": 923068,
+              "p99": 1888309,
+              "p999": 2665277,
+              "wall_ns": 2282900375,
+              "worst": 3340304
+            },
+            {
+              "cpu_ns": 2370056603,
+              "p50": 951182,
+              "p99": 1820884,
+              "p999": 2278883,
+              "wall_ns": 2370102294,
+              "worst": 2457508
+            },
+            {
+              "cpu_ns": 2342448857,
+              "p50": 928889,
+              "p99": 1868623,
+              "p999": 2515011,
+              "wall_ns": 2342526332,
+              "worst": 2843394
+            },
+            {
+              "cpu_ns": 2282005036,
+              "p50": 915172,
+              "p99": 1823524,
+              "p999": 2084018,
+              "wall_ns": 2282217647,
+              "worst": 2746311
+            }
+          ]
+        },
+        "numpy_reduced": {
+          "answers": {
+            "accepted_correct": 1402,
+            "answered": 1707,
+            "calls": 3696,
+            "correct": 1698,
+            "n": 2280,
+            "predictions": "521da8b364821d83a68e4312a549850cd9deb523bf70c33061162684fab8f722"
+          },
+          "max_ns": 2842041,
+          "max_p999_ns": 2422824,
+          "median_cpu_ns": 1256658340.5,
+          "median_p50_ns": 363113.0,
+          "relative_cpu": 0.543390786817539,
+          "trials": [
+            {
+              "cpu_ns": 1250251606,
+              "p50": 355218,
+              "p99": 1430492,
+              "p999": 2422824,
+              "wall_ns": 1250254066,
+              "worst": 2645414
+            },
+            {
+              "cpu_ns": 1273655271,
+              "p50": 371008,
+              "p99": 1580870,
+              "p999": 2107084,
+              "wall_ns": 1273669227,
+              "worst": 2842041
+            },
+            {
+              "cpu_ns": 1252651185,
+              "p50": 347957,
+              "p99": 1528266,
+              "p999": 1851747,
+              "wall_ns": 1253367678,
+              "worst": 2059911
+            },
+            {
+              "cpu_ns": 1260665496,
+              "p50": 376161,
+              "p99": 1568442,
+              "p999": 2115202,
+              "wall_ns": 1260715071,
+              "worst": 2301570
+            }
+          ]
+        }
+      }
+    },
+    "pocket": {
+      "equal": true,
+      "modes": {
+        "native": {
+          "answers": {
+            "accepted_correct": 6582,
+            "answered": 7369,
+            "calls": 7369,
+            "correct": 6582,
+            "n": 7369,
+            "predictions": "1d9109654dec25a690b47192a353d22eb4467b91d1107755bf81243dec88bed6"
+          },
+          "max_ns": 1436469,
+          "max_p999_ns": 223098,
+          "median_cpu_ns": 134097036.0,
+          "median_p50_ns": 16211.0,
+          "relative_cpu": 0.08295059109373926,
+          "trials": [
+            {
+              "cpu_ns": 134312307,
+              "p50": 16174,
+              "p99": 39986,
+              "p999": 214111,
+              "wall_ns": 134315867,
+              "worst": 1436469
+            },
+            {
+              "cpu_ns": 136209634,
+              "p50": 16248,
+              "p99": 51766,
+              "p999": 223098,
+              "wall_ns": 136212846,
+              "worst": 294864
+            },
+            {
+              "cpu_ns": 127757935,
+              "p50": 16118,
+              "p99": 36906,
+              "p999": 115530,
+              "wall_ns": 127833946,
+              "worst": 186480
+            },
+            {
+              "cpu_ns": 133881765,
+              "p50": 16255,
+              "p99": 37852,
+              "p999": 104821,
+              "wall_ns": 133884140,
+              "worst": 201958
+            }
+          ]
+        },
+        "native_reduced": {
+          "answers": {
+            "accepted_correct": 6563,
+            "answered": 7369,
+            "calls": 5705,
+            "correct": 6563,
+            "n": 7369,
+            "predictions": "43621a97eb933832c93052fa31c569aaf597aacfa137287f6cc15670b740cdc3"
+          },
+          "max_ns": 1094105,
+          "max_p999_ns": 397245,
+          "median_cpu_ns": 133549469.0,
+          "median_p50_ns": 16251.0,
+          "relative_cpu": 0.08261187364204685,
+          "trials": [
+            {
+              "cpu_ns": 137775266,
+              "p50": 16235,
+              "p99": 59076,
+              "p999": 397245,
+              "wall_ns": 137778821,
+              "worst": 1094105
+            },
+            {
+              "cpu_ns": 129999487,
+              "p50": 16267,
+              "p99": 49266,
+              "p999": 177255,
+              "wall_ns": 130002241,
+              "worst": 263401
+            },
+            {
+              "cpu_ns": 133553965,
+              "p50": 16210,
+              "p99": 47470,
+              "p999": 114287,
+              "wall_ns": 133556850,
+              "worst": 235520
+            },
+            {
+              "cpu_ns": 133544973,
+              "p50": 16308,
+              "p99": 47973,
+              "p999": 186817,
+              "wall_ns": 133547660,
+              "worst": 275141
+            }
+          ]
+        },
+        "numpy": {
+          "answers": {
+            "accepted_correct": 6582,
+            "answered": 7369,
+            "calls": 7369,
+            "correct": 6582,
+            "n": 7369,
+            "predictions": "1d9109654dec25a690b47192a353d22eb4467b91d1107755bf81243dec88bed6"
+          },
+          "max_ns": 3810155,
+          "max_p999_ns": 1331531,
+          "median_cpu_ns": 1616589276.0,
+          "median_p50_ns": 198324.0,
+          "relative_cpu": 1.0,
+          "trials": [
+            {
+              "cpu_ns": 1403304268,
+              "p50": 165288,
+              "p99": 605795,
+              "p999": 1056119,
+              "wall_ns": 1403319705,
+              "worst": 2654372
+            },
+            {
+              "cpu_ns": 1654675715,
+              "p50": 199372,
+              "p99": 597389,
+              "p999": 1331531,
+              "wall_ns": 1654704625,
+              "worst": 3810155
+            },
+            {
+              "cpu_ns": 1613684392,
+              "p50": 198836,
+              "p99": 486503,
+              "p999": 714753,
+              "wall_ns": 1613700432,
+              "worst": 1048497
+            },
+            {
+              "cpu_ns": 1619494160,
+              "p50": 197812,
+              "p99": 502824,
+              "p999": 805321,
+              "wall_ns": 1619555631,
+              "worst": 1326060
+            }
+          ]
+        },
+        "numpy_reduced": {
+          "answers": {
+            "accepted_correct": 6563,
+            "answered": 7369,
+            "calls": 5705,
+            "correct": 6563,
+            "n": 7369,
+            "predictions": "43621a97eb933832c93052fa31c569aaf597aacfa137287f6cc15670b740cdc3"
+          },
+          "max_ns": 9965909,
+          "max_p999_ns": 1228012,
+          "median_cpu_ns": 1299837025.5,
+          "median_p50_ns": 195163.5,
+          "relative_cpu": 0.8040613932044913,
+          "trials": [
+            {
+              "cpu_ns": 1290702789,
+              "p50": 196411,
+              "p99": 489880,
+              "p999": 787794,
+              "wall_ns": 1290739054,
+              "worst": 1740175
+            },
+            {
+              "cpu_ns": 1324957422,
+              "p50": 195218,
+              "p99": 494924,
+              "p999": 1109264,
+              "wall_ns": 1325024331,
+              "worst": 9965909
+            },
+            {
+              "cpu_ns": 1270883863,
+              "p50": 194097,
+              "p99": 481594,
+              "p999": 1228012,
+              "wall_ns": 1271229401,
+              "worst": 2965646
+            },
+            {
+              "cpu_ns": 1308971262,
+              "p50": 195109,
+              "p99": 496871,
+              "p999": 1036849,
+              "wall_ns": 1309011109,
+              "worst": 3388857
+            }
+          ]
+        }
+      }
+    }
+  },
+  "unit": "ns"
+}

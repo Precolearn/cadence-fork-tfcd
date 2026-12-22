@@ -1,0 +1,141 @@
+{
+  "binaries": {
+    "bin/arch": "aaf631698ae5160ceb04a97681a14887fdcab47cd6e0f163c87485b3b1340b62",
+    "bin/tfcd-probe": "ba31fa8721c2d8c913fb0ce959e1703892bbf9dd4fc0dd923d711d370bf7ae50",
+    "bin/tfcd-replay": "5f59802fea1d5b965c00746cb74ea03914daa6fd0f70636887b82fef9f7822fa",
+    "bin/tfcd-soak": "7758500b64134b0a1ee09cb0b9f4d00fda56a97b03d4af6c261988c22431551e",
+    "libtfcd_ans.so": "d946a301a61cc5ac1eea36e69011cbaa6d7d1f2066dc2e5c4f66f99ac8927b9a",
+    "libtfcd_s1.so": "6967e2e3268631fe7a1fb38cfa79af07fc536168c9ffc671e50888e1ee57812b"
+  },
+  "blockers": [
+    "virtualization or container detected",
+    "PREEMPT_RT required",
+    "two online isolated logical CPUs required",
+    "both requested CPUs must be in isolated, allowed and online sets",
+    "independent physical core ownership required",
+    "unisolated SMT sibling",
+    "SCHED_FIFO capability or priority limit missing",
+    "perf_event_open errno 2",
+    "enable scheduler statistics for queue accounting",
+    "expected one independent package-0 RAPL meter, found 0"
+  ],
+  "exit_code": 0,
+  "founder": 200,
+  "hashes": {
+    "meter.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "resource.jsonl": "8331761a0e378392a5c793adb924ee61eb5ec3ab39c13ba530e290d4e3f90862",
+    "stats.json": "e4d3fce2c10c336471fae0638462771b0951a1d95f4fef83f53a6a1400e99be4",
+    "tail.bin": "4ceb4a464423ce24cf844d3e5cb18bde0c73abc08c641a36769cea43c73ed5b3"
+  },
+  "host": {
+    "allowed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "background": 3,
+    "cap_effective": "0x0",
+    "counter": null,
+    "counter_identity": null,
+    "foreground": 2,
+    "housekeeping": 0,
+    "idle_poll": false,
+    "isolated": [],
+    "memlock": 67108864,
+    "package": "0",
+    "perf_errno": 2,
+    "platform": "x86_64",
+    "preempt_rt": false,
+    "rtprio": 0,
+    "schedstats": "0",
+    "siblings": [],
+    "version": "Linux version 6.6.87.2-microsoft-standard-WSL2 (root@439a258ad544) (gcc (GCC) 11.2.0, GNU ld (GNU Binutils) 2.37) #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025",
+    "virtualization": [
+      "hypervisor",
+      "/run/systemd/container"
+    ]
+  },
+  "initial_memory_bytes": [
+    2924544,
+    0
+  ],
+  "meter_limits": {
+    "lag_ns": 10000000,
+    "quantum_uj": 1000,
+    "watts": 4096
+  },
+  "metrics": {
+    "aborted": 0,
+    "awake": 720,
+    "calm": 58574,
+    "completed": 60000,
+    "consumer_peak": 3,
+    "deadline_misses": 10,
+    "expired_at_return": 0,
+    "failure": 0,
+    "fallback": 2,
+    "faults": 0,
+    "feedback": 59999,
+    "finish_ns": 180931516877,
+    "foreground_cpu_ns": 1360048411,
+    "max_core_ns": 444817,
+    "max_latency_ns": 2175158,
+    "max_micro_ns": 464995,
+    "over_wall": 0,
+    "replayed": 706,
+    "rest": 706,
+    "s2_ns": 5717368841,
+    "start_ns": 120932404820
+  },
+  "peak_bytes": [
+    2924544,
+    0
+  ],
+  "period_ns": 1000000,
+  "physical_authority": false,
+  "profile": "diagnostic",
+  "qualified": false,
+  "requested": 60000,
+  "samples": 60,
+  "schema": "soak.v1",
+  "source": {
+    "affine.json": "8ead1bedcd772936b2b2ff8d8b3047b0477bc5d2d34eefddc507e17d2b54fcf7",
+    "imu.json": "e54de98ae74a5c6ac769e199d5529bcf0e876b899b8d9402fb939e4b714fe4d9",
+    "imu.npz": "c947dbf9fe90291dc746cc077336556086754100c4f69876a607c2dab0db1cbd",
+    "inputs.bin": "82786acfb6c473a8249adc18c2b9f962e9600813d8a88c0fcd3876b65b07ca1e",
+    "isa.json": "e986af5352ef84ca8d4bf1f685419a10c2847f8d72b67257e2bb38caf94598b4",
+    "models.bin": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+    "proofs.json": "eb94e5dbd29fb73edb9d59a705aebaa35da10872b319db5a511af78e7bccdcbf"
+  },
+  "status": "DIAGNOSTIC_ONLY",
+  "tail": {
+    "completed": 60000,
+    "finish_ns": 180931516877,
+    "first": 55904,
+    "frames": 4096,
+    "misses": 0,
+    "reason": "OK",
+    "start_ns": 120932404820
+  },
+  "tail_capacity": 4096,
+  "temperature_file": null,
+  "tenfold_claim": false
+}

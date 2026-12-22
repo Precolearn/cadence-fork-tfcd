@@ -52,17 +52,17 @@ systemctl status tfcd.service
 事先使用發行版的 RT 核心與 `isolcpus` 配置。確認 `/sys/kernel/realtime` 或版本含 PREEMPT_RT、`/sys/devices/system/cpu/isolated`、CPU 拓撲、`/proc/interrupts`、`/proc/softirqs`、`/proc/stat` 和 `sched_schedstats` 可用。將可移動 IRQ 與一般行程移出兩顆測量核心。啟用所需的即時優先權與鎖頁額度、PMU 權限以及指定 energy 檔的讀權。驗收器不會修改核心、權限、開機選項或 IRQ 親和性。請從獨立的受控帳號執行，勿以提高整個 Python 安裝的能力代替主機設定。
 
 ```bash
-tfcd_hw_certify --preflight --output receipts/check-01
-tfcd_hw_certify --run --period-us 1000 --deadline-us 1000 --output receipts/hardware-01
+tfcd_hw_certify --preflight --core 2 --background 3 --priority 90 --output receipts/check-01
+tfcd_hw_certify --run --core 2 --background 3 --priority 90 --period-us 1000 --deadline-us 1000 --pairs 2 --output receipts/hardware-01
 ```
 
-預檢回傳 `READY_FOR_MEASUREMENT` 只表示可嘗試。`BLOCKED` 為環境資格不符，`FAILED` 表示測量或驗證失敗。兩者皆退出 2，禁止據此宣稱通過。每次使用新目錄。只有量測模式下的 `PASS` 與 `G3b=true` 可作該機該組設定的證據。
+核心 2 和 3 只是範例。必須位於同一封裝的不同實體核，確認隔離與同胞核負載。避免 `idle=poll`。預檢回傳 `READY_FOR_MEASUREMENT` 只表示可嘗試。`BLOCKED` 為環境資格不符，`FAILED` 表示測量或驗證失敗。兩者皆退出 2。每次使用新目錄。研究分支的 `tfcd.hw.v2` 只有在量測模式下得到 `PASS_TIMING` 與 `G3b=true` 才能作為該機該組設定的短窗時序證據。其他週期、優先權或單一對照只能產生診斷結果。
 
 - 配對等長，每窗 136,000 筆。背景滿載主動使用空檔蒸餾。絕對釋放至記憶體內命令提交全數不得超過 deadline。第一筆逾期、非安全過期使用或受攔截配置與鎖即撤回，保存部分軌跡。缺頁依整窗 rusage 檢查。任何窗不合格不會再開下一窗。
 - 完整收據核對每列與獨立重播，列出釋放至進入、進入至提交、執行緒 CPU 及非 CPU 時間估計。排程佇列為該執行緒整窗 schedstat 差分。硬 IRQ 與軟 IRQ 為主機監測窗包絡內的每核次數及 CPU tick，無法只靠這些資料把某次延遲歸因至某一中斷。
 - 要求使用者態 cycles 和 instructions 計數器可用、沒有多工縮時、覆蓋執行緒用時。硬體電量以單一封裝或經校準的外部累計讀值計算，保留主機基礎功耗。兩者都不以 FLOPs、TDP、牆鐘或 PMU 指令數代替焦耳。實驗不含外部感測器或致動器的硬體延遲。具體載體需另驗 I/O 與負載。
 - 電量讀值約每 20 ms 一次。檢查單調時戳、範圍、跨回捲的模差與最大功率可行性。每段可行上界必須小於回捲週期。外部計量器須提供實際累計 μJ 與真實 modulus。`--max-watts`、`--lag-us`、`--quantum-uj` 為經確認的最大功率、回報時間誤差與量化誤差上界。預設為 4096、10000、1000。不可任意縮小來取得通過。若量測中重置與單次回捲不可區分，須由外部紀錄排除重置。
-- 對每窗用明確在窗內的最長間距當下界，涵蓋全窗的最短間距當上界，並向外加上量化與回捲容差。判定為滿載各窗最小能量下界 ≥ 10 × 平靜各窗最大能量上界。宿主和工具雜湊變化、IRQ 計數倒退、疑似多次回捲、卡住的電量、重播不符均拒絕。
+- 對每窗用明確在窗內的最長間距當下界，涵蓋全窗的最短間距當上界，並向外加上量化與回捲容差。滿載最小下界嚴格大於平靜最大上界才有 `positive_saving`。比值達 10 時 `energy_passed` 僅表示算術門檻達標。強制重播缺少等效任務對照，`tenfold_claim` 仍為假。宿主和工具雜湊變化、IRQ 計數倒退、疑似多次回捲、卡住的電量、重播不符均拒絕。
 - CPU 隔離、虛擬化提示及計量器身分只能提供主機觀察證據。操作者仍須確認獨占實體核心、外部儀表通道、讀值域與校準資料。有限長測不構成所有未來時刻的最壞執行時間證明。
 
 ## 雙倉庫

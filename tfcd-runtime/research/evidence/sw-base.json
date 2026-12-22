@@ -1,0 +1,190 @@
+{
+  "G3a": false,
+  "G3b": null,
+  "binaries": {
+    "bin/arch": "aaf631698ae5160ceb04a97681a14887fdcab47cd6e0f163c87485b3b1340b62",
+    "bin/tfcd-probe": "b8c52a3b8980d42a147afba21859198134eef080a152228c21032c7d6ed612c1",
+    "bin/tfcd-replay": "3bc849572068948c06b0ac948b150d6d470bbf0de2cb84c8114197f00fbaa82e",
+    "libtfcd_ans.so": "3513519dbab3c0add6b2fca88cef525c6988929853fdf138c51f80f3a006528f",
+    "libtfcd_s1.so": "83219f993476a6f9f14ee652b895960106d9be2b130d6dc70e7cca9d857e03d1"
+  },
+  "correct": 134517,
+  "failure": "CalledProcessError Command '['/home/lee/tfcd-work/base/tfcd-runtime/src/tfcd/bin/tfcd-replay', '/home/lee/tfcd-work/base/tfcd-runtime/src/tfcd/data/models.bin', '/home/lee/tfcd-work/base/tfcd-runtime/src/tfcd/data/inputs.bin', '20', '6800', '8000000', '1']' returned non-zero exit status 2.",
+  "rejections": [],
+  "schema": "tfcd.sw.v1",
+  "scope": "Throughput and freshness. No hardware, deadline or energy claim.",
+  "settings": {
+    "arch": "x86_64",
+    "background": 19,
+    "foreground": 18,
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "period_ns": 10000,
+    "sources": {
+      "affine.json": "8ead1bedcd772936b2b2ff8d8b3047b0477bc5d2d34eefddc507e17d2b54fcf7",
+      "imu.json": "e54de98ae74a5c6ac769e199d5529bcf0e876b899b8d9402fb939e4b714fe4d9",
+      "imu.npz": "c947dbf9fe90291dc746cc077336556086754100c4f69876a607c2dab0db1cbd",
+      "inputs.bin": "82786acfb6c473a8249adc18c2b9f962e9600813d8a88c0fcd3876b65b07ca1e",
+      "isa.json": "e986af5352ef84ca8d4bf1f685419a10c2847f8d72b67257e2bb38caf94598b4",
+      "models.bin": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+      "proofs.json": "eb94e5dbd29fb73edb9d59a705aebaa35da10872b319db5a511af78e7bccdcbf"
+    },
+    "tau_ns": 8000000
+  },
+  "sha256": {
+    "cpu.hist": "080f6ddbfcca7d513fd03a25fccd43479f292a4788ae5ec9604ec46489f47d56",
+    "frames.bin": "94054f616ed6b1f29250277a03475680afc03090c48cd648de1672b99e431e6f",
+    "lessons.bin": "53b286ab0e9d3c907580bd7b5dbe0bb0c74357d92731832d88ad28015109cc3e",
+    "measured.tsv": "81714cecf14b919b0164c84735c1a65f33e95ebf4472896c2a0d0ed463a37f94",
+    "native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "wall.hist": "d515c812a6a86826597d5548f49de855425ed9e56e00cd1f4b3de85748617956",
+    "worker.pmu": "1e4388be3889fef7f024dde241ae77897b1841175c2e1ed6113736464dca21d1"
+  },
+  "status": "FAILED",
+  "summary": {
+    "context_switches": {
+      "involuntary": 2,
+      "voluntary": 0
+    },
+    "core_ns": {
+      "max": 4007985,
+      "min": 1244,
+      "p50": 2992,
+      "p95": 3641,
+      "p99": 4506,
+      "p999": 31135
+    },
+    "count": 136000,
+    "dispatch_ns": {
+      "max": 9456749,
+      "min": 0,
+      "p50": 10,
+      "p95": 177805,
+      "p99": 5985472,
+      "p999": 8509376
+    },
+    "events": {
+      "allocations": 0,
+      "frees": 0,
+      "locks": 0,
+      "major": 0,
+      "minor": 0
+    },
+    "late": 11361,
+    "late_at_entry": 10614,
+    "late_inside": 747,
+    "period_ns": 10000,
+    "response_ns": {
+      "max": 9466518,
+      "min": 1288,
+      "p50": 3069,
+      "p95": 183722,
+      "p99": 5987880,
+      "p999": 8510894
+    },
+    "s2": {
+      "aborted": 2,
+      "all_microsteps_at_least_2ms": 3,
+      "all_microsteps_max_ns": 10464092,
+      "cpu_fraction": 1.0571183382405558,
+      "event_cpu_ns": {
+        "max": 8437306,
+        "min": 444,
+        "p50": 3831,
+        "p95": 5418,
+        "p99": 9317,
+        "p999": 55221
+      },
+      "event_wall_ns": {
+        "max": 7979518,
+        "min": 421,
+        "p50": 3625,
+        "p95": 5128,
+        "p99": 8803,
+        "p999": 51173
+      },
+      "feedback_release_to_visible_ns": {
+        "max": 29902472,
+        "min": 1348,
+        "p50": 6056,
+        "p95": 14976635,
+        "p99": 27504779,
+        "p999": 29208436
+      },
+      "handoff_ns": {
+        "max": 403378,
+        "min": 28,
+        "p50": 270,
+        "p95": 317,
+        "p99": 333,
+        "p999": 491
+      },
+      "max_weight_delta_logged": 0.000664628343386129,
+      "published": 135978,
+      "published_at_least_2ms": 0,
+      "ready_events_at_least_2ms_cpu": 2,
+      "rehearsals": 265160
+    },
+    "safe": 10808,
+    "schedstat_wait_ns": 1577478,
+    "skipped_slots": 0,
+    "snapshots": {
+      "acquired": 121038,
+      "age_ns": {
+        "max": 28565528,
+        "min": 21829,
+        "p50": 23164,
+        "p95": 10583368,
+        "p99": 26329635,
+        "p999": 28482569
+      },
+      "age_ticks": {
+        "max": 2856,
+        "min": 2,
+        "p50": 2,
+        "p95": 751,
+        "p99": 2192,
+        "p999": 2848
+      },
+      "causal_floor_at_least_10ms": 0,
+      "causal_floor_ns": {
+        "max": 9486518,
+        "min": 21288,
+        "p50": 23061,
+        "p95": 107608,
+        "p99": 6079797,
+        "p999": 8556101
+      },
+      "cold": 2811,
+      "expired_at_return": 0,
+      "extra_age_ns": {
+        "max": 28540000,
+        "min": 0,
+        "p50": 0,
+        "p95": 7490000,
+        "p99": 21900000,
+        "p999": 28460000
+      },
+      "missed_completed_before_entry": 0,
+      "mixed": 0,
+      "raw_at_least_10ms": 7152,
+      "stale_fallbacks": 7997,
+      "used_age_ns": {
+        "max": 7998017,
+        "min": 21829,
+        "p50": 23128,
+        "p95": 123291,
+        "p99": 863224,
+        "p999": 6013407
+      }
+    },
+    "steps": {
+      "max": 22,
+      "min": 5,
+      "p50": 14,
+      "p95": 19,
+      "p99": 20,
+      "p999": 21
+    },
+    "x86_vector_bits": 256
+  }
+}

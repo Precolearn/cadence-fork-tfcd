@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="token" content="__NONCE__">
+<title>TFCD · 感知實驗室</title>
+<link rel="stylesheet" href="/lab.css">
+<script defer src="/lab.js"></script>
+</head>
+<body>
+<header><div class="shell top">
+<div class="brand"><svg viewBox="0 0 38 38" width="36" height="36" aria-hidden="true"><path d="M5 14 19 5l14 9v12l-14 7-14-7zM5 14l14 9 14-9M19 23v10M12 10l14 9v10" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none"/><circle cx="19" cy="5" r="3.5"/><circle cx="5" cy="26" r="3.5"/><circle cx="33" cy="26" r="3.5"/></svg>TFCD<span>感知實驗室</span></div>
+<div class="offline"><i></i> 本機模擬 <span>實體致動關閉</span></div></div></header>
+<main class="shell" id="start">
+<nav class="guide" aria-label="實驗項目"><a href="/home.html">自主學習 ↗</a><a href="/life.html">自主研習 ↗</a><a href="/joint.html">主動感知 ↗</a><a href="/relay.html">換機推演 ↗</a><a href="/utter.html">從示範學語 ↗</a><a href="/roam.html">從觀察到行動 ↗</a><a href="/signals.html">我的觀測 ↗</a><a href="/day.html">觀察日誌 ↗</a><a href="/workshop.html">自學工坊 ↗</a><a href="/motion.html">動作詞典 ↗</a><a class="habitat" href="/habitat.html">自主棲地 ↗</a><a href="/vision.html">看動作學詞 ↗</a><a href="#reason">對話推演</a><a href="#history">自選課程與筆畫</a><a href="#syntax">教新語</a><a href="#phone">手機感測</a><a href="#body">跨部位辨認</a><a href="#blind">裝置盲測</a><a href="#field">主動提問</a><a href="/physics.html">物理實驗 ↗</a><a href="/sound.html">聲音學習 ↗</a><a href="/compare.html">學比較詞 ↗</a></nav>
+<div class="bar">
+<div><div class="kicker">01 / ENVIRONMENT</div><h1 id="title">環形軌道</h1></div>
+<div id="worlds" role="group" aria-label="切換模擬環境並重新探索">
+<button data-name="track" aria-pressed="true">環形軌道</button>
+<button data-name="tanks" aria-pressed="false">雙槽水位</button>
+<button data-name="gear" aria-pressed="false">分段傳動</button>
+</div></div>
+<div class="layout">
+<section class="space" aria-label="模擬空間">
+<div class="map">
+<div class="caption"><span class="state" id="ready">正在讀取</span><span id="tick">STEP —</span></div>
+<svg id="plot" viewBox="0 0 540 320" role="img" aria-label="五乘五狀態圖，橘色表示推演" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="bg" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#52827f" opacity=".25"/></pattern>
+<linearGradient x1="0" y1="0" x2=".8" y2="1" id="bot"><stop stop-color="#edfff6"/><stop offset="1" stop-color="#70e5bd"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7afedc" stop-opacity=".4"/><stop offset="1" stop-color="#39d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="540" height="320" fill="url(#bg)"/>
+<g id="grid"></g><g id="trail"></g><g id="future"></g>
+<g id="agent">
+<circle r="49" fill="url(#halo)"/>
+<ellipse cy="10" rx="17" ry="6" fill="#091e1c" opacity=".6"/>
+<g class="float"><path d="M0-11Q0-25 11-28" stroke="#bff5d6" stroke-width="2" fill="none"/>
+<ellipse cx="10" cy="-26" rx="7" ry="3.5" transform="rotate(-28 10 -26)" fill="#c8f08a"/>
+<path d="M-17-4C-16-27 16-27 17-4L17 1Q16 12 0 12Q-16 12-17 1Z" fill="url(#bot)"/>
+<rect x="-12" y="-10" width="24" height="15" rx="7.5" fill="#113239"/>
+<g fill="#abfbe7"><rect x="-7" y="-6" width="3" height="7" rx="1.5"/><rect x="4" y="-6" width="3" height="7" rx="1.5"/></g></g></g>
+</svg>
+<div class="legend"><span><b></b>目前位置 <strong id="position">—</strong></span><span><b></b>最近軌跡</span><span><b></b>假設路徑</span></div>
+</div>
+<div class="controls">
+<div class="explain"><strong id="scene">—</strong><span id="description"></span></div>
+<div class="actions">
+<button id="flip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h17m-5-5 5 5-5 5M21 17H4m5-5-5 5 5 5"/></svg>反轉規則</button>
+<button id="train"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 4 14 8L6 20z"/></svg>自主探索</button></div></div>
+<div id="trial" hidden>
+<form id="walk">
+<div class="names">
+<input id="label" maxlength="12" autocomplete="off" aria-label="替位移命名，選填" placeholder="替這組位移命名，例如「折角」（選填）">
+<input id="sentence" maxlength="64" autocomplete="off" aria-label="配對新語，三個詞，選填" placeholder="配對新語，例如「霞 接 星」（選填）">
+</div>
+<button>走一次模擬路徑</button></form>
+<small id="budget"></small>
+</div>
+</section>
+<section class="talk" id="reason" aria-label="對話">
+<div class="talkhead"><div class="kicker">02 / REASONING</div><h2>對話與推演</h2><span id="language"></span></div>
+<div id="messages" aria-live="polite" role="log"></div>
+<div class="examples" aria-label="試問">
+<button>主動感知 因果</button>
+<button>目標 4 3</button><button>目標 3 2 避開 2 2</button><button>如果 右 上</button><button>為什麼</button><button>你記得什麼</button><button>能耗</button></div>
+<form id="form"><input id="q" maxlength="128" autocomplete="off" placeholder="輸入問題或指定目標…" aria-label="提問" required><button aria-label="送出問題"><svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button></form>
+</section>
+</div>
+<section class="evidence" id="history" aria-label="學習證據">
+<div class="bar"><div><div class="kicker">03 / EVIDENCE</div><h2>學習紀錄</h2></div><span class="note" id="batch"></span><button id="cycle" title="自選待學或最久沒有複查的環境，預測穩定後提早停止">讓它自選下一課</button></div>
+<div class="facts" id="facts"></div>
+<div id="lessons" aria-label="學到的動作"></div>
+<div id="syntax">
+<div><h3>教它一套新語序</h3>
+<p class="source">替走過的路徑配上三個詞，詞與詞之間留空格。左、右兩詞各是一個方向，中間詞決定順序和重複。只用兩到四步，兩邊都要出現。</p>
+<p id="grammar" role="status"></p></div>
+<div><p class="source">先在環形軌道依序準備兩個示範，每次都按「走一次模擬路徑」。教完後換環境，試著讓它推演第三句。</p>
+<div class="steps">
+<button data-phrase="霞 接 星" data-actions="右 上">準備「霞 接 星」</button>
+<button data-phrase="霞 接 雨" data-actions="右 左">準備「霞 接 雨」</button>
+<button id="phrase-ask">推演未教組合</button><button id="phrase-list">查看新語</button>
+</div></div>
+</div>
+<details id="interview">
+<summary>讓它自己選一句來問</summary>
+<p class="source">只告訴它有哪些詞。它會把不同解釋分組，找出一次示範最能排除歧義的問句。可填入自創的詞，請用空格分開。</p>
+<form id="pool">
+<label>動作詞，最多四個<input id="nouns" maxlength="64" value="霞 星 雨 風" required></label>
+<label>連接詞，最多三個<input id="joins" maxlength="64" value="接 換 疊" required></label>
+<button>讓它出題</button>
+</form>
+<div id="challenge" role="status"></div>
+<div id="demonstration" hidden>
+<p class="source">你決定這句的意思。輸入兩至四步，或用範例。程式先推演，確認後按「走一次模擬路徑」才會記住。之後再讓它出題。</p>
+<form id="show-meaning">
+<input id="directions" maxlength="16" aria-label="示範位移" placeholder="例如 右 上 右" required>
+<button type="button" id="sample-meaning">填入範例</button><button>準備示範</button>
+</form>
+<small>範例用霞、星、雨、風表示右、上、左、下。接表示照順序，換表示反過來，疊表示先後各走一步，再走第一個。出題時不會傳送這些意思。</small>
+</div>
+</details>
+<div class="inking">
+<div>
+<h3>教它看懂你的筆畫</h3>
+<p class="source" id="ink-help">在方格內畫一筆。選擇它已學會的位移，按下教學鍵，再重畫試試。也可聚焦方格，用方向鍵畫線，按 Enter 辨認。</p>
+<div class="choose"><label for="ink-name">代表</label><select id="ink-name"></select><button id="ink-teach">教它這一筆</button></div>
+<p id="ink-result" role="status">只在本機保留筆形原型。辨認不會啟動試走。</p>
+<small id="ink-count"></small>
+</div>
+<div>
+<svg id="pad" tabindex="0" viewBox="0 0 480 216" role="application" aria-label="手勢練習格" aria-describedby="ink-help">
+<text id="ink-prompt" x="240" y="114" text-anchor="middle" fill="#527970">從這裡開始畫一筆</text>
+<polyline id="ink" fill="none" stroke="#06725c" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<circle id="tip" cx="-10" cy="-10" r="5.5" fill="#e07a28"/></svg>
+<div class="pad-tools"><button id="ink-clear">清空畫板</button><button id="ink-again">重新辨認</button><button id="ink-mesh" aria-controls="mesh">觀察分區</button></div>
+</div>
+</div>
+<section id="mesh" aria-labelledby="mesh-title" hidden>
+<div>
+<div class="kicker">LOCAL FEEDBACK / 32 × 32</div>
+<h3 id="mesh-title">一個點影響了哪些格子？</h3>
+<p class="source">沿筆跡回放。橙色是落筆格，亮綠色是這次輸出有變化的鄰近區域。深綠色留下已走過的軌跡。</p>
+<div class="choose"><label for="wiring">連線</label><select id="wiring"><option value="full">所有相鄰格</option><option value="trace">沿筆跡逐步建立</option><option value="none">各格獨立</option></select></div>
+<label class="mesh-step" for="mesh-step"><span>落筆順序</span><output id="mesh-idx" for="mesh-step"></output></label>
+<input type="range" id="mesh-step" min="1" max="2" value="1" step="1">
+<p id="mesh-read" role="status"></p>
+<div class="mesh-meter"><span>只重算受影響區域</span><b id="mesh-local"></b><span>若每輪全部重算</span><b id="mesh-whole"></b></div>
+<p id="mesh-note" class="source"></p>
+<small>累計次數只比較計算量。此處暫時建立的連線不影響筆形辨認、已教的記憶或模擬動作。</small>
+</div>
+<canvas id="field-grid" width="640" height="640" aria-label="目前筆跡的區域變化圖" role="img"></canvas>
+</section>
+<details><summary>檢視規則與交易雜湊</summary>
+<div class="rules" id="rules"></div><div class="hash" id="hash"></div></details>
+</section>
+<section class="evidence" id="phone" aria-label="加速度感測">
+<div class="bar sensor-head"><div><div class="kicker">04 / SENSING</div><h2>手機加速度回放</h2></div>
+<button id="replay">回放真實訊號</button></div>
+<p class="source">UCI HAR 公開資料 · 腰部三軸加速度，50 Hz。原生讀出每次計算 128 筆。各類別取首段 6.4 秒，不啟用這台電腦的感測器。</p>
+<div id="sensor" hidden>
+<div id="clips" aria-label="選取片段"></div>
+<div class="signal">
+<div>
+<svg id="scope" viewBox="0 0 640 182" role="img" aria-label="加速度波形，水平軸為秒"></svg>
+<div class="axis"><b>X 軸</b><b>Y 軸</b><b>Z 軸</b><span>單位 g</span></div></div>
+<div><strong id="reference"></strong><div id="outcomes" aria-live="polite"></div></div></div>
+<p class="source" id="accuracy"></p>
+<div class="hash" id="signal-hash"></div>
+</div>
+</section>
+<section class="evidence" id="body" aria-label="跨感測器詞彙">
+<div class="bar sensor-head"><div><div class="kicker">05 / GROUNDING</div><h2>從動作學會名稱</h2></div>
+<div class="choose"><label for="pick">同步片段</label><select id="pick"></select><button id="compare">分別辨認</button></div></div>
+<p class="source">只向軀幹示範活動名稱，右臂和右腿從同步觀察學習。三處獨立辨認新參與者的同一段 5 秒動作。</p>
+<div id="bodies" hidden>
+<div id="votes" aria-live="polite"></div>
+<p id="body-label"></p>
+<p class="source">分差為前兩個分類分數的差距，低於 0.15 就暫不判定。UCI DSADS 第 7 人各活動的第一段，25 Hz。</p>
+<div class="questions"><button>三個感測器同意嗎</button><button>活動名稱怎麼學的</button></div>
+<div id="body-source" class="hash"></div></div>
+</section>
+<section class="evidence" id="blind" aria-label="轉移結構盲測">
+<div class="bar sensor-head"><div><div class="kicker">06 / TRANSFER</div><h2>換一台裝置，還認得「晨霧」嗎？</h2></div></div>
+<p class="source">兩台模擬裝置各有四個鍵。把第一台最初的讀值叫作「晨霧」，換掉按鍵配置和感測碼，再靠轉移關係找回它。這裡不提供座標，每次另開一組試驗。</p>
+<div class="device-choices">
+<button data-test="paired">相同結構</button><button data-test="altered">改變結構</button><button data-test="symmetric">對稱結構</button><button data-test="hint">對稱結構 · 允許問一次</button>
+</div>
+<div id="comparison" hidden>
+<div id="coverage"></div>
+<p class="source">橘色是取得介入證據前後初次看過的轉移，綠色為主動補查新增。每條轉移需至少看過兩次才可配對。</p>
+<div id="matching" role="status"></div>
+<p id="ruling"></p><p class="source" id="local-steps"></p>
+<small id="device-hash" class="hash"></small>
+</div>
+</section>
+<section class="evidence" id="field" aria-label="主動提問學動作">
+<div class="bar sensor-head"><div><div class="kicker">07 / ACTIVE LEARNING</div><h2>只准問一段，它會挑哪一段？</h2></div>
+<a href="#start">回到頂端 ↑</a></div>
+<p class="source">從空白記憶開始。每輪看 10 段軀幹訊號，挑出最能補足現有範例的一段。取得一次標記後，軀幹、右臂、右腿各自記住當下的動作。</p>
+<div class="steps" role="group" aria-label="向資料集詢問動作名稱">
+<button id="field-step">挑選第一個問題</button>
+<button id="field-all">看完 18 輪</button>
+<button id="field-reset" hidden>回到第 1 題</button>
+</div>
+<div id="classroom" hidden>
+<div class="field-rail" id="rail" aria-hidden="true"></div>
+<div class="field-layout">
+<div><strong id="asked" role="status"></strong><p id="choice"></p><p id="field-words"></p></div>
+<div id="scoreboard"></div></div>
+<p class="source">UCI DSADS 第 1 人的 6 個動作。只向資料集詢問每類前 30 段中的片段，另用後 30 段測試。答對、答錯和拒答合計每處 180 題。重播進度只在這個頁面保留。</p>
+<small class="hash" id="field-hash"></small>
+<div id="react" hidden>
+<h3>用剛學的名稱選路徑</h3>
+<p class="source">按下「辨認並模擬回應」會讀取兩個新片段。兩段都至少有兩處同意，才會在目前的模擬環境重現同名路徑。辨認可能出錯。</p>
+<p id="cue-info"></p>
+<div class="steps"><button id="prepare-cue">準備「跳躍」路徑</button>
+<label class="choose">新片段<select id="pair"><option value="0">第一組</option><option value="1">第二組</option><option value="2">第三組</option><option value="3">第四組</option><option value="4">第五組</option><option value="5">第六組</option></select></label>
+<button id="respond">辨認並模擬回應</button>
+<button id="remember-cue">回想上次連動</button></div>
+<p id="response" role="status"></p>
+</div>
+</div></section>
+<section class="evidence" id="lab-physics" aria-label="物理實驗">
+<div class="bar sensor-head"><div><div class="kicker">08 / PHYSICS</div><h2>滑車學到的詞能預測電路嗎？</h2></div></div>
+<p class="source">給它一次自選量測的機會，再換一台裝置。先看它如何預測，再暗中換線或加負載。學習紀錄可在此查詢，試著輸入「物理 霖」或「物理 上次」。</p>
+<a class="go-physics" href="/physics.html">打開物理實驗 →</a>
+</section>
+<footer>TFCD 研究原型 · 每輪最多觀測 1,800 步。方向詞來自模擬示範。本次互動沒有連接即時電表。</footer>
+</main>
+<div id="notice" role="status" hidden></div>
+</body></html>

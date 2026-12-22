@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="token" content="__NONCE__">
+<title>比較詞 · TFCD 感知實驗室</title>
+<link rel="stylesheet" href="/compare.css">
+<script defer src="/compare.js"></script>
+</head>
+<body>
+<header><div class="shell top"><a href="/" class="home"><span aria-hidden="true">←</span> TFCD <b>感知實驗室</b></a><span class="local">本機學習</span></div></header>
+<main class="shell">
+<div class="intro">
+<div><p class="eyebrow">10 &nbsp; / &nbsp; COMPARISONS</p><h1>教它一個比較詞</h1></div>
+<p class="hint">從兩段穿戴訊號學會「起伏」。<br>再試著把這個詞用在電路上。</p>
+</div>
+<div role="alert" id="error" hidden><span></span>&nbsp;<button id="reload">重新讀取</button></div>
+<div class="layout">
+<section aria-labelledby="task">
+<div class="card entry">
+<div class="modes" role="group" aria-label="切換比較模式">
+<button id="teach" aria-pressed="true">教詞義</button>
+<button id="apply" aria-pressed="false">換個訊號試試</button>
+</div>
+<form id="configure" class="inputs">
+<label>比較詞<input id="word" maxlength="12" autocomplete="off" value="起伏" required pattern="[a-zA-Z0-9一-鿿]{1,12}" title="請輸入 1 到 12 個中文字、英文字母或數字"></label>
+<label>訊號來源<select id="source"></select></label>
+<button class="main" id="start" type="submit">讓它選題</button>
+</form>
+<div id="test" hidden>
+<div class="inputs"><label>左側片段<select id="left"></select></label><label>右側片段<select id="right"></select></label><label>平手時再比<select id="tie"></select></label></div>
+</div>
+</div>
+<div class="scope">
+<div class="scopeTop"><h2 id="task">正在讀取訊號</h2><span id="count"></span></div>
+<div id="plot">
+<div class="charts">
+<figure><figcaption><i>A</i><span id="nameA">左</span></figcaption><svg id="chartA" viewBox="0 0 320 158" role="img" aria-label="左側曲線"></svg><div id="detailsA"></div></figure>
+<figure><figcaption><i>B</i><span id="nameB">右</span></figcaption><svg id="chartB" viewBox="0 0 320 158" role="img" aria-label="右側曲線"></svg><div id="detailsB"></div></figure>
+</div>
+<p id="scale"></p>
+</div>
+<div id="empty" hidden><p id="emptyText"></p><button id="go">到電路試試</button></div>
+</div>
+<div id="answers" class="card respond">
+<div class="votes" role="group" aria-label="哪一邊更符合這個詞">
+<button data-choice="左">左邊</button><button data-choice="一樣">一樣</button><button data-choice="右">右邊</button>
+</div>
+<div class="teacher"><label>範例老師按什麼選<select id="guide"><option value="range">最大最小差較大</option><option value="gap">頭尾相差較多</option><option value="rises">上升次數較多</option></select></label><button id="auto">連續示範</button></div>
+<p id="guideNote" class="quiet">只向學習器提供左、右或一樣。重新開啟頁面後請確認範例老師的選法。</p>
+</div>
+<div id="decision" class="card" hidden aria-live="polite"><h3>用學到的規則比較</h3><p id="conclusion"></p><p id="because"></p></div>
+</section>
+<aside class="card memo" aria-labelledby="modelTitle">
+<div class="label"><h2 id="modelTitle">它學到了什麼</h2><span id="lessons">0 / 16 題</span></div>
+<div class="model"><strong id="amount">64</strong><span id="capacity">/ 64 種解釋仍可能成立</span></div>
+<div id="strip" aria-hidden="true"></div>
+<p id="summary" role="status"></p><ul id="rules"></ul>
+<div id="suspect" hidden></div>
+<div id="probe" hidden>
+<h3>換一對曲線查證</h3>
+<p>用合成曲線再問八次，檢查它能否分清方向、大小或次序。整組示範最多可有兩筆不同意。</p>
+<button id="review">開始查證</button></div>
+<div id="extension" hidden><h3>試著組合新規則</h3>
+<p>從最初的問答重新學。可把兩個處理步驟連在一起，再比較末值或其他數量。最多多問 18 題。</p>
+<button id="grow">探索新規則</button></div>
+<p id="prompt" hidden></p>
+<details id="why"><summary>為什麼挑這兩段？</summary><p id="explanation"></p></details>
+<div id="history" hidden>
+<div class="label"><span>最近一次示範</span><button id="undo">撤回上一次</button></div><p id="last"></p>
+</div>
+<div class="known"><h3>記得的比較詞</h3><div id="topics"></div></div>
+<p class="quiet">只保留示範曲線與答覆。兩個無法解釋的答案可能讓它暫停使用這個詞。換詞可以開始另一組示範。</p>
+</aside>
+</div>
+<details class="note"><summary>資料和判斷範圍</summary>
+<p>穿戴訊號來自 UCI Daily and Sports Activities 第 7 位受試者，每段 5 秒。手機訊號來自 UCI HAR。兩者都以三軸加速度的模長分段平均。滑車與電路使用實驗室的數值模擬。左右同單位、同長度、同刻度，採樣值取到千分位。沒有連接真實感測器或開啟實體控制。</p>
+<p>每次回答都會存入未加密的本機記憶。最多 8 詞，各 16 次原始示範、8 題查證、18 題新規則測試。三個階段分別容許累計 1、2、3 筆不同意。最後階段從 64 種解釋擴充到 1,232 種寫法，有些寫法等價。全部被排除、尚未查完或仍有分歧時先不選。按撤回可以退回前一階段。詞義不在可能的組合中或錯誤太多時，仍可能答錯。</p>
+</details>
+</main></body></html>

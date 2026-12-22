@@ -1,0 +1,19 @@
+{
+  "assumptions": "Finite derivations from empty stock, no consumption, truthful observations of one fixed environment. Negative cuts additionally need monotone enabling. No assumption on the learned analogies. No verification of sensors, kernel scheduling, the program or model fidelity.",
+  "axioms": {
+    "TFCD.freshCut": "propext",
+    "TFCD.freshExcluded": "propext",
+    "TFCD.freshLimit": "propext, Classical.choice, Quot.sound",
+    "TFCD.freshPath": "propext"
+  },
+  "checked_sha256": "ef905bfddf4a42b06f59078abc7cfa0171b367b4cc3fe74eceba9d9c3ed0d267",
+  "code": {
+    "confirm": "4306367935056b2fccf91efcf3cf797be301c5bb320e6626e6b75486b4710c58",
+    "witness": "24a191167bfaafdb104f98f30d48553fcf4965650929e09f1a0bb51439903d0b"
+  },
+  "exact_equalities_and_inequalities": 128,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.witness.lean.v1",
+  "source_sha256": "57581a0b1739870547c977807ef242b12cb4eaf81a91fbb10655fa8729cfd6f8"
+}

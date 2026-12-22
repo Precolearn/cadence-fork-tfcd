@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>動作詞典 · TFCD</title>
+    <link rel="stylesheet" href="/motion.css" />
+    <script defer src="/motion.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap line">
+        <a href="/" class="brand"
+          ><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true">
+            <path d="M11 5 4 12l7 7M4 12h16" /></svg
+          >TFCD <span>感知實驗室</span></a
+        ><span class="stamp">公開資料回放</span>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="intro line">
+        <div>
+          <h1>動作詞典</h1>
+          <p>先看 20 秒，再挑一秒問你。用軀幹、手臂和腿部的加速度學會新名稱。</p>
+        </div>
+        <div class="inline">
+          <select id="subject" aria-label="選擇參與者">
+            <option value="1">第 1 人</option>
+            <option value="2">第 2 人</option>
+            <option value="3">第 3 人</option>
+          </select>
+          <button class="strong" id="play" aria-pressed="false" disabled>
+            <span id="playText">自動學習</span>
+          </button>
+        </div>
+      </section>
+      <div id="problem" role="alert" hidden>
+        <span id="message"></span><button id="reload">重新讀取</button>
+      </div>
+      <div id="auto" role="status" hidden></div>
+      <div class="columns">
+        <section class="signal">
+          <div class="line">
+            <div>
+              <h2 id="range">感測記錄</h2>
+              <p class="muted">每秒向量離散度 ÷ 步行參照</p>
+            </div>
+            <span class="selected" id="pointer">待選題</span>
+          </div>
+          <div
+            id="plot"
+            tabindex="0"
+            role="slider"
+            aria-label="查看每秒判斷，用方向鍵瀏覽"
+            aria-valuemin="1"
+            aria-valuemax="20"
+            aria-valuenow="1"
+          >
+            <svg id="waves" viewBox="0 0 600 225" aria-hidden="true"></svg>
+          </div>
+          <div class="line" id="reading">
+            <span>移到曲線查看每秒的判斷</span><button id="center">回到提問</button>
+          </div>
+          <div class="bar line">
+            <label class="inline"
+              ><span class="sr">選擇回放範圍</span
+              ><select id="source">
+                <option value="course">練習片段</option>
+                <option value="all">完整時間線</option>
+              </select></label
+            >
+            <div class="inline">
+              <button id="prev" aria-label="上一段">←</button><span id="place">—</span
+              ><button id="next" aria-label="下一段">下一段 →</button>
+            </div>
+          </div>
+        </section>
+        <section class="paper ask">
+          <h2 id="ask">挑選一秒中…</h2>
+          <div class="answer line"><strong id="prediction">—</strong><span id="agree"></span></div>
+          <div id="votes"></div>
+          <div id="advice"></div>
+          <p id="why"></p>
+          <div class="buttons">
+            <button id="reveal">看標記</button
+            ><button class="strong" id="learn" disabled>用資料標記教我</button>
+          </div>
+          <form id="naming" class="inline">
+            <input
+              id="word"
+              aria-label="自訂動作名稱"
+              maxlength="24"
+              placeholder="也可以教我另一個詞"
+              autocomplete="off"
+              pattern="[a-zA-Z0-9一-鿿]{1,24}"
+              required
+              title="1 至 24 個中文字、英文字母或數字"
+            />
+            <button type="submit">教這個詞</button>
+          </form>
+        </section>
+      </div>
+      <div id="feedback" role="status" hidden></div>
+      <details class="paper explain">
+        <summary>為何選這一秒？查看判斷條件與缺測測試</summary>
+        <div class="inside">
+          <section>
+            <h3>提問依據</h3>
+            <p id="formula"></p>
+            <h3>可以回答嗎？</h3>
+            <p id="basis"></p>
+            <p>
+              最高票要達六票。同名的本地示範距離要小於
+              100，也要小於最近異名距離的八成。距離越小越相似。通過仍可能誤判。
+            </p>
+            <h3>少一個部位</h3>
+            <ul id="omit"></ul>
+            <p>只有缺少的數值怎麼補都會得出同一個詞，才顯示名稱。判斷穩定仍可能答錯。</p>
+          </section>
+          <section>
+            <div class="line">
+              <h3>沿著分類樹看</h3>
+              <select id="tree" aria-label="選擇一棵樹"></select>
+            </div>
+            <ol id="rules"></ol>
+            <p>顯示實際走過的條件。數值依序除以 512（相對量）或 1,024（方向）。票數只反映模型意見。</p>
+          </section>
+        </div>
+      </details>
+      <section class="paper memory">
+        <div class="line">
+          <h2>教過的詞</h2>
+          <span id="summary"></span>
+        </div>
+        <div id="words" class="inline" aria-label="查看動作記憶"></div>
+        <div id="lesson" hidden>
+          <div id="details"></div>
+          <div class="line assign">
+            <label for="product">指定一個做過的成品</label>
+            <div class="inline">
+              <select id="product"></select
+              ><button id="bind">記住連結</button>
+            </div>
+          </div>
+          <div id="association"></div>
+          <div class="line" id="management">
+            <div id="askHint"></div>
+            <button id="forget">忘記這個詞</button>
+          </div>
+        </div>
+        <div class="line foot">
+          <p>
+            連結由你指定。換到其他房間，系統會用已學到的製作條件找對應物。<br />猜到名稱時只會提示，當場驗證需要你另外點選。
+          </p>
+          <a href="/workshop.html">到自學工坊做一件 ↗</a>
+        </div>
+      </section>
+      <footer>
+        <p id="sourceText"></p>
+        <p>
+          起點含 112 個 PAMAP2 示範與 12 個 MHEALTH
+          校正秒。練習限開發組前三人。記憶存在本機，每個名稱保留最近 16 個不同的示範。全程不控制實體裝置。
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>

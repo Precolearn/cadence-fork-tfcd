@@ -1,0 +1,22 @@
+{
+  "assumptions": "Stable monotone predicates on ordered inputs. The truthful local rule must survive. The kernel checks witness coverage on masks without the target lamp for 400 candidate pairs. No guarantee under hidden drift, false identities, hardware failure or incorrect observations. No proof of executable equivalence.",
+  "axioms": {
+    "TFCD.shopAgreement": "propext",
+    "TFCD.shopBoundary": "propext, Classical.choice, Quot.sound",
+    "TFCD.shopCoverage": "propext, Quot.sound",
+    "TFCD.shopCredit": "propext, Classical.choice, Quot.sound",
+    "TFCD.shopRevoke": "propext"
+  },
+  "checked_sha256": "99273ea57e4c73efaa39fc79d61fce46beee24c2d6c00e63e2ea2bde25450bf4",
+  "exact_equalities_and_inequalities": 400,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "inputs": {
+    "materials": "20486404f069f1615d38a77b3fb09362a176956bfc9ab80cc6919abba2ca996d",
+    "recipes": "c724e75b6e3a1eca9cf18c94c5f5e741fe7f49aaa623fae335f4879ed2301884",
+    "relations": "e5ec83597eb2c7c8c4f3be581e84f874e881389327d4363eab7cdb19f63389ae",
+    "workshop": "52482c52bba49cf45c06620741250b1e708d83728000f680d44be2e40d5e5f72"
+  },
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.workshop.lean.v1",
+  "source_sha256": "6b740f172237c608b381007e52f029636599ddadcd3544b5547b3763fdc77bd2"
+}

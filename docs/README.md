@@ -2,6 +2,8 @@
 
 [返回首頁](../README.md)
 
+研究分支新增 [互動實驗室](lab.md)、[結果與限制](../tfcd-runtime/research/RESULTS.md) 及 [重現指令](../tfcd-runtime/research/REPRODUCE.md)。下方 01–07 文件保留基準版本的歷史範圍。
+
 先了解模型可以讀 [介紹與比較](overview.md)。已經想動手試跑，直接開啟 [安裝指南](quickstart.md)。
 
 | 文件 | 內容 |

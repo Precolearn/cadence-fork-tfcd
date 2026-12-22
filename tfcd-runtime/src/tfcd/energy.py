@@ -3,8 +3,8 @@
 from __future__ import annotations
 
 import time
+from collections.abc import Iterable
 from dataclasses import dataclass
-from itertools import pairwise
 from pathlib import Path
 from typing import NamedTuple
 
@@ -59,6 +59,10 @@ class Interval:
         scale = triggers * 1_000_000
         return self.lower_uj / scale, self.upper_uj / scale
 
+    def watts(self, duration_ns: int) -> tuple[float, float]:
+        ensure(duration_ns > 0, "empty energy window")
+        return self.lower_uj * 1000 / duration_ns, self.upper_uj * 1000 / duration_ns
+
 
 def increment(left: Reading, right: Reading, modulus: int, limits: Limits) -> tuple[int, bool]:
     ensure(
@@ -73,24 +77,38 @@ def increment(left: Reading, right: Reading, modulus: int, limits: Limits) -> tu
     return delta, right.microjoules < left.microjoules
 
 
-def integrate(data: list[Reading], modulus: int, start: int, end: int, limits: Limits) -> Interval:
+def integrate(data: Iterable[Reading], modulus: int, start: int, end: int, limits: Limits) -> Interval:
     """Assumes no resets and the recorded bounds for reporting lag, power and quantum."""
-    ensure(0 < start < end and len(data) >= 4 and modulus > 0, "incomplete energy trace")
-    total = [0]
-    wraps = 0
-    for left, right in pairwise(data):
-        delta, wrap = increment(left, right, modulus, limits)
-        total.append(total[-1] + delta)
-        wraps += int(wrap)
-    before = [i for i, r in enumerate(data) if r.after_ns <= start]
-    inner = [i for i, r in enumerate(data) if start <= r.before_ns - limits.lag_ns and r.after_ns <= end]
-    after = [i for i, r in enumerate(data) if end <= r.before_ns - limits.lag_ns]
-    ensure(before and len(inner) >= 2 and after, "missing readings at window boundaries")
+    ensure(0 < start < end and modulus > 0, "incomplete energy trace")
+    # Only keep the two outer and two inner prefix sums. Also used for 8 h streams.
+    total = wraps = count = 0
+    left = None
+    first = last = before = after = (-1, 0)
+    for i, r in enumerate(data):
+        count = i + 1
+        if left is not None:
+            delta, wrap = increment(left, r, modulus, limits)
+            total += delta
+            wraps += int(wrap)
+        left = r
+        if r.after_ns <= start:
+            before = i, total
+        if start <= r.before_ns - limits.lag_ns and r.after_ns <= end:
+            if first[0] < 0:
+                first = i, total
+            last = i, total
+        if end <= r.before_ns - limits.lag_ns and after[0] < 0:
+            after = i, total
+    ensure(count >= 4, "incomplete energy trace")
+    ensure(
+        before[0] >= 0 and first[0] >= 0 and last[0] > first[0] and after[0] >= 0,
+        "missing readings at window boundaries",
+    )
     tolerance = (wraps + 2) * limits.quantum_uj
-    lo = total[inner[-1]] - total[inner[0]] - tolerance
-    hi = total[after[0]] - total[before[-1]] + tolerance
+    lo = last[1] - first[1] - tolerance
+    hi = after[1] - before[1] + tolerance
     ensure(0 < lo <= hi, "no defensible positive energy interval")
-    return Interval(lo, hi, wraps, len(data), (before[-1], after[0]), (inner[0], inner[-1]))
+    return Interval(lo, hi, wraps, count, (before[0], after[0]), (first[0], last[0]))
 
 
 def ratio(calm: list[Interval], busy: list[Interval]) -> tuple[float, bool]:

@@ -47,7 +47,15 @@ def fixture() -> tuple[Array, Array, NDArray[np.uint64]]:
 def programs() -> dict[str, str]:
     lines = (BIN / "native.sha256").read_text("ascii").splitlines()
     record = {line.split()[1]: line.split()[0] for line in lines}
-    paths = ["bin/tfcd-probe", "bin/tfcd-replay", "libtfcd_s1.so", "libtfcd_ans.so", "bin/arch"]
+    paths = [
+        "bin/tfcd-probe",
+        "bin/tfcd-replay",
+        "bin/tfcd-soak",
+        "libtfcd_s1.so",
+        "libtfcd_ans.so",
+        "libtfcd_signal.so",
+        "bin/arch",
+    ]
     ensure(set(record) == set(paths) and len(lines) == len(record), "invalid native manifest")
     for name in paths:
         ensure(digest(HOME / name) == record[name], f"changed binary {name}")

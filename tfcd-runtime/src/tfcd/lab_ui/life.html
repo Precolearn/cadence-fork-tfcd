@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="token" content="__NONCE__" />
+    <title>自主研習 · TFCD</title>
+    <link rel="stylesheet" href="/life.css" />
+    <script defer src="/life.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell row">
+        <a href="/" class="back"
+          ><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M10 5 3 12l7 7M3 12h18" /></svg
+          >TFCD<span>感知實驗室</span></a
+        >
+        <nav aria-label="切換實驗">
+          <a href="/home.html">自主學習</a>
+          <a href="/joint.html">主動感知</a>
+          <a href="/roam.html">從觀察到行動</a><a href="/signals.html">我的觀測</a>
+          <a href="/utter.html">從示範學語</a>
+          <a href="/relay.html">換機推演</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="intro row">
+        <div>
+          <div class="cap"><i></i> 本機學習　/　僅模擬按鍵</div>
+          <h1>自主研習</h1>
+          <p id="overview">看它發現一種順序，自己選擇目標，再試著做出來。</p>
+        </div>
+        <div id="score">
+          <div><b id="total">—</b>確認狀態</div>
+          <div><b id="known">—</b>可用規律</div>
+          <div><b id="tested">—</b>模擬試驗</div>
+        </div>
+      </div>
+      <div class="controls row">
+        <div class="actions">
+          <button id="start" class="primary" disabled>
+            <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" id="switch">
+              <path d="M5 3 17 10 5 17Z" /></svg
+            ><span id="startLabel">開始研習</span>
+          </button>
+          <select id="limit" aria-label="連續研習到哪裡停止">
+            <option value="1">到下一次試驗</option>
+            <option value="3">再試驗 3 次</option>
+            <option value="transfer">到換資料時</option>
+            <option value="end">到公開資料結束</option>
+          </select>
+          <button id="next" disabled>走一步</button>
+        </div>
+        <div class="persist">
+          <span id="state" role="status">正在讀取</span
+          ><button id="refresh" class="link" disabled>重讀</button>
+        </div>
+      </div>
+      <div id="notice" role="alert" hidden></div>
+      <div class="columns">
+        <section class="instrument" aria-labelledby="channelTitle">
+          <div class="row">
+            <div class="cap">01　/　觀察</div>
+            <span class="tag" id="stream">公開穿戴紀錄</span>
+          </div>
+          <h2 id="channelTitle">還沒有確認的狀態</h2>
+          <div id="plot"></div>
+          <div class="plotFoot row"><span id="plotKey"></span><span id="cursor"></span></div>
+          <progress id="progress" aria-label="目前資料進度" max="1" value="0"></progress>
+          <div class="thinking">
+            <span id="pulse" aria-hidden="true"></span>
+            <div>
+              <strong id="focus">下一步</strong>
+              <p id="purpose">先觀察相同狀態是否連續出現兩次。</p>
+            </div>
+          </div>
+        </section>
+        <section class="card prediction" aria-labelledby="titleForecast">
+          <div class="row">
+            <div class="cap">02　/　推測</div>
+            <span id="mode" class="small"></span>
+          </div>
+          <h2 id="titleForecast">下一個變化</h2>
+          <div id="forecast"></div>
+          <div class="foot">
+            <p id="outcome"></p>
+            <button class="link" data-q="為什麼這樣猜">看依據 <span>↘</span></button>
+          </div>
+        </section>
+      </div>
+      <div class="columns interaction">
+        <section class="card lab" aria-labelledby="testTitle">
+          <div class="row">
+            <div class="cap">03　/　試走</div>
+            <span id="credit" class="small"></span>
+          </div>
+          <div class="row line">
+            <h2 id="testTitle">模擬試驗台</h2>
+            <div id="devices" role="group" aria-label="試驗環境">
+              <button data-room="dial" aria-pressed="true">轉盤</button
+              ><button data-room="lights" aria-pressed="false">燈組</button
+              ><button data-room="tank" aria-pressed="false">水槽</button>
+            </div>
+          </div>
+          <div class="row indicators" id="indicators"></div>
+          <div id="recent"></div>
+          <div id="trip"></div>
+          <p id="narrative"></p>
+          <details id="graph">
+            <summary>按鍵表與預期落差</summary>
+            <div class="scroll" id="grid"></div>
+            <p class="small">欄是起點，列是按鍵。每格是實際看過的結果。橫線表示還沒有試過。</p>
+            <div id="miss"></div>
+            <button id="shift" class="caution">改接這台模擬器的按鍵</button>
+          </details>
+        </section>
+        <section class="card talk" id="questions" aria-labelledby="talkTitle">
+          <div class="cap">04　/　對話</div>
+          <div class="row line">
+            <h2 id="talkTitle">問它怎麼想</h2>
+            <span id="ticket" class="small"></span>
+          </div>
+          <div id="reply" role="status">可以問已看過的規律、上一次失誤，或試著組合兩個學過的詞。</div>
+          <div class="suggest">
+            <button data-q="下一步">下一步</button><button data-q="最近的規律">最近的規律</button
+            ><button data-q="哪次猜錯">哪次猜錯</button><button data-q="上次怎麼做">上次怎麼做</button
+            ><button data-q="反例">反例</button>
+          </div>
+          <form id="chat">
+            <input
+              id="question"
+              autocomplete="off"
+              required
+              maxlength="128"
+              aria-label="提問，不執行動作"
+              placeholder="例如　為什麼這樣猜？"
+            /><button>提問</button>
+          </form>
+          <p class="small">支援固定問法。提問和推演都不會按鍵。</p>
+        </section>
+      </div>
+      <section class="card notebook" aria-labelledby="wordsTitle">
+        <div class="row">
+          <div class="cap">05　/　記憶</div>
+          <span id="archive" class="small"></span>
+        </div>
+        <h2 id="wordsTitle">學到的順序</h2>
+        <p id="guide">同一個字母代表相同狀態。保留過去的紀錄，是否採用則看目前的後續驗證。</p>
+        <div id="words" role="group" aria-label="查看一個規律的例子"></div>
+        <div id="practice" class="columns" hidden>
+          <div>
+            <h3 id="ruleTitle"></h3>
+            <p id="page"></p>
+            <div id="samples" aria-label="驗證用的例子"></div>
+            <form id="teach">
+              <input
+                autocomplete="off"
+                id="name"
+                maxlength="12"
+                required
+                placeholder="替它取名，例如　交替"
+                aria-label="新名稱"
+              /><button>記住名稱</button>
+            </form>
+            <button id="forget" class="link" hidden>忘記這個名稱</button>
+            <p class="small" id="namesHelp">可用漢字、小寫英文或數字，最多 12 字。每種順序限一個名稱。</p>
+          </div>
+          <div class="make">
+            <h3>把順序放在一起</h3>
+            <p id="combine"></p>
+            <div class="selectors">
+              <label>先<select id="first"></select></label>
+              <label>再<select id="second"></select></label>
+              <label>避開顯示值<select id="avoid"></select></label>
+            </div>
+            <div class="actions">
+              <button id="imagine">只推演</button><button class="primary" id="play">在轉盤試走</button>
+            </div>
+            <div id="preview" role="status"></div>
+            <p class="small">
+              手動試走另有 24 步額度，會改變此模擬器的狀態。指定避開值時只走已觀察的路。
+            </p>
+          </div>
+        </div>
+        <details>
+          <summary>這段資料裡，哪些想法被推翻了</summary>
+          <div id="events"></div>
+        </details>
+      </section>
+      <section class="card recall" aria-labelledby="recallTitle" id="recall">
+        <div class="row">
+          <div class="cap">06　/　回想</div>
+          <a href="/utter.html">從示範學語 ↗</a>
+        </div>
+        <h2 id="recallTitle">用一句話找經驗</h2>
+        <p>先替上面的一段順序取名，再借用「從示範學語」裡學到的句型。查詢不會按鍵。</p>
+        <form id="find">
+          <label
+            >要找的順序<input
+              id="sentence"
+              maxlength="32"
+              placeholder="例如　交替兩次"
+              autocomplete="off"
+              required
+          /></label>
+          <label
+            >推演環境<select id="scene">
+              <option value="dial">轉盤</option>
+              <option value="lights">燈組</option>
+              <option value="tank">水槽</option>
+            </select></label
+          >
+          <label
+            >避開顯示值<select id="exclude">
+              <option value="">不限</option>
+            </select></label
+          >
+          <button class="primary" id="search">回想與推演</button>
+        </form>
+        <div id="suggest" aria-label="用已知名稱查詢"></div>
+        <div id="response" hidden>
+          <p id="summary" role="status"></p>
+          <div id="found"></div>
+          <div id="simulation" hidden>
+            <div class="cap">按鍵推演</div>
+            <p id="estimated"></p>
+            <div id="planList"></div>
+            <button id="rehearse" class="primary" hidden>確認試走</button>
+            <button id="drop" hidden>取消試走</button>
+          </div>
+          <div id="connections"></div>
+        </div>
+        <p class="small">
+          相鄰兩段共用一個端點。每次試走合計最多 24
+          步，遇到第一個不符預期的結果就停止。感測狀態與模擬器顯示值只比較順序。
+        </p>
+      </section>
+      <section class="card recall" aria-labelledby="traceHeading" id="timeline" hidden>
+        <div class="row">
+          <div class="cap">本機串流　/　查找過去</div>
+          <span class="small" id="traceBytes"></span>
+        </div>
+        <h2 id="traceHeading">這段順序之後，發生過什麼</h2>
+        <p id="traceStatus" role="status">
+          預設只查最近 16 個確認狀態。延長記憶會額外保留狀態、分段和時間順序，可能透露個人活動。
+        </p>
+        <button type="button" id="traceRead">查看可查範圍</button>
+        <div id="tracePanel" hidden>
+          <form id="traceFind">
+            <label
+              >查詢方式<select id="traceMode">
+                <option value="ABA">ABA　回到起點</option>
+                <option value="ABC">ABC　三個不同狀態</option>
+                <option value="name">用名稱或句子</option>
+                <option value="picked">目前選的規律</option>
+              </select></label
+            >
+            <label id="traceNameLabel" hidden
+              >名稱或已學句型<input
+                id="traceName"
+                autocomplete="off"
+                maxlength="32"
+                placeholder="例如　交替兩次"
+            /></label>
+            <label
+              >從第幾秒<input type="number" inputmode="numeric" min="1" id="traceLo" placeholder="起點"
+            /></label>
+            <label
+              >到第幾秒<input type="number" inputmode="numeric" min="1" id="traceHi" placeholder="最新"
+            /></label>
+            <button class="primary">只查經驗</button>
+          </form>
+          <p class="small">
+            時間按收到的完整秒數計算。缺測處分段，不跨段找後續。每次出現都計入，例子可能重疊。
+          </p>
+          <div id="traceResult" role="status"></div>
+          <div id="traceDetails"></div>
+          <div class="row" id="traceControls">
+            <p class="small" id="traceHelp" hidden></p>
+            <button id="traceFormat" type="button" aria-describedby="traceHelp" hidden></button>
+            <p class="small">
+              延長記憶最多使用 4,096
+              位元組的事件編碼，另有存檔開銷。滿時從最早的狀態開始移除。關閉後仍保留近期紀錄和已學規律。
+            </p>
+            <button id="traceToggle" type="button"></button>
+          </div>
+        </div>
+      </section>
+      <details class="card history">
+        <summary>完整進度與儲存範圍</summary>
+        <div id="sources"></div>
+        <p>
+          公開紀錄包括前三位受試者的穿戴資料和一戶家庭的分電表。每個狀態只保留三路有無達到條件的組合值。時間缺口會中斷連續性。兩組資料的數字意義不同，第二組要重新驗證舊規律。模擬按鍵不會控制真實設備。
+        </p>
+        <p>
+          近期紀錄保留最近 16 個確認狀態、16 則規律更新、12
+          次試驗及有限的統計。提問只讀取已保存的資料。新結果會在本機實驗室存檔，與其他分頁共用同一份記憶。離開分頁時會暫停自動研習，已送出的步驟可能繼續完成。
+        </p>
+        <p>
+          個人串流另可選擇延長記憶。上方的「回想與推演」只看個人近期紀錄，查詢更早的例子請用「查找過去」。繼續收件請先關閉實驗室，在同一個目錄啟動
+          tfcd-life --listen 或 tfcd-intake。個人串流和公開紀錄分開使用。
+        </p>
+        <button id="clear" class="caution">清除自主研習</button>
+      </details>
+      <footer>TFCD　本機研究版<span>模型只處理有限組合與模擬環境。</span></footer>
+    </main>
+  </body>
+</html>

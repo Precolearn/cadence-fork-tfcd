@@ -1,0 +1,18 @@
+# Only link the shared edge code as an rlib. The standalone firmware's
+# final libraries require a panic-abort build unavailable to the test harness.
+[package]
+name = "tfcd-edge-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+license = "GPL-3.0-only"
+publish = false
+
+[lib]
+name = "tfcd_edge"
+path = "../../edge/src/lib.rs"
+crate-type = ["rlib"]
+doctest = false
+
+[dependencies]
+tfcd-imu = { package = "tfcd-imu-core", path = "../../edge/window" }

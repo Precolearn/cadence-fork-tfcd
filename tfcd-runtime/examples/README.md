@@ -12,6 +12,10 @@ python examples/s2_revisit.py --isolate --seed 200 < examples/observations.jsonl
 
 本例與證據包一併提供，未自動部署為服務或 wheel 入口。完整回放見 `studies/work.py`、`studies/work_split.py`。此範例依 GPL-3.0-only 提供。
 
+## 練習個人觀測
+
+在上層目錄執行 `python examples/try_observer.py`。以臨時資料夾讓新程序從 150 秒合成訊號提出兩個問題，收到教學後重開，核對記憶摘要及七個追問。若要輸出網頁練習檔而不啟動程序，可用 `python examples/try_observer.py --export practice.jsonl`。詳見[個人觀測](../research/OBSERVER.md)。
+
 ## 接續同一項模擬實驗
 
 原始 CLI 的 `spent_pairs` 由呼叫端管理。若要在受信任的單機 Linux 檔案系統避免當機時重用序號，可用下列選配範例。先啟動已安裝 0.3.1 的虛擬環境，從含有 `examples/` 的目錄執行。帳本請放在私人且不會自動還原的持久性目錄，一項實驗只能使用同一個帳本。

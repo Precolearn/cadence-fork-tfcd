@@ -1,0 +1,16 @@
+{
+  "algorithm": "4f421d80517784c3c3dc84d962988a34bbf8051ea981358201dbcb3faa25fa6f",
+  "axioms": {
+    "TFCD.spotAvoid": "propext, Classical.choice, Quot.sound",
+    "TFCD.spotBound": "propext, Classical.choice, Quot.sound",
+    "TFCD.spotCount": "propext, Classical.choice, Quot.sound"
+  },
+  "cases": 356,
+  "checked_sha256": "cdcbe2a019ec432f6447f475fe62edfff1768721d0dc3890539a4d160be03cc8",
+  "exact_equalities_and_inequalities": 356,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "schema": "tfcd.spotcheck.proof.v1",
+  "scope": "Fixed truth table and forecasts, distinct cell IDs, uniform ordered draws without replacement. Acceptance requires every selected edge to be tested and to match. Counts include noncompletion in the denominator. No bound on posterior error, adaptive machines, rerolls, nonuniform RNG, software or hardware.",
+  "source_sha256": "963c67f49cdfe548cb624560b8fc22b1d0ff71ce644ca582de94af947bb6725c"
+}

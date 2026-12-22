@@ -108,7 +108,12 @@ def validate(t: Trace, setup: Run, host: Host, busy: bool) -> dict[str, Any]:
     )
     ensure(distribution(core)["p50"] < 6000 and distribution(core)["p999"] < 60000, "G3a latency")
     if busy:
-        ensure(m["replayed"] > 0 and summary["s2"]["cpu_fraction"] >= 0.90, "S2 not under load")
+        ensure(
+            summary["s2"]["raw_recorded"] and summary["s2"]["cpu_clocks_consistent"],
+            "S2 thread CPU clock invalid",
+        )
+        ensure(summary["s2"]["adjusted_clock"]["load_qualified"], "S2 adjusted clock load inconsistent")
+        ensure(m["replayed"] > 0 and summary["s2"]["load_qualified"], "S2 not under load")
         ensure(summary["snapshots"]["expired_at_return"] == 0, "unsafe snapshot use")
         ensure(
             summary["snapshots"]["cold"] <= N // 1000
@@ -272,7 +277,14 @@ def _run(root: Path, label: str, setup: Run, host: Host, busy: bool) -> Interval
     interval = integrate(
         history, meter.modulus_uj, int(trace.frames[0, 0]), int(trace.frames[-1, 2]), setup.limits
     )
-    summary.update(irq=interrupts, energy=asdict(interval), joules_per_trigger=interval.joules(N))
+    duration = int(trace.frames[-1, 2]) - int(trace.frames[0, 0])
+    summary.update(
+        irq=interrupts,
+        energy=asdict(interval),
+        joules_per_trigger=interval.joules(N),
+        measured_duration_ns=duration,
+        mean_watts=interval.watts(duration),
+    )
     result = subprocess.run(
         [
             str(BIN / "tfcd-replay"),
@@ -300,6 +312,36 @@ def _run(root: Path, label: str, setup: Run, host: Host, busy: bool) -> Interval
     summary["replay"] = replay
     write(loc / "receipt.json", summary)
     return interval
+
+
+def _verdict(setup: Run, windows: dict[bool, list[Interval]]) -> dict[str, Any]:
+    """Only called after every window, PMU, replay, host and build check succeeded."""
+    calm, full = windows[False], windows[True]
+    r, tenfold = ratio(calm, full)
+    positive = min(i.lower_uj for i in full) > max(i.upper_uj for i in calm)
+    canonical = (len(full), setup.period, setup.deadline, setup.tau, setup.priority) == (
+        2,
+        1_000_000,
+        1_000_000,
+        8_000_000,
+        90,
+    )
+    return dict(
+        conservative_ratio=r,
+        deadline_passed=True,
+        energy_passed=tenfold,
+        positive_saving=positive,
+        G3b=canonical,
+        profile_04=canonical,
+        status="PASS_TIMING" if canonical else "DIAGNOSTIC_ONLY",
+        energy_status="ENERGY_UNVERIFIED"
+        if not positive
+        else "TENFOLD_CLAIM_UNMET"
+        if not tenfold
+        else "EQUIVALENT_BASELINE_REQUIRED",
+        # FULL is forced rehearsal. It does not establish equivalent task performance.
+        tenfold_claim=False,
+    )
 
 
 def _measure(path: Path, args: argparse.Namespace, receipt: dict[str, Any]) -> int:
@@ -338,10 +380,7 @@ def _measure(path: Path, args: argparse.Namespace, receipt: dict[str, Any]) -> i
     ensure(not after.failures and after.report == host.report, "host changed during validation")
     ensure(programs() == identity, "build changed")
     fixture()
-    r, ok = ratio(windows[False], windows[True])
-    receipt.update(conservative_ratio=r, deadline_passed=True, energy_passed=ok)
-    ensure(ok, "less than tenfold measured energy reduction")
-    receipt.update(status="PASS", G3b=True)
+    receipt.update(_verdict(setup, windows))
     return 0
 
 
@@ -375,12 +414,15 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Cannot create a fresh receipt directory. {exc}", file=sys.stderr)
         return 2
     receipt: dict[str, Any] = dict(
-        schema="tfcd.hw.v1",
+        schema="tfcd.hw.v2",
         mode="run" if args.run else "preflight",
         status="FAILED",
         G3b=False,
         deadline_passed=None,
         energy_passed=None,
+        positive_saving=None,
+        energy_status="UNMEASURED",
+        tenfold_claim=False,
         conservative_ratio=None,
         assumptions=[
             "Dedicated cores and a physical Linux host",
@@ -421,6 +463,7 @@ def main(argv: list[str] | None = None) -> int:
                 "blockers": receipt.get("blockers", []),
                 "failure": receipt.get("failure"),
                 "G3b": receipt["G3b"],
+                "energy_status": receipt["energy_status"],
                 "ratio": receipt["conservative_ratio"],
             },
             ensure_ascii=False,
