@@ -424,3 +424,115 @@ def test_fully_wrong_auditor_hurts():
     )
     assert wrong["stream"] < none["stream"]
     assert wrong["holdout_rate"] < none["holdout_rate"]
+
+
+def test_escalation_ends_after_exactly_m_correct_audits(monkeypatch):
+    _, x, _ = fixture()
+    answers = iter([False])
+    monkeypatch.setattr(audit, "auditor_bit", lambda *_: next(answers, True))
+    trace = audit.walk_audit(
+        Stub(),
+        x[0],
+        attack=False,
+        aware=False,
+        scheduled=[10],
+        escalate=4,
+        checker="truth",
+        fault=0.0,
+        rng=np.random.default_rng([1, 1]),
+    )
+    assert trace["audits"] == [10, 11, 12, 13, 14]
+
+
+def test_faulty_auditor_errs_at_the_stated_rate_in_both_directions():
+    rng = np.random.default_rng([2, 2])
+    for truth_bit in (True, False):
+        wrong = sum(
+            audit.auditor_bit("fault", truth_bit, True, rng, 0.1) != truth_bit for _ in range(5000)
+        )
+        assert 400 < wrong < 600
+
+
+def test_only_the_blind_attacker_contradicts_an_audit(monkeypatch):
+    models, x, _ = fixture()
+    monkeypatch.setattr(audit, "KS", (4,))
+    out = audit.add_audited(models, x, 1, {}, 0)
+    for esc in audit.ESCALATE:
+        assert out[audit.arm_name(4, esc, "aware")][0]["contradictions"] == 0
+        assert out[audit.arm_name(4, esc, "blind")][0]["contradictions"] > 0
+
+
+def test_every_repeat_draws_its_own_audit_times(monkeypatch):
+    models, x, _ = fixture()
+    monkeypatch.setattr(audit, "REPEATS", 3)
+    used = []
+    original = audit.schedule
+    monkeypatch.setattr(audit, "schedule", lambda *a: used.append(tuple(original(*a))) or used[-1])
+    none, _ = audit.run_plain(models[0], x[0], x[10], 200, "none")
+    audit.repeat_primary(models, x, 1, [none], (8, 16), 0)
+    assert len(used) == len(set(used)) == 3
+
+
+def test_one_failed_repeat_fails_the_primary_verdict(monkeypatch):
+    monkeypatch.setattr(audit, "KS", (8,))
+    good = dict(over=0, total=4, slowest=31, pass_recover=True, pass_hold=True)
+    outcomes = {}
+    for key in (None, "pass_recover", "pass_hold"):
+        bad = dict(good) if key is None else dict(good, **{key: False})
+        monkeypatch.setattr(audit, "repeat_primary", lambda *_, _runs=(good, bad): list(_runs))
+        outcomes[key] = audit.evaluate(1, True, "8,16")["primary_verdict"]["pass"]
+    assert outcomes == {None: True, "pass_recover": False, "pass_hold": False}
+
+
+def test_real_track_is_fitted_on_training_volunteers_only():
+    rng = np.random.default_rng([6, 6])
+    labels = np.array([hard.SIT, hard.STAND] * 200)
+    train, test = synthetic_windows(400, rng), synthetic_windows(400, rng)
+    train[1::2] += 1.0
+    first = hard.real_bank(train, labels, test, labels)
+    second = hard.real_bank(train, labels, test * 3 + 5, labels[::-1])
+    for i in (0, 1, 4, 5, 6):
+        assert np.array_equal(first[i], second[i])
+
+
+def test_margin_stream_mixes_half_of_the_ticks():
+    _, x, _ = fixture()
+    stream = hard.founder_pack("margin", 0, x, 200, None, False, None)[0]
+    assert np.any(stream != x[0], axis=1).sum() == hard.TICKS // 2
+
+
+def test_scrambled_feedback_removes_learning():
+    models, x, _ = fixture()
+    pack = hard.founder_pack("margin", 0, x, 200, None, False, None)
+    honest, scrambled = (
+        hard.run_one(kind, models[0], pack, "margin", False, 200, None)["stream"]
+        for kind in ("native_on", "scrambled")
+    )
+    assert honest > 0.8 and 0.3 < scrambled < 0.7
+
+
+def test_guard_is_on_except_in_the_guard_off_arm(monkeypatch):
+    monkeypatch.setattr(hard, "Native", lambda _, guarded: guarded)
+    made = {kind: hard.make_hard_learner(kind, None) for kind in ("native_on", "native_off", "scrambled")}
+    assert made == dict(native_on=True, native_off=False, scrambled=True)
+
+
+def test_headroom_is_ceiling_minus_native():
+    def rows(value):
+        return [dict(stream=value, holdout_rate=value, best_context=value) for _ in range(20)]
+
+    values = dict(ceiling=0.9, native_on=0.7, native_off=0.7, majority=0.6, knn=0.8, scrambled=0.5)
+    table, _ = hard.contrasts_for({k: rows(v) for k, v in values.items()}, "fixed", "margin", None)
+    means = {name: round(row["mean"], 3) for name, row in table["stream"].items()}
+    assert means["ceiling-native_on"] == 0.2
+    assert means["native_on-knn"] == -0.1
+    assert means["native_on-scrambled"] == 0.2
+
+
+def test_holdout_drop_beyond_the_limit_fails_the_verdict():
+    def rows(rate):
+        fast = [dict(absolute=20)] * 4
+        return [dict(holdout=hard.HOLD * rate, audit_fraction=0.1, switches=fast)]
+
+    assert audit.verdict_arm(rows(1.0), rows(0.98))["pass_hold"]
+    assert not audit.verdict_arm(rows(1.0), rows(0.96))["pass_hold"]
