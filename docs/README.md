@@ -19,5 +19,5 @@
 ## 開發者參考
 
 - [程式碼與建置](../tfcd-runtime/README.md) · [設定檔](../tfcd-runtime/config/default.toml) · [回訪記憶範例](../tfcd-runtime/examples/README.md)
-- [輸入輸出與原生 ABI](../tfcd-runtime/docs/interfaces.md) · [數學與同步契約](../tfcd-runtime/docs/contracts.md) · [部署與實機驗收](../tfcd-runtime/docs/deployment.md)
+- [輸入輸出與原生 ABI](../tfcd-runtime/docs/interfaces.md) · [數學與同步契約](../tfcd-runtime/docs/contracts.md) · [部署與實機驗收](../tfcd-runtime/docs/deployment.md) · [專用硬體時限測試](../tfcd-runtime/docs/hardware-trial.md)
 - [第三方授權](../tfcd-runtime/licenses/NOTICE.txt) · [舊 TCFD 研究與下載](../archive/README.md)
