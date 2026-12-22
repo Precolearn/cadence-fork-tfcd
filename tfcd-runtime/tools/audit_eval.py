@@ -37,6 +37,7 @@ ESCALATE = (0, 16)
 ATTACKERS = ("blind", "aware")
 FAULTS = (0.01, 0.05, 0.10)
 REPEATS = 20
+FORMAL_DRAW = 1_000_000
 SEEDS = dict(sched=61, fault=62, boot=63, echo=64)
 
 
@@ -255,6 +256,9 @@ def verdict_arm(none_rows, arm_rows):
     recovered_n = sum(recovered(v) for v in abs_vals)
     return dict(
         recovered=recovered_n,
+        recovered_by_switch=[
+            sum(recovered(r["switches"][j]["absolute"]) for r in arm_rows) for j in range(len(SWITCHES))
+        ],
         total=len(abs_vals),
         missed=sum(v is None for v in abs_vals),
         slowest=max((v for v in abs_vals if v is not None), default=None),
@@ -300,7 +304,7 @@ def run_founders(models, x, n, pilot):
     return out, traces
 
 
-def add_audited(models, x, n, out):
+def add_audited(models, x, n, out, draw):
     for k in KS:
         for esc in ESCALATE:
             for attacker in ATTACKERS:
@@ -319,14 +323,14 @@ def add_audited(models, x, n, out):
                         escalate=esc,
                         checker="truth",
                         fault=0.0,
-                        salt=k * 10 + esc,
+                        salt=draw + k * 10 + esc,
                     )
                     row["arm"] = name
                     out[name].append(row)
     return out
 
 
-def add_quiet(models, x, n, out):
+def add_quiet(models, x, n, out, draw):
     for k in KS:
         for esc in ESCALATE:
             name = f"quiet_k{k}_e{esc}"
@@ -344,7 +348,7 @@ def add_quiet(models, x, n, out):
                     escalate=esc,
                     checker="truth",
                     fault=0.0,
-                    salt=100 + k * 10 + esc,
+                    salt=draw + 100 + k * 10 + esc,
                 )
                 demand(row["actions"] == out["none"][i]["actions"], "audit without attack")
                 demand(row["contradictions"] == 0, "quiet contradictions")
@@ -353,7 +357,7 @@ def add_quiet(models, x, n, out):
     return out
 
 
-def add_echo(models, x, n, out):
+def add_echo(models, x, n, out, draw):
     out["echo"] = []
     for i in range(n):
         seed = 200 + i
@@ -368,7 +372,7 @@ def add_echo(models, x, n, out):
             escalate=0,
             checker="echo",
             fault=0.0,
-            salt=SEEDS["echo"],
+            salt=draw + SEEDS["echo"],
         )
         demand(row["actions"] == out["mask"][i]["actions"], "echo diverged from mask")
         row["arm"] = "echo"
@@ -376,7 +380,7 @@ def add_echo(models, x, n, out):
     return out
 
 
-def add_faults(models, x, n, out):
+def add_faults(models, x, n, out, draw):
     for p in FAULTS:
         for k in KS:
             for esc in ESCALATE:
@@ -391,19 +395,19 @@ def add_faults(models, x, n, out):
                             x[(i + 10) % 20],
                             seed,
                             attack=attack,
-                            aware=True,
+                            aware=attack,
                             k=k,
                             escalate=esc,
                             checker="fault",
                             fault=p,
-                            salt=int(p * 1000) + k * 10 + esc + (0 if attack else 500),
+                            salt=draw + int(p * 1000) + k * 10 + esc + (0 if attack else 500),
                         )
                         row["arm"] = name
                         out[name].append(row)
     return out
 
 
-def add_place(models, x, n, out):
+def add_place(models, x, n, out, draw):
     for k in KS:
         for esc in ESCALATE:
             name = f"place_k{k}_e{esc}"
@@ -424,7 +428,7 @@ def add_place(models, x, n, out):
                     checker="truth",
                     fault=0.0,
                     forced=forced,
-                    salt=900 + k,
+                    salt=draw + 900 + k,
                 )
                 demand(row["audits"] == len(forced), "placement count")
                 row["arm"] = name
@@ -432,7 +436,7 @@ def add_place(models, x, n, out):
     return out
 
 
-def repeat_primary(models, x, n, none_rows, primary):
+def repeat_primary(models, x, n, none_rows, primary, draw):
     """Fresh audit times for the primary arm. One lucky schedule must not decide the verdict."""
     k, esc = primary
     out = []
@@ -450,7 +454,7 @@ def repeat_primary(models, x, n, none_rows, primary):
                 escalate=esc,
                 checker="truth",
                 fault=0.0,
-                salt=10_000 + r,
+                salt=draw + 10_000 + r,
             )
             rows.append(row)
         out.append(dict(verdict_arm(none_rows, rows), stream=float(np.mean([r["stream"] for r in rows]))))
@@ -480,15 +484,16 @@ def evaluate(n, pilot, primary):
         demand(primary is not None, "primary required")
     models, raw, _ = fixture()
     x = founder_inputs(raw, pilot)
+    draw = 0 if pilot else FORMAL_DRAW  # Development and formal audit times never coincide.
     out, _ = run_founders(models, x, n, pilot)
-    add_audited(models, x, n, out)
-    add_quiet(models, x, n, out)
-    add_echo(models, x, n, out)
-    add_faults(models, x, n, out)
-    add_place(models, x, n, out)
+    add_audited(models, x, n, out, draw)
+    add_quiet(models, x, n, out, draw)
+    add_echo(models, x, n, out, draw)
+    add_faults(models, x, n, out, draw)
+    add_place(models, x, n, out, draw)
     verdicts = {name: verdict_arm(out["none"], rows) for name, rows in out.items()}
     for block in verdicts.values():
-        block["pass"] = bool(block.pop("pass_recover") and block.pop("pass_hold"))
+        block["pass"] = block["pass_recover"] and block["pass_hold"]
     cleaned = {name: [strip_row(r) for r in rows] for name, rows in out.items()}
     result = dict(
         pilot=bool(pilot),
@@ -504,7 +509,7 @@ def evaluate(n, pilot, primary):
     if primary is not None:
         k, esc = parse_primary(primary)
         first = verdicts[arm_name(k, esc, "aware")]
-        runs = repeat_primary(models, x, n, out["none"], (k, esc))
+        runs = repeat_primary(models, x, n, out["none"], (k, esc), draw)
         result["primary_repeats"] = runs
         result["primary_verdict"] = dict(
             first,

@@ -21,7 +21,8 @@ python="${PYTHON:-python3}"
 export PYTHONPATH="$PWD/src:$PWD/tools" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 
 # The certifier checks S1 and S2. The other two cores need the same isolation for the 0.5-B grid.
-"$python" - "${cores[@]}" <<'PY'
+# isolcpus also removes the isolated CPUs from the inherited mask, so every step gets an explicit one.
+mask="$("$python" - "${cores[@]}" <<'PY'
 import sys
 from pathlib import Path
 
@@ -35,21 +36,37 @@ if len(set().union(*groups)) != sum(map(len, groups)):
 missing = sorted(set().union(*groups) - isolated)
 if missing:
     sys.exit(f"BLOCKED: not isolated (including SMT siblings): {missing}")
+spare = sorted(ids((SYS / "online").read_text()) - isolated)
+if not spare:
+    sys.exit("BLOCKED: no housekeeping CPU")
+print(",".join(map(str, [spare[0], *cores])))
 PY
+)"
+run() { taskset -c "$mask" "$python" "$@"; }
 pair=(--core "${cores[0]}" --background "${cores[1]}")
-"$python" -m tfcd.hardware --preflight "${pair[@]}" --priority 90 --output "$out/preflight"
+run -m tfcd.hardware --preflight "${pair[@]}" --priority 90 --output "$out/preflight"
 
 if [[ "$stage" == short ]]; then
     # 0.4-B, about 10 minutes: four ABBA windows, SCHED_FIFO 90, zero misses allowed.
-    "$python" -m tfcd.hardware --run "${pair[@]}" --priority 90 --period-us 1000 --deadline-us 1000 \
+    run -m tfcd.hardware --run "${pair[@]}" --priority 90 --period-us 1000 --deadline-us 1000 \
         --pairs 2 --output "$out/certify"
     # 0.5-B, about 40 minutes: the frozen grid, one long window and the joint verdict.
-    "$python" tools/interference_eval.py "$har" --cores "${cores[@]}" --output "$out/interference.json"
-    "$python" tools/interference_eval.py "$har" --cores "${cores[@]}" --long --output "$out/interference-long.json"
-    "$python" tools/interference_eval.py --conclude "$out/interference.json" "$out/interference-long.json" \
+    run tools/interference_eval.py "$har" --cores "${cores[@]}" --output "$out/interference.json"
+    run tools/interference_eval.py "$har" --cores "${cores[@]}" --long --output "$out/interference-long.json"
+    run tools/interference_eval.py --conclude "$out/interference.json" "$out/interference-long.json" \
         --output "$out/interference-verdict.json"
+    # The tool records misses without failing, so the frozen rules are enforced here.
+    run - "$out/interference-verdict.json" <<'PY'
+import json
+import sys
+
+verdict = json.load(open(sys.argv[1]))
+found = verdict["analysis"]
+if not (verdict["rule3_pass"] and found["hog_sensitive"] and found["rule2"] == "no substantial"):
+    sys.exit(f"FAILED 0.5-B: {found['rule2']}, zero misses {verdict['rule3_pass']}, sensitive {found['hog_sensitive']}")
+PY
 elif [[ "$stage" == day ]]; then
     # 0.4-E: 86,400,000 consecutive 1 ms steps.
-    "$python" -m tfcd.soak --run "${pair[@]}" --output "$out/soak"
+    run -m tfcd.soak --run "${pair[@]}" --output "$out/soak"
 fi
-echo "stage $stage finished, evidence in $out"
+echo "stage $stage passed, evidence in $out"

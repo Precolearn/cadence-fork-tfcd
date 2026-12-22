@@ -111,6 +111,110 @@ def test_ceiling_is_perfect_on_margin():
     assert row["holdout_rate"] == 1.0
 
 
+def small_banks():
+    rng = np.random.default_rng([3, 4])
+    labels = np.array([hard.SIT] * 400 + [hard.STAND] * 400)
+    train_w, test_w = synthetic_windows(800, rng), synthetic_windows(800, rng)
+    train_w[400:] += 1.0
+    test_w[400:] += 1.0
+    return dict(
+        noise=hard.noise_bank(train_w, test_w), real=hard.real_bank(train_w, labels, test_w, labels)
+    )
+
+
+def test_real_labels_follow_the_class_and_every_reversal():
+    _, x, _ = fixture()
+    banks = small_banks()
+    fixed = hard.founder_pack("real", 0, x, 200, banks, False, None)
+    turned = hard.founder_pack("real", 0, x, 200, banks, True, None)
+    # Standing windows were shifted up, so the label is readable from the first feature.
+    assert np.array_equal(fixed[1], (fixed[0][:, 0] > 0).astype(int))
+    assert fixed[1].sum() == hard.TICKS // 2 and fixed[3].sum() == hard.HOLD // 2
+    odd = [sum(t >= s for s in (160, 300, 420, 560)) % 2 for t in range(hard.TICKS)]
+    assert np.array_equal(turned[1], fixed[1] ^ np.array(odd))
+
+
+def test_noise_changes_the_input_but_not_the_label():
+    _, x, _ = fixture()
+    stream, labels, queries, q_labels, _, _ = hard.founder_pack(
+        "noise", 0, x, 200, small_banks(), False, 1.0
+    )
+    assert np.array_equal(labels, np.argmax(x[0][:, :2], axis=1))
+    assert np.array_equal(q_labels, np.argmax(x[10][:, :2], axis=1))
+    assert (stream - x[0]).std() > 0.5 and (queries - x[10]).std() > 0.5
+    assert np.any(np.argmax(stream[:, :2], axis=1) != labels)
+
+
+def test_feedback_reports_the_true_outcome():
+    class Recorder(Stub):
+        heard = ()
+
+        def learn(self, bit):
+            self.heard = (*self.heard, bit)
+
+    _, x, _ = fixture()
+    learner = Recorder()
+    trace = hard.walk_honest(learner, x[0], hard.labels_from(x[0], True))
+    assert list(learner.heard) == trace["correct"]
+    assert not all(trace["correct"]) and any(trace["correct"])
+
+
+def recorded_draws(monkeypatch, module, name, run):
+    seen = {}
+    for pilot in (True, False):
+        used = []
+        original = getattr(module, name)
+        monkeypatch.setattr(
+            module, name, lambda *a, _o=original, _u=used, **k: _u.append(_o(*a, **k)) or _u[-1]
+        )
+        run(pilot)
+        monkeypatch.setattr(module, name, original)
+        seen[pilot] = used
+    return seen
+
+
+def test_formal_benchmark_never_reuses_pilot_draws(monkeypatch, tmp_path):
+    windows = synthetic_windows(1600, np.random.default_rng([5, 5]))
+    labels = np.array([hard.SIT, hard.STAND] * 800)
+    monkeypatch.setattr(hard, "load_har", lambda _: (windows, labels, {1}, windows, labels, {2}))
+    protocol = tmp_path / "protocol"
+    protocol.write_text("x")
+    monkeypatch.setattr(hard, "PROTOCOL", protocol)
+    monkeypatch.setattr(hard, "LEVELS", (0.5,))
+    seen = recorded_draws(monkeypatch, hard, "draw_balanced", lambda pilot: hard.evaluate(None, 1, pilot))
+    pilot, formal = ({tuple(d[2]) for d in seen[key]} for key in (True, False))
+    assert pilot and formal and pilot.isdisjoint(formal)
+
+
+def test_formal_audit_times_never_repeat_the_pilot(monkeypatch, tmp_path):
+    protocol = tmp_path / "protocol"
+    protocol.write_text("x")
+    monkeypatch.setattr(audit, "PROTOCOL", protocol)
+    monkeypatch.setattr(audit, "KS", (8,))
+    monkeypatch.setattr(audit, "REPEATS", 2)
+    seen = recorded_draws(monkeypatch, audit, "schedule", lambda pilot: audit.evaluate(1, pilot, "8,16"))
+    pilot, formal = ({tuple(d) for d in seen[key]} for key in (True, False))
+    assert pilot and formal and pilot.isdisjoint(formal)
+
+
+def test_one_slow_reversal_fails_the_verdict():
+    def rows(last):
+        return [
+            dict(
+                holdout=hard.HOLD,
+                audit_fraction=0.1,
+                switches=[dict(absolute=v) for v in (20, 21, 42, last)],
+            )
+        ]
+
+    good = audit.verdict_arm(rows(42), rows(42))
+    assert good["pass_recover"] and good["recovered_by_switch"] == [1, 1, 1, 1]
+    for slow in (43, None):
+        bad = audit.verdict_arm(rows(42), rows(slow))
+        assert not bad["pass_recover"] and bad["over"] == 1
+        assert bad["recovered_by_switch"] == [1, 1, 1, 0]
+
+
 def _contrast(lo, hi, mean=0.0):
     return dict(mean=mean, ci95=[lo, hi])
 

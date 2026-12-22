@@ -30,7 +30,7 @@ bash tools/hardware_trial.sh short trial-short har.zip
 bash tools/hardware_trial.sh day trial-day
 ```
 
-預設用邏輯處理器 2、4、6、8，可用 `TFCD_CORES="2 4 6 8"` 改。`har.zip` 是 UCI HAR 原始壓縮檔，程式會核對雜湊。
+預設用邏輯處理器 2、4、6、8，可用 `TFCD_CORES="2 4 6 8"` 改。`har.zip` 是 UCI HAR 原始壓縮檔，程式會核對雜湊。腳本會自行綁定這四顆核心和一顆一般核心，不必另外執行 `taskset`。0.5-B 有逾時或無法判定時，`short` 會回報 `FAILED` 並以非零結束。
 
 排程底噪（0.4-A）需要管理者權限，另外執行 24 小時：
 
