@@ -1,0 +1,974 @@
+{
+  "seeds": 8,
+  "agents": {
+    "s1_live": {
+      "runs": [
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.9666666666666667,
+          "rec_tail": 0.9333333333333333,
+          "rev_steps_to_80": 83.0,
+          "aroused_ratio": 0.5619047619047619,
+          "mean_settle": 30.476190476190474,
+          "learned_moments": 236,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.7873305921762603,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.9333333333333333,
+          "rec_tail": 0.9,
+          "rev_steps_to_80": 88.0,
+          "aroused_ratio": 0.5261904761904762,
+          "mean_settle": 30.01904761904762,
+          "learned_moments": 221,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.9229952335201568,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 1.0,
+          "rec_tail": 1.0,
+          "rev_steps_to_80": 112.0,
+          "aroused_ratio": 0.6190476190476191,
+          "mean_settle": 29.714285714285715,
+          "learned_moments": 260,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 3.059430936979402,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 1.0,
+          "rec_tail": 1.0,
+          "rev_steps_to_80": 108.0,
+          "aroused_ratio": 0.55,
+          "mean_settle": 31.16190476190476,
+          "learned_moments": 231,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 3.231468176434953,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 1.0,
+          "rec_tail": 1.0,
+          "rev_steps_to_80": 80.0,
+          "aroused_ratio": 0.6071428571428571,
+          "mean_settle": 31.542857142857144,
+          "learned_moments": 255,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.294767001524659,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 1.0,
+          "rec_tail": 0.9666666666666667,
+          "rev_steps_to_80": 98.0,
+          "aroused_ratio": 0.5833333333333334,
+          "mean_settle": 31.314285714285713,
+          "learned_moments": 245,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.149695881921367,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 1.0,
+          "rec_tail": 1.0,
+          "rev_steps_to_80": 52.0,
+          "aroused_ratio": 0.5619047619047619,
+          "mean_settle": 31.466666666666665,
+          "learned_moments": 236,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.9390152706231216,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 1.0,
+          "rec_tail": 0.9666666666666667,
+          "rev_steps_to_80": 90.0,
+          "aroused_ratio": 0.5952380952380952,
+          "mean_settle": 29.714285714285715,
+          "learned_moments": 250,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.8888197558131927,
+          "assoc_surprise_mean": 0.0
+        }
+      ],
+      "summary": {
+        "acq_tail": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "rev_tail": {
+          "mean": 0.9875,
+          "std": 0.02319901817845842,
+          "values": [
+            0.9666666666666667,
+            0.9333333333333333,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "rec_tail": {
+          "mean": 0.9708333333333334,
+          "std": 0.035108957388234815,
+          "values": [
+            0.9333333333333333,
+            0.9,
+            1.0,
+            1.0,
+            1.0,
+            0.9666666666666667,
+            1.0,
+            0.9666666666666667
+          ]
+        },
+        "rev_steps_to_80": {
+          "mean": 88.875,
+          "std": 17.531667775770792,
+          "values": [
+            83.0,
+            88.0,
+            112.0,
+            108.0,
+            80.0,
+            98.0,
+            52.0,
+            90.0
+          ]
+        },
+        "aroused_ratio": {
+          "mean": 0.575595238095238,
+          "std": 0.029154516419662983,
+          "values": [
+            0.5619047619047619,
+            0.5261904761904762,
+            0.6190476190476191,
+            0.55,
+            0.6071428571428571,
+            0.5833333333333334,
+            0.5619047619047619,
+            0.5952380952380952
+          ]
+        },
+        "mean_settle": {
+          "mean": 30.676190476190477,
+          "std": 0.7366652814959116,
+          "values": [
+            30.476190476190474,
+            30.01904761904762,
+            29.714285714285715,
+            31.16190476190476,
+            31.542857142857144,
+            31.314285714285713,
+            31.466666666666665,
+            29.714285714285715
+          ]
+        },
+        "learned_moments": {
+          "mean": 241.75,
+          "std": 12.244896896258457,
+          "values": [
+            236.0,
+            221.0,
+            260.0,
+            231.0,
+            255.0,
+            245.0,
+            236.0,
+            250.0
+          ]
+        },
+        "assoc_surprise_max": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "sens_surprise_max": {
+          "mean": 2.784190356124139,
+          "std": 0.3485914521709281,
+          "values": [
+            2.7873305921762603,
+            2.9229952335201568,
+            3.059430936979402,
+            3.231468176434953,
+            2.294767001524659,
+            2.149695881921367,
+            2.9390152706231216,
+            2.8888197558131927
+          ]
+        },
+        "assoc_surprise_mean": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "s1_memory_choice": {
+      "runs": [
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.4666666666666667,
+          "rec_tail": 0.5333333333333333,
+          "rev_steps_to_80": NaN,
+          "aroused_ratio": 0.6880952380952381,
+          "mean_settle": 29.409523809523808,
+          "learned_moments": 289,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.7873305921762603,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.36666666666666664,
+          "rec_tail": 0.8333333333333334,
+          "rev_steps_to_80": NaN,
+          "aroused_ratio": 0.6261904761904762,
+          "mean_settle": 28.723809523809525,
+          "learned_moments": 263,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.9229952335201568,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.43333333333333335,
+          "rec_tail": 1.0,
+          "rev_steps_to_80": NaN,
+          "aroused_ratio": 0.6142857142857143,
+          "mean_settle": 28.419047619047618,
+          "learned_moments": 258,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 3.059430936979402,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.5666666666666667,
+          "rec_tail": 0.7666666666666667,
+          "rev_steps_to_80": NaN,
+          "aroused_ratio": 0.6,
+          "mean_settle": 31.16190476190476,
+          "learned_moments": 252,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 3.231468176434953,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.6333333333333333,
+          "rec_tail": 0.9666666666666667,
+          "rev_steps_to_80": NaN,
+          "aroused_ratio": 0.5166666666666667,
+          "mean_settle": 30.095238095238095,
+          "learned_moments": 217,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.294767001524659,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.7333333333333333,
+          "rec_tail": 0.8333333333333334,
+          "rev_steps_to_80": 131.0,
+          "aroused_ratio": 0.6047619047619047,
+          "mean_settle": 30.78095238095238,
+          "learned_moments": 254,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.149695881921367,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.36666666666666664,
+          "rec_tail": 0.8666666666666667,
+          "rev_steps_to_80": NaN,
+          "aroused_ratio": 0.6,
+          "mean_settle": 31.238095238095237,
+          "learned_moments": 252,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.9390152706231216,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.5333333333333333,
+          "rec_tail": 1.0,
+          "rev_steps_to_80": NaN,
+          "aroused_ratio": 0.5714285714285714,
+          "mean_settle": 27.65714285714286,
+          "learned_moments": 240,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.8888197558131927,
+          "assoc_surprise_mean": 0.0
+        }
+      ],
+      "summary": {
+        "acq_tail": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "rev_tail": {
+          "mean": 0.5125,
+          "std": 0.12126360175712705,
+          "values": [
+            0.4666666666666667,
+            0.36666666666666664,
+            0.43333333333333335,
+            0.5666666666666667,
+            0.6333333333333333,
+            0.7333333333333333,
+            0.36666666666666664,
+            0.5333333333333333
+          ]
+        },
+        "rec_tail": {
+          "mean": 0.8500000000000001,
+          "std": 0.14433756729740646,
+          "values": [
+            0.5333333333333333,
+            0.8333333333333334,
+            1.0,
+            0.7666666666666667,
+            0.9666666666666667,
+            0.8333333333333334,
+            0.8666666666666667,
+            1.0
+          ]
+        },
+        "rev_steps_to_80": {
+          "mean": 131.0,
+          "std": 0.0,
+          "values": [
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            131.0,
+            NaN,
+            NaN
+          ]
+        },
+        "aroused_ratio": {
+          "mean": 0.6026785714285714,
+          "std": 0.045244947789267194,
+          "values": [
+            0.6880952380952381,
+            0.6261904761904762,
+            0.6142857142857143,
+            0.6,
+            0.5166666666666667,
+            0.6047619047619047,
+            0.6,
+            0.5714285714285714
+          ]
+        },
+        "mean_settle": {
+          "mean": 29.685714285714287,
+          "std": 1.258837241987247,
+          "values": [
+            29.409523809523808,
+            28.723809523809525,
+            28.419047619047618,
+            31.16190476190476,
+            30.095238095238095,
+            30.78095238095238,
+            31.238095238095237,
+            27.65714285714286
+          ]
+        },
+        "learned_moments": {
+          "mean": 253.125,
+          "std": 19.002878071492223,
+          "values": [
+            289.0,
+            263.0,
+            258.0,
+            252.0,
+            217.0,
+            254.0,
+            252.0,
+            240.0
+          ]
+        },
+        "assoc_surprise_max": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "sens_surprise_max": {
+          "mean": 2.784190356124139,
+          "std": 0.3485914521709281,
+          "values": [
+            2.7873305921762603,
+            2.9229952335201568,
+            3.059430936979402,
+            3.231468176434953,
+            2.294767001524659,
+            2.149695881921367,
+            2.9390152706231216,
+            2.8888197558131927
+          ]
+        },
+        "assoc_surprise_mean": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "step_every_outcome": {
+      "runs": [
+        {
+          "acq_tail": 0.9666666666666667,
+          "rev_tail": 0.8333333333333334,
+          "rec_tail": 0.8333333333333334,
+          "rev_steps_to_80": 79.0,
+          "aroused_ratio": 1.0,
+          "mean_settle": 30.704761904761906,
+          "learned_moments": 0,
+          "assoc_surprise_max": NaN,
+          "sens_surprise_max": NaN,
+          "assoc_surprise_mean": NaN
+        },
+        {
+          "acq_tail": 0.9666666666666667,
+          "rev_tail": 0.8333333333333334,
+          "rec_tail": 0.9,
+          "rev_steps_to_80": 100.0,
+          "aroused_ratio": 1.0,
+          "mean_settle": 29.63809523809524,
+          "learned_moments": 0,
+          "assoc_surprise_max": NaN,
+          "sens_surprise_max": NaN,
+          "assoc_surprise_mean": NaN
+        },
+        {
+          "acq_tail": 0.9333333333333333,
+          "rev_tail": 0.9,
+          "rec_tail": 0.9333333333333333,
+          "rev_steps_to_80": 84.0,
+          "aroused_ratio": 1.0,
+          "mean_settle": 29.257142857142856,
+          "learned_moments": 0,
+          "assoc_surprise_max": NaN,
+          "sens_surprise_max": NaN,
+          "assoc_surprise_mean": NaN
+        },
+        {
+          "acq_tail": 0.9666666666666667,
+          "rev_tail": 0.9666666666666667,
+          "rec_tail": 0.9333333333333333,
+          "rev_steps_to_80": 92.0,
+          "aroused_ratio": 1.0,
+          "mean_settle": 30.17142857142857,
+          "learned_moments": 0,
+          "assoc_surprise_max": NaN,
+          "sens_surprise_max": NaN,
+          "assoc_surprise_mean": NaN
+        },
+        {
+          "acq_tail": 0.9,
+          "rev_tail": 0.9,
+          "rec_tail": 0.9,
+          "rev_steps_to_80": 67.0,
+          "aroused_ratio": 1.0,
+          "mean_settle": 30.62857142857143,
+          "learned_moments": 0,
+          "assoc_surprise_max": NaN,
+          "sens_surprise_max": NaN,
+          "assoc_surprise_mean": NaN
+        },
+        {
+          "acq_tail": 0.9666666666666667,
+          "rev_tail": 0.8,
+          "rec_tail": 0.8666666666666667,
+          "rev_steps_to_80": 59.0,
+          "aroused_ratio": 1.0,
+          "mean_settle": 30.01904761904762,
+          "learned_moments": 0,
+          "assoc_surprise_max": NaN,
+          "sens_surprise_max": NaN,
+          "assoc_surprise_mean": NaN
+        },
+        {
+          "acq_tail": 0.9333333333333333,
+          "rev_tail": 0.8333333333333334,
+          "rec_tail": 0.8333333333333334,
+          "rev_steps_to_80": 74.0,
+          "aroused_ratio": 1.0,
+          "mean_settle": 29.409523809523808,
+          "learned_moments": 0,
+          "assoc_surprise_max": NaN,
+          "sens_surprise_max": NaN,
+          "assoc_surprise_mean": NaN
+        },
+        {
+          "acq_tail": 0.9,
+          "rev_tail": 0.9333333333333333,
+          "rec_tail": 0.9,
+          "rev_steps_to_80": 63.0,
+          "aroused_ratio": 1.0,
+          "mean_settle": 26.895238095238096,
+          "learned_moments": 0,
+          "assoc_surprise_max": NaN,
+          "sens_surprise_max": NaN,
+          "assoc_surprise_mean": NaN
+        }
+      ],
+      "summary": {
+        "acq_tail": {
+          "mean": 0.9416666666666667,
+          "std": 0.027638539919628325,
+          "values": [
+            0.9666666666666667,
+            0.9666666666666667,
+            0.9333333333333333,
+            0.9666666666666667,
+            0.9,
+            0.9666666666666667,
+            0.9333333333333333,
+            0.9
+          ]
+        },
+        "rev_tail": {
+          "mean": 0.875,
+          "std": 0.05464532103584999,
+          "values": [
+            0.8333333333333334,
+            0.8333333333333334,
+            0.9,
+            0.9666666666666667,
+            0.9,
+            0.8,
+            0.8333333333333334,
+            0.9333333333333333
+          ]
+        },
+        "rec_tail": {
+          "mean": 0.8875,
+          "std": 0.03703414340548161,
+          "values": [
+            0.8333333333333334,
+            0.9,
+            0.9333333333333333,
+            0.9333333333333333,
+            0.9,
+            0.8666666666666667,
+            0.8333333333333334,
+            0.9
+          ]
+        },
+        "rev_steps_to_80": {
+          "mean": 77.25,
+          "std": 13.395428324618814,
+          "values": [
+            79.0,
+            100.0,
+            84.0,
+            92.0,
+            67.0,
+            59.0,
+            74.0,
+            63.0
+          ]
+        },
+        "aroused_ratio": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "mean_settle": {
+          "mean": 29.59047619047619,
+          "std": 1.131971971480605,
+          "values": [
+            30.704761904761906,
+            29.63809523809524,
+            29.257142857142856,
+            30.17142857142857,
+            30.62857142857143,
+            30.01904761904762,
+            29.409523809523808,
+            26.895238095238096
+          ]
+        },
+        "learned_moments": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "assoc_surprise_max": {
+          "mean": NaN,
+          "std": NaN,
+          "values": [
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN
+          ]
+        },
+        "sens_surprise_max": {
+          "mean": NaN,
+          "std": NaN,
+          "values": [
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN
+          ]
+        },
+        "assoc_surprise_mean": {
+          "mean": NaN,
+          "std": NaN,
+          "values": [
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN,
+            NaN
+          ]
+        }
+      }
+    },
+    "s1_s2_observers": {
+      "runs": [
+        {
+          "acq_tail": 0.9333333333333333,
+          "rev_tail": 0.9,
+          "rec_tail": 0.6333333333333333,
+          "rev_steps_to_80": 71.0,
+          "aroused_ratio": 0.4880952380952381,
+          "mean_settle": 39.31428571428572,
+          "learned_moments": 205,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.7873305921762603,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 1.0,
+          "rec_tail": 0.9333333333333333,
+          "rev_steps_to_80": 90.0,
+          "aroused_ratio": 0.5523809523809524,
+          "mean_settle": 35.50476190476191,
+          "learned_moments": 232,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.9229952335201568,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.8,
+          "rec_tail": 0.7666666666666667,
+          "rev_steps_to_80": 100.0,
+          "aroused_ratio": 0.5571428571428572,
+          "mean_settle": 39.00952380952381,
+          "learned_moments": 234,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 3.059430936979402,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 0.9666666666666667,
+          "rev_tail": 1.0,
+          "rec_tail": 0.9333333333333333,
+          "rev_steps_to_80": 87.0,
+          "aroused_ratio": 0.5452380952380952,
+          "mean_settle": 65.37142857142857,
+          "learned_moments": 229,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 3.231468176434953,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.9333333333333333,
+          "rec_tail": 1.0,
+          "rev_steps_to_80": 69.0,
+          "aroused_ratio": 0.5261904761904762,
+          "mean_settle": 35.65714285714286,
+          "learned_moments": 221,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.294767001524659,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 1.0,
+          "rev_tail": 0.9666666666666667,
+          "rec_tail": 0.9333333333333333,
+          "rev_steps_to_80": 100.0,
+          "aroused_ratio": 0.5571428571428572,
+          "mean_settle": 115.42857142857143,
+          "learned_moments": 234,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.149695881921367,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 0.6,
+          "rev_tail": 0.4,
+          "rec_tail": 0.6333333333333333,
+          "rev_steps_to_80": NaN,
+          "aroused_ratio": 0.30238095238095236,
+          "mean_settle": 32.076190476190476,
+          "learned_moments": 127,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.9390152706231216,
+          "assoc_surprise_mean": 0.0
+        },
+        {
+          "acq_tail": 0.5333333333333333,
+          "rev_tail": 0.4666666666666667,
+          "rec_tail": 0.4666666666666667,
+          "rev_steps_to_80": NaN,
+          "aroused_ratio": 0.24285714285714285,
+          "mean_settle": 33.06666666666667,
+          "learned_moments": 102,
+          "assoc_surprise_max": 0.0,
+          "sens_surprise_max": 2.8888197558131927,
+          "assoc_surprise_mean": 0.0
+        }
+      ],
+      "summary": {
+        "acq_tail": {
+          "mean": 0.8791666666666667,
+          "std": 0.18252663428174593,
+          "values": [
+            0.9333333333333333,
+            1.0,
+            1.0,
+            0.9666666666666667,
+            1.0,
+            1.0,
+            0.6,
+            0.5333333333333333
+          ]
+        },
+        "rev_tail": {
+          "mean": 0.8083333333333333,
+          "std": 0.22530843057659625,
+          "values": [
+            0.9,
+            1.0,
+            0.8,
+            1.0,
+            0.9333333333333333,
+            0.9666666666666667,
+            0.4,
+            0.4666666666666667
+          ]
+        },
+        "rec_tail": {
+          "mean": 0.7875,
+          "std": 0.1802294062823514,
+          "values": [
+            0.6333333333333333,
+            0.9333333333333333,
+            0.7666666666666667,
+            0.9333333333333333,
+            1.0,
+            0.9333333333333333,
+            0.6333333333333333,
+            0.4666666666666667
+          ]
+        },
+        "rev_steps_to_80": {
+          "mean": 86.16666666666667,
+          "std": 12.401836781523757,
+          "values": [
+            71.0,
+            90.0,
+            100.0,
+            87.0,
+            69.0,
+            100.0,
+            NaN,
+            NaN
+          ]
+        },
+        "aroused_ratio": {
+          "mean": 0.4714285714285715,
+          "std": 0.11768265101197521,
+          "values": [
+            0.4880952380952381,
+            0.5523809523809524,
+            0.5571428571428572,
+            0.5452380952380952,
+            0.5261904761904762,
+            0.5571428571428572,
+            0.30238095238095236,
+            0.24285714285714285
+          ]
+        },
+        "mean_settle": {
+          "mean": 49.42857142857143,
+          "std": 26.86394375222861,
+          "values": [
+            39.31428571428572,
+            35.50476190476191,
+            39.00952380952381,
+            65.37142857142857,
+            35.65714285714286,
+            115.42857142857143,
+            32.076190476190476,
+            33.06666666666667
+          ]
+        },
+        "learned_moments": {
+          "mean": 198.0,
+          "std": 49.42671342502959,
+          "values": [
+            205.0,
+            232.0,
+            234.0,
+            229.0,
+            221.0,
+            234.0,
+            127.0,
+            102.0
+          ]
+        },
+        "assoc_surprise_max": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "sens_surprise_max": {
+          "mean": 2.784190356124139,
+          "std": 0.3485914521709281,
+          "values": [
+            2.7873305921762603,
+            2.9229952335201568,
+            3.059430936979402,
+            3.231468176434953,
+            2.294767001524659,
+            2.149695881921367,
+            2.9390152706231216,
+            2.8888197558131927
+          ]
+        },
+        "assoc_surprise_mean": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "_elapsed_s": 87.81257100000039
+}

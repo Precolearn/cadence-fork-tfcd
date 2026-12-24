@@ -1,0 +1,24 @@
+{
+  "host": "desktop",
+  "deadline_ms": 20.0,
+  "io": "none",
+  "actuator": "fail_closed",
+  "baseline_repo": "mochi0950504/cadence-fork",
+  "runtime_repo": "mochi0950504/cadence-fork-tfcd",
+  "runtime_visibility": "private",
+  "package": "python",
+  "brain": {
+    "inputs": 4,
+    "actions": 2,
+    "arousal": true,
+    "memory_choice": false,
+    "surprise": true,
+    "seed": 0
+  },
+  "bridge": {
+    "kind": "frozen_burg_bath",
+    "dim": 32,
+    "solve_steps": 40,
+    "insert_steps": 40
+  }
+}
