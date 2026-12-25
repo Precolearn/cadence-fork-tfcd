@@ -1,0 +1,22 @@
+{
+  "axioms": {
+    "TFCD.deferredAccounts": "propext, Quot.sound",
+    "TFCD.deferredCapacity": "propext, Quot.sound",
+    "TFCD.deferredCertified": "propext, Quot.sound",
+    "TFCD.deferredFalseRefund": "",
+    "TFCD.deferredMinimum": "propext, Quot.sound",
+    "TFCD.deferredSafe": "propext, Quot.sound",
+    "TFCD.deferredSnoc": "propext"
+  },
+  "checked_sha256": "b089c9cae781e0741deb842c30a5c5c0fbb545bd89d5bdc5cb74011462c3e1c3",
+  "checker": "9c5c52e65adacf7125791e56762c65a977a5c85c0d3dc1d0360424b0f960eb4c",
+  "exact_equalities_and_inequalities": 343,
+  "examples": 343,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "implementation": "9a588cb42873e04964425113db85d40adf4822d395cb0d7200372af958355127",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "protocol": "c39901081fb4f95809c46d7c31b9c7881fb821cb22ff3e0e924c1b45606cfae1",
+  "schema": "tfcd.deferred-check-formal.v1",
+  "scope": "Abstract FIFO state with certified current wins and previously unpaid true wins. Includes arbitrary dropped receipts and a path-capacity counting bound. The callback timing, price and datasets are checked separately.",
+  "source_sha256": "944fdc23951818c3fceb70c8a8d857a30cbd7d364487847a6ed51a94716c0f0e"
+}

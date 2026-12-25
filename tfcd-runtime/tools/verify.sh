@@ -73,6 +73,7 @@ python tools/check_path_failure_bound.py
 python tools/check_pair_support_bound.py
 python tools/check_recovery_hold_bound.py
 python tools/check_after_action_bound.py
+python tools/check_deferred_check_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

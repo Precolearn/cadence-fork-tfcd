@@ -100,6 +100,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 共享失準後的復甦 | `bash tools/run_shared_return.sh` |
 | 首次達標與持續恢復 | `bash tools/run_recovery_hold.sh cuts/first` |
 | 動作前後的回報時序 | `bash tools/run_after_action.sh qualified` |
+| 舊題逐一結算 | `bash tools/run_deferred_check.sh qualified` |
+| 分開移除情境切換的原因 | `bash tools/run_switch_cause.sh capacity/first/events.jsonl` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -160,6 +162,10 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [逐窗檢查復甦](RECOVERY_HOLD_RESULTS.md)讀切點逐一移動試驗的第一份目錄。串流讀兩個壓縮檔，另驗 `formal/RecoveryHold.lean` 與兩種互補序列計數。
 
 [動作前後](AFTER_ACTION_RESULTS.md)共用入選實驗的六個壓縮紀錄。重建實際選擇、每種單錯分支與僅看入選歷史的最佳值，另驗 `formal/AfterAction.lean`。
+
+[舊題逐一結算](DEFERRED_CHECK_RESULTS.md)重用入選試驗的六份壓縮紀錄。第一次借用的必要條件及路徑容量下限另由 `formal/DeferredCheck.lean` 檢查。
+
+[移除切換](SWITCH_CAUSE_RESULTS.md)用容量試驗的 `events.jsonl` 及 HAR。可在原參數前加 `--verify first`，讀取先前輸出目錄中的 `first/switches.gz` 和 `first/variants.json`。兩個入口都會獨立編譯 22 個暫存版本和重播全部作答。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
