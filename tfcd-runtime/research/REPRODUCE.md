@@ -70,6 +70,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 回報與採納動作的歸屬 | `bash tools/run_attribution.sh` |
 | 失敗後複核與兩次抽查間隔 | `bash tools/run_review_window.sh` 及 `bash tools/run_review_window.sh --paired` |
 | 等待時間和預算，含上述兩次查核對照 | `bash tools/run_silence.sh` |
+| 有效期前後相差一奈秒 | `bash tools/run_expiry.sh capacity/first/events.jsonl` |
+| 隔離移除成功或失敗觸發 | `bash tools/run_surprise.sh capacity/first/events.jsonl` |
+| 等價回報的記分與門檻 | `bash tools/run_vote_origin.sh first/surprise.jsonl.gz` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -90,6 +93,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [個別損失](RECIPIENT_RESULTS.md)及[回報歸屬](ATTRIBUTION_RESULTS.md)沿用 HAR 原檔。執行 `bash tools/run_recipient.sh` 和 `bash tools/run_attribution.sh`，可在尾端加 HAR ZIP 路徑。兩者都各自重建兩輪，再用獨立程式從原始輸入驗算。若只要從原始資料重建、核算封存表格，可在路徑之前加 `--verify`。前者額外保留判斷時可用的紀錄，若要對照舊位元，將 HAR ZIP、`research/evidence/recipient.json`、第一輪 `opportunities.bin.gz` 依序傳給 `python tools/check_recipient.py`。回報歸屬另以 `python tools/check_attribution_bound.py` 執行 Lean 驗證。這項也包含在標準驗收。
 
 [最近三份複核](REVIEW_WINDOW_RESULTS.md)、[前兩次查核時刻](GAP_PAIR_RESULTS.md)與[下一次回報](SILENCE_RESULTS.md)只用既有的創始者資料。一次重建全部可執行 `bash tools/run_silence.sh`，不必再分開重跑前兩項。腳本會建立專用的暫存目錄，分別保留兩輪 `branches.bin.gz`，格式與上面的單錯紀錄相同。第一項在 `tfcd-window.` 開頭的子目錄，第二項在 `tfcd-gaps.` 開頭的子目錄，第三項在輸出根目錄。各有 `first` 與 `second` 兩份。依此順序把三個壓縮檔的路徑接在 `bash tools/run_silence.sh --verify` 後面即可重新驗算。只要前一項用 `bash tools/run_review_window.sh`，只要第二項加上 `--paired`，兩者末尾都可另加 `--verify` 和對應的壓縮檔路徑。這些比較不會連上裝置。
+
+[有效期](EXPIRY_RESULTS.md)和[回報觸發](SURPRISE_RESULTS.md)都需要容量試驗的第一份紀錄。可用 `TFCD_STUDY=capacity bash tools/run_reliability.sh` 重建。以上表的相對位置為例，執行時請從實際輸出根目錄取 `capacity/first/events.jsonl` 的路徑，分別傳給 `bash tools/run_expiry.sh` 和 `bash tools/run_surprise.sh`。[等價記分](VOTE_ORIGIN_RESULTS.md)的 `bash tools/run_vote_origin.sh` 需要後一項輸出根目錄下的 `first/surprise.jsonl.gz`。三者都可以在末尾加上 HAR ZIP 的位置。若只驗算封存的路徑，先在腳本名稱後加入 `--verify` 和該項的壓縮紀錄路徑，再接原本的輸入參數。三項壓縮紀錄依序為 `expiry.jsonl.gz`、`surprise.jsonl.gz`、`vote-origin.jsonl.gz`，各在第一輪和第二輪的子目錄內。前兩項都不需另存檢查點。另用 `python tools/check_vote_origin_bound.py` 獨立檢查數學關係，這項也納入標準回歸。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
