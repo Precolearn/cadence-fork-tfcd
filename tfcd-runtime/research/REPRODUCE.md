@@ -63,6 +63,7 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 替換來源與已到筆數分段 | `TFCD_TRANSFER=substitution bash tools/run_handover.sh` |
 | 逐人清空記憶，原檔與打散配對 | `TFCD_TRANSFER=personal bash tools/run_handover.sh` |
 | 單題、兩題與時限的兩輪重建 | `bash tools/run_probe_controls.sh` |
+| 原生兩路上限、票差及跨人共享 | `bash tools/run_native_choice.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -73,6 +74,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 `run_handover.sh` 可以只用 HAR。已有 disjoint 紀錄時，把該次輸出下的 `disjoint/first/events.jsonl` 路徑當成第一個參數，第二個參數可傳 HAR ZIP。腳本會先核對來源雜湊。未傳入紀錄時自行重建兩輪 disjoint，再驗證下游。可用 `TFCD_TRANSFER` 單選 `handover`、`quota`、`substitution` 或 `personal`。配對、長序列和換人的多程序試驗可透過 `TFCD_WORKERS=2` 限制同時工作的程序。 替換來源的兩輪也各自重算[已到筆數](AVAILABILITY_RESULTS.md)，和同一份封存總表比對。[個人交接](PERSONAL_RESULTS.md)逐人重置，單程序運行。
 
 [重問與回退](PROBE_RESULTS.md)預設從 HAR 重建上游，再逐一以另一套程式核對單題、兩題、時限，兩輪核對原始紀錄與封存摘要。已有同一輪的兩份上游紀錄，可以依序把 `disjoint/first/events.jsonl`、`personal-first/events.jsonl` 的路徑傳給 `bash tools/run_probe_controls.sh`，第三個參數可指定 HAR ZIP。需使用上方的 Lean 環境。
+
+[原生兩路選擇](NATIVE_CHOICE_RESULTS.md)、[票差](VOTE_STRENGTH_RESULTS.md)和[跨人共享](CHOICE_TRANSFER_RESULTS.md)合用 `run_native_choice.sh`。預設先重跑兩輪 capacity，再各自重建兩輪選擇研究。已有先前的 `capacity/first/events.jsonl` 時，可傳其路徑作第一個參數，另可傳 HAR ZIP 作第二個參數。兩種入口都驗算同一份封存摘要與逐條雜湊。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
