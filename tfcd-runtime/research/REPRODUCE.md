@@ -66,6 +66,10 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 原生兩路上限、票差及跨人共享 | `bash tools/run_native_choice.sh` |
 | 單次錯報、最後情境與第二票 | `bash tools/run_single_fault.sh` |
 | 切換與誤報、判斷方向、近期確認與八批重抽 | `bash tools/run_switch_controls.sh` |
+| 近期借用的受益人和個別損失 | `bash tools/run_recipient.sh` |
+| 回報與採納動作的歸屬 | `bash tools/run_attribution.sh` |
+| 失敗後複核與兩次抽查間隔 | `bash tools/run_review_window.sh` 及 `bash tools/run_review_window.sh --paired` |
+| 等待時間和預算，含上述兩次查核對照 | `bash tools/run_silence.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -82,6 +86,10 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [逐一錯報](SINGLE_FAULT_RESULTS.md)、[最後情境](FINAL_CUE_RESULTS.md)及[第二票](SECOND_VOTE_RESULTS.md)只用套件內既有的創始者資料。`bash tools/run_single_fault.sh` 以兩個工作行程獨立建置兩輪，重跑原生決策、比較查核與讀出、另算風險界，再逐位元比較。每輪的 `paths.bin.gz` 依即時原生、延遲原生、延遲雙門檻，逐排、逐人先寫無錯再依查核時刻寫各單錯分支。每條解壓後為 255 位元組。依次為 680 位元的動作、查核旗標和保留答案，每位元組由低位到高位讀取。保有上次輸出的 `first/paths.bin.gz`，可把該檔完整路徑接在 `bash tools/run_single_fault.sh --verify` 後，只核對壓縮紀錄與封存摘要。驗算仍需本機原生工具鏈。
 
 [分岔配對](SWITCH_PAIR_RESULTS.md)、[切換方向](SWITCH_DIRECTION_RESULTS.md)、[近期確認](RECENT_CONFIRMATION_RESULTS.md)及[八批重抽](CONFIRMATION_REPEAT_RESULTS.md)只用已核對的 HAR ZIP。`bash tools/run_switch_controls.sh` 可另接 HAR ZIP 路徑，逐項重建兩輪，在新資料夾各別編譯，核對摘要與逐條雜湊。前三項逐輪獨立驗算。最後一項兩輪相同比對，另逐步驗算一次。只驗算封存紀錄時用 `bash tools/run_switch_controls.sh --verify`，亦可在其後接入 HAR ZIP 路徑。這兩個入口都不需要另存大型感測紀錄。
+
+[個別損失](RECIPIENT_RESULTS.md)及[回報歸屬](ATTRIBUTION_RESULTS.md)沿用 HAR 原檔。執行 `bash tools/run_recipient.sh` 和 `bash tools/run_attribution.sh`，可在尾端加 HAR ZIP 路徑。兩者都各自重建兩輪，再用獨立程式從原始輸入驗算。若只要從原始資料重建、核算封存表格，可在路徑之前加 `--verify`。前者額外保留判斷時可用的紀錄，若要對照舊位元，將 HAR ZIP、`research/evidence/recipient.json`、第一輪 `opportunities.bin.gz` 依序傳給 `python tools/check_recipient.py`。回報歸屬另以 `python tools/check_attribution_bound.py` 執行 Lean 驗證。這項也包含在標準驗收。
+
+[最近三份複核](REVIEW_WINDOW_RESULTS.md)、[前兩次查核時刻](GAP_PAIR_RESULTS.md)與[下一次回報](SILENCE_RESULTS.md)只用既有的創始者資料。一次重建全部可執行 `bash tools/run_silence.sh`，不必再分開重跑前兩項。腳本會建立專用的暫存目錄，分別保留兩輪 `branches.bin.gz`，格式與上面的單錯紀錄相同。第一項在 `tfcd-window.` 開頭的子目錄，第二項在 `tfcd-gaps.` 開頭的子目錄，第三項在輸出根目錄。各有 `first` 與 `second` 兩份。依此順序把三個壓縮檔的路徑接在 `bash tools/run_silence.sh --verify` 後面即可重新驗算。只要前一項用 `bash tools/run_review_window.sh`，只要第二項加上 `--paired`，兩者末尾都可另加 `--verify` 和對應的壓縮檔路徑。這些比較不會連上裝置。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
