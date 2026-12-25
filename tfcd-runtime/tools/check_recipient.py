@@ -71,7 +71,7 @@ def decisions(records, shown, owners, near, c, d, r):
         history.append((p, q, h, shown[j]))
 
 
-def reconstruct(folder, har):
+def reconstruct(folder, har, repetitions=range(9, 57)):
     sources = list(parse(har))
     models = fixture()[0]
     log = hashlib.sha256()
@@ -86,7 +86,7 @@ def reconstruct(folder, har):
             train = sources[side][0]
             mean, std = train.mean(0), train.std(0)
             for rep, i, r, worlds, z, c, d, sig in independent_paths(
-                sources, models, lib, side, range(9, 57)
+                sources, models, lib, side, repetitions
             ):
                 x, y, p = draw(sources[1 - side], 1 - side, rep, i, mean, std)
                 require(np.array_equal(y, z), "receiver")
@@ -104,7 +104,7 @@ def reconstruct(folder, har):
                     count += 1
                 if i == 19 and r and rep % 6 == 2:
                     print("Rebuilt", name, side, rep, count, flush=True)
-    require(count == 2 * 2 * 48 * 20 * 2 * 4, "streams")
+    require(count == 2 * 2 * len(repetitions) * 20 * 2 * 4, "streams")
     return bytes(tape), log.hexdigest()
 
 

@@ -73,6 +73,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 有效期前後相差一奈秒 | `bash tools/run_expiry.sh capacity/first/events.jsonl` |
 | 隔離移除成功或失敗觸發 | `bash tools/run_surprise.sh capacity/first/events.jsonl` |
 | 等價回報的記分與門檻 | `bash tools/run_vote_origin.sh first/surprise.jsonl.gz` |
+| 輪替相位、原始票和結算風險 | `bash tools/run_rotation.sh` |
+| 借用表窮舉和必要條件 | `bash tools/run_borrow_table.sh prior/opportunities.bin.gz` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -95,6 +97,10 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [最近三份複核](REVIEW_WINDOW_RESULTS.md)、[前兩次查核時刻](GAP_PAIR_RESULTS.md)與[下一次回報](SILENCE_RESULTS.md)只用既有的創始者資料。一次重建全部可執行 `bash tools/run_silence.sh`，不必再分開重跑前兩項。腳本會建立專用的暫存目錄，分別保留兩輪 `branches.bin.gz`，格式與上面的單錯紀錄相同。第一項在 `tfcd-window.` 開頭的子目錄，第二項在 `tfcd-gaps.` 開頭的子目錄，第三項在輸出根目錄。各有 `first` 與 `second` 兩份。依此順序把三個壓縮檔的路徑接在 `bash tools/run_silence.sh --verify` 後面即可重新驗算。只要前一項用 `bash tools/run_review_window.sh`，只要第二項加上 `--paired`，兩者末尾都可另加 `--verify` 和對應的壓縮檔路徑。這些比較不會連上裝置。
 
 [有效期](EXPIRY_RESULTS.md)和[回報觸發](SURPRISE_RESULTS.md)都需要容量試驗的第一份紀錄。可用 `TFCD_STUDY=capacity bash tools/run_reliability.sh` 重建。以上表的相對位置為例，執行時請從實際輸出根目錄取 `capacity/first/events.jsonl` 的路徑，分別傳給 `bash tools/run_expiry.sh` 和 `bash tools/run_surprise.sh`。[等價記分](VOTE_ORIGIN_RESULTS.md)的 `bash tools/run_vote_origin.sh` 需要後一項輸出根目錄下的 `first/surprise.jsonl.gz`。三者都可以在末尾加上 HAR ZIP 的位置。若只驗算封存的路徑，先在腳本名稱後加入 `--verify` 和該項的壓縮紀錄路徑，再接原本的輸入參數。三項壓縮紀錄依序為 `expiry.jsonl.gz`、`surprise.jsonl.gz`、`vote-origin.jsonl.gz`，各在第一輪和第二輪的子目錄內。前兩項都不需另存檢查點。另用 `python tools/check_vote_origin_bound.py` 獨立檢查數學關係，這項也納入標準回歸。
+
+[輪替相位](ROTATION_RESULTS.md)、[逐票風險](BALLOT_RISK_RESULTS.md)與[結算風險](VERDICT_RISK_RESULTS.md)共用原生重播。`bash tools/run_rotation.sh` 從空白重跑兩次。兩版每輪總計近三百萬條路徑，請預留時間。若已保留位元，從產物目錄取得第一輪兩個壓縮檔的實際位置，依序傳給 `bash tools/run_rotation.sh --verify first/native/branches.bin.gz first/dual64/branches.bin.gz`，僅重建統計與抽查控制器。`python tools/check_verdict_bound.py` 另核對單步命題，也納入標準回歸。
+
+[借用表](BORROW_TABLE_RESULTS.md)需要[分歧試驗](RECIPIENT_RESULTS.md)產出的舊版 `opportunities.bin.gz` 和同一份 HAR。將表內的 `prior/opportunities.bin.gz` 換成該檔路徑。預設另跑新排列兩輪，再用另一套程式獨立重播核對。已有兩份紀錄時，`bash tools/run_borrow_table.sh --verify new/opportunities.bin.gz prior/opportunities.bin.gz` 依新、舊順序傳入。HAR 壓縮檔可放在指令最後。`python tools/check_borrow_bound.py` 只驗上界，資料來源由前述完整腳本檢查。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

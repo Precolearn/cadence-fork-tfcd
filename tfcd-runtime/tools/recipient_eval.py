@@ -75,7 +75,7 @@ def opportunities(out, shown, owners, knn, mask, initial):
     ).astype("u1")
 
 
-def extract(har, folder):
+def extract(har, folder, repetitions=range(9, 57)):
     models = fixture()[0]
     data = banks(har)
     layouts = json.loads((ROOT / "research/evidence/capacity.json").read_bytes())["source"]
@@ -93,7 +93,7 @@ def extract(har, folder):
             train, hold = data[side], data[1 - side]
             a, b, _, _ = hard_eval.zscore(train[0], hold[0])
             groups = ((a, *train[1:]), (b, *hold[1:]))
-            for rep, i, r, worlds, z, mask, sign in sequences(lib, models, data, side, range(9, 57)):
+            for rep, i, r, worlds, z, mask, sign in sequences(lib, models, data, side, repetitions):
                 _, (x, actual, p) = batches(groups, rep, i, side)
                 demand(np.array_equal(actual, z), "receiver")
                 ids = neighbors(x, 48)
@@ -108,7 +108,7 @@ def extract(har, folder):
                     n += 1
                 if (rep - 8) % 6 == 0 and i == 19 and r:
                     print(name, side, rep, n, "streams", flush=True)
-    demand(n == 30720, "path count")
+    demand(n == 640 * len(repetitions), "path count")
     return bytes(tape), trace.hexdigest()
 
 
