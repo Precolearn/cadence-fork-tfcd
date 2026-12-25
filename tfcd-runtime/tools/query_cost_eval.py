@@ -33,7 +33,7 @@ def half(contrib, price, allowed, start, stop):
     return value, paid, tag
 
 
-def solve(contrib, price, target, allowed):
+def compatible(contrib, price, target, allowed):
     """Intersect sets of acceptable upper halves. Low bit means cheapest, then smallest ID."""
     n = len(price)
     left, fees, ids = half(contrib, price, allowed, 0, n // 2)
@@ -63,6 +63,11 @@ def solve(contrib, price, target, allowed):
         ]
         if not any(masks):
             break
+    return fees, ids, high, codes, order, masks
+
+
+def solve(contrib, price, target, allowed):
+    fees, ids, high, codes, order, masks = compatible(contrib, price, target, allowed)
     legal = 0
     best = None
     for i, mask in enumerate(masks):

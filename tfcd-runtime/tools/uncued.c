@@ -116,7 +116,30 @@ static void returns(int mode, size_t n, int last, int level) {
   }
 }
 
-static void trial(int mode) {
+static uint8_t bank[TEST][8];
+static uint64_t settled[WORDS];
+
+static void scan_contexts(Host h, int q, TfcdDecision d) {
+  size_t n = save(h, settled);
+  for (int k = 0; k < 8; ++k) {
+    int v = tfcd_recall(h.actor, &founder, revisit[q], k);
+    require(v == -1 || v == 0 || v == 1, "bank value");
+    if (q == 0) {
+      for (int i = 0; i < TEST; ++i) {
+        int z = tfcd_recall(h.actor, &founder, revisit[i], k);
+        require((z == -1 && v == -1) || (v >= 0 && (z == 0 || z == 1)),
+                "bank coverage");
+        bank[i][k] = (uint8_t)z;
+      }
+    }
+    require(bank[q][k] == (uint8_t)v, "inconsistent fixed readout");
+  }
+  require(bank[q][d.context] == d.issued, "selected context");
+  require(save(h, probe) == n && !memcmp(probe, settled, n * 8),
+          "post-settlement recall mutation");
+}
+
+static void trial(int mode, int inspect) {
   Host h = start(mode == 2);
   unsigned cue[3] = {0};
   int last = 2, level = 0;
@@ -154,17 +177,23 @@ static void trial(int mode) {
       send_record(&action, 1);
     }
     Host one = restore(n);
-    step(one, mode, revisit[i], TRAIN, last, level);
+    TfcdDecision d = step(one, mode, revisit[i], TRAIN, last, level);
+    if (inspect)
+      scan_contexts(one, i, d);
     release(one);
   }
   require(save(h, probe) == n && !memcmp(probe, image, n * 8),
           "recall mutation");
   release(h);
   returns(mode, n, last, level);
+  if (inspect)
+    send_record(bank, sizeof bank);
 }
 
 int main(int argc, char **argv) {
-  require(argc == 1 || (argc == 2 && !strcmp(argv[1], "--fresh")), "arguments");
+  int inspect = argc == 2 && !strcmp(argv[1], "--bank");
+  require(argc == 1 || inspect || (argc == 2 && !strcmp(argv[1], "--fresh")),
+          "arguments");
   require(tfcd_abi() == TFCD_ABI && tfcd_size(3) == sizeof founder &&
               tfcd_size(4) == 128 && tfcd_size(5) == 64,
           "ABI");
@@ -179,8 +208,8 @@ int main(int argc, char **argv) {
   for (int j = 0; j < TEST; ++j)
     require(old[j] < 2, "query label");
   for (int mode = 0; mode < 3; ++mode)
-    if (argc == 1)
-      trial(mode);
+    if (argc == 1 || inspect)
+      trial(mode, inspect);
     else
       returns(mode, 0, 2, 0);
   require(fflush(stdout) == 0, "flush");
