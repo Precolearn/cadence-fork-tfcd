@@ -1,0 +1,23 @@
+{
+  "axioms": {
+    "TFCD.postClosed": "propext",
+    "TFCD.postEverywhere": "propext",
+    "TFCD.postNaive": "propext, Quot.sound",
+    "TFCD.postNeed": "propext, Quot.sound",
+    "TFCD.postOnlyOne": "propext, Quot.sound",
+    "TFCD.postReceipt": "",
+    "TFCD.postReserve": "propext, Quot.sound",
+    "TFCD.postStart": "propext"
+  },
+  "checked_sha256": "694dde59c4622b819b866ab059584739e65655a659350b5960b3b1dc4aaa5141",
+  "checker": "41f35a405948180e4066b7305a0993c5a7a6650a1b355f5d86ac4e074d7b4185",
+  "exact_equalities_and_inequalities": 189,
+  "examples": 189,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "implementation": "3908350103af8b8f28200b191389271d582bec8b38d1d41f57374f33f4cc42df",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "protocol": "597e596b2447579bcd60a08cdd938ba048bac4d08e9f9d3ebd17411fcc057513",
+  "schema": "tfcd.after-action-formal.v1",
+  "scope": "Fixed visible inputs and random seed, either current outcome possible, all finite histories protected. The reserve lemma assumes its stated count inequalities. The replay and dynamic program are checked separately.",
+  "source_sha256": "9fd5f45dd3ae997f27e9a72cbf5d98f476ab3747c3aad05e71d6c69d38c706a8"
+}

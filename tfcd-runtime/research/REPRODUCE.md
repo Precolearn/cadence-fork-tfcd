@@ -97,6 +97,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 先後配對與單錯可分性 | `bash tools/run_pair_support.sh` |
 | 本地記憶長度與距離 | `bash tools/run_local_geometry.sh capacity/first` |
 | 長記憶與共享能否互證 | `bash tools/run_local_witness.sh` |
+| 共享失準後的復甦 | `bash tools/run_shared_return.sh` |
+| 首次達標與持續恢復 | `bash tools/run_recovery_hold.sh cuts/first` |
+| 動作前後的回報時序 | `bash tools/run_after_action.sh qualified` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -151,6 +154,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [本地長度與比對方式](LOCAL_GEOMETRY_RESULTS.md)用容量試驗的第一份目錄及 HAR。兩輪重做，再獨立重建每個儲存槽與改動順序。
 
 [長記憶與共享](LOCAL_WITNESS_RESULTS.md)可接 HAR 與 WISDM 原始壓縮檔，重新計算並用 `tools/local_witness.c` 核對原生回放。
+
+[共享模型復甦](SHARED_RETURN_RESULTS.md)可接相同兩個封存檔。另核對八種世界在可見資訊相同時的警示與決策。
+
+[逐窗檢查復甦](RECOVERY_HOLD_RESULTS.md)讀切點逐一移動試驗的第一份目錄。串流讀兩個壓縮檔，另驗 `formal/RecoveryHold.lean` 與兩種互補序列計數。
+
+[動作前後](AFTER_ACTION_RESULTS.md)共用入選實驗的六個壓縮紀錄。重建實際選擇、每種單錯分支與僅看入選歷史的最佳值，另驗 `formal/AfterAction.lean`。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
