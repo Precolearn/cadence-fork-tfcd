@@ -75,6 +75,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 等價回報的記分與門檻 | `bash tools/run_vote_origin.sh first/surprise.jsonl.gz` |
 | 輪替相位、原始票和結算風險 | `bash tools/run_rotation.sh` |
 | 借用表窮舉和必要條件 | `bash tools/run_borrow_table.sh prior/opportunities.bin.gz` |
+| 正解查核的次數和風險 | `bash tools/run_query_cost.sh prior/opportunities.bin.gz middle/opportunities.bin.gz` |
+| 無提示回訪 | `bash tools/run_uncued.sh` |
+| 保留舊存檔對照重新啟動 | `bash tools/run_restart_value.sh prior/branches.bin.gz` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -101,6 +104,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [輪替相位](ROTATION_RESULTS.md)、[逐票風險](BALLOT_RISK_RESULTS.md)與[結算風險](VERDICT_RISK_RESULTS.md)共用原生重播。`bash tools/run_rotation.sh` 從空白重跑兩次。兩版每輪總計近三百萬條路徑，請預留時間。若已保留位元，從產物目錄取得第一輪兩個壓縮檔的實際位置，依序傳給 `bash tools/run_rotation.sh --verify first/native/branches.bin.gz first/dual64/branches.bin.gz`，僅重建統計與抽查控制器。`python tools/check_verdict_bound.py` 另核對單步命題，也納入標準回歸。
 
 [借用表](BORROW_TABLE_RESULTS.md)需要[分歧試驗](RECIPIENT_RESULTS.md)產出的舊版 `opportunities.bin.gz` 和同一份 HAR。將表內的 `prior/opportunities.bin.gz` 換成該檔路徑。預設另跑新排列兩輪，再用另一套程式獨立重播核對。已有兩份紀錄時，`bash tools/run_borrow_table.sh --verify new/opportunities.bin.gz prior/opportunities.bin.gz` 依新、舊順序傳入。HAR 壓縮檔可放在指令最後。`python tools/check_borrow_bound.py` 只驗上界，資料來源由前述完整腳本檢查。
+
+[查核成本](QUERY_COST_RESULTS.md)依序接收分歧試驗和借用表各自的 `opportunities.bin.gz`。[無提示回訪](UNCUED_RESULTS.md)產生的 `branches.bin.gz` 是[重啟對照](RESTART_VALUE_RESULTS.md)的輸入。表中的 `prior/` 和 `middle/` 請換成實際目錄。三項都可把 HAR 壓縮檔放在最後。要單獨驗算舊檔，在原參數之前加 `--verify` 和該項的紀錄路徑，三項的檔名依序為 `opportunities.bin.gz`、`branches.bin.gz`、`restart.bin.gz`。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
