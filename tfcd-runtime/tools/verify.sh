@@ -57,6 +57,7 @@ python tools/check_pages.py
 python tools/check_successor.py
 python tools/check_reconfirm.py
 python tools/check_reassess.py
+python tools/check_authority.py
 python examples/try_agent.py
 python examples/try_edge.py
 python examples/try_brief.py

@@ -1,0 +1,7394 @@
+{
+  "accepted": {
+    "relative": false,
+    "specific": false
+  },
+  "groups": {
+    "common/0/fixed/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61699,
+        "wrong": 38
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            -0.019811425088,
+            0.067783534157
+          ],
+          "mean": 0.023396966162,
+          "net": 974,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.012089772558,
+            0.006915156161
+          ],
+          "mean": -0.00241378942,
+          "net": -114,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.045017750699,
+            0.080999818156
+          ],
+          "mean": 0.063292942365,
+          "net": 2405,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.01104926922,
+            0.007569433274
+          ],
+          "mean": -0.001654156006,
+          "net": -83,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.001523836625,
+            0.005127922271
+          ],
+          "mean": 0.001305054092,
+          "net": 38,
+          "passed": true
+        },
+        "use_native": {
+          "ci95": [
+            0.002100808278,
+            0.007956802778
+          ],
+          "mean": 0.004957767457,
+          "net": 184,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.0417735538,
+            0.071949828685
+          ],
+          "mean": 0.0575473709,
+          "net": 2151,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.001733854374,
+            0.00486090004
+          ],
+          "mean": 0.001086555746,
+          "net": 31,
+          "passed": true
+        },
+        "use_short": {
+          "ci95": [
+            -0.001968808566,
+            0.016357139878
+          ],
+          "mean": 0.007710583788,
+          "net": 280,
+          "passed": true
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -1088,
+          "hits": 28890,
+          "uses": 7276,
+          "wins": 3094
+        },
+        "early": {
+          "gain": -184,
+          "hits": 29794,
+          "uses": 5172,
+          "wins": 2494
+        },
+        "local": {
+          "gain": 0,
+          "hits": 29978,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -970,
+          "hits": 29008,
+          "uses": 6682,
+          "wins": 2856
+        },
+        "native": {
+          "gain": -2402,
+          "hits": 27576,
+          "uses": 8266,
+          "wins": 2932
+        },
+        "opposite": {
+          "gain": -22756,
+          "hits": 7222,
+          "uses": 37200,
+          "wins": 7222
+        },
+        "own": {
+          "gain": -1012,
+          "hits": 28966,
+          "uses": 6606,
+          "wins": 2797
+        },
+        "short": {
+          "gain": -2519,
+          "hits": 27459,
+          "uses": 7277,
+          "wins": 2379
+        },
+        "use_dual": {
+          "gain": -114,
+          "hits": 29864,
+          "uses": 1318,
+          "wins": 602
+        },
+        "use_early": {
+          "gain": -31,
+          "hits": 29947,
+          "uses": 883,
+          "wins": 426
+        },
+        "use_matched": {
+          "gain": -152,
+          "hits": 29826,
+          "uses": 1176,
+          "wins": 512
+        },
+        "use_native": {
+          "gain": -298,
+          "hits": 29680,
+          "uses": 1286,
+          "wins": 494
+        },
+        "use_opposite": {
+          "gain": -2265,
+          "hits": 27713,
+          "uses": 3703,
+          "wins": 719
+        },
+        "use_own": {
+          "gain": -145,
+          "hits": 29833,
+          "uses": 1109,
+          "wins": 482
+        },
+        "use_short": {
+          "gain": -394,
+          "hits": 29584,
+          "uses": 1120,
+          "wins": 363
+        }
+      }
+    },
+    "common/0/fixed/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61699,
+        "wrong": 38
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.0506121056,
+            0.080984416065
+          ],
+          "mean": 0.066272870419,
+          "net": 2462,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.057440219289,
+            0.096935462103
+          ],
+          "mean": 0.078269571467,
+          "net": 2951,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.094867697382,
+            -0.049706877532
+          ],
+          "mean": -0.071953948391,
+          "net": -2723,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.019161014506,
+            0.003310033237
+          ],
+          "mean": -0.007720529682,
+          "net": -303,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.005396435004,
+            0.003194830585
+          ],
+          "mean": -0.001451655366,
+          "net": -57,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            0.0079121399,
+            0.018079285703
+          ],
+          "mean": 0.013040367797,
+          "net": 485,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.026700358324,
+            -0.003052871135
+          ],
+          "mean": -0.014991558044,
+          "net": -586,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.003069605574,
+            0.004855773872
+          ],
+          "mean": 0.000688024702,
+          "net": 31,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.038494371317,
+            -0.0118594666
+          ],
+          "mean": -0.025287317315,
+          "net": -953,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 489,
+          "hits": 19835,
+          "uses": 17269,
+          "wins": 8879
+        },
+        "early": {
+          "gain": 513,
+          "hits": 19859,
+          "uses": 16485,
+          "wins": 8499
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19346,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 497,
+          "hits": 19843,
+          "uses": 17239,
+          "wins": 8868
+        },
+        "native": {
+          "gain": 317,
+          "hits": 19663,
+          "uses": 17379,
+          "wins": 8848
+        },
+        "opposite": {
+          "gain": -1492,
+          "hits": 17854,
+          "uses": 37200,
+          "wins": 17854
+        },
+        "own": {
+          "gain": 475,
+          "hits": 19821,
+          "uses": 17251,
+          "wins": 8863
+        },
+        "short": {
+          "gain": 5674,
+          "hits": 25020,
+          "uses": 14002,
+          "wins": 9838
+        },
+        "use_dual": {
+          "gain": 2951,
+          "hits": 22297,
+          "uses": 6541,
+          "wins": 4746
+        },
+        "use_early": {
+          "gain": 3254,
+          "hits": 22600,
+          "uses": 6434,
+          "wins": 4844
+        },
+        "use_matched": {
+          "gain": 3008,
+          "hits": 22354,
+          "uses": 6648,
+          "wins": 4828
+        },
+        "use_native": {
+          "gain": 2466,
+          "hits": 21812,
+          "uses": 6546,
+          "wins": 4506
+        },
+        "use_opposite": {
+          "gain": 3537,
+          "hits": 22883,
+          "uses": 17687,
+          "wins": 10612
+        },
+        "use_own": {
+          "gain": 2920,
+          "hits": 22266,
+          "uses": 6660,
+          "wins": 4790
+        },
+        "use_short": {
+          "gain": 3904,
+          "hits": 23250,
+          "uses": 7364,
+          "wins": 5634
+        }
+      }
+    },
+    "common/0/reversing/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61699,
+        "wrong": 38
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.027714310977,
+            0.10263639781
+          ],
+          "mean": 0.065674896624,
+          "net": 2547,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.018291429903,
+            -0.002401389801
+          ],
+          "mean": -0.010291643828,
+          "net": -401,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.038291012767,
+            0.07211334767
+          ],
+          "mean": 0.055415087957,
+          "net": 2118,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.017496345309,
+            -0.001401394979
+          ],
+          "mean": -0.009532010414,
+          "net": -370,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.002640590579,
+            0.003673181717
+          ],
+          "mean": 0.00047388949,
+          "net": 19,
+          "passed": true
+        },
+        "use_native": {
+          "ci95": [
+            -0.003057829571,
+            0.002369525445
+          ],
+          "mean": -0.000236607781,
+          "net": -10,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            0.03580264959,
+            0.062764684691
+          ],
+          "mean": 0.049669516492,
+          "net": 1864,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.009967879248,
+            -0.0013184635
+          ],
+          "mean": -0.005864862065,
+          "net": -219,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.008008412287,
+            0.00685931763
+          ],
+          "mean": -0.00016727062,
+          "net": -7,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -2948,
+          "hits": 27030,
+          "uses": 9212,
+          "wins": 3132
+        },
+        "early": {
+          "gain": -184,
+          "hits": 29794,
+          "uses": 5172,
+          "wins": 2494
+        },
+        "local": {
+          "gain": 0,
+          "hits": 29978,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -2977,
+          "hits": 27001,
+          "uses": 8801,
+          "wins": 2912
+        },
+        "native": {
+          "gain": -3560,
+          "hits": 26418,
+          "uses": 9586,
+          "wins": 3013
+        },
+        "opposite": {
+          "gain": -22756,
+          "hits": 7222,
+          "uses": 37200,
+          "wins": 7222
+        },
+        "own": {
+          "gain": -1246,
+          "hits": 28732,
+          "uses": 6752,
+          "wins": 2753
+        },
+        "short": {
+          "gain": -2519,
+          "hits": 27459,
+          "uses": 7277,
+          "wins": 2379
+        },
+        "use_dual": {
+          "gain": -401,
+          "hits": 29577,
+          "uses": 1475,
+          "wins": 537
+        },
+        "use_early": {
+          "gain": -31,
+          "hits": 29947,
+          "uses": 883,
+          "wins": 426
+        },
+        "use_matched": {
+          "gain": -420,
+          "hits": 29558,
+          "uses": 1314,
+          "wins": 447
+        },
+        "use_native": {
+          "gain": -391,
+          "hits": 29587,
+          "uses": 1285,
+          "wins": 447
+        },
+        "use_opposite": {
+          "gain": -2265,
+          "hits": 27713,
+          "uses": 3703,
+          "wins": 719
+        },
+        "use_own": {
+          "gain": -182,
+          "hits": 29796,
+          "uses": 1090,
+          "wins": 454
+        },
+        "use_short": {
+          "gain": -394,
+          "hits": 29584,
+          "uses": 1120,
+          "wins": 363
+        }
+      }
+    },
+    "common/0/reversing/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61699,
+        "wrong": 38
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.047041477211,
+            0.07342058941
+          ],
+          "mean": 0.060495868268,
+          "net": 2256,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.046317460154,
+            0.077074011154
+          ],
+          "mean": 0.062638582709,
+          "net": 2367,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.111811881868,
+            -0.064042086123
+          ],
+          "mean": -0.087584937149,
+          "net": -3307,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.032202492638,
+            -0.014001034365
+          ],
+          "mean": -0.02335151844,
+          "net": -887,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.006798149256,
+            0.001941696101
+          ],
+          "mean": -0.002309742623,
+          "net": -67,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.007325560799,
+            0.00272445651
+          ],
+          "mean": -0.002444735238,
+          "net": -79,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.040487261107,
+            -0.020129523819
+          ],
+          "mean": -0.030622546802,
+          "net": -1170,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.017142546612,
+            -0.00702772717
+          ],
+          "mean": -0.012621692937,
+          "net": -463,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.053665072981,
+            -0.027986568123
+          ],
+          "mean": -0.040918306073,
+          "net": -1537,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 111,
+          "hits": 19457,
+          "uses": 17583,
+          "wins": 8847
+        },
+        "early": {
+          "gain": 513,
+          "hits": 19859,
+          "uses": 16485,
+          "wins": 8499
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19346,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 264,
+          "hits": 19610,
+          "uses": 17488,
+          "wins": 8876
+        },
+        "native": {
+          "gain": 351,
+          "hits": 19697,
+          "uses": 17347,
+          "wins": 8849
+        },
+        "opposite": {
+          "gain": -1492,
+          "hits": 17854,
+          "uses": 37200,
+          "wins": 17854
+        },
+        "own": {
+          "gain": 401,
+          "hits": 19747,
+          "uses": 17133,
+          "wins": 8767
+        },
+        "short": {
+          "gain": 5674,
+          "hits": 25020,
+          "uses": 14002,
+          "wins": 9838
+        },
+        "use_dual": {
+          "gain": 2367,
+          "hits": 21713,
+          "uses": 6563,
+          "wins": 4465
+        },
+        "use_early": {
+          "gain": 3254,
+          "hits": 22600,
+          "uses": 6434,
+          "wins": 4844
+        },
+        "use_matched": {
+          "gain": 2434,
+          "hits": 21780,
+          "uses": 6540,
+          "wins": 4487
+        },
+        "use_native": {
+          "gain": 2446,
+          "hits": 21792,
+          "uses": 6368,
+          "wins": 4407
+        },
+        "use_opposite": {
+          "gain": 3537,
+          "hits": 22883,
+          "uses": 17687,
+          "wins": 10612
+        },
+        "use_own": {
+          "gain": 2830,
+          "hits": 22176,
+          "uses": 6532,
+          "wins": 4681
+        },
+        "use_short": {
+          "gain": 3904,
+          "hits": 23250,
+          "uses": 7364,
+          "wins": 5634
+        }
+      }
+    },
+    "common/1/fixed/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61699,
+        "wrong": 39
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.061975851868,
+            0.124681992582
+          ],
+          "mean": 0.091541092426,
+          "net": 3547,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.016121571887,
+            -0.007113172694
+          ],
+          "mean": -0.011382846823,
+          "net": -441,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.067103277232,
+            0.095082118576
+          ],
+          "mean": 0.080858547594,
+          "net": 3081,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.016390903193,
+            -0.007838230085
+          ],
+          "mean": -0.011868254891,
+          "net": -446,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.009228463615,
+            -0.002598633117
+          ],
+          "mean": -0.005855885124,
+          "net": -215,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.001296099002,
+            0.005487885249
+          ],
+          "mean": 0.002219461212,
+          "net": 80,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.013232340862,
+            0.025463006184
+          ],
+          "mean": 0.019144314572,
+          "net": 708,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.00916338171,
+            -0.001977269173
+          ],
+          "mean": -0.005537591119,
+          "net": -201,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.0043430518,
+            0.004747169642
+          ],
+          "mean": 0.000299958142,
+          "net": -2,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -3988,
+          "hits": 28799,
+          "uses": 8304,
+          "wins": 2158
+        },
+        "early": {
+          "gain": -147,
+          "hits": 32640,
+          "uses": 4075,
+          "wins": 1964
+        },
+        "local": {
+          "gain": 0,
+          "hits": 32787,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -2140,
+          "hits": 30647,
+          "uses": 5880,
+          "wins": 1870
+        },
+        "native": {
+          "gain": -5191,
+          "hits": 27596,
+          "uses": 9321,
+          "wins": 2065
+        },
+        "opposite": {
+          "gain": -28374,
+          "hits": 4413,
+          "uses": 37200,
+          "wins": 4413
+        },
+        "own": {
+          "gain": -2505,
+          "hits": 30282,
+          "uses": 6231,
+          "wins": 1863
+        },
+        "short": {
+          "gain": -3522,
+          "hits": 29265,
+          "uses": 7300,
+          "wins": 1889
+        },
+        "use_dual": {
+          "gain": -441,
+          "hits": 32346,
+          "uses": 943,
+          "wins": 251
+        },
+        "use_early": {
+          "gain": 5,
+          "hits": 32792,
+          "uses": 533,
+          "wins": 269
+        },
+        "use_matched": {
+          "gain": -226,
+          "hits": 32561,
+          "uses": 624,
+          "wins": 199
+        },
+        "use_native": {
+          "gain": -521,
+          "hits": 32266,
+          "uses": 929,
+          "wins": 204
+        },
+        "use_opposite": {
+          "gain": -1149,
+          "hits": 31638,
+          "uses": 1547,
+          "wins": 199
+        },
+        "use_own": {
+          "gain": -240,
+          "hits": 32547,
+          "uses": 624,
+          "wins": 192
+        },
+        "use_short": {
+          "gain": -439,
+          "hits": 32348,
+          "uses": 853,
+          "wins": 207
+        }
+      }
+    },
+    "common/1/fixed/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61699,
+        "wrong": 39
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.073755220709,
+            0.103978604188
+          ],
+          "mean": 0.08944392392,
+          "net": 3397,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.078064443965,
+            0.113934870662
+          ],
+          "mean": 0.096177690776,
+          "net": 3619,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.097522443956,
+            -0.06260681208
+          ],
+          "mean": -0.080484209027,
+          "net": -3033,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.040014429739,
+            -0.026455648699
+          ],
+          "mean": -0.032782569196,
+          "net": -1252,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.022324413577,
+            -0.009735484905
+          ],
+          "mean": -0.015924041819,
+          "net": -570,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            0.004338093771,
+            0.009968971799
+          ],
+          "mean": 0.00714486466,
+          "net": 274,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.060692659596,
+            -0.042405619496
+          ],
+          "mean": -0.051764061835,
+          "net": -1978,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.02129022875,
+            -0.008290394777
+          ],
+          "mean": -0.014982312109,
+          "net": -522,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.053963331289,
+            -0.033194704632
+          ],
+          "mean": -0.043791704198,
+          "net": -1653,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 222,
+          "hits": 19673,
+          "uses": 17542,
+          "wins": 8882
+        },
+        "early": {
+          "gain": 507,
+          "hits": 19958,
+          "uses": 16969,
+          "wins": 8738
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19451,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 386,
+          "hits": 19837,
+          "uses": 17336,
+          "wins": 8861
+        },
+        "native": {
+          "gain": 121,
+          "hits": 19572,
+          "uses": 17683,
+          "wins": 8902
+        },
+        "opposite": {
+          "gain": -1702,
+          "hits": 17749,
+          "uses": 37200,
+          "wins": 17749
+        },
+        "own": {
+          "gain": 369,
+          "hits": 19820,
+          "uses": 17429,
+          "wins": 8899
+        },
+        "short": {
+          "gain": 6652,
+          "hits": 26103,
+          "uses": 14012,
+          "wins": 10332
+        },
+        "use_dual": {
+          "gain": 3619,
+          "hits": 23070,
+          "uses": 6661,
+          "wins": 5140
+        },
+        "use_early": {
+          "gain": 4871,
+          "hits": 24322,
+          "uses": 6899,
+          "wins": 5885
+        },
+        "use_matched": {
+          "gain": 4189,
+          "hits": 23640,
+          "uses": 6765,
+          "wins": 5477
+        },
+        "use_native": {
+          "gain": 3345,
+          "hits": 22796,
+          "uses": 6583,
+          "wins": 4964
+        },
+        "use_opposite": {
+          "gain": 5597,
+          "hits": 25048,
+          "uses": 17745,
+          "wins": 11671
+        },
+        "use_own": {
+          "gain": 4141,
+          "hits": 23592,
+          "uses": 6809,
+          "wins": 5475
+        },
+        "use_short": {
+          "gain": 5272,
+          "hits": 24723,
+          "uses": 8306,
+          "wins": 6789
+        }
+      }
+    },
+    "common/1/reversing/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61699,
+        "wrong": 39
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.091717196546,
+            0.152415300324
+          ],
+          "mean": 0.121348091584,
+          "net": 4739,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.016180871044,
+            -0.009308065655
+          ],
+          "mean": -0.012763123652,
+          "net": -496,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.064676741984,
+            0.094634777406
+          ],
+          "mean": 0.079478270765,
+          "net": 3026,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.016180034873,
+            -0.010506080334
+          ],
+          "mean": -0.01324853172,
+          "net": -501,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.006679913874,
+            -0.002466298205
+          ],
+          "mean": -0.004597420679,
+          "net": -168,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.003536273553,
+            0.002875449638
+          ],
+          "mean": -0.000320080452,
+          "net": -11,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            0.012423015737,
+            0.023342283143
+          ],
+          "mean": 0.017764037743,
+          "net": 653,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.009245127795,
+            -0.004185444814
+          ],
+          "mean": -0.006736341083,
+          "net": -251,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.005090479318,
+            0.003099880657
+          ],
+          "mean": -0.001080318687,
+          "net": -57,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -5235,
+          "hits": 27552,
+          "uses": 9301,
+          "wins": 2033
+        },
+        "early": {
+          "gain": -147,
+          "hits": 32640,
+          "uses": 4075,
+          "wins": 1964
+        },
+        "local": {
+          "gain": 0,
+          "hits": 32787,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -3459,
+          "hits": 29328,
+          "uses": 7185,
+          "wins": 1863
+        },
+        "native": {
+          "gain": -7076,
+          "hits": 25711,
+          "uses": 11228,
+          "wins": 2076
+        },
+        "opposite": {
+          "gain": -28374,
+          "hits": 4413,
+          "uses": 37200,
+          "wins": 4413
+        },
+        "own": {
+          "gain": -2242,
+          "hits": 30545,
+          "uses": 6032,
+          "wins": 1895
+        },
+        "short": {
+          "gain": -3522,
+          "hits": 29265,
+          "uses": 7300,
+          "wins": 1889
+        },
+        "use_dual": {
+          "gain": -496,
+          "hits": 32291,
+          "uses": 882,
+          "wins": 193
+        },
+        "use_early": {
+          "gain": 5,
+          "hits": 32792,
+          "uses": 533,
+          "wins": 269
+        },
+        "use_matched": {
+          "gain": -328,
+          "hits": 32459,
+          "uses": 736,
+          "wins": 204
+        },
+        "use_native": {
+          "gain": -485,
+          "hits": 32302,
+          "uses": 835,
+          "wins": 175
+        },
+        "use_opposite": {
+          "gain": -1149,
+          "hits": 31638,
+          "uses": 1547,
+          "wins": 199
+        },
+        "use_own": {
+          "gain": -245,
+          "hits": 32542,
+          "uses": 675,
+          "wins": 215
+        },
+        "use_short": {
+          "gain": -439,
+          "hits": 32348,
+          "uses": 853,
+          "wins": 207
+        }
+      }
+    },
+    "common/1/reversing/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61699,
+        "wrong": 39
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.073775685908,
+            0.098512972063
+          ],
+          "mean": 0.086531253911,
+          "net": 3285,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.070492525204,
+            0.103100531009
+          ],
+          "mean": 0.086959589279,
+          "net": 3268,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.108978997904,
+            -0.069827577393
+          ],
+          "mean": -0.089702310523,
+          "net": -3384,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.050492657223,
+            -0.033956263145
+          ],
+          "mean": -0.042000670692,
+          "net": -1603,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.017254647254,
+            -0.009110778133
+          ],
+          "mean": -0.012883419612,
+          "net": -467,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.008271438322,
+            0.005045612337
+          ],
+          "mean": -0.001222397618,
+          "net": -33,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.070766234317,
+            -0.049795474731
+          ],
+          "mean": -0.060982163332,
+          "net": -2329,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.030529827446,
+            -0.018685185581
+          ],
+          "mean": -0.024539973776,
+          "net": -898,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.065314376466,
+            -0.040478341325
+          ],
+          "mean": -0.053009805694,
+          "net": -2004,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -17,
+          "hits": 19434,
+          "uses": 17753,
+          "wins": 8868
+        },
+        "early": {
+          "gain": 507,
+          "hits": 19958,
+          "uses": 16969,
+          "wins": 8738
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19451,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 125,
+          "hits": 19576,
+          "uses": 17603,
+          "wins": 8864
+        },
+        "native": {
+          "gain": -182,
+          "hits": 19269,
+          "uses": 17952,
+          "wins": 8885
+        },
+        "opposite": {
+          "gain": -1702,
+          "hits": 17749,
+          "uses": 37200,
+          "wins": 17749
+        },
+        "own": {
+          "gain": 446,
+          "hits": 19897,
+          "uses": 17446,
+          "wins": 8946
+        },
+        "short": {
+          "gain": 6652,
+          "hits": 26103,
+          "uses": 14012,
+          "wins": 10332
+        },
+        "use_dual": {
+          "gain": 3268,
+          "hits": 22719,
+          "uses": 6624,
+          "wins": 4946
+        },
+        "use_early": {
+          "gain": 4871,
+          "hits": 24322,
+          "uses": 6899,
+          "wins": 5885
+        },
+        "use_matched": {
+          "gain": 3735,
+          "hits": 23186,
+          "uses": 6743,
+          "wins": 5239
+        },
+        "use_native": {
+          "gain": 3301,
+          "hits": 22752,
+          "uses": 6637,
+          "wins": 4969
+        },
+        "use_opposite": {
+          "gain": 5597,
+          "hits": 25048,
+          "uses": 17745,
+          "wins": 11671
+        },
+        "use_own": {
+          "gain": 4166,
+          "hits": 23617,
+          "uses": 6920,
+          "wins": 5543
+        },
+        "use_short": {
+          "gain": 5272,
+          "hits": 24723,
+          "uses": 8306,
+          "wins": 6789
+        }
+      }
+    },
+    "even/0/fixed/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61815,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            -0.019331447133,
+            0.067798650376
+          ],
+          "mean": 0.023650028855,
+          "net": 985,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.012435822672,
+            0.006726875618
+          ],
+          "mean": -0.002679623463,
+          "net": -123,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.044623383387,
+            0.080610445937
+          ],
+          "mean": 0.06298425473,
+          "net": 2395,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.011712995691,
+            0.007588548397
+          ],
+          "mean": -0.001962946308,
+          "net": -94,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.001805723968,
+            0.005015952702
+          ],
+          "mean": 0.001126492942,
+          "net": 32,
+          "passed": true
+        },
+        "use_native": {
+          "ci95": [
+            0.001882520269,
+            0.007971432553
+          ],
+          "mean": 0.004885962933,
+          "net": 181,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.040774922757,
+            0.071191624712
+          ],
+          "mean": 0.056631501175,
+          "net": 2118,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.001976493296,
+            0.004788726667
+          ],
+          "mean": 0.000953862627,
+          "net": 27,
+          "passed": true
+        },
+        "use_short": {
+          "ci95": [
+            -0.002225855429,
+            0.016027077598
+          ],
+          "mean": 0.007403521335,
+          "net": 270,
+          "passed": true
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -1108,
+          "hits": 28890,
+          "uses": 7258,
+          "wins": 3075
+        },
+        "early": {
+          "gain": -151,
+          "hits": 29847,
+          "uses": 5121,
+          "wins": 2485
+        },
+        "local": {
+          "gain": 0,
+          "hits": 29998,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -990,
+          "hits": 29008,
+          "uses": 6684,
+          "wins": 2847
+        },
+        "native": {
+          "gain": -2422,
+          "hits": 27576,
+          "uses": 8254,
+          "wins": 2916
+        },
+        "opposite": {
+          "gain": -22796,
+          "hits": 7202,
+          "uses": 37200,
+          "wins": 7202
+        },
+        "own": {
+          "gain": -1032,
+          "hits": 28966,
+          "uses": 6608,
+          "wins": 2788
+        },
+        "short": {
+          "gain": -2518,
+          "hits": 27480,
+          "uses": 7254,
+          "wins": 2368
+        },
+        "use_dual": {
+          "gain": -123,
+          "hits": 29875,
+          "uses": 1313,
+          "wins": 595
+        },
+        "use_early": {
+          "gain": -29,
+          "hits": 29969,
+          "uses": 879,
+          "wins": 425
+        },
+        "use_matched": {
+          "gain": -155,
+          "hits": 29843,
+          "uses": 1175,
+          "wins": 510
+        },
+        "use_native": {
+          "gain": -304,
+          "hits": 29694,
+          "uses": 1280,
+          "wins": 488
+        },
+        "use_opposite": {
+          "gain": -2241,
+          "hits": 27757,
+          "uses": 3643,
+          "wins": 701
+        },
+        "use_own": {
+          "gain": -150,
+          "hits": 29848,
+          "uses": 1108,
+          "wins": 479
+        },
+        "use_short": {
+          "gain": -393,
+          "hits": 29605,
+          "uses": 1107,
+          "wins": 357
+        }
+      }
+    },
+    "even/0/fixed/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61815,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.050912591876,
+            0.08142468109
+          ],
+          "mean": 0.066688678179,
+          "net": 2481,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.057366872561,
+            0.097129229345
+          ],
+          "mean": 0.078312518366,
+          "net": 2955,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.095373775096,
+            -0.050312338725
+          ],
+          "mean": -0.072404725269,
+          "net": -2736,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.019126997488,
+            0.003595272309
+          ],
+          "mean": -0.007448647884,
+          "net": -294,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.005366049429,
+            0.003420415257
+          ],
+          "mean": -0.001333606193,
+          "net": -53,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            0.007792362018,
+            0.017966948296
+          ],
+          "mean": 0.012909136781,
+          "net": 480,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.026962000319,
+            -0.003883461175
+          ],
+          "mean": -0.015493166553,
+          "net": -604,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.003061471338,
+            0.004937389972
+          ],
+          "mean": 0.000705809911,
+          "net": 31,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.039071487318,
+            -0.012279928764
+          ],
+          "mean": -0.02572221723,
+          "net": -967,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 474,
+          "hits": 19835,
+          "uses": 17258,
+          "wins": 8866
+        },
+        "early": {
+          "gain": 509,
+          "hits": 19870,
+          "uses": 16469,
+          "wins": 8489
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19361,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 482,
+          "hits": 19843,
+          "uses": 17246,
+          "wins": 8864
+        },
+        "native": {
+          "gain": 302,
+          "hits": 19663,
+          "uses": 17370,
+          "wins": 8836
+        },
+        "opposite": {
+          "gain": -1522,
+          "hits": 17839,
+          "uses": 37200,
+          "wins": 17839
+        },
+        "own": {
+          "gain": 460,
+          "hits": 19821,
+          "uses": 17256,
+          "wins": 8858
+        },
+        "short": {
+          "gain": 5691,
+          "hits": 25052,
+          "uses": 14017,
+          "wins": 9854
+        },
+        "use_dual": {
+          "gain": 2955,
+          "hits": 22316,
+          "uses": 6531,
+          "wins": 4743
+        },
+        "use_early": {
+          "gain": 3249,
+          "hits": 22610,
+          "uses": 6435,
+          "wins": 4842
+        },
+        "use_matched": {
+          "gain": 3008,
+          "hits": 22369,
+          "uses": 6638,
+          "wins": 4823
+        },
+        "use_native": {
+          "gain": 2475,
+          "hits": 21836,
+          "uses": 6537,
+          "wins": 4506
+        },
+        "use_opposite": {
+          "gain": 3559,
+          "hits": 22920,
+          "uses": 17695,
+          "wins": 10627
+        },
+        "use_own": {
+          "gain": 2924,
+          "hits": 22285,
+          "uses": 6656,
+          "wins": 4790
+        },
+        "use_short": {
+          "gain": 3922,
+          "hits": 23283,
+          "uses": 7396,
+          "wins": 5659
+        }
+      }
+    },
+    "even/0/reversing/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61815,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.028307739461,
+            0.103093596247
+          ],
+          "mean": 0.06621468459,
+          "net": 2568,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.018191959487,
+            -0.002291270059
+          ],
+          "mean": -0.010270752597,
+          "net": -400,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.038329465692,
+            0.072041406137
+          ],
+          "mean": 0.055393125596,
+          "net": 2118,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.01780477837,
+            -0.001152470865
+          ],
+          "mean": -0.009554075443,
+          "net": -371,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.002357518913,
+            0.003891635933
+          ],
+          "mean": 0.00070518996,
+          "net": 27,
+          "passed": true
+        },
+        "use_native": {
+          "ci95": [
+            -0.002875593477,
+            0.002340035978
+          ],
+          "mean": -0.000165280221,
+          "net": -6,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            0.035166046268,
+            0.062189496675
+          ],
+          "mean": 0.049040372041,
+          "net": 1841,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.009809365885,
+            -0.001380759406
+          ],
+          "mean": -0.005816667542,
+          "net": -217,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.00790170861,
+            0.006721068044
+          ],
+          "mean": -0.000187607799,
+          "net": -7,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -2968,
+          "hits": 27030,
+          "uses": 9210,
+          "wins": 3121
+        },
+        "early": {
+          "gain": -151,
+          "hits": 29847,
+          "uses": 5121,
+          "wins": 2485
+        },
+        "local": {
+          "gain": 0,
+          "hits": 29998,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -2997,
+          "hits": 27001,
+          "uses": 8799,
+          "wins": 2901
+        },
+        "native": {
+          "gain": -3580,
+          "hits": 26418,
+          "uses": 9592,
+          "wins": 3006
+        },
+        "opposite": {
+          "gain": -22796,
+          "hits": 7202,
+          "uses": 37200,
+          "wins": 7202
+        },
+        "own": {
+          "gain": -1266,
+          "hits": 28732,
+          "uses": 6752,
+          "wins": 2743
+        },
+        "short": {
+          "gain": -2518,
+          "hits": 27480,
+          "uses": 7254,
+          "wins": 2368
+        },
+        "use_dual": {
+          "gain": -400,
+          "hits": 29598,
+          "uses": 1466,
+          "wins": 533
+        },
+        "use_early": {
+          "gain": -29,
+          "hits": 29969,
+          "uses": 879,
+          "wins": 425
+        },
+        "use_matched": {
+          "gain": -427,
+          "hits": 29571,
+          "uses": 1309,
+          "wins": 441
+        },
+        "use_native": {
+          "gain": -394,
+          "hits": 29604,
+          "uses": 1284,
+          "wins": 445
+        },
+        "use_opposite": {
+          "gain": -2241,
+          "hits": 27757,
+          "uses": 3643,
+          "wins": 701
+        },
+        "use_own": {
+          "gain": -183,
+          "hits": 29815,
+          "uses": 1089,
+          "wins": 453
+        },
+        "use_short": {
+          "gain": -393,
+          "hits": 29605,
+          "uses": 1107,
+          "wins": 357
+        }
+      }
+    },
+    "even/0/reversing/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61815,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.047765941434,
+            0.074212681426
+          ],
+          "mean": 0.061112585441,
+          "net": 2283,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.046434484004,
+            0.077420817317
+          ],
+          "mean": 0.06288243902,
+          "net": 2379,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.112121559069,
+            -0.064355924345
+          ],
+          "mean": -0.087834804616,
+          "net": -3312,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.031915520777,
+            -0.013470819683
+          ],
+          "mean": -0.02287872723,
+          "net": -870,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.006501310705,
+            0.002125552434
+          ],
+          "mean": -0.002088314974,
+          "net": -59,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.007528986768,
+            0.002543752108
+          ],
+          "mean": -0.002577306552,
+          "net": -81,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.040635653786,
+            -0.020550806647
+          ],
+          "mean": -0.030923245899,
+          "net": -1180,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.017137224401,
+            -0.006869695074
+          ],
+          "mean": -0.012524472336,
+          "net": -457,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.054116524739,
+            -0.028131178622
+          ],
+          "mean": -0.041152296576,
+          "net": -1543,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 96,
+          "hits": 19457,
+          "uses": 17600,
+          "wins": 8848
+        },
+        "early": {
+          "gain": 509,
+          "hits": 19870,
+          "uses": 16469,
+          "wins": 8489
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19361,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 249,
+          "hits": 19610,
+          "uses": 17487,
+          "wins": 8868
+        },
+        "native": {
+          "gain": 336,
+          "hits": 19697,
+          "uses": 17362,
+          "wins": 8849
+        },
+        "opposite": {
+          "gain": -1522,
+          "hits": 17839,
+          "uses": 37200,
+          "wins": 17839
+        },
+        "own": {
+          "gain": 386,
+          "hits": 19747,
+          "uses": 17142,
+          "wins": 8764
+        },
+        "short": {
+          "gain": 5691,
+          "hits": 25052,
+          "uses": 14017,
+          "wins": 9854
+        },
+        "use_dual": {
+          "gain": 2379,
+          "hits": 21740,
+          "uses": 6553,
+          "wins": 4466
+        },
+        "use_early": {
+          "gain": 3249,
+          "hits": 22610,
+          "uses": 6435,
+          "wins": 4842
+        },
+        "use_matched": {
+          "gain": 2438,
+          "hits": 21799,
+          "uses": 6528,
+          "wins": 4483
+        },
+        "use_native": {
+          "gain": 2460,
+          "hits": 21821,
+          "uses": 6380,
+          "wins": 4420
+        },
+        "use_opposite": {
+          "gain": 3559,
+          "hits": 22920,
+          "uses": 17695,
+          "wins": 10627
+        },
+        "use_own": {
+          "gain": 2836,
+          "hits": 22197,
+          "uses": 6534,
+          "wins": 4685
+        },
+        "use_short": {
+          "gain": 3922,
+          "hits": 23283,
+          "uses": 7396,
+          "wins": 5659
+        }
+      }
+    },
+    "even/1/fixed/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61814,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.062476702663,
+            0.125409627836
+          ],
+          "mean": 0.092122904677,
+          "net": 3568,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.015672691013,
+            -0.006933858797
+          ],
+          "mean": -0.01106650704,
+          "net": -428,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.066213905312,
+            0.094499771627
+          ],
+          "mean": 0.080106514791,
+          "net": 3053,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.015811280758,
+            -0.007608795934
+          ],
+          "mean": -0.011476944518,
+          "net": -430,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.008955031005,
+            -0.002402266713
+          ],
+          "mean": -0.005647996624,
+          "net": -206,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.000989426669,
+            0.005622011631
+          ],
+          "mean": 0.00239450485,
+          "net": 88,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.012612851026,
+            0.024609513742
+          ],
+          "mean": 0.0184064452,
+          "net": 680,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.008885690609,
+            -0.001811573409
+          ],
+          "mean": -0.005349330778,
+          "net": -193,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.004222448284,
+            0.004715992536
+          ],
+          "mean": 0.000335586128,
+          "net": 0,
+          "passed": true
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -3996,
+          "hits": 28799,
+          "uses": 8276,
+          "wins": 2140
+        },
+        "early": {
+          "gain": -154,
+          "hits": 32641,
+          "uses": 4048,
+          "wins": 1947
+        },
+        "local": {
+          "gain": 0,
+          "hits": 32795,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -2148,
+          "hits": 30647,
+          "uses": 5860,
+          "wins": 1856
+        },
+        "native": {
+          "gain": -5199,
+          "hits": 27596,
+          "uses": 9325,
+          "wins": 2063
+        },
+        "opposite": {
+          "gain": -28390,
+          "hits": 4405,
+          "uses": 37200,
+          "wins": 4405
+        },
+        "own": {
+          "gain": -2513,
+          "hits": 30282,
+          "uses": 6207,
+          "wins": 1847
+        },
+        "short": {
+          "gain": -3481,
+          "hits": 29314,
+          "uses": 7251,
+          "wins": 1885
+        },
+        "use_dual": {
+          "gain": -428,
+          "hits": 32367,
+          "uses": 924,
+          "wins": 248
+        },
+        "use_early": {
+          "gain": 2,
+          "hits": 32797,
+          "uses": 524,
+          "wins": 263
+        },
+        "use_matched": {
+          "gain": -222,
+          "hits": 32573,
+          "uses": 620,
+          "wins": 199
+        },
+        "use_native": {
+          "gain": -516,
+          "hits": 32279,
+          "uses": 920,
+          "wins": 202
+        },
+        "use_opposite": {
+          "gain": -1108,
+          "hits": 31687,
+          "uses": 1492,
+          "wins": 192
+        },
+        "use_own": {
+          "gain": -235,
+          "hits": 32560,
+          "uses": 621,
+          "wins": 193
+        },
+        "use_short": {
+          "gain": -428,
+          "hits": 32367,
+          "uses": 846,
+          "wins": 209
+        }
+      }
+    },
+    "even/1/fixed/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61814,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.074447062162,
+            0.105000333419
+          ],
+          "mean": 0.090295289625,
+          "net": 3428,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.078813697098,
+            0.114756871575
+          ],
+          "mean": 0.096911021753,
+          "net": 3648,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.097482799543,
+            -0.063300652234
+          ],
+          "mean": -0.080832979139,
+          "net": -3044,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.039817759754,
+            -0.026305897311
+          ],
+          "mean": -0.032648317005,
+          "net": -1247,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.022604119273,
+            -0.009999356782
+          ],
+          "mean": -0.016172616255,
+          "net": -580,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            0.004360111075,
+            0.010047441489
+          ],
+          "mean": 0.007180619441,
+          "net": 275,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.060900663722,
+            -0.041897859696
+          ],
+          "mean": -0.051451668767,
+          "net": -1971,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.021881159424,
+            -0.008801889772
+          ],
+          "mean": -0.015467103415,
+          "net": -541,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.055019618109,
+            -0.034267619833
+          ],
+          "mean": -0.044899658882,
+          "net": -1696,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 220,
+          "hits": 19673,
+          "uses": 17536,
+          "wins": 8878
+        },
+        "early": {
+          "gain": 508,
+          "hits": 19961,
+          "uses": 16974,
+          "wins": 8741
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19453,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 384,
+          "hits": 19837,
+          "uses": 17326,
+          "wins": 8855
+        },
+        "native": {
+          "gain": 119,
+          "hits": 19572,
+          "uses": 17697,
+          "wins": 8908
+        },
+        "opposite": {
+          "gain": -1706,
+          "hits": 17747,
+          "uses": 37200,
+          "wins": 17747
+        },
+        "own": {
+          "gain": 367,
+          "hits": 19820,
+          "uses": 17433,
+          "wins": 8900
+        },
+        "short": {
+          "gain": 6692,
+          "hits": 26145,
+          "uses": 14034,
+          "wins": 10363
+        },
+        "use_dual": {
+          "gain": 3648,
+          "hits": 23101,
+          "uses": 6662,
+          "wins": 5155
+        },
+        "use_early": {
+          "gain": 4895,
+          "hits": 24348,
+          "uses": 6911,
+          "wins": 5903
+        },
+        "use_matched": {
+          "gain": 4228,
+          "hits": 23681,
+          "uses": 6770,
+          "wins": 5499
+        },
+        "use_native": {
+          "gain": 3373,
+          "hits": 22826,
+          "uses": 6591,
+          "wins": 4982
+        },
+        "use_opposite": {
+          "gain": 5619,
+          "hits": 25072,
+          "uses": 17737,
+          "wins": 11678
+        },
+        "use_own": {
+          "gain": 4189,
+          "hits": 23642,
+          "uses": 6817,
+          "wins": 5503
+        },
+        "use_short": {
+          "gain": 5344,
+          "hits": 24797,
+          "uses": 8366,
+          "wins": 6855
+        }
+      }
+    },
+    "even/1/reversing/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61814,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.092174866659,
+            0.152810853695
+          ],
+          "mean": 0.1218021651,
+          "net": 4755,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.015902275818,
+            -0.009141999072
+          ],
+          "mean": -0.012574522604,
+          "net": -488,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.06375445926,
+            0.093807316964
+          ],
+          "mean": 0.078598499227,
+          "net": 2993,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.015780661551,
+            -0.010376081752
+          ],
+          "mean": -0.012984960082,
+          "net": -490,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.006667172771,
+            -0.002373793545
+          ],
+          "mean": -0.004541553023,
+          "net": -165,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.003552360095,
+            0.002944080983
+          ],
+          "mean": -0.000282958069,
+          "net": -9,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            0.011669656114,
+            0.022329529833
+          ],
+          "mean": 0.016898429637,
+          "net": 620,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.009057018627,
+            -0.003997073862
+          ],
+          "mean": -0.006557243717,
+          "net": -243,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.005067837605,
+            0.002931651389
+          ],
+          "mean": -0.001172429436,
+          "net": -60,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -5243,
+          "hits": 27552,
+          "uses": 9277,
+          "wins": 2017
+        },
+        "early": {
+          "gain": -154,
+          "hits": 32641,
+          "uses": 4048,
+          "wins": 1947
+        },
+        "local": {
+          "gain": 0,
+          "hits": 32795,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -3467,
+          "hits": 29328,
+          "uses": 7173,
+          "wins": 1853
+        },
+        "native": {
+          "gain": -7084,
+          "hits": 25711,
+          "uses": 11208,
+          "wins": 2062
+        },
+        "opposite": {
+          "gain": -28390,
+          "hits": 4405,
+          "uses": 37200,
+          "wins": 4405
+        },
+        "own": {
+          "gain": -2250,
+          "hits": 30545,
+          "uses": 6002,
+          "wins": 1876
+        },
+        "short": {
+          "gain": -3481,
+          "hits": 29314,
+          "uses": 7251,
+          "wins": 1885
+        },
+        "use_dual": {
+          "gain": -488,
+          "hits": 32307,
+          "uses": 870,
+          "wins": 191
+        },
+        "use_early": {
+          "gain": 2,
+          "hits": 32797,
+          "uses": 524,
+          "wins": 263
+        },
+        "use_matched": {
+          "gain": -323,
+          "hits": 32472,
+          "uses": 735,
+          "wins": 206
+        },
+        "use_native": {
+          "gain": -479,
+          "hits": 32316,
+          "uses": 823,
+          "wins": 172
+        },
+        "use_opposite": {
+          "gain": -1108,
+          "hits": 31687,
+          "uses": 1492,
+          "wins": 192
+        },
+        "use_own": {
+          "gain": -245,
+          "hits": 32550,
+          "uses": 671,
+          "wins": 213
+        },
+        "use_short": {
+          "gain": -428,
+          "hits": 32367,
+          "uses": 846,
+          "wins": 209
+        }
+      }
+    },
+    "even/1/reversing/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61814,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.074384052608,
+            0.099283666585
+          ],
+          "mean": 0.087271551188,
+          "net": 3313,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.071110740321,
+            0.10380731984
+          ],
+          "mean": 0.087581851828,
+          "net": 3294,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.109120410339,
+            -0.070705605702
+          ],
+          "mean": -0.090162149064,
+          "net": -3398,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.050406797641,
+            -0.034039020868
+          ],
+          "mean": -0.04197748693,
+          "net": -1601,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.017371282311,
+            -0.009271156481
+          ],
+          "mean": -0.013034966814,
+          "net": -471,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.008393143957,
+            0.004683635163
+          ],
+          "mean": -0.001467608611,
+          "net": -41,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.070675923956,
+            -0.049576749959
+          ],
+          "mean": -0.060780838692,
+          "net": -2325,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.030670400912,
+            -0.018595450518
+          ],
+          "mean": -0.024592017875,
+          "net": -900,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.06642108106,
+            -0.041691951238
+          ],
+          "mean": -0.054228828807,
+          "net": -2050,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -19,
+          "hits": 19434,
+          "uses": 17755,
+          "wins": 8868
+        },
+        "early": {
+          "gain": 508,
+          "hits": 19961,
+          "uses": 16974,
+          "wins": 8741
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19453,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 123,
+          "hits": 19576,
+          "uses": 17599,
+          "wins": 8861
+        },
+        "native": {
+          "gain": -184,
+          "hits": 19269,
+          "uses": 17968,
+          "wins": 8892
+        },
+        "opposite": {
+          "gain": -1706,
+          "hits": 17747,
+          "uses": 37200,
+          "wins": 17747
+        },
+        "own": {
+          "gain": 444,
+          "hits": 19897,
+          "uses": 17458,
+          "wins": 8951
+        },
+        "short": {
+          "gain": 6692,
+          "hits": 26145,
+          "uses": 14034,
+          "wins": 10363
+        },
+        "use_dual": {
+          "gain": 3294,
+          "hits": 22747,
+          "uses": 6636,
+          "wins": 4965
+        },
+        "use_early": {
+          "gain": 4895,
+          "hits": 24348,
+          "uses": 6911,
+          "wins": 5903
+        },
+        "use_matched": {
+          "gain": 3765,
+          "hits": 23218,
+          "uses": 6741,
+          "wins": 5253
+        },
+        "use_native": {
+          "gain": 3335,
+          "hits": 22788,
+          "uses": 6643,
+          "wins": 4989
+        },
+        "use_opposite": {
+          "gain": 5619,
+          "hits": 25072,
+          "uses": 17737,
+          "wins": 11678
+        },
+        "use_own": {
+          "gain": 4194,
+          "hits": 23647,
+          "uses": 6934,
+          "wins": 5564
+        },
+        "use_short": {
+          "gain": 5344,
+          "hits": 24797,
+          "uses": 8366,
+          "wins": 6855
+        }
+      }
+    },
+    "late/0/fixed/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61815,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            -0.021786914268,
+            0.065581721056
+          ],
+          "mean": 0.021493917335,
+          "net": 904,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.015112766111,
+            0.005475740319
+          ],
+          "mean": -0.00456616548,
+          "net": -200,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.042878816006,
+            0.08003166205
+          ],
+          "mean": 0.061917543774,
+          "net": 2359,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.014377234792,
+            0.003966850696
+          ],
+          "mean": -0.004886169815,
+          "net": -205,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.005306015815,
+            0.003530510695
+          ],
+          "mean": -0.001320710425,
+          "net": -61,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            0.001864221911,
+            0.007777698736
+          ],
+          "mean": 0.004921033167,
+          "net": 180,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.03800238246,
+            0.068839902743
+          ],
+          "mean": 0.054468202924,
+          "net": 2030,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.005460420673,
+            0.003592715395
+          ],
+          "mean": -0.001259523657,
+          "net": -55,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.005125263035,
+            0.014446667058
+          ],
+          "mean": 0.005116519861,
+          "net": 176,
+          "passed": true
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -1104,
+          "hits": 28890,
+          "uses": 7248,
+          "wins": 3072
+        },
+        "early": {
+          "gain": -148,
+          "hits": 29846,
+          "uses": 5104,
+          "wins": 2478
+        },
+        "local": {
+          "gain": 0,
+          "hits": 29994,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -986,
+          "hits": 29008,
+          "uses": 6682,
+          "wins": 2848
+        },
+        "native": {
+          "gain": -2418,
+          "hits": 27576,
+          "uses": 8254,
+          "wins": 2918
+        },
+        "opposite": {
+          "gain": -22788,
+          "hits": 7206,
+          "uses": 37200,
+          "wins": 7206
+        },
+        "own": {
+          "gain": -1028,
+          "hits": 28966,
+          "uses": 6618,
+          "wins": 2795
+        },
+        "short": {
+          "gain": -2559,
+          "hits": 27435,
+          "uses": 7309,
+          "wins": 2375
+        },
+        "use_dual": {
+          "gain": -200,
+          "hits": 29794,
+          "uses": 1358,
+          "wins": 579
+        },
+        "use_early": {
+          "gain": 5,
+          "hits": 29999,
+          "uses": 889,
+          "wins": 447
+        },
+        "use_matched": {
+          "gain": -139,
+          "hits": 29855,
+          "uses": 1167,
+          "wins": 514
+        },
+        "use_native": {
+          "gain": -380,
+          "hits": 29614,
+          "uses": 1302,
+          "wins": 461
+        },
+        "use_opposite": {
+          "gain": -2230,
+          "hits": 27764,
+          "uses": 3668,
+          "wins": 719
+        },
+        "use_own": {
+          "gain": -145,
+          "hits": 29849,
+          "uses": 1133,
+          "wins": 494
+        },
+        "use_short": {
+          "gain": -376,
+          "hits": 29618,
+          "uses": 1038,
+          "wins": 331
+        }
+      }
+    },
+    "late/0/fixed/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61815,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.04043678636,
+            0.070645648126
+          ],
+          "mean": 0.056234162801,
+          "net": 2094,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.058369932983,
+            0.102685665332
+          ],
+          "mean": 0.081519819348,
+          "net": 3081,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.090513563987,
+            -0.049933350363
+          ],
+          "mean": -0.069902983971,
+          "net": -2620,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.016337237158,
+            0.003716818155
+          ],
+          "mean": -0.005797140984,
+          "net": -230,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.005282322338,
+            0.003388968704
+          ],
+          "mean": -0.000987030682,
+          "net": -31,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            0.007189376452,
+            0.018919330634
+          ],
+          "mean": 0.013280058041,
+          "net": 499,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.02752337965,
+            -0.002379877336
+          ],
+          "mean": -0.014899974457,
+          "net": -576,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.004496459674,
+            0.00420155315
+          ],
+          "mean": -0.000142497257,
+          "net": 12,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.033154027591,
+            -0.007295548751
+          ],
+          "mean": -0.020278106904,
+          "net": -766,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 987,
+          "hits": 19835,
+          "uses": 17339,
+          "wins": 9163
+        },
+        "early": {
+          "gain": 1021,
+          "hits": 19869,
+          "uses": 16515,
+          "wins": 8768
+        },
+        "local": {
+          "gain": 0,
+          "hits": 18848,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 995,
+          "hits": 19843,
+          "uses": 17337,
+          "wins": 9166
+        },
+        "native": {
+          "gain": 815,
+          "hits": 19663,
+          "uses": 17441,
+          "wins": 9128
+        },
+        "opposite": {
+          "gain": -496,
+          "hits": 18352,
+          "uses": 37200,
+          "wins": 18352
+        },
+        "own": {
+          "gain": 973,
+          "hits": 19821,
+          "uses": 17329,
+          "wins": 9151
+        },
+        "short": {
+          "gain": 5701,
+          "hits": 24549,
+          "uses": 13931,
+          "wins": 9816
+        },
+        "use_dual": {
+          "gain": 3081,
+          "hits": 21929,
+          "uses": 6691,
+          "wins": 4886
+        },
+        "use_early": {
+          "gain": 3311,
+          "hits": 22159,
+          "uses": 6541,
+          "wins": 4926
+        },
+        "use_matched": {
+          "gain": 3112,
+          "hits": 21960,
+          "uses": 6808,
+          "wins": 4960
+        },
+        "use_native": {
+          "gain": 2582,
+          "hits": 21430,
+          "uses": 6674,
+          "wins": 4628
+        },
+        "use_opposite": {
+          "gain": 3657,
+          "hits": 22505,
+          "uses": 18281,
+          "wins": 10969
+        },
+        "use_own": {
+          "gain": 3069,
+          "hits": 21917,
+          "uses": 6827,
+          "wins": 4948
+        },
+        "use_short": {
+          "gain": 3847,
+          "hits": 22695,
+          "uses": 7335,
+          "wins": 5591
+        }
+      }
+    },
+    "late/0/reversing/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61815,
+        "wrong": 0
+      },
+      "relative": false,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.025885462556,
+            0.101482420801
+          ],
+          "mean": 0.064080579199,
+          "net": 2482,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.020472737848,
+            -0.003754364931
+          ],
+          "mean": -0.012135288486,
+          "net": -482,
+          "passed": false
+        },
+        "short": {
+          "ci95": [
+            0.036385273026,
+            0.071851690593
+          ],
+          "mean": 0.054348420768,
+          "net": 2077,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.019783336662,
+            -0.005345480341
+          ],
+          "mean": -0.012455292822,
+          "net": -487,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.005043703118,
+            0.001531811259
+          ],
+          "mean": -0.001837018482,
+          "net": -71,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.004286653612,
+            -0.000445823621
+          ],
+          "mean": -0.002343139862,
+          "net": -95,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            0.033224034334,
+            0.059103047568
+          ],
+          "mean": 0.046899079918,
+          "net": 1748,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.012008642625,
+            -0.003330973457
+          ],
+          "mean": -0.0080306462,
+          "net": -303,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.01057856201,
+            0.005225095703
+          ],
+          "mean": -0.002452603145,
+          "net": -106,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -2964,
+          "hits": 27030,
+          "uses": 9204,
+          "wins": 3120
+        },
+        "early": {
+          "gain": -148,
+          "hits": 29846,
+          "uses": 5104,
+          "wins": 2478
+        },
+        "local": {
+          "gain": 0,
+          "hits": 29994,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -2993,
+          "hits": 27001,
+          "uses": 8805,
+          "wins": 2906
+        },
+        "native": {
+          "gain": -3576,
+          "hits": 26418,
+          "uses": 9594,
+          "wins": 3009
+        },
+        "opposite": {
+          "gain": -22788,
+          "hits": 7206,
+          "uses": 37200,
+          "wins": 7206
+        },
+        "own": {
+          "gain": -1262,
+          "hits": 28732,
+          "uses": 6770,
+          "wins": 2754
+        },
+        "short": {
+          "gain": -2559,
+          "hits": 27435,
+          "uses": 7309,
+          "wins": 2375
+        },
+        "use_dual": {
+          "gain": -482,
+          "hits": 29512,
+          "uses": 1510,
+          "wins": 514
+        },
+        "use_early": {
+          "gain": 5,
+          "hits": 29999,
+          "uses": 889,
+          "wins": 447
+        },
+        "use_matched": {
+          "gain": -411,
+          "hits": 29583,
+          "uses": 1341,
+          "wins": 465
+        },
+        "use_native": {
+          "gain": -387,
+          "hits": 29607,
+          "uses": 1349,
+          "wins": 481
+        },
+        "use_opposite": {
+          "gain": -2230,
+          "hits": 27764,
+          "uses": 3668,
+          "wins": 719
+        },
+        "use_own": {
+          "gain": -179,
+          "hits": 29815,
+          "uses": 1157,
+          "wins": 489
+        },
+        "use_short": {
+          "gain": -376,
+          "hits": 29618,
+          "uses": 1038,
+          "wins": 331
+        }
+      }
+    },
+    "late/0/reversing/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61815,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.037784179723,
+            0.061722857216
+          ],
+          "mean": 0.050066202929,
+          "net": 1863,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.048385730045,
+            0.081213794856
+          ],
+          "mean": 0.065497872868,
+          "net": 2472,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.108606724788,
+            -0.063314777964
+          ],
+          "mean": -0.085924930452,
+          "net": -3229,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.031161344537,
+            -0.011517456998
+          ],
+          "mean": -0.021819087464,
+          "net": -839,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.007053515661,
+            0.003003008158
+          ],
+          "mean": -0.002019983993,
+          "net": -62,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.006563512015,
+            0.003299132099
+          ],
+          "mean": -0.001895412583,
+          "net": -68,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.042066517222,
+            -0.018579547742
+          ],
+          "mean": -0.030921920937,
+          "net": -1185,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.017860798049,
+            -0.00563924043
+          ],
+          "mean": -0.012573010937,
+          "net": -470,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.048287820074,
+            -0.023572315133
+          ],
+          "mean": -0.036300053384,
+          "net": -1375,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 609,
+          "hits": 19457,
+          "uses": 17607,
+          "wins": 9108
+        },
+        "early": {
+          "gain": 1021,
+          "hits": 19869,
+          "uses": 16515,
+          "wins": 8768
+        },
+        "local": {
+          "gain": 0,
+          "hits": 18848,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 762,
+          "hits": 19610,
+          "uses": 17502,
+          "wins": 9132
+        },
+        "native": {
+          "gain": 849,
+          "hits": 19697,
+          "uses": 17391,
+          "wins": 9120
+        },
+        "opposite": {
+          "gain": -496,
+          "hits": 18352,
+          "uses": 37200,
+          "wins": 18352
+        },
+        "own": {
+          "gain": 899,
+          "hits": 19747,
+          "uses": 17229,
+          "wins": 9064
+        },
+        "short": {
+          "gain": 5701,
+          "hits": 24549,
+          "uses": 13931,
+          "wins": 9816
+        },
+        "use_dual": {
+          "gain": 2472,
+          "hits": 21320,
+          "uses": 6656,
+          "wins": 4564
+        },
+        "use_early": {
+          "gain": 3311,
+          "hits": 22159,
+          "uses": 6541,
+          "wins": 4926
+        },
+        "use_matched": {
+          "gain": 2534,
+          "hits": 21382,
+          "uses": 6654,
+          "wins": 4594
+        },
+        "use_native": {
+          "gain": 2540,
+          "hits": 21388,
+          "uses": 6492,
+          "wins": 4516
+        },
+        "use_opposite": {
+          "gain": 3657,
+          "hits": 22505,
+          "uses": 18281,
+          "wins": 10969
+        },
+        "use_own": {
+          "gain": 2942,
+          "hits": 21790,
+          "uses": 6730,
+          "wins": 4836
+        },
+        "use_short": {
+          "gain": 3847,
+          "hits": 22695,
+          "uses": 7335,
+          "wins": 5591
+        }
+      }
+    },
+    "late/1/fixed/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61814,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.061147107124,
+            0.125375406063
+          ],
+          "mean": 0.09136398158,
+          "net": 3544,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.015991893179,
+            -0.008399611793
+          ],
+          "mean": -0.011925940518,
+          "net": -459,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.069408293789,
+            0.095061041231
+          ],
+          "mean": 0.08211258826,
+          "net": 3126,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.016284284131,
+            -0.008486415435
+          ],
+          "mean": -0.012061837363,
+          "net": -453,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.009850588295,
+            -0.003333350875
+          ],
+          "mean": -0.006371457362,
+          "net": -227,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.001401122238,
+            0.002162291489
+          ],
+          "mean": 0.000442281544,
+          "net": 18,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.011908170085,
+            0.024060594231
+          ],
+          "mean": 0.017822137313,
+          "net": 668,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.010181141304,
+            -0.003487260824
+          ],
+          "mean": -0.006720085584,
+          "net": -239,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.004601328833,
+            0.001950373395
+          ],
+          "mean": -0.0012433615,
+          "net": -44,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -4003,
+          "hits": 28799,
+          "uses": 8311,
+          "wins": 2154
+        },
+        "early": {
+          "gain": -167,
+          "hits": 32635,
+          "uses": 4039,
+          "wins": 1936
+        },
+        "local": {
+          "gain": 0,
+          "hits": 32802,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -2155,
+          "hits": 30647,
+          "uses": 5897,
+          "wins": 1871
+        },
+        "native": {
+          "gain": -5206,
+          "hits": 27596,
+          "uses": 9344,
+          "wins": 2069
+        },
+        "opposite": {
+          "gain": -28404,
+          "hits": 4398,
+          "uses": 37200,
+          "wins": 4398
+        },
+        "own": {
+          "gain": -2520,
+          "hits": 30282,
+          "uses": 6234,
+          "wins": 1857
+        },
+        "short": {
+          "gain": -3585,
+          "hits": 29217,
+          "uses": 7343,
+          "wins": 1879
+        },
+        "use_dual": {
+          "gain": -459,
+          "hits": 32343,
+          "uses": 947,
+          "wins": 244
+        },
+        "use_early": {
+          "gain": -6,
+          "hits": 32796,
+          "uses": 502,
+          "wins": 248
+        },
+        "use_matched": {
+          "gain": -232,
+          "hits": 32570,
+          "uses": 682,
+          "wins": 225
+        },
+        "use_native": {
+          "gain": -477,
+          "hits": 32325,
+          "uses": 907,
+          "wins": 215
+        },
+        "use_opposite": {
+          "gain": -1127,
+          "hits": 31675,
+          "uses": 1461,
+          "wins": 167
+        },
+        "use_own": {
+          "gain": -220,
+          "hits": 32582,
+          "uses": 636,
+          "wins": 208
+        },
+        "use_short": {
+          "gain": -415,
+          "hits": 32387,
+          "uses": 851,
+          "wins": 218
+        }
+      }
+    },
+    "late/1/fixed/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61814,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.060049670933,
+            0.089342462951
+          ],
+          "mean": 0.075392470028,
+          "net": 2864,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.078675229016,
+            0.115688424888
+          ],
+          "mean": 0.097293853064,
+          "net": 3666,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.0941015702,
+            -0.063398476666
+          ],
+          "mean": -0.079095939647,
+          "net": -2974,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.039672975274,
+            -0.027063764052
+          ],
+          "mean": -0.032782214939,
+          "net": -1250,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.021969384004,
+            -0.010216263147
+          ],
+          "mean": -0.016088547724,
+          "net": -583,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            0.005140985818,
+            0.012249750246
+          ],
+          "mean": 0.008835292848,
+          "net": 329,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.063841435215,
+            -0.043550891805
+          ],
+          "mean": -0.054424677904,
+          "net": -2060,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.019609799391,
+            -0.007759846683
+          ],
+          "mean": -0.013862710493,
+          "net": -484,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.044063244115,
+            -0.029736363336
+          ],
+          "mean": -0.037050440269,
+          "net": -1403,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 802,
+          "hits": 19673,
+          "uses": 17480,
+          "wins": 9141
+        },
+        "early": {
+          "gain": 1084,
+          "hits": 19955,
+          "uses": 16886,
+          "wins": 8985
+        },
+        "local": {
+          "gain": 0,
+          "hits": 18871,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 966,
+          "hits": 19837,
+          "uses": 17292,
+          "wins": 9129
+        },
+        "native": {
+          "gain": 701,
+          "hits": 19572,
+          "uses": 17661,
+          "wins": 9181
+        },
+        "opposite": {
+          "gain": -542,
+          "hits": 18329,
+          "uses": 37200,
+          "wins": 18329
+        },
+        "own": {
+          "gain": 949,
+          "hits": 19820,
+          "uses": 17371,
+          "wins": 9160
+        },
+        "short": {
+          "gain": 6640,
+          "hits": 25511,
+          "uses": 13986,
+          "wins": 10313
+        },
+        "use_dual": {
+          "gain": 3666,
+          "hits": 22537,
+          "uses": 6856,
+          "wins": 5261
+        },
+        "use_early": {
+          "gain": 4916,
+          "hits": 23787,
+          "uses": 6970,
+          "wins": 5943
+        },
+        "use_matched": {
+          "gain": 4249,
+          "hits": 23120,
+          "uses": 6889,
+          "wins": 5569
+        },
+        "use_native": {
+          "gain": 3337,
+          "hits": 22208,
+          "uses": 6821,
+          "wins": 5079
+        },
+        "use_opposite": {
+          "gain": 5726,
+          "hits": 24597,
+          "uses": 18388,
+          "wins": 12057
+        },
+        "use_own": {
+          "gain": 4150,
+          "hits": 23021,
+          "uses": 6876,
+          "wins": 5513
+        },
+        "use_short": {
+          "gain": 5069,
+          "hits": 23940,
+          "uses": 8065,
+          "wins": 6567
+        }
+      }
+    },
+    "late/1/reversing/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61814,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.091924693194,
+            0.154403334648
+          ],
+          "mean": 0.122418859488,
+          "net": 4782,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.015036094834,
+            -0.009304916006
+          ],
+          "mean": -0.012058338597,
+          "net": -468,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.068083075347,
+            0.096342821246
+          ],
+          "mean": 0.081980190181,
+          "net": 3117,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.015204609427,
+            -0.009468471993
+          ],
+          "mean": -0.012194235442,
+          "net": -462,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.004640793486,
+            -0.000891379591
+          ],
+          "mean": -0.002768199742,
+          "net": -103,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.002299891636,
+            0.00269827007
+          ],
+          "mean": 0.00022080129,
+          "net": 14,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.012560878495,
+            0.023137017117
+          ],
+          "mean": 0.017689739234,
+          "net": 659,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.009464251878,
+            -0.004126890988
+          ],
+          "mean": -0.006659404053,
+          "net": -240,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.00483091905,
+            0.001694471332
+          ],
+          "mean": -0.00137575958,
+          "net": -53,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -5250,
+          "hits": 27552,
+          "uses": 9298,
+          "wins": 2024
+        },
+        "early": {
+          "gain": -167,
+          "hits": 32635,
+          "uses": 4039,
+          "wins": 1936
+        },
+        "local": {
+          "gain": 0,
+          "hits": 32802,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -3474,
+          "hits": 29328,
+          "uses": 7210,
+          "wins": 1868
+        },
+        "native": {
+          "gain": -7091,
+          "hits": 25711,
+          "uses": 11223,
+          "wins": 2066
+        },
+        "opposite": {
+          "gain": -28404,
+          "hits": 4398,
+          "uses": 37200,
+          "wins": 4398
+        },
+        "own": {
+          "gain": -2257,
+          "hits": 30545,
+          "uses": 6017,
+          "wins": 1880
+        },
+        "short": {
+          "gain": -3585,
+          "hits": 29217,
+          "uses": 7343,
+          "wins": 1879
+        },
+        "use_dual": {
+          "gain": -468,
+          "hits": 32334,
+          "uses": 874,
+          "wins": 203
+        },
+        "use_early": {
+          "gain": -6,
+          "hits": 32796,
+          "uses": 502,
+          "wins": 248
+        },
+        "use_matched": {
+          "gain": -365,
+          "hits": 32437,
+          "uses": 759,
+          "wins": 197
+        },
+        "use_native": {
+          "gain": -482,
+          "hits": 32320,
+          "uses": 854,
+          "wins": 186
+        },
+        "use_opposite": {
+          "gain": -1127,
+          "hits": 31675,
+          "uses": 1461,
+          "wins": 167
+        },
+        "use_own": {
+          "gain": -228,
+          "hits": 32574,
+          "uses": 680,
+          "wins": 226
+        },
+        "use_short": {
+          "gain": -415,
+          "hits": 32387,
+          "uses": 851,
+          "wins": 218
+        }
+      }
+    },
+    "late/1/reversing/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61814,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.060109205435,
+            0.083322118314
+          ],
+          "mean": 0.071821649703,
+          "net": 2721,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.07020218429,
+            0.104831821951
+          ],
+          "mean": 0.087417601252,
+          "net": 3284,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.105247224631,
+            -0.07153063023
+          ],
+          "mean": -0.088972191459,
+          "net": -3356,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.050220533256,
+            -0.035736285003
+          ],
+          "mean": -0.042658466751,
+          "net": -1632,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.01946693597,
+            -0.010361984592
+          ],
+          "mean": -0.014919275351,
+          "net": -559,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.009381008547,
+            0.000926903837
+          ],
+          "mean": -0.004045564591,
+          "net": -151,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.074579424798,
+            -0.05177277725
+          ],
+          "mean": -0.064300929716,
+          "net": -2442,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.029859877171,
+            -0.019017659538
+          ],
+          "mean": -0.024287144054,
+          "net": -899,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.054764629297,
+            -0.038350394046
+          ],
+          "mean": -0.046926692081,
+          "net": -1785,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 563,
+          "hits": 19434,
+          "uses": 17705,
+          "wins": 9134
+        },
+        "early": {
+          "gain": 1084,
+          "hits": 19955,
+          "uses": 16886,
+          "wins": 8985
+        },
+        "local": {
+          "gain": 0,
+          "hits": 18871,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 705,
+          "hits": 19576,
+          "uses": 17527,
+          "wins": 9116
+        },
+        "native": {
+          "gain": 398,
+          "hits": 19269,
+          "uses": 17948,
+          "wins": 9173
+        },
+        "opposite": {
+          "gain": -542,
+          "hits": 18329,
+          "uses": 37200,
+          "wins": 18329
+        },
+        "own": {
+          "gain": 1026,
+          "hits": 19897,
+          "uses": 17436,
+          "wins": 9231
+        },
+        "short": {
+          "gain": 6640,
+          "hits": 25511,
+          "uses": 13986,
+          "wins": 10313
+        },
+        "use_dual": {
+          "gain": 3284,
+          "hits": 22155,
+          "uses": 6756,
+          "wins": 5020
+        },
+        "use_early": {
+          "gain": 4916,
+          "hits": 23787,
+          "uses": 6970,
+          "wins": 5943
+        },
+        "use_matched": {
+          "gain": 3843,
+          "hits": 22714,
+          "uses": 6797,
+          "wins": 5320
+        },
+        "use_native": {
+          "gain": 3435,
+          "hits": 22306,
+          "uses": 6805,
+          "wins": 5120
+        },
+        "use_opposite": {
+          "gain": 5726,
+          "hits": 24597,
+          "uses": 18388,
+          "wins": 12057
+        },
+        "use_own": {
+          "gain": 4183,
+          "hits": 23054,
+          "uses": 7015,
+          "wins": 5599
+        },
+        "use_short": {
+          "gain": 5069,
+          "hits": 23940,
+          "uses": 8065,
+          "wins": 6567
+        }
+      }
+    },
+    "random/0/fixed/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61802,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            -0.020264617509,
+            0.062345187708
+          ],
+          "mean": 0.020312832621,
+          "net": 849,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.013978660551,
+            0.00579868906
+          ],
+          "mean": -0.003728778327,
+          "net": -155,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.038701374161,
+            0.078173151867
+          ],
+          "mean": 0.058860682392,
+          "net": 2229,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.015111519045,
+            0.005515999065
+          ],
+          "mean": -0.004474619888,
+          "net": -186,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.003103593094,
+            0.004334068344
+          ],
+          "mean": 0.000406417887,
+          "net": 13,
+          "passed": true
+        },
+        "use_native": {
+          "ci95": [
+            -0.000441340463,
+            0.0081087777
+          ],
+          "mean": 0.004026795971,
+          "net": 149,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.039256249132,
+            0.072953256747
+          ],
+          "mean": 0.056718731381,
+          "net": 2117,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.003903137077,
+            0.004068120616
+          ],
+          "mean": -0.000147562988,
+          "net": -7,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.004711203429,
+            0.015245863237
+          ],
+          "mean": 0.005719178893,
+          "net": 205,
+          "passed": true
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -1004,
+          "hits": 28890,
+          "uses": 7264,
+          "wins": 3130
+        },
+        "early": {
+          "gain": -47,
+          "hits": 29847,
+          "uses": 5217,
+          "wins": 2585
+        },
+        "local": {
+          "gain": 0,
+          "hits": 29894,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -886,
+          "hits": 29008,
+          "uses": 6518,
+          "wins": 2816
+        },
+        "native": {
+          "gain": -2318,
+          "hits": 27576,
+          "uses": 8088,
+          "wins": 2885
+        },
+        "opposite": {
+          "gain": -22588,
+          "hits": 7306,
+          "uses": 37200,
+          "wins": 7306
+        },
+        "own": {
+          "gain": -928,
+          "hits": 28966,
+          "uses": 6494,
+          "wins": 2783
+        },
+        "short": {
+          "gain": -2384,
+          "hits": 27510,
+          "uses": 7086,
+          "wins": 2351
+        },
+        "use_dual": {
+          "gain": -155,
+          "hits": 29739,
+          "uses": 1319,
+          "wins": 582
+        },
+        "use_early": {
+          "gain": 31,
+          "hits": 29925,
+          "uses": 875,
+          "wins": 453
+        },
+        "use_matched": {
+          "gain": -168,
+          "hits": 29726,
+          "uses": 1110,
+          "wins": 471
+        },
+        "use_native": {
+          "gain": -304,
+          "hits": 29590,
+          "uses": 1268,
+          "wins": 482
+        },
+        "use_opposite": {
+          "gain": -2272,
+          "hits": 27622,
+          "uses": 3734,
+          "wins": 731
+        },
+        "use_own": {
+          "gain": -148,
+          "hits": 29746,
+          "uses": 1108,
+          "wins": 480
+        },
+        "use_short": {
+          "gain": -360,
+          "hits": 29534,
+          "uses": 1020,
+          "wins": 330
+        }
+      }
+    },
+    "random/0/fixed/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61802,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.0517975939,
+            0.078732269217
+          ],
+          "mean": 0.065662844836,
+          "net": 2443,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.054656809927,
+            0.09483143663
+          ],
+          "mean": 0.075943422097,
+          "net": 2853,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.090803809505,
+            -0.047484247489
+          ],
+          "mean": -0.069586338055,
+          "net": -2640,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.01848439849,
+            0.003104020003
+          ],
+          "mean": -0.007295089161,
+          "net": -300,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.003792570929,
+            0.005246074508
+          ],
+          "mean": 0.000432087731,
+          "net": 18,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            0.005745845416,
+            0.018307926663
+          ],
+          "mean": 0.011823047256,
+          "net": 430,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.02520736628,
+            -0.001082319865
+          ],
+          "mean": -0.012923538683,
+          "net": -504,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.002972657034,
+            0.005871603616
+          ],
+          "mean": 0.001308398008,
+          "net": 53,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.039101781864,
+            -0.012716879347
+          ],
+          "mean": -0.026250718066,
+          "net": -1011,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 410,
+          "hits": 19835,
+          "uses": 17058,
+          "wins": 8734
+        },
+        "early": {
+          "gain": 445,
+          "hits": 19870,
+          "uses": 16351,
+          "wins": 8398
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19425,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 418,
+          "hits": 19843,
+          "uses": 17154,
+          "wins": 8786
+        },
+        "native": {
+          "gain": 238,
+          "hits": 19663,
+          "uses": 17238,
+          "wins": 8738
+        },
+        "opposite": {
+          "gain": -1650,
+          "hits": 17775,
+          "uses": 37200,
+          "wins": 17775
+        },
+        "own": {
+          "gain": 396,
+          "hits": 19821,
+          "uses": 17198,
+          "wins": 8797
+        },
+        "short": {
+          "gain": 5493,
+          "hits": 24918,
+          "uses": 13859,
+          "wins": 9676
+        },
+        "use_dual": {
+          "gain": 2853,
+          "hits": 22278,
+          "uses": 6515,
+          "wins": 4684
+        },
+        "use_early": {
+          "gain": 3153,
+          "hits": 22578,
+          "uses": 6405,
+          "wins": 4779
+        },
+        "use_matched": {
+          "gain": 2835,
+          "hits": 22260,
+          "uses": 6503,
+          "wins": 4669
+        },
+        "use_native": {
+          "gain": 2423,
+          "hits": 21848,
+          "uses": 6403,
+          "wins": 4413
+        },
+        "use_opposite": {
+          "gain": 3357,
+          "hits": 22782,
+          "uses": 17753,
+          "wins": 10555
+        },
+        "use_own": {
+          "gain": 2800,
+          "hits": 22225,
+          "uses": 6578,
+          "wins": 4689
+        },
+        "use_short": {
+          "gain": 3864,
+          "hits": 23289,
+          "uses": 7418,
+          "wins": 5641
+        }
+      }
+    },
+    "random/0/reversing/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61802,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.028849870699,
+            0.099721933446
+          ],
+          "mean": 0.064542058525,
+          "net": 2483,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.018210344297,
+            -0.001660668626
+          ],
+          "mean": -0.009655337293,
+          "net": -381,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.034427026812,
+            0.070695669856
+          ],
+          "mean": 0.052934123425,
+          "net": 2003,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.019241954811,
+            -0.001786286281
+          ],
+          "mean": -0.010401178854,
+          "net": -412,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.004126392473,
+            0.003038101599
+          ],
+          "mean": -0.000558139134,
+          "net": -25,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.001900594414,
+            0.003589725049
+          ],
+          "mean": 0.00091025122,
+          "net": 26,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.035574409085,
+            0.065082098356
+          ],
+          "mean": 0.050792172415,
+          "net": 1891,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.008272174893,
+            -0.001284455834
+          ],
+          "mean": -0.004988959798,
+          "net": -196,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.008670733145,
+            0.007475410995
+          ],
+          "mean": -0.000207380074,
+          "net": -21,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -2864,
+          "hits": 27030,
+          "uses": 9088,
+          "wins": 3112
+        },
+        "early": {
+          "gain": -47,
+          "hits": 29847,
+          "uses": 5217,
+          "wins": 2585
+        },
+        "local": {
+          "gain": 0,
+          "hits": 29894,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -2893,
+          "hits": 27001,
+          "uses": 8799,
+          "wins": 2953
+        },
+        "native": {
+          "gain": -3476,
+          "hits": 26418,
+          "uses": 9538,
+          "wins": 3031
+        },
+        "opposite": {
+          "gain": -22588,
+          "hits": 7306,
+          "uses": 37200,
+          "wins": 7306
+        },
+        "own": {
+          "gain": -1162,
+          "hits": 28732,
+          "uses": 6646,
+          "wins": 2742
+        },
+        "short": {
+          "gain": -2384,
+          "hits": 27510,
+          "uses": 7086,
+          "wins": 2351
+        },
+        "use_dual": {
+          "gain": -381,
+          "hits": 29513,
+          "uses": 1447,
+          "wins": 533
+        },
+        "use_early": {
+          "gain": 31,
+          "hits": 29925,
+          "uses": 875,
+          "wins": 453
+        },
+        "use_matched": {
+          "gain": -356,
+          "hits": 29538,
+          "uses": 1278,
+          "wins": 461
+        },
+        "use_native": {
+          "gain": -407,
+          "hits": 29487,
+          "uses": 1339,
+          "wins": 466
+        },
+        "use_opposite": {
+          "gain": -2272,
+          "hits": 27622,
+          "uses": 3734,
+          "wins": 731
+        },
+        "use_own": {
+          "gain": -185,
+          "hits": 29709,
+          "uses": 1115,
+          "wins": 465
+        },
+        "use_short": {
+          "gain": -360,
+          "hits": 29534,
+          "uses": 1020,
+          "wins": 330
+        }
+      }
+    },
+    "random/0/reversing/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61802,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.047217066928,
+            0.073202530782
+          ],
+          "mean": 0.060139843697,
+          "net": 2256,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.043161744982,
+            0.076753108772
+          ],
+          "mean": 0.06056643435,
+          "net": 2288,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.107756844841,
+            -0.061138677989
+          ],
+          "mean": -0.084963325802,
+          "net": -3205,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.032369128216,
+            -0.012662875443
+          ],
+          "mean": -0.022672076908,
+          "net": -865,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.009020366924,
+            0.002901820803
+          ],
+          "mean": -0.002791936785,
+          "net": -85,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.007954375262,
+            0.001384222696
+          ],
+          "mean": -0.003911637094,
+          "net": -136,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.040674910244,
+            -0.0160707192
+          ],
+          "mean": -0.02830052643,
+          "net": -1069,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.015476806568,
+            -0.004659895822
+          ],
+          "mean": -0.010508139125,
+          "net": -397,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.054928060266,
+            -0.027748612303
+          ],
+          "mean": -0.041627705814,
+          "net": -1576,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 32,
+          "hits": 19457,
+          "uses": 17398,
+          "wins": 8715
+        },
+        "early": {
+          "gain": 445,
+          "hits": 19870,
+          "uses": 16351,
+          "wins": 8398
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19425,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 185,
+          "hits": 19610,
+          "uses": 17439,
+          "wins": 8812
+        },
+        "native": {
+          "gain": 272,
+          "hits": 19697,
+          "uses": 17274,
+          "wins": 8773
+        },
+        "opposite": {
+          "gain": -1650,
+          "hits": 17775,
+          "uses": 37200,
+          "wins": 17775
+        },
+        "own": {
+          "gain": 322,
+          "hits": 19747,
+          "uses": 17064,
+          "wins": 8693
+        },
+        "short": {
+          "gain": 5493,
+          "hits": 24918,
+          "uses": 13859,
+          "wins": 9676
+        },
+        "use_dual": {
+          "gain": 2288,
+          "hits": 21713,
+          "uses": 6472,
+          "wins": 4380
+        },
+        "use_early": {
+          "gain": 3153,
+          "hits": 22578,
+          "uses": 6405,
+          "wins": 4779
+        },
+        "use_matched": {
+          "gain": 2373,
+          "hits": 21798,
+          "uses": 6485,
+          "wins": 4429
+        },
+        "use_native": {
+          "gain": 2424,
+          "hits": 21849,
+          "uses": 6414,
+          "wins": 4419
+        },
+        "use_opposite": {
+          "gain": 3357,
+          "hits": 22782,
+          "uses": 17753,
+          "wins": 10555
+        },
+        "use_own": {
+          "gain": 2685,
+          "hits": 22110,
+          "uses": 6497,
+          "wins": 4591
+        },
+        "use_short": {
+          "gain": 3864,
+          "hits": 23289,
+          "uses": 7418,
+          "wins": 5641
+        }
+      }
+    },
+    "random/1/fixed/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61798,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.065671264401,
+            0.125633061268
+          ],
+          "mean": 0.093912192723,
+          "net": 3606,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.014865285746,
+            -0.006435794413
+          ],
+          "mean": -0.010332190438,
+          "net": -400,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.067831210096,
+            0.093735948872
+          ],
+          "mean": 0.08039267627,
+          "net": 3036,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.014558827403,
+            -0.005704082541
+          ],
+          "mean": -0.009793835418,
+          "net": -377,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.00825073129,
+            -0.001208186718
+          ],
+          "mean": -0.004635474245,
+          "net": -174,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.001515067114,
+            0.005858455335
+          ],
+          "mean": 0.002245878542,
+          "net": 68,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.011624508529,
+            0.022546151803
+          ],
+          "mean": 0.016992552768,
+          "net": 633,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.007344971254,
+            0.000305611975
+          ],
+          "mean": -0.003546149125,
+          "net": -125,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.002631279781,
+            0.004606701196
+          ],
+          "mean": 0.001009169418,
+          "net": 33,
+          "passed": true
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -4006,
+          "hits": 28799,
+          "uses": 8210,
+          "wins": 2102
+        },
+        "early": {
+          "gain": -164,
+          "hits": 32641,
+          "uses": 3950,
+          "wins": 1893
+        },
+        "local": {
+          "gain": 0,
+          "hits": 32805,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -2158,
+          "hits": 30647,
+          "uses": 5748,
+          "wins": 1795
+        },
+        "native": {
+          "gain": -5209,
+          "hits": 27596,
+          "uses": 9153,
+          "wins": 1972
+        },
+        "opposite": {
+          "gain": -28410,
+          "hits": 4395,
+          "uses": 37200,
+          "wins": 4395
+        },
+        "own": {
+          "gain": -2523,
+          "hits": 30282,
+          "uses": 6127,
+          "wins": 1802
+        },
+        "short": {
+          "gain": -3436,
+          "hits": 29369,
+          "uses": 7108,
+          "wins": 1836
+        },
+        "use_dual": {
+          "gain": -400,
+          "hits": 32405,
+          "uses": 864,
+          "wins": 232
+        },
+        "use_early": {
+          "gain": -23,
+          "hits": 32782,
+          "uses": 529,
+          "wins": 253
+        },
+        "use_matched": {
+          "gain": -226,
+          "hits": 32579,
+          "uses": 610,
+          "wins": 192
+        },
+        "use_native": {
+          "gain": -468,
+          "hits": 32337,
+          "uses": 874,
+          "wins": 203
+        },
+        "use_opposite": {
+          "gain": -1033,
+          "hits": 31772,
+          "uses": 1371,
+          "wins": 169
+        },
+        "use_own": {
+          "gain": -275,
+          "hits": 32530,
+          "uses": 659,
+          "wins": 192
+        },
+        "use_short": {
+          "gain": -433,
+          "hits": 32372,
+          "uses": 823,
+          "wins": 195
+        }
+      }
+    },
+    "random/1/fixed/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61798,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.069438416935,
+            0.102413412428
+          ],
+          "mean": 0.086664104723,
+          "net": 3289,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.076207721489,
+            0.108670182986
+          ],
+          "mean": 0.09230521989,
+          "net": 3458,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.101465747716,
+            -0.071679668038
+          ],
+          "mean": -0.086787189239,
+          "net": -3273,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.041477036494,
+            -0.029798764142
+          ],
+          "mean": -0.03530423346,
+          "net": -1335,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.021866264022,
+            -0.009661745109
+          ],
+          "mean": -0.01559682188,
+          "net": -571,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            0.002202670877,
+            0.01160822044
+          ],
+          "mean": 0.006981148748,
+          "net": 263,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.060398557629,
+            -0.042223269262
+          ],
+          "mean": -0.051527880312,
+          "net": -1951,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.019712518172,
+            -0.005930360023
+          ],
+          "mean": -0.012890331584,
+          "net": -465,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.057073082392,
+            -0.036547624592
+          ],
+          "mean": -0.047303696261,
+          "net": -1791,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": 169,
+          "hits": 19673,
+          "uses": 17451,
+          "wins": 8810
+        },
+        "early": {
+          "gain": 457,
+          "hits": 19961,
+          "uses": 16669,
+          "wins": 8563
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19504,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 333,
+          "hits": 19837,
+          "uses": 17303,
+          "wins": 8818
+        },
+        "native": {
+          "gain": 68,
+          "hits": 19572,
+          "uses": 17484,
+          "wins": 8776
+        },
+        "opposite": {
+          "gain": -1808,
+          "hits": 17696,
+          "uses": 37200,
+          "wins": 17696
+        },
+        "own": {
+          "gain": 316,
+          "hits": 19820,
+          "uses": 17364,
+          "wins": 8840
+        },
+        "short": {
+          "gain": 6731,
+          "hits": 26235,
+          "uses": 13759,
+          "wins": 10245
+        },
+        "use_dual": {
+          "gain": 3458,
+          "hits": 22962,
+          "uses": 6634,
+          "wins": 5046
+        },
+        "use_early": {
+          "gain": 4793,
+          "hits": 24297,
+          "uses": 6641,
+          "wins": 5717
+        },
+        "use_matched": {
+          "gain": 4029,
+          "hits": 23533,
+          "uses": 6607,
+          "wins": 5318
+        },
+        "use_native": {
+          "gain": 3195,
+          "hits": 22699,
+          "uses": 6369,
+          "wins": 4782
+        },
+        "use_opposite": {
+          "gain": 5409,
+          "hits": 24913,
+          "uses": 17389,
+          "wins": 11399
+        },
+        "use_own": {
+          "gain": 3923,
+          "hits": 23427,
+          "uses": 6555,
+          "wins": 5239
+        },
+        "use_short": {
+          "gain": 5249,
+          "hits": 24753,
+          "uses": 7983,
+          "wins": 6616
+        }
+      }
+    },
+    "random/1/reversing/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61798,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.093854191886,
+            0.151432894418
+          ],
+          "mean": 0.121988695079,
+          "net": 4731,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.016681271321,
+            -0.010369887766
+          ],
+          "mean": -0.013442964069,
+          "net": -522,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.064621131688,
+            0.090903978176
+          ],
+          "mean": 0.07728190264,
+          "net": 2914,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.016228412612,
+            -0.00966943938
+          ],
+          "mean": -0.012904609048,
+          "net": -499,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.00718007148,
+            -0.002951130196
+          ],
+          "mean": -0.005124180403,
+          "net": -194,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.003132064931,
+            0.002484042647
+          ],
+          "mean": -0.000153303543,
+          "net": -11,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            0.009065864485,
+            0.018620039194
+          ],
+          "mean": 0.013881779138,
+          "net": 511,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.010082505932,
+            -0.004286074897
+          ],
+          "mean": -0.007170923492,
+          "net": -273,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.004683910473,
+            0.000672767728
+          ],
+          "mean": -0.002101604212,
+          "net": -89,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -5253,
+          "hits": 27552,
+          "uses": 9203,
+          "wins": 1975
+        },
+        "early": {
+          "gain": -164,
+          "hits": 32641,
+          "uses": 3950,
+          "wins": 1893
+        },
+        "local": {
+          "gain": 0,
+          "hits": 32805,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -3477,
+          "hits": 29328,
+          "uses": 7075,
+          "wins": 1799
+        },
+        "native": {
+          "gain": -7094,
+          "hits": 25711,
+          "uses": 11066,
+          "wins": 1986
+        },
+        "opposite": {
+          "gain": -28410,
+          "hits": 4395,
+          "uses": 37200,
+          "wins": 4395
+        },
+        "own": {
+          "gain": -2260,
+          "hits": 30545,
+          "uses": 5910,
+          "wins": 1825
+        },
+        "short": {
+          "gain": -3436,
+          "hits": 29369,
+          "uses": 7108,
+          "wins": 1836
+        },
+        "use_dual": {
+          "gain": -522,
+          "hits": 32283,
+          "uses": 912,
+          "wins": 195
+        },
+        "use_early": {
+          "gain": -23,
+          "hits": 32782,
+          "uses": 529,
+          "wins": 253
+        },
+        "use_matched": {
+          "gain": -328,
+          "hits": 32477,
+          "uses": 760,
+          "wins": 216
+        },
+        "use_native": {
+          "gain": -511,
+          "hits": 32294,
+          "uses": 839,
+          "wins": 164
+        },
+        "use_opposite": {
+          "gain": -1033,
+          "hits": 31772,
+          "uses": 1371,
+          "wins": 169
+        },
+        "use_own": {
+          "gain": -249,
+          "hits": 32556,
+          "uses": 647,
+          "wins": 199
+        },
+        "use_short": {
+          "gain": -433,
+          "hits": 32372,
+          "uses": 823,
+          "wins": 195
+        }
+      }
+    },
+    "random/1/reversing/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61798,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.071300496165,
+            0.098344352216
+          ],
+          "mean": 0.085160288154,
+          "net": 3223,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            0.070468500025,
+            0.099050089494
+          ],
+          "mean": 0.084495971833,
+          "net": 3153,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            -0.110800994717,
+            -0.077663812038
+          ],
+          "mean": -0.094596437296,
+          "net": -3578,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.050709536205,
+            -0.035891727799
+          ],
+          "mean": -0.043113481517,
+          "net": -1640,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.018190289173,
+            -0.006929322144
+          ],
+          "mean": -0.012559556347,
+          "net": -483,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.004102953853,
+            0.008085832331
+          ],
+          "mean": 0.001819219201,
+          "net": 45,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.069776511571,
+            -0.048040669049
+          ],
+          "mean": -0.059337128369,
+          "net": -2256,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.029419027285,
+            -0.016272048003
+          ],
+          "mean": -0.02277984784,
+          "net": -850,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.065978329661,
+            -0.043119384413
+          ],
+          "mean": -0.055112944317,
+          "net": -2096,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -70,
+          "hits": 19434,
+          "uses": 17678,
+          "wins": 8804
+        },
+        "early": {
+          "gain": 457,
+          "hits": 19961,
+          "uses": 16669,
+          "wins": 8563
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19504,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": 72,
+          "hits": 19576,
+          "uses": 17440,
+          "wins": 8756
+        },
+        "native": {
+          "gain": -235,
+          "hits": 19269,
+          "uses": 17549,
+          "wins": 8657
+        },
+        "opposite": {
+          "gain": -1808,
+          "hits": 17696,
+          "uses": 37200,
+          "wins": 17696
+        },
+        "own": {
+          "gain": 393,
+          "hits": 19897,
+          "uses": 17175,
+          "wins": 8784
+        },
+        "short": {
+          "gain": 6731,
+          "hits": 26235,
+          "uses": 13759,
+          "wins": 10245
+        },
+        "use_dual": {
+          "gain": 3153,
+          "hits": 22657,
+          "uses": 6463,
+          "wins": 4808
+        },
+        "use_early": {
+          "gain": 4793,
+          "hits": 24297,
+          "uses": 6641,
+          "wins": 5717
+        },
+        "use_matched": {
+          "gain": 3636,
+          "hits": 23140,
+          "uses": 6508,
+          "wins": 5072
+        },
+        "use_native": {
+          "gain": 3108,
+          "hits": 22612,
+          "uses": 6298,
+          "wins": 4703
+        },
+        "use_opposite": {
+          "gain": 5409,
+          "hits": 24913,
+          "uses": 17389,
+          "wins": 11399
+        },
+        "use_own": {
+          "gain": 4003,
+          "hits": 23507,
+          "uses": 6553,
+          "wins": 5278
+        },
+        "use_short": {
+          "gain": 5249,
+          "hits": 24753,
+          "uses": 7983,
+          "wins": 6616
+        }
+      }
+    },
+    "stale/0/fixed/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61815,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            -0.019331447133,
+            0.067798650376
+          ],
+          "mean": 0.023650028855,
+          "net": 985,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.012435822672,
+            0.006726875618
+          ],
+          "mean": -0.002679623463,
+          "net": -123,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.044623383387,
+            0.080610445937
+          ],
+          "mean": 0.06298425473,
+          "net": 2395,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.011712995691,
+            0.007588548397
+          ],
+          "mean": -0.001962946308,
+          "net": -94,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.001805723968,
+            0.005015952702
+          ],
+          "mean": 0.001126492942,
+          "net": 32,
+          "passed": true
+        },
+        "use_native": {
+          "ci95": [
+            0.001882520269,
+            0.007971432553
+          ],
+          "mean": 0.004885962933,
+          "net": 181,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.040774922757,
+            0.071191624712
+          ],
+          "mean": 0.056631501175,
+          "net": 2118,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.001976493296,
+            0.004788726667
+          ],
+          "mean": 0.000953862627,
+          "net": 27,
+          "passed": true
+        },
+        "use_short": {
+          "ci95": [
+            -0.002225855429,
+            0.016027077598
+          ],
+          "mean": 0.007403521335,
+          "net": 270,
+          "passed": true
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -1108,
+          "hits": 28890,
+          "uses": 7258,
+          "wins": 3075
+        },
+        "early": {
+          "gain": -151,
+          "hits": 29847,
+          "uses": 5121,
+          "wins": 2485
+        },
+        "local": {
+          "gain": 0,
+          "hits": 29998,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -990,
+          "hits": 29008,
+          "uses": 6684,
+          "wins": 2847
+        },
+        "native": {
+          "gain": -2422,
+          "hits": 27576,
+          "uses": 8254,
+          "wins": 2916
+        },
+        "opposite": {
+          "gain": -22796,
+          "hits": 7202,
+          "uses": 37200,
+          "wins": 7202
+        },
+        "own": {
+          "gain": -1032,
+          "hits": 28966,
+          "uses": 6608,
+          "wins": 2788
+        },
+        "short": {
+          "gain": -2518,
+          "hits": 27480,
+          "uses": 7254,
+          "wins": 2368
+        },
+        "use_dual": {
+          "gain": -123,
+          "hits": 29875,
+          "uses": 1313,
+          "wins": 595
+        },
+        "use_early": {
+          "gain": -29,
+          "hits": 29969,
+          "uses": 879,
+          "wins": 425
+        },
+        "use_matched": {
+          "gain": -155,
+          "hits": 29843,
+          "uses": 1175,
+          "wins": 510
+        },
+        "use_native": {
+          "gain": -304,
+          "hits": 29694,
+          "uses": 1280,
+          "wins": 488
+        },
+        "use_opposite": {
+          "gain": -2241,
+          "hits": 27757,
+          "uses": 3643,
+          "wins": 701
+        },
+        "use_own": {
+          "gain": -150,
+          "hits": 29848,
+          "uses": 1108,
+          "wins": 479
+        },
+        "use_short": {
+          "gain": -393,
+          "hits": 29605,
+          "uses": 1107,
+          "wins": 357
+        }
+      }
+    },
+    "stale/0/fixed/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 62025,
+        "wrong": 7240
+      },
+      "relative": false,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            -0.002517972789,
+            0.007856957853
+          ],
+          "mean": 0.002450063786,
+          "net": 78,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.001309732875,
+            0.00275223982
+          ],
+          "mean": 0.000856703017,
+          "net": 48,
+          "passed": false
+        },
+        "short": {
+          "ci95": [
+            -0.001596410933,
+            0.008003419566
+          ],
+          "mean": 0.003221667568,
+          "net": 127,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.00163072112,
+            0.001870451288
+          ],
+          "mean": 0.000209408708,
+          "net": 16,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.002662825804,
+            0.001752698814
+          ],
+          "mean": -0.000286455361,
+          "net": 1,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.001455066362,
+            0.003195140771
+          ],
+          "mean": 0.000862865552,
+          "net": 40,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -2.3965129e-05,
+            0.007041295304
+          ],
+          "mean": 0.003610721477,
+          "net": 158,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.002254740146,
+            0.002783857432
+          ],
+          "mean": 0.000488248583,
+          "net": 31,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.002581690619,
+            0.002566749381
+          ],
+          "mean": 3.1802784e-05,
+          "net": 17,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -30,
+          "hits": 19835,
+          "uses": 7324,
+          "wins": 3647
+        },
+        "early": {
+          "gain": 5,
+          "hits": 19870,
+          "uses": 5213,
+          "wins": 2609
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19865,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -22,
+          "hits": 19843,
+          "uses": 6746,
+          "wins": 3362
+        },
+        "native": {
+          "gain": -202,
+          "hits": 19663,
+          "uses": 8324,
+          "wins": 4061
+        },
+        "opposite": {
+          "gain": -2530,
+          "hits": 17335,
+          "uses": 37200,
+          "wins": 17335
+        },
+        "own": {
+          "gain": -44,
+          "hits": 19821,
+          "uses": 6684,
+          "wins": 3320
+        },
+        "short": {
+          "gain": -79,
+          "hits": 19786,
+          "uses": 7451,
+          "wins": 3686
+        },
+        "use_dual": {
+          "gain": 48,
+          "hits": 19913,
+          "uses": 1336,
+          "wins": 692
+        },
+        "use_early": {
+          "gain": 32,
+          "hits": 19897,
+          "uses": 936,
+          "wins": 484
+        },
+        "use_matched": {
+          "gain": 47,
+          "hits": 19912,
+          "uses": 1231,
+          "wins": 639
+        },
+        "use_native": {
+          "gain": 8,
+          "hits": 19873,
+          "uses": 1348,
+          "wins": 678
+        },
+        "use_opposite": {
+          "gain": -110,
+          "hits": 19755,
+          "uses": 3980,
+          "wins": 1935
+        },
+        "use_own": {
+          "gain": 17,
+          "hits": 19882,
+          "uses": 1175,
+          "wins": 596
+        },
+        "use_short": {
+          "gain": 31,
+          "hits": 19896,
+          "uses": 1175,
+          "wins": 603
+        }
+      }
+    },
+    "stale/0/reversing/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61815,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.028307739461,
+            0.103093596247
+          ],
+          "mean": 0.06621468459,
+          "net": 2568,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.018191959487,
+            -0.002291270059
+          ],
+          "mean": -0.010270752597,
+          "net": -400,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.038329465692,
+            0.072041406137
+          ],
+          "mean": 0.055393125596,
+          "net": 2118,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.01780477837,
+            -0.001152470865
+          ],
+          "mean": -0.009554075443,
+          "net": -371,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.002357518913,
+            0.003891635933
+          ],
+          "mean": 0.00070518996,
+          "net": 27,
+          "passed": true
+        },
+        "use_native": {
+          "ci95": [
+            -0.002875593477,
+            0.002340035978
+          ],
+          "mean": -0.000165280221,
+          "net": -6,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            0.035166046268,
+            0.062189496675
+          ],
+          "mean": 0.049040372041,
+          "net": 1841,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.009809365885,
+            -0.001380759406
+          ],
+          "mean": -0.005816667542,
+          "net": -217,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.00790170861,
+            0.006721068044
+          ],
+          "mean": -0.000187607799,
+          "net": -7,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -2968,
+          "hits": 27030,
+          "uses": 9210,
+          "wins": 3121
+        },
+        "early": {
+          "gain": -151,
+          "hits": 29847,
+          "uses": 5121,
+          "wins": 2485
+        },
+        "local": {
+          "gain": 0,
+          "hits": 29998,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -2997,
+          "hits": 27001,
+          "uses": 8799,
+          "wins": 2901
+        },
+        "native": {
+          "gain": -3580,
+          "hits": 26418,
+          "uses": 9592,
+          "wins": 3006
+        },
+        "opposite": {
+          "gain": -22796,
+          "hits": 7202,
+          "uses": 37200,
+          "wins": 7202
+        },
+        "own": {
+          "gain": -1266,
+          "hits": 28732,
+          "uses": 6752,
+          "wins": 2743
+        },
+        "short": {
+          "gain": -2518,
+          "hits": 27480,
+          "uses": 7254,
+          "wins": 2368
+        },
+        "use_dual": {
+          "gain": -400,
+          "hits": 29598,
+          "uses": 1466,
+          "wins": 533
+        },
+        "use_early": {
+          "gain": -29,
+          "hits": 29969,
+          "uses": 879,
+          "wins": 425
+        },
+        "use_matched": {
+          "gain": -427,
+          "hits": 29571,
+          "uses": 1309,
+          "wins": 441
+        },
+        "use_native": {
+          "gain": -394,
+          "hits": 29604,
+          "uses": 1284,
+          "wins": 445
+        },
+        "use_opposite": {
+          "gain": -2241,
+          "hits": 27757,
+          "uses": 3643,
+          "wins": 701
+        },
+        "use_own": {
+          "gain": -183,
+          "hits": 29815,
+          "uses": 1089,
+          "wins": 453
+        },
+        "use_short": {
+          "gain": -393,
+          "hits": 29605,
+          "uses": 1107,
+          "wins": 357
+        }
+      }
+    },
+    "stale/0/reversing/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 62025,
+        "wrong": 7240
+      },
+      "relative": false,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.00495223657,
+            0.016244560645
+          ],
+          "mean": 0.010804148497,
+          "net": 403,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.003147605262,
+            0.001778987057
+          ],
+          "mean": -0.00064319888,
+          "net": -5,
+          "passed": false
+        },
+        "short": {
+          "ci95": [
+            -0.003224825553,
+            0.00609439936
+          ],
+          "mean": 0.001721765671,
+          "net": 74,
+          "passed": false
+        },
+        "use_early": {
+          "ci95": [
+            -0.003349705395,
+            0.000802360396
+          ],
+          "mean": -0.001290493188,
+          "net": -37,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.002273226842,
+            0.002074062834
+          ],
+          "mean": -1.6483515e-05,
+          "net": 18,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.004826687324,
+            0.000894992447
+          ],
+          "mean": -0.001899592492,
+          "net": -53,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.001411248619,
+            0.005410264324
+          ],
+          "mean": 0.00211081958,
+          "net": 105,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.002709364248,
+            0.001305736263
+          ],
+          "mean": -0.000694136529,
+          "net": -13,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.004319856862,
+            0.001590734963
+          ],
+          "mean": -0.001468099113,
+          "net": -36,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -408,
+          "hits": 19457,
+          "uses": 9280,
+          "wins": 4436
+        },
+        "early": {
+          "gain": 5,
+          "hits": 19870,
+          "uses": 5213,
+          "wins": 2609
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19865,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -255,
+          "hits": 19610,
+          "uses": 8865,
+          "wins": 4305
+        },
+        "native": {
+          "gain": -168,
+          "hits": 19697,
+          "uses": 9622,
+          "wins": 4727
+        },
+        "opposite": {
+          "gain": -2530,
+          "hits": 17335,
+          "uses": 37200,
+          "wins": 17335
+        },
+        "own": {
+          "gain": -118,
+          "hits": 19747,
+          "uses": 6830,
+          "wins": 3356
+        },
+        "short": {
+          "gain": -79,
+          "hits": 19786,
+          "uses": 7451,
+          "wins": 3686
+        },
+        "use_dual": {
+          "gain": -5,
+          "hits": 19860,
+          "uses": 1547,
+          "wins": 771
+        },
+        "use_early": {
+          "gain": 32,
+          "hits": 19897,
+          "uses": 936,
+          "wins": 484
+        },
+        "use_matched": {
+          "gain": -23,
+          "hits": 19842,
+          "uses": 1373,
+          "wins": 675
+        },
+        "use_native": {
+          "gain": 48,
+          "hits": 19913,
+          "uses": 1362,
+          "wins": 705
+        },
+        "use_opposite": {
+          "gain": -110,
+          "hits": 19755,
+          "uses": 3980,
+          "wins": 1935
+        },
+        "use_own": {
+          "gain": 8,
+          "hits": 19873,
+          "uses": 1150,
+          "wins": 579
+        },
+        "use_short": {
+          "gain": 31,
+          "hits": 19896,
+          "uses": 1175,
+          "wins": 603
+        }
+      }
+    },
+    "stale/1/fixed/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61814,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.062476702663,
+            0.125409627836
+          ],
+          "mean": 0.092122904677,
+          "net": 3568,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.015672691013,
+            -0.006933858797
+          ],
+          "mean": -0.01106650704,
+          "net": -428,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.066213905312,
+            0.094499771627
+          ],
+          "mean": 0.080106514791,
+          "net": 3053,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.015811280758,
+            -0.007608795934
+          ],
+          "mean": -0.011476944518,
+          "net": -430,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.008955031005,
+            -0.002402266713
+          ],
+          "mean": -0.005647996624,
+          "net": -206,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.000989426669,
+            0.005622011631
+          ],
+          "mean": 0.00239450485,
+          "net": 88,
+          "passed": true
+        },
+        "use_opposite": {
+          "ci95": [
+            0.012612851026,
+            0.024609513742
+          ],
+          "mean": 0.0184064452,
+          "net": 680,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.008885690609,
+            -0.001811573409
+          ],
+          "mean": -0.005349330778,
+          "net": -193,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.004222448284,
+            0.004715992536
+          ],
+          "mean": 0.000335586128,
+          "net": 0,
+          "passed": true
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -3996,
+          "hits": 28799,
+          "uses": 8276,
+          "wins": 2140
+        },
+        "early": {
+          "gain": -154,
+          "hits": 32641,
+          "uses": 4048,
+          "wins": 1947
+        },
+        "local": {
+          "gain": 0,
+          "hits": 32795,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -2148,
+          "hits": 30647,
+          "uses": 5860,
+          "wins": 1856
+        },
+        "native": {
+          "gain": -5199,
+          "hits": 27596,
+          "uses": 9325,
+          "wins": 2063
+        },
+        "opposite": {
+          "gain": -28390,
+          "hits": 4405,
+          "uses": 37200,
+          "wins": 4405
+        },
+        "own": {
+          "gain": -2513,
+          "hits": 30282,
+          "uses": 6207,
+          "wins": 1847
+        },
+        "short": {
+          "gain": -3481,
+          "hits": 29314,
+          "uses": 7251,
+          "wins": 1885
+        },
+        "use_dual": {
+          "gain": -428,
+          "hits": 32367,
+          "uses": 924,
+          "wins": 248
+        },
+        "use_early": {
+          "gain": 2,
+          "hits": 32797,
+          "uses": 524,
+          "wins": 263
+        },
+        "use_matched": {
+          "gain": -222,
+          "hits": 32573,
+          "uses": 620,
+          "wins": 199
+        },
+        "use_native": {
+          "gain": -516,
+          "hits": 32279,
+          "uses": 920,
+          "wins": 202
+        },
+        "use_opposite": {
+          "gain": -1108,
+          "hits": 31687,
+          "uses": 1492,
+          "wins": 192
+        },
+        "use_own": {
+          "gain": -235,
+          "hits": 32560,
+          "uses": 621,
+          "wins": 193
+        },
+        "use_short": {
+          "gain": -428,
+          "hits": 32367,
+          "uses": 846,
+          "wins": 209
+        }
+      }
+    },
+    "stale/1/fixed/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 62005,
+        "wrong": 7320
+      },
+      "relative": false,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.000540954353,
+            0.010539814312
+          ],
+          "mean": 0.005400890075,
+          "net": 205,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.003207565158,
+            -0.000714374033
+          ],
+          "mean": -0.001972557116,
+          "net": -74,
+          "passed": false
+        },
+        "short": {
+          "ci95": [
+            0.002471412926,
+            0.012887660454
+          ],
+          "mean": 0.007954614084,
+          "net": 290,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.00271237537,
+            0.001429616986
+          ],
+          "mean": -0.000869082395,
+          "net": -44,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.00305065776,
+            0.000436891202
+          ],
+          "mean": -0.00123560802,
+          "net": -43,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.003090324555,
+            0.001031805242
+          ],
+          "mean": -0.001084862499,
+          "net": -32,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.001537342996,
+            0.002236030901
+          ],
+          "mean": 0.000320071404,
+          "net": 8,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.002496493874,
+            0.000697473845
+          ],
+          "mean": -0.000876989107,
+          "net": -32,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.001246674168,
+            0.002760014741
+          ],
+          "mean": 0.000682317192,
+          "net": 20,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -279,
+          "hits": 19673,
+          "uses": 8351,
+          "wins": 4036
+        },
+        "early": {
+          "gain": 9,
+          "hits": 19961,
+          "uses": 4097,
+          "wins": 2053
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19952,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -115,
+          "hits": 19837,
+          "uses": 5923,
+          "wins": 2904
+        },
+        "native": {
+          "gain": -380,
+          "hits": 19572,
+          "uses": 9348,
+          "wins": 4484
+        },
+        "opposite": {
+          "gain": -2704,
+          "hits": 17248,
+          "uses": 37200,
+          "wins": 17248
+        },
+        "own": {
+          "gain": -132,
+          "hits": 19820,
+          "uses": 6280,
+          "wins": 3074
+        },
+        "short": {
+          "gain": -364,
+          "hits": 19588,
+          "uses": 7444,
+          "wins": 3540
+        },
+        "use_dual": {
+          "gain": -74,
+          "hits": 19878,
+          "uses": 1000,
+          "wins": 463
+        },
+        "use_early": {
+          "gain": -30,
+          "hits": 19922,
+          "uses": 556,
+          "wins": 263
+        },
+        "use_matched": {
+          "gain": -31,
+          "hits": 19921,
+          "uses": 649,
+          "wins": 309
+        },
+        "use_native": {
+          "gain": -42,
+          "hits": 19910,
+          "uses": 976,
+          "wins": 467
+        },
+        "use_opposite": {
+          "gain": -82,
+          "hits": 19870,
+          "uses": 1784,
+          "wins": 851
+        },
+        "use_own": {
+          "gain": -42,
+          "hits": 19910,
+          "uses": 646,
+          "wins": 302
+        },
+        "use_short": {
+          "gain": -94,
+          "hits": 19858,
+          "uses": 872,
+          "wins": 389
+        }
+      }
+    },
+    "stale/1/reversing/fixed": {
+      "cost": {
+        "queries": 20400,
+        "votes": 61814,
+        "wrong": 0
+      },
+      "relative": true,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.092174866659,
+            0.152810853695
+          ],
+          "mean": 0.1218021651,
+          "net": 4755,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.015902275818,
+            -0.009141999072
+          ],
+          "mean": -0.012574522604,
+          "net": -488,
+          "passed": true
+        },
+        "short": {
+          "ci95": [
+            0.06375445926,
+            0.093807316964
+          ],
+          "mean": 0.078598499227,
+          "net": 2993,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.015780661551,
+            -0.010376081752
+          ],
+          "mean": -0.012984960082,
+          "net": -490,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.006667172771,
+            -0.002373793545
+          ],
+          "mean": -0.004541553023,
+          "net": -165,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.003552360095,
+            0.002944080983
+          ],
+          "mean": -0.000282958069,
+          "net": -9,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            0.011669656114,
+            0.022329529833
+          ],
+          "mean": 0.016898429637,
+          "net": 620,
+          "passed": true
+        },
+        "use_own": {
+          "ci95": [
+            -0.009057018627,
+            -0.003997073862
+          ],
+          "mean": -0.006557243717,
+          "net": -243,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.005067837605,
+            0.002931651389
+          ],
+          "mean": -0.001172429436,
+          "net": -60,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -5243,
+          "hits": 27552,
+          "uses": 9277,
+          "wins": 2017
+        },
+        "early": {
+          "gain": -154,
+          "hits": 32641,
+          "uses": 4048,
+          "wins": 1947
+        },
+        "local": {
+          "gain": 0,
+          "hits": 32795,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -3467,
+          "hits": 29328,
+          "uses": 7173,
+          "wins": 1853
+        },
+        "native": {
+          "gain": -7084,
+          "hits": 25711,
+          "uses": 11208,
+          "wins": 2062
+        },
+        "opposite": {
+          "gain": -28390,
+          "hits": 4405,
+          "uses": 37200,
+          "wins": 4405
+        },
+        "own": {
+          "gain": -2250,
+          "hits": 30545,
+          "uses": 6002,
+          "wins": 1876
+        },
+        "short": {
+          "gain": -3481,
+          "hits": 29314,
+          "uses": 7251,
+          "wins": 1885
+        },
+        "use_dual": {
+          "gain": -488,
+          "hits": 32307,
+          "uses": 870,
+          "wins": 191
+        },
+        "use_early": {
+          "gain": 2,
+          "hits": 32797,
+          "uses": 524,
+          "wins": 263
+        },
+        "use_matched": {
+          "gain": -323,
+          "hits": 32472,
+          "uses": 735,
+          "wins": 206
+        },
+        "use_native": {
+          "gain": -479,
+          "hits": 32316,
+          "uses": 823,
+          "wins": 172
+        },
+        "use_opposite": {
+          "gain": -1108,
+          "hits": 31687,
+          "uses": 1492,
+          "wins": 192
+        },
+        "use_own": {
+          "gain": -245,
+          "hits": 32550,
+          "uses": 671,
+          "wins": 213
+        },
+        "use_short": {
+          "gain": -428,
+          "hits": 32367,
+          "uses": 846,
+          "wins": 209
+        }
+      }
+    },
+    "stale/1/reversing/reversing": {
+      "cost": {
+        "queries": 20400,
+        "votes": 62005,
+        "wrong": 7320
+      },
+      "relative": false,
+      "specific": false,
+      "tests": {
+        "dual": {
+          "ci95": [
+            0.0068518851,
+            0.019658198286
+          ],
+          "mean": 0.013198913586,
+          "net": 497,
+          "passed": true
+        },
+        "local": {
+          "ci95": [
+            -0.001749371145,
+            0.000682152023
+          ],
+          "mean": -0.000479965092,
+          "net": -21,
+          "passed": false
+        },
+        "short": {
+          "ci95": [
+            0.003357216732,
+            0.014902072902
+          ],
+          "mean": 0.009447206108,
+          "net": 343,
+          "passed": true
+        },
+        "use_early": {
+          "ci95": [
+            -0.001791581902,
+            0.003102431595
+          ],
+          "mean": 0.000623509629,
+          "net": 9,
+          "passed": false
+        },
+        "use_matched": {
+          "ci95": [
+            -0.001683593451,
+            0.001582292874
+          ],
+          "mean": 2.351325e-06,
+          "net": -2,
+          "passed": false
+        },
+        "use_native": {
+          "ci95": [
+            -0.000775149211,
+            0.002703084547
+          ],
+          "mean": 0.000928087494,
+          "net": 30,
+          "passed": false
+        },
+        "use_opposite": {
+          "ci95": [
+            -0.000131121108,
+            0.003696950807
+          ],
+          "mean": 0.001812663428,
+          "net": 61,
+          "passed": false
+        },
+        "use_own": {
+          "ci95": [
+            -0.001349332023,
+            0.002963535044
+          ],
+          "mean": 0.000853899505,
+          "net": 30,
+          "passed": false
+        },
+        "use_short": {
+          "ci95": [
+            -0.000414948331,
+            0.004797232789
+          ],
+          "mean": 0.002174909215,
+          "net": 73,
+          "passed": false
+        }
+      },
+      "total": {
+        "dual": {
+          "gain": -518,
+          "hits": 19434,
+          "uses": 9352,
+          "wins": 4417
+        },
+        "early": {
+          "gain": 9,
+          "hits": 19961,
+          "uses": 4097,
+          "wins": 2053
+        },
+        "local": {
+          "gain": 0,
+          "hits": 19952,
+          "uses": 0,
+          "wins": 0
+        },
+        "matched": {
+          "gain": -376,
+          "hits": 19576,
+          "uses": 7228,
+          "wins": 3426
+        },
+        "native": {
+          "gain": -683,
+          "hits": 19269,
+          "uses": 11257,
+          "wins": 5287
+        },
+        "opposite": {
+          "gain": -2704,
+          "hits": 17248,
+          "uses": 37200,
+          "wins": 17248
+        },
+        "own": {
+          "gain": -55,
+          "hits": 19897,
+          "uses": 6071,
+          "wins": 3008
+        },
+        "short": {
+          "gain": -364,
+          "hits": 19588,
+          "uses": 7444,
+          "wins": 3540
+        },
+        "use_dual": {
+          "gain": -21,
+          "hits": 19931,
+          "uses": 933,
+          "wins": 456
+        },
+        "use_early": {
+          "gain": -30,
+          "hits": 19922,
+          "uses": 556,
+          "wins": 263
+        },
+        "use_matched": {
+          "gain": -19,
+          "hits": 19933,
+          "uses": 767,
+          "wins": 374
+        },
+        "use_native": {
+          "gain": -51,
+          "hits": 19901,
+          "uses": 889,
+          "wins": 419
+        },
+        "use_opposite": {
+          "gain": -82,
+          "hits": 19870,
+          "uses": 1784,
+          "wins": 851
+        },
+        "use_own": {
+          "gain": -51,
+          "hits": 19901,
+          "uses": 705,
+          "wins": 327
+        },
+        "use_short": {
+          "gain": -94,
+          "hits": 19858,
+          "uses": 872,
+          "wins": 389
+        }
+      }
+    }
+  },
+  "protocol": "6f7967130f3096a6c6cd921e3d63777a3f7a426890f46cb356dee558cde7292e",
+  "source": "bb05ef986eda2a6c29334044f492df2a09660516cf70cfe05ea827e16e399af7",
+  "streams": 2400,
+  "summary": {
+    "common": {
+      "relative": 8,
+      "specific": 0
+    },
+    "even": {
+      "relative": 8,
+      "specific": 0
+    },
+    "late": {
+      "relative": 7,
+      "specific": 0
+    },
+    "random": {
+      "relative": 8,
+      "specific": 0
+    },
+    "stale": {
+      "relative": 4,
+      "specific": 0
+    }
+  },
+  "trace": "695f9246173b27c27342ea9072925ed5bb0a6104ff7a980791360cb147a8e2b6"
+}

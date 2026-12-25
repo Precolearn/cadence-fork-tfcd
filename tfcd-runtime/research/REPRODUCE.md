@@ -44,6 +44,31 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 
 兩組都應顯示 `Meets screening criteria: False`。末行 `Both ledgers and reports match` 代表已重現[通過與未通過的項目](VALIDITY_RESULTS.md)。任何資料、雜湊或分數不一致會中止並回傳非零結束碼。
 
+### 重現失效、查核和換人對照
+
+以下是[判定與限制](RELIABILITY_RESULTS.md)的獨立入口。沿用上方 Linux 環境，先備妥所選試驗用的原始檔。預設路徑為 `~/tfcd-work/har.zip`、`~/tfcd-work/motion.zip`、`~/tfcd-work/wisdm-uci.zip`。腳本不下載資料。每次在 `TMPDIR` 下建立新目錄，未設定時使用 `/tmp`，第一行會列出路徑。兩輪輸出和建置目錄會保留。空間有限時按列挑一項跑，先檢查暫存位置的可用空間。所有選項全部展開會產生數 GiB 資料。
+
+| 要核對的內容 | 在 tfcd-runtime 執行 |
+|---|---|
+| 雙門檻、查核、回訪與去重分組共十四組 | `bash tools/run_reliability.sh` |
+| 只跑前 64 步密集查核 | `TFCD_STUDY=startup bash tools/run_reliability.sh` |
+| 只跑票的共同來源 | `TFCD_STUDY=origins bash tools/run_reliability.sh` |
+| 手機原次序與亂序 | `bash tools/run_handset.sh` |
+| 手機暖身 | `TFCD_STUDY=calibration bash tools/run_handset.sh` |
+| 舊知支持與選擇的衝突 | `bash tools/run_witness_route.sh` |
+| 單軸與斜向變化 | `TFCD_STUDY=locality bash tools/run_witness_route.sh` |
+| 新投影、雙尾、歷史勝負回放 | `TFCD_STUDY=projection bash tools/run_witness_route.sh` |
+| Lean 的十項命題及有限枚舉 | `python tools/check_authority.py` |
+| 去重分組、動作影響查核、定額、替換來源 | `bash tools/run_handover.sh` |
+| 只核對替換來源及其必要的去重分組 | `TFCD_TRANSFER=substitution bash tools/run_handover.sh` |
+| 連續與每邏輯小時復原，兩輪各 86,400,000 步 | `bash tools/run_endurance.sh` |
+
+`run_reliability.sh` 可設 `TFCD_STUDY` 選一個名稱，依次有 `context-lock`、`capacity`、`reference`、`physical-reference`、`quorum`、`late-audit`、`confirmed`、`paired`、`scope`、`spacing`、`return`、`startup`、`origins`、`disjoint`。三元比較和 quorum 一起核對。完整套組可依序傳入 HAR、MotionSense 兩份 ZIP。手機腳本只接 WISDM，跨資料腳本按上方三份 ZIP 的順序接收路徑。
+
+`run_handover.sh` 可以只用 HAR。已有 disjoint 紀錄時，把該次輸出下的 `disjoint/first/events.jsonl` 路徑當成第一個參數，第二個參數可傳 HAR ZIP。腳本會先核對來源雜湊。未傳入紀錄時自行重建兩輪 disjoint，再驗證下游。可用 `TFCD_TRANSFER` 單選 `handover`、`quota` 或 `substitution`。配對、長序列和換人的多程序試驗可透過 `TFCD_WORKERS=2` 限制同時工作的程序。
+
+成功重現時，兩輪逐步紀錄與報表相同，報表也與封存的 JSON 相同。研究條件未通過會如實印出 `False`，執行中止或非零結束碼才表示重現流程出了問題。計時窗是非決定性的獨立診斷，見[狀態與計時](ENDURANCE_RESULTS.md)。沒有實體核可或耗電結論。
+
 ## 2　直接使用
 
 ```bash

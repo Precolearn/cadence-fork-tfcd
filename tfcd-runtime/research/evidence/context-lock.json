@@ -1,0 +1,5489 @@
+{
+  "cells": {
+    "margin/fixed": {
+      "contrasts": {
+        "knn48": {
+          "ci95": [
+            -0.003709677419354839,
+            0.001935483870967742
+          ],
+          "delta": -0.0010483870967741935,
+          "losses": 11,
+          "ties": 2,
+          "wins": 7
+        },
+        "native": {
+          "ci95": [
+            0.028306451612903225,
+            0.04798387096774193
+          ],
+          "delta": 0.03774193548387097,
+          "losses": 1,
+          "ties": 0,
+          "wins": 19
+        }
+      },
+      "scores": [
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 621,
+            "rest": 593,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 629,
+            "rest": 596,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 629,
+            "rest": 596,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 601,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 656,
+            "rest": 601,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 589,
+            "first20": 0,
+            "holdout": 625,
+            "rest": 589
+          },
+          "knn48": {
+            "correct": 598,
+            "first20": 0,
+            "holdout": 595,
+            "rest": 598
+          },
+          "local": {
+            "correct": 596,
+            "first20": 0,
+            "rest": 596
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 576,
+            "f1": 0.6492374727668845,
+            "first20": 0,
+            "holdout": 582,
+            "rest": 576,
+            "switches": 42
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 589,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 629,
+            "rest": 589,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 591,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 642,
+            "rest": 591,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 591,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 642,
+            "rest": 591,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 642,
+            "rest": 597,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 586,
+            "first20": 0,
+            "holdout": 631,
+            "rest": 586
+          },
+          "knn48": {
+            "correct": 594,
+            "first20": 0,
+            "holdout": 639,
+            "rest": 594
+          },
+          "local": {
+            "correct": 591,
+            "first20": 0,
+            "rest": 591
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 581,
+            "f1": 0.5078219013237064,
+            "first20": 0,
+            "holdout": 649,
+            "rest": 581,
+            "switches": 33
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 608,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 635,
+            "rest": 608,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 590,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 629,
+            "rest": 590,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 590,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 629,
+            "rest": 590,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 630,
+            "rest": 602,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 581,
+            "first20": 0,
+            "holdout": 635,
+            "rest": 581
+          },
+          "knn48": {
+            "correct": 600,
+            "first20": 0,
+            "holdout": 672,
+            "rest": 600
+          },
+          "local": {
+            "correct": 590,
+            "first20": 0,
+            "rest": 590
+          },
+          "native": {
+            "contexts": 2,
+            "correct": 567,
+            "f1": 0.6836518046709129,
+            "first20": 0,
+            "holdout": 559,
+            "rest": 567,
+            "switches": 62
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 604,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 615,
+            "rest": 604,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 594,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 647,
+            "rest": 594,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 589,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 647,
+            "rest": 589,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 600,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 647,
+            "rest": 600,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 586,
+            "first20": 0,
+            "holdout": 634,
+            "rest": 586
+          },
+          "knn48": {
+            "correct": 597,
+            "first20": 0,
+            "holdout": 641,
+            "rest": 597
+          },
+          "local": {
+            "correct": 589,
+            "first20": 0,
+            "rest": 589
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 593,
+            "f1": 0.8818755635707844,
+            "first20": 0,
+            "holdout": 621,
+            "rest": 593,
+            "switches": 30
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 639,
+            "rest": 595,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 590,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 602,
+            "rest": 590,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 589,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 602,
+            "rest": 589,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 615,
+            "rest": 602,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 584,
+            "first20": 0,
+            "holdout": 582,
+            "rest": 584
+          },
+          "knn48": {
+            "correct": 600,
+            "first20": 0,
+            "holdout": 616,
+            "rest": 600
+          },
+          "local": {
+            "correct": 589,
+            "first20": 0,
+            "rest": 589
+          },
+          "native": {
+            "contexts": 2,
+            "correct": 566,
+            "f1": 0.6780383795309168,
+            "first20": 0,
+            "holdout": 578,
+            "rest": 566,
+            "switches": 59
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 605,
+            "rest": 599,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 587,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 631,
+            "rest": 587,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 587,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 631,
+            "rest": 587,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 646,
+            "rest": 602,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 578,
+            "first20": 0,
+            "holdout": 626,
+            "rest": 578
+          },
+          "knn48": {
+            "correct": 596,
+            "first20": 0,
+            "holdout": 641,
+            "rest": 596
+          },
+          "local": {
+            "correct": 587,
+            "first20": 0,
+            "rest": 587
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 551,
+            "f1": 0.5428907168037603,
+            "first20": 0,
+            "holdout": 565,
+            "rest": 551,
+            "switches": 71
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 598,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 642,
+            "rest": 598,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 589,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 618,
+            "rest": 589,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 589,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 614,
+            "rest": 589,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 637,
+            "rest": 593,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 585,
+            "first20": 0,
+            "holdout": 581,
+            "rest": 585
+          },
+          "knn48": {
+            "correct": 598,
+            "first20": 0,
+            "holdout": 647,
+            "rest": 598
+          },
+          "local": {
+            "correct": 589,
+            "first20": 0,
+            "rest": 589
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 581,
+            "f1": 0.7961165048543689,
+            "first20": 0,
+            "holdout": 645,
+            "rest": 581,
+            "switches": 46
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 600,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 580,
+            "rest": 600,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 536,
+            "rest": 595,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 536,
+            "rest": 595,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 563,
+            "rest": 602,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 595,
+            "first20": 0,
+            "holdout": 493,
+            "rest": 595
+          },
+          "knn48": {
+            "correct": 598,
+            "first20": 0,
+            "holdout": 562,
+            "rest": 598
+          },
+          "local": {
+            "correct": 595,
+            "first20": 0,
+            "rest": 595
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 601,
+            "f1": 0.9065255731922398,
+            "first20": 0,
+            "holdout": 653,
+            "rest": 601,
+            "switches": 28
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 603,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 602,
+            "rest": 603,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 635,
+            "rest": 597,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 635,
+            "rest": 595,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 591,
+            "rest": 597,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 583,
+            "first20": 0,
+            "holdout": 628,
+            "rest": 583
+          },
+          "knn48": {
+            "correct": 601,
+            "first20": 0,
+            "holdout": 634,
+            "rest": 601
+          },
+          "local": {
+            "correct": 595,
+            "first20": 0,
+            "rest": 595
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 564,
+            "f1": 0.658008658008658,
+            "first20": 0,
+            "holdout": 616,
+            "rest": 564,
+            "switches": 49
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 601,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 634,
+            "rest": 601,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 588,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 636,
+            "rest": 588,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 585,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 636,
+            "rest": 585,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 629,
+            "rest": 602,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 575,
+            "first20": 0,
+            "holdout": 638,
+            "rest": 575
+          },
+          "knn48": {
+            "correct": 598,
+            "first20": 0,
+            "holdout": 657,
+            "rest": 598
+          },
+          "local": {
+            "correct": 585,
+            "first20": 0,
+            "rest": 585
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 580,
+            "f1": 0.6492374727668845,
+            "first20": 0,
+            "holdout": 595,
+            "rest": 580,
+            "switches": 42
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 624,
+            "rest": 602,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 591,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 627,
+            "rest": 591,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 590,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 627,
+            "rest": 590,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 634,
+            "rest": 597,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 585,
+            "first20": 0,
+            "holdout": 618,
+            "rest": 585
+          },
+          "knn48": {
+            "correct": 603,
+            "first20": 0,
+            "holdout": 631,
+            "rest": 603
+          },
+          "local": {
+            "correct": 590,
+            "first20": 0,
+            "rest": 590
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 575,
+            "f1": 0.7083333333333334,
+            "first20": 0,
+            "holdout": 570,
+            "rest": 575,
+            "switches": 44
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 623,
+            "rest": 602,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 658,
+            "rest": 595,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 658,
+            "rest": 593,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 603,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 648,
+            "rest": 603,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 586,
+            "first20": 0,
+            "holdout": 644,
+            "rest": 586
+          },
+          "knn48": {
+            "correct": 604,
+            "first20": 0,
+            "holdout": 614,
+            "rest": 604
+          },
+          "local": {
+            "correct": 593,
+            "first20": 0,
+            "rest": 593
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 582,
+            "f1": 0.6418400876232202,
+            "first20": 0,
+            "holdout": 551,
+            "rest": 582,
+            "switches": 43
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 598,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 635,
+            "rest": 598,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 645,
+            "rest": 595,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 645,
+            "rest": 595,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 654,
+            "rest": 596,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 585,
+            "first20": 0,
+            "holdout": 591,
+            "rest": 585
+          },
+          "knn48": {
+            "correct": 602,
+            "first20": 0,
+            "holdout": 656,
+            "rest": 602
+          },
+          "local": {
+            "correct": 595,
+            "first20": 0,
+            "rest": 595
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 581,
+            "f1": 0.808837656099904,
+            "first20": 0,
+            "holdout": 637,
+            "rest": 581,
+            "switches": 31
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 604,
+            "rest": 599,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 594,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 644,
+            "rest": 594,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 594,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 644,
+            "rest": 594,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 623,
+            "rest": 597,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 585,
+            "first20": 0,
+            "holdout": 658,
+            "rest": 585
+          },
+          "knn48": {
+            "correct": 603,
+            "first20": 0,
+            "holdout": 615,
+            "rest": 603
+          },
+          "local": {
+            "correct": 594,
+            "first20": 0,
+            "rest": 594
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 560,
+            "f1": 0.6974789915966386,
+            "first20": 0,
+            "holdout": 434,
+            "rest": 560,
+            "switches": 65
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 630,
+            "rest": 602,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 634,
+            "rest": 599,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 598,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 634,
+            "rest": 598,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 604,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 610,
+            "rest": 604,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 593,
+            "first20": 0,
+            "holdout": 615,
+            "rest": 593
+          },
+          "knn48": {
+            "correct": 605,
+            "first20": 0,
+            "holdout": 604,
+            "rest": 605
+          },
+          "local": {
+            "correct": 598,
+            "first20": 0,
+            "rest": 598
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 596,
+            "f1": 0.8560885608856088,
+            "first20": 0,
+            "holdout": 624,
+            "rest": 596,
+            "switches": 25
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 605,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 636,
+            "rest": 605,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 648,
+            "rest": 597,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 594,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 648,
+            "rest": 594,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 604,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 659,
+            "rest": 604,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 592,
+            "first20": 0,
+            "holdout": 665,
+            "rest": 592
+          },
+          "knn48": {
+            "correct": 607,
+            "first20": 0,
+            "holdout": 655,
+            "rest": 607
+          },
+          "local": {
+            "correct": 594,
+            "first20": 0,
+            "rest": 594
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 579,
+            "f1": 0.6176142697881828,
+            "first20": 0,
+            "holdout": 644,
+            "rest": 579,
+            "switches": 49
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 614,
+            "rest": 599,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 570,
+            "rest": 599,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 570,
+            "rest": 599,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 642,
+            "rest": 599,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 592,
+            "first20": 0,
+            "holdout": 571,
+            "rest": 592
+          },
+          "knn48": {
+            "correct": 604,
+            "first20": 0,
+            "holdout": 631,
+            "rest": 604
+          },
+          "local": {
+            "correct": 599,
+            "first20": 0,
+            "rest": 599
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 587,
+            "f1": 0.702928870292887,
+            "first20": 0,
+            "holdout": 580,
+            "rest": 587,
+            "switches": 42
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 603,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 664,
+            "rest": 603,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 665,
+            "rest": 595,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 665,
+            "rest": 595,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 601,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 622,
+            "rest": 601,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 581,
+            "first20": 0,
+            "holdout": 649,
+            "rest": 581
+          },
+          "knn48": {
+            "correct": 600,
+            "first20": 0,
+            "holdout": 634,
+            "rest": 600
+          },
+          "local": {
+            "correct": 595,
+            "first20": 0,
+            "rest": 595
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 586,
+            "f1": 0.8133971291866029,
+            "first20": 0,
+            "holdout": 575,
+            "rest": 586,
+            "switches": 29
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 601,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 601,
+            "rest": 601,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 556,
+            "rest": 596,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 555,
+            "rest": 596,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 607,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 634,
+            "rest": 607,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 583,
+            "first20": 0,
+            "holdout": 502,
+            "rest": 583
+          },
+          "knn48": {
+            "correct": 601,
+            "first20": 0,
+            "holdout": 657,
+            "rest": 601
+          },
+          "local": {
+            "correct": 596,
+            "first20": 0,
+            "rest": 596
+          },
+          "native": {
+            "contexts": 2,
+            "correct": 548,
+            "f1": 0.6947368421052632,
+            "first20": 0,
+            "holdout": 492,
+            "rest": 548,
+            "switches": 77
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 594,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 648,
+            "rest": 594,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 587,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 640,
+            "rest": 587,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 585,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 640,
+            "rest": 585,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 660,
+            "rest": 599,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 586,
+            "first20": 0,
+            "holdout": 640,
+            "rest": 586
+          },
+          "knn48": {
+            "correct": 599,
+            "first20": 0,
+            "holdout": 631,
+            "rest": 599
+          },
+          "local": {
+            "correct": 585,
+            "first20": 0,
+            "rest": 585
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 573,
+            "f1": 0.7150259067357513,
+            "first20": 0,
+            "holdout": 655,
+            "rest": 573,
+            "switches": 48
+          }
+        }
+      ],
+      "totals": {
+        "cue": {
+          "contexts": 20,
+          "correct": 11995,
+          "f1": 1.0,
+          "first20": 0,
+          "holdout": 12481,
+          "rest": 11995,
+          "switches": 0
+        },
+        "cue_all": {
+          "contexts": 20,
+          "correct": 11865,
+          "f1": 1.0,
+          "first20": 0,
+          "holdout": 12492,
+          "rest": 11865,
+          "switches": 0
+        },
+        "cue_all_hot": {
+          "contexts": 20,
+          "correct": 11845,
+          "f1": 1.0,
+          "first20": 0,
+          "holdout": 12487,
+          "rest": 11845,
+          "switches": 0
+        },
+        "cue_hot": {
+          "contexts": 20,
+          "correct": 12005,
+          "f1": 1.0,
+          "first20": 0,
+          "holdout": 12642,
+          "rest": 12005,
+          "switches": 0
+        },
+        "knn24": {
+          "correct": 11710,
+          "first20": 0,
+          "holdout": 12226,
+          "rest": 11710
+        },
+        "knn48": {
+          "correct": 12008,
+          "first20": 0,
+          "holdout": 12632,
+          "rest": 12008
+        },
+        "local": {
+          "correct": 11845,
+          "first20": 0,
+          "rest": 11845
+        },
+        "native": {
+          "contexts": 61,
+          "correct": 11527,
+          "f1": 0.7104842847568255,
+          "first20": 0,
+          "holdout": 11825,
+          "rest": 11527,
+          "switches": 915
+        }
+      }
+    },
+    "margin/reversing": {
+      "contrasts": {
+        "knn48": {
+          "ci95": [
+            0.14048387096774193,
+            0.1495967741935484
+          ],
+          "delta": 0.14508064516129032,
+          "losses": 0,
+          "ties": 0,
+          "wins": 20
+        },
+        "native": {
+          "ci95": [
+            0.05790322580645161,
+            0.08266129032258064
+          ],
+          "delta": 0.07,
+          "losses": 0,
+          "ties": 0,
+          "wins": 20
+        }
+      },
+      "scores": [
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 657,
+            "rest": 528,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 592,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 629,
+            "rest": 518,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 592,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 629,
+            "rest": 518,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 600,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 643,
+            "rest": 527,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 541,
+            "first20": 27,
+            "holdout": 625,
+            "rest": 514
+          },
+          "knn48": {
+            "correct": 500,
+            "first20": 3,
+            "holdout": 595,
+            "rest": 497
+          },
+          "local": {
+            "correct": 542,
+            "first20": 23,
+            "rest": 519
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 553,
+            "f1": 0.796702765062707,
+            "first20": 59,
+            "holdout": 618,
+            "rest": 494,
+            "switches": 70
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 588,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 658,
+            "rest": 515,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 587,
+            "f1": 1.0,
+            "first20": 72,
+            "holdout": 642,
+            "rest": 515,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 587,
+            "f1": 1.0,
+            "first20": 72,
+            "holdout": 642,
+            "rest": 515,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 592,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 646,
+            "rest": 518,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 543,
+            "first20": 35,
+            "holdout": 631,
+            "rest": 508
+          },
+          "knn48": {
+            "correct": 514,
+            "first20": 19,
+            "holdout": 639,
+            "rest": 495
+          },
+          "local": {
+            "correct": 553,
+            "first20": 39,
+            "rest": 514
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 551,
+            "f1": 0.7651357978121464,
+            "first20": 66,
+            "holdout": 656,
+            "rest": 485,
+            "switches": 61
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 601,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 648,
+            "rest": 526,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 629,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 629,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 600,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 613,
+            "rest": 527,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 538,
+            "first20": 33,
+            "holdout": 635,
+            "rest": 505
+          },
+          "knn48": {
+            "correct": 510,
+            "first20": 10,
+            "holdout": 672,
+            "rest": 500
+          },
+          "local": {
+            "correct": 546,
+            "first20": 31,
+            "rest": 515
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 554,
+            "f1": 0.7916971916971917,
+            "first20": 63,
+            "holdout": 572,
+            "rest": 491,
+            "switches": 70
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 600,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 646,
+            "rest": 526,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 590,
+            "f1": 1.0,
+            "first20": 70,
+            "holdout": 647,
+            "rest": 520,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 586,
+            "f1": 1.0,
+            "first20": 70,
+            "holdout": 647,
+            "rest": 516,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 664,
+            "rest": 528,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 546,
+            "first20": 35,
+            "holdout": 634,
+            "rest": 511
+          },
+          "knn48": {
+            "correct": 513,
+            "first20": 13,
+            "holdout": 641,
+            "rest": 500
+          },
+          "local": {
+            "correct": 553,
+            "first20": 37,
+            "rest": 516
+          },
+          "native": {
+            "contexts": 3,
+            "correct": 551,
+            "f1": 0.852141856664851,
+            "first20": 60,
+            "holdout": 606,
+            "rest": 491,
+            "switches": 67
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 650,
+            "rest": 522,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 584,
+            "f1": 1.0,
+            "first20": 72,
+            "holdout": 602,
+            "rest": 512,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 584,
+            "f1": 1.0,
+            "first20": 72,
+            "holdout": 602,
+            "rest": 512,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 601,
+            "f1": 1.0,
+            "first20": 78,
+            "holdout": 639,
+            "rest": 523,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 537,
+            "first20": 30,
+            "holdout": 582,
+            "rest": 507
+          },
+          "knn48": {
+            "correct": 500,
+            "first20": 5,
+            "holdout": 616,
+            "rest": 495
+          },
+          "local": {
+            "correct": 548,
+            "first20": 35,
+            "rest": 513
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 552,
+            "f1": 0.7865557391684237,
+            "first20": 67,
+            "holdout": 617,
+            "rest": 485,
+            "switches": 68
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 72,
+            "holdout": 647,
+            "rest": 524,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 583,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 631,
+            "rest": 510,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 583,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 631,
+            "rest": 510,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 645,
+            "rest": 522,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 530,
+            "first20": 28,
+            "holdout": 626,
+            "rest": 502
+          },
+          "knn48": {
+            "correct": 501,
+            "first20": 9,
+            "holdout": 641,
+            "rest": 492
+          },
+          "local": {
+            "correct": 539,
+            "first20": 28,
+            "rest": 511
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 521,
+            "f1": 0.7225975677609093,
+            "first20": 60,
+            "holdout": 598,
+            "rest": 461,
+            "switches": 94
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 598,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 617,
+            "rest": 521,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 617,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 592,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 614,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 641,
+            "rest": 519,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 545,
+            "first20": 34,
+            "holdout": 581,
+            "rest": 511
+          },
+          "knn48": {
+            "correct": 506,
+            "first20": 11,
+            "holdout": 647,
+            "rest": 495
+          },
+          "local": {
+            "correct": 548,
+            "first20": 32,
+            "rest": 516
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 539,
+            "f1": 0.8750259659326962,
+            "first20": 65,
+            "holdout": 207,
+            "rest": 474,
+            "switches": 84
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 625,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 592,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 536,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 592,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 536,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 598,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 638,
+            "rest": 524,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 544,
+            "first20": 28,
+            "holdout": 493,
+            "rest": 516
+          },
+          "knn48": {
+            "correct": 508,
+            "first20": 11,
+            "holdout": 562,
+            "rest": 497
+          },
+          "local": {
+            "correct": 543,
+            "first20": 27,
+            "rest": 516
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 587,
+            "f1": 0.9143777634319541,
+            "first20": 72,
+            "holdout": 467,
+            "rest": 515,
+            "switches": 40
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 606,
+            "rest": 522,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 598,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 635,
+            "rest": 523,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 635,
+            "rest": 520,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 594,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 621,
+            "rest": 521,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 538,
+            "first20": 27,
+            "holdout": 628,
+            "rest": 511
+          },
+          "knn48": {
+            "correct": 510,
+            "first20": 10,
+            "holdout": 634,
+            "rest": 500
+          },
+          "local": {
+            "correct": 551,
+            "first20": 31,
+            "rest": 520
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 565,
+            "f1": 0.8423327467506406,
+            "first20": 70,
+            "holdout": 611,
+            "rest": 495,
+            "switches": 52
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 607,
+            "rest": 520,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 586,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 636,
+            "rest": 511,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 583,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 636,
+            "rest": 508,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 600,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 583,
+            "rest": 523,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 535,
+            "first20": 37,
+            "holdout": 638,
+            "rest": 498
+          },
+          "knn48": {
+            "correct": 503,
+            "first20": 9,
+            "holdout": 657,
+            "rest": 494
+          },
+          "local": {
+            "correct": 540,
+            "first20": 32,
+            "rest": 508
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 561,
+            "f1": 0.847504765795207,
+            "first20": 70,
+            "holdout": 605,
+            "rest": 491,
+            "switches": 56
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 598,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 633,
+            "rest": 521,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 627,
+            "rest": 516,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 627,
+            "rest": 516,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 647,
+            "rest": 525,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 544,
+            "first20": 35,
+            "holdout": 618,
+            "rest": 509
+          },
+          "knn48": {
+            "correct": 509,
+            "first20": 10,
+            "holdout": 631,
+            "rest": 499
+          },
+          "local": {
+            "correct": 547,
+            "first20": 33,
+            "rest": 514
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 538,
+            "f1": 0.8590301974448316,
+            "first20": 62,
+            "holdout": 656,
+            "rest": 476,
+            "switches": 82
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 601,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 626,
+            "rest": 528,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 594,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 658,
+            "rest": 520,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 592,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 658,
+            "rest": 518,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 618,
+            "rest": 523,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 540,
+            "first20": 29,
+            "holdout": 644,
+            "rest": 511
+          },
+          "knn48": {
+            "correct": 511,
+            "first20": 12,
+            "holdout": 614,
+            "rest": 499
+          },
+          "local": {
+            "correct": 553,
+            "first20": 35,
+            "rest": 518
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 561,
+            "f1": 0.7334658681850907,
+            "first20": 62,
+            "holdout": 641,
+            "rest": 499,
+            "switches": 58
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 641,
+            "rest": 518,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 589,
+            "f1": 1.0,
+            "first20": 71,
+            "holdout": 645,
+            "rest": 518,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 588,
+            "f1": 1.0,
+            "first20": 71,
+            "holdout": 645,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 591,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 632,
+            "rest": 516,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 532,
+            "first20": 24,
+            "holdout": 591,
+            "rest": 508
+          },
+          "knn48": {
+            "correct": 504,
+            "first20": 4,
+            "holdout": 656,
+            "rest": 500
+          },
+          "local": {
+            "correct": 539,
+            "first20": 22,
+            "rest": 517
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 573,
+            "f1": 0.8482632047718011,
+            "first20": 67,
+            "holdout": 643,
+            "rest": 506,
+            "switches": 36
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 78,
+            "holdout": 639,
+            "rest": 521,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 594,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 644,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 644,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 607,
+            "f1": 1.0,
+            "first20": 78,
+            "holdout": 647,
+            "rest": 529,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 536,
+            "first20": 27,
+            "holdout": 658,
+            "rest": 509
+          },
+          "knn48": {
+            "correct": 508,
+            "first20": 4,
+            "holdout": 615,
+            "rest": 504
+          },
+          "local": {
+            "correct": 546,
+            "first20": 29,
+            "rest": 517
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 549,
+            "f1": 0.842096929643398,
+            "first20": 63,
+            "holdout": 640,
+            "rest": 486,
+            "switches": 73
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 602,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 625,
+            "rest": 525,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 634,
+            "rest": 520,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 634,
+            "rest": 520,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 607,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 640,
+            "rest": 530,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 548,
+            "first20": 32,
+            "holdout": 615,
+            "rest": 516
+          },
+          "knn48": {
+            "correct": 505,
+            "first20": 7,
+            "holdout": 604,
+            "rest": 498
+          },
+          "local": {
+            "correct": 549,
+            "first20": 29,
+            "rest": 520
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 574,
+            "f1": 0.7239521844916957,
+            "first20": 73,
+            "holdout": 471,
+            "rest": 501,
+            "switches": 47
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 601,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 652,
+            "rest": 528,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 648,
+            "rest": 523,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 73,
+            "holdout": 648,
+            "rest": 520,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 600,
+            "f1": 1.0,
+            "first20": 71,
+            "holdout": 603,
+            "rest": 529,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 543,
+            "first20": 26,
+            "holdout": 665,
+            "rest": 517
+          },
+          "knn48": {
+            "correct": 519,
+            "first20": 11,
+            "holdout": 655,
+            "rest": 508
+          },
+          "local": {
+            "correct": 551,
+            "first20": 31,
+            "rest": 520
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 567,
+            "f1": 0.8615098750262236,
+            "first20": 65,
+            "holdout": 575,
+            "rest": 502,
+            "switches": 58
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 600,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 639,
+            "rest": 524,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 570,
+            "rest": 520,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 570,
+            "rest": 520,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 612,
+            "rest": 521,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 549,
+            "first20": 33,
+            "holdout": 571,
+            "rest": 516
+          },
+          "knn48": {
+            "correct": 510,
+            "first20": 6,
+            "holdout": 631,
+            "rest": 504
+          },
+          "local": {
+            "correct": 548,
+            "first20": 28,
+            "rest": 520
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 579,
+            "f1": 0.8970107712870509,
+            "first20": 70,
+            "holdout": 551,
+            "rest": 509,
+            "switches": 52
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 599,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 635,
+            "rest": 522,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 595,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 665,
+            "rest": 519,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 593,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 665,
+            "rest": 517,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 597,
+            "f1": 1.0,
+            "first20": 77,
+            "holdout": 623,
+            "rest": 520,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 530,
+            "first20": 25,
+            "holdout": 649,
+            "rest": 505
+          },
+          "knn48": {
+            "correct": 503,
+            "first20": 5,
+            "holdout": 634,
+            "rest": 498
+          },
+          "local": {
+            "correct": 540,
+            "first20": 23,
+            "rest": 517
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 561,
+            "f1": 0.865028837289794,
+            "first20": 66,
+            "holdout": 469,
+            "rest": 495,
+            "switches": 60
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 598,
+            "f1": 1.0,
+            "first20": 75,
+            "holdout": 639,
+            "rest": 523,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 592,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 557,
+            "rest": 518,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 592,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 555,
+            "rest": 518,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 601,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 626,
+            "rest": 525,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 539,
+            "first20": 32,
+            "holdout": 502,
+            "rest": 507
+          },
+          "knn48": {
+            "correct": 507,
+            "first20": 13,
+            "holdout": 657,
+            "rest": 494
+          },
+          "local": {
+            "correct": 553,
+            "first20": 35,
+            "rest": 518
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 517,
+            "f1": 0.6574545119110762,
+            "first20": 59,
+            "holdout": 516,
+            "rest": 458,
+            "switches": 105
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 589,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 614,
+            "rest": 513,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 588,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 640,
+            "rest": 514,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 586,
+            "f1": 1.0,
+            "first20": 74,
+            "holdout": 640,
+            "rest": 512,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 596,
+            "f1": 1.0,
+            "first20": 76,
+            "holdout": 645,
+            "rest": 520,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 539,
+            "first20": 28,
+            "holdout": 640,
+            "rest": 511
+          },
+          "knn48": {
+            "correct": 509,
+            "first20": 9,
+            "holdout": 631,
+            "rest": 500
+          },
+          "local": {
+            "correct": 540,
+            "first20": 28,
+            "rest": 512
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 528,
+            "f1": 0.7925325167622661,
+            "first20": 63,
+            "holdout": 337,
+            "rest": 465,
+            "switches": 101
+          }
+        }
+      ],
+      "totals": {
+        "cue": {
+          "contexts": 40,
+          "correct": 11949,
+          "f1": 1.0,
+          "first20": 1505,
+          "holdout": 12704,
+          "rest": 10444,
+          "switches": 80
+        },
+        "cue_all": {
+          "contexts": 40,
+          "correct": 11832,
+          "f1": 1.0,
+          "first20": 1487,
+          "holdout": 12492,
+          "rest": 10345,
+          "switches": 80
+        },
+        "cue_all_hot": {
+          "contexts": 40,
+          "correct": 11810,
+          "f1": 1.0,
+          "first20": 1485,
+          "holdout": 12487,
+          "rest": 10325,
+          "switches": 80
+        },
+        "cue_hot": {
+          "contexts": 40,
+          "correct": 11973,
+          "f1": 1.0,
+          "first20": 1503,
+          "holdout": 12626,
+          "rest": 10470,
+          "switches": 80
+        },
+        "knn24": {
+          "correct": 10797,
+          "first20": 605,
+          "holdout": 12226,
+          "rest": 10192
+        },
+        "knn48": {
+          "correct": 10150,
+          "first20": 181,
+          "holdout": 12632,
+          "rest": 9969
+        },
+        "local": {
+          "correct": 10929,
+          "first20": 608,
+          "rest": 10321
+        },
+        "native": {
+          "contexts": 90,
+          "correct": 11081,
+          "f1": 0.8137208528444978,
+          "first20": 1302,
+          "holdout": 11056,
+          "rest": 9779,
+          "switches": 1334
+        }
+      }
+    },
+    "real/fixed": {
+      "contrasts": {
+        "knn48": {
+          "ci95": [
+            -0.020241935483870967,
+            -0.00717741935483871
+          ],
+          "delta": -0.013870967741935483,
+          "losses": 16,
+          "ties": 1,
+          "wins": 3
+        },
+        "native": {
+          "ci95": [
+            0.08209677419354838,
+            0.10516129032258065
+          ],
+          "delta": 0.09330645161290323,
+          "losses": 0,
+          "ties": 0,
+          "wins": 20
+        }
+      },
+      "scores": [
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 505,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 490,
+            "rest": 505,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 498,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 498,
+            "rest": 498,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 499,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 504,
+            "rest": 499,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 499,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 427,
+            "rest": 499,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 516,
+            "first20": 0,
+            "holdout": 557,
+            "rest": 516
+          },
+          "knn48": {
+            "correct": 526,
+            "first20": 0,
+            "holdout": 525,
+            "rest": 526
+          },
+          "local": {
+            "correct": 500,
+            "first20": 0,
+            "rest": 500
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 443,
+            "f1": 0.5149700598802395,
+            "first20": 0,
+            "holdout": 560,
+            "rest": 443,
+            "switches": 185
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 526,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 505,
+            "rest": 526,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 518,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 510,
+            "rest": 518,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 516,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 515,
+            "rest": 516,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 509,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 505,
+            "rest": 509,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 512,
+            "first20": 0,
+            "holdout": 573,
+            "rest": 512
+          },
+          "knn48": {
+            "correct": 522,
+            "first20": 0,
+            "holdout": 527,
+            "rest": 522
+          },
+          "local": {
+            "correct": 517,
+            "first20": 0,
+            "rest": 517
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 466,
+            "f1": 0.47665847665847666,
+            "first20": 0,
+            "holdout": 507,
+            "rest": 466,
+            "switches": 154
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 538,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 540,
+            "rest": 538,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 528,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 564,
+            "rest": 528,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 525,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 585,
+            "rest": 525,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 519,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 558,
+            "rest": 519,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 516,
+            "first20": 0,
+            "holdout": 567,
+            "rest": 516
+          },
+          "knn48": {
+            "correct": 536,
+            "first20": 0,
+            "holdout": 577,
+            "rest": 536
+          },
+          "local": {
+            "correct": 526,
+            "first20": 0,
+            "rest": 526
+          },
+          "native": {
+            "contexts": 7,
+            "correct": 444,
+            "f1": 0.5185185185185185,
+            "first20": 0,
+            "holdout": 512,
+            "rest": 444,
+            "switches": 182
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 526,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 550,
+            "rest": 526,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 518,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 547,
+            "rest": 518,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 514,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 559,
+            "rest": 514,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 519,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 566,
+            "rest": 519,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 512,
+            "first20": 0,
+            "holdout": 532,
+            "rest": 512
+          },
+          "knn48": {
+            "correct": 527,
+            "first20": 0,
+            "holdout": 554,
+            "rest": 527
+          },
+          "local": {
+            "correct": 514,
+            "first20": 0,
+            "rest": 514
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 441,
+            "f1": 0.48595848595848595,
+            "first20": 0,
+            "holdout": 450,
+            "rest": 441,
+            "switches": 177
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 507,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 544,
+            "rest": 507,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 504,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 506,
+            "rest": 504,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 501,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 537,
+            "rest": 501,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 485,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 563,
+            "rest": 485,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 499,
+            "first20": 0,
+            "holdout": 520,
+            "rest": 499
+          },
+          "knn48": {
+            "correct": 511,
+            "first20": 0,
+            "holdout": 535,
+            "rest": 511
+          },
+          "local": {
+            "correct": 501,
+            "first20": 0,
+            "rest": 501
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 471,
+            "f1": 0.5290628706998813,
+            "first20": 0,
+            "holdout": 462,
+            "rest": 471,
+            "switches": 147
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 522,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 490,
+            "rest": 522,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 521,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 476,
+            "rest": 521,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 513,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 476,
+            "rest": 513,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 512,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 512,
+            "rest": 512,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 512,
+            "first20": 0,
+            "holdout": 484,
+            "rest": 512
+          },
+          "knn48": {
+            "correct": 529,
+            "first20": 0,
+            "holdout": 496,
+            "rest": 529
+          },
+          "local": {
+            "correct": 513,
+            "first20": 0,
+            "rest": 513
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 456,
+            "f1": 0.5185185185185185,
+            "first20": 0,
+            "holdout": 464,
+            "rest": 456,
+            "switches": 172
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 521,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 502,
+            "rest": 521,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 516,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 525,
+            "rest": 516,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 513,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 515,
+            "rest": 513,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 510,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 506,
+            "rest": 510,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 510,
+            "first20": 0,
+            "holdout": 546,
+            "rest": 510
+          },
+          "knn48": {
+            "correct": 532,
+            "first20": 0,
+            "holdout": 514,
+            "rest": 532
+          },
+          "local": {
+            "correct": 513,
+            "first20": 0,
+            "rest": 513
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 462,
+            "f1": 0.5463071512309496,
+            "first20": 0,
+            "holdout": 467,
+            "rest": 462,
+            "switches": 171
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 509,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 471,
+            "rest": 509,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 510,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 509,
+            "rest": 510,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 504,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 517,
+            "rest": 504,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 493,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 476,
+            "rest": 493,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 507,
+            "first20": 0,
+            "holdout": 494,
+            "rest": 507
+          },
+          "knn48": {
+            "correct": 520,
+            "first20": 0,
+            "holdout": 474,
+            "rest": 520
+          },
+          "local": {
+            "correct": 504,
+            "first20": 0,
+            "rest": 504
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 454,
+            "f1": 0.43037974683544306,
+            "first20": 0,
+            "holdout": 571,
+            "rest": 454,
+            "switches": 182
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 510,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 496,
+            "rest": 510,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 514,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 486,
+            "rest": 514,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 510,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 491,
+            "rest": 510,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 497,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 432,
+            "rest": 497,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 514,
+            "first20": 0,
+            "holdout": 494,
+            "rest": 514
+          },
+          "knn48": {
+            "correct": 516,
+            "first20": 0,
+            "holdout": 520,
+            "rest": 516
+          },
+          "local": {
+            "correct": 510,
+            "first20": 0,
+            "rest": 510
+          },
+          "native": {
+            "contexts": 7,
+            "correct": 448,
+            "f1": 0.41836734693877553,
+            "first20": 0,
+            "holdout": 340,
+            "rest": 448,
+            "switches": 176
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 530,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 532,
+            "rest": 530,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 532,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 531,
+            "rest": 532,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 527,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 547,
+            "rest": 527,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 522,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 539,
+            "rest": 522,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 519,
+            "first20": 0,
+            "holdout": 536,
+            "rest": 519
+          },
+          "knn48": {
+            "correct": 539,
+            "first20": 0,
+            "holdout": 547,
+            "rest": 539
+          },
+          "local": {
+            "correct": 527,
+            "first20": 0,
+            "rest": 527
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 498,
+            "f1": 0.4672435105067985,
+            "first20": 0,
+            "holdout": 580,
+            "rest": 498,
+            "switches": 128
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 505,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 526,
+            "rest": 505,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 520,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 503,
+            "rest": 520,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 512,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 503,
+            "rest": 512,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 503,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 552,
+            "rest": 503,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 511,
+            "first20": 0,
+            "holdout": 477,
+            "rest": 511
+          },
+          "knn48": {
+            "correct": 526,
+            "first20": 0,
+            "holdout": 540,
+            "rest": 526
+          },
+          "local": {
+            "correct": 512,
+            "first20": 0,
+            "rest": 512
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 434,
+            "f1": 0.5290628706998813,
+            "first20": 0,
+            "holdout": 484,
+            "rest": 434,
+            "switches": 195
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 524,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 555,
+            "rest": 524,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 507,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 514,
+            "rest": 507,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 505,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 517,
+            "rest": 505,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 499,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 517,
+            "rest": 499,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 491,
+            "first20": 0,
+            "holdout": 573,
+            "rest": 491
+          },
+          "knn48": {
+            "correct": 512,
+            "first20": 0,
+            "holdout": 523,
+            "rest": 512
+          },
+          "local": {
+            "correct": 506,
+            "first20": 0,
+            "rest": 506
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 477,
+            "f1": 0.5480093676814989,
+            "first20": 0,
+            "holdout": 545,
+            "rest": 477,
+            "switches": 160
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 508,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 546,
+            "rest": 508,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 519,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 524,
+            "rest": 519,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 515,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 534,
+            "rest": 515,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 511,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 523,
+            "rest": 511,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 512,
+            "first20": 0,
+            "holdout": 538,
+            "rest": 512
+          },
+          "knn48": {
+            "correct": 527,
+            "first20": 0,
+            "holdout": 535,
+            "rest": 527
+          },
+          "local": {
+            "correct": 515,
+            "first20": 0,
+            "rest": 515
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 462,
+            "f1": 0.5446009389671361,
+            "first20": 0,
+            "holdout": 546,
+            "rest": 462,
+            "switches": 175
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 504,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 542,
+            "rest": 504,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 513,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 557,
+            "rest": 513,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 510,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 564,
+            "rest": 510,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 492,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 567,
+            "rest": 492,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 505,
+            "first20": 0,
+            "holdout": 567,
+            "rest": 505
+          },
+          "knn48": {
+            "correct": 517,
+            "first20": 0,
+            "holdout": 561,
+            "rest": 517
+          },
+          "local": {
+            "correct": 511,
+            "first20": 0,
+            "rest": 511
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 443,
+            "f1": 0.42839036755386567,
+            "first20": 0,
+            "holdout": 523,
+            "rest": 443,
+            "switches": 168
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 513,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 506,
+            "rest": 513,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 508,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 513,
+            "rest": 508,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 507,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 523,
+            "rest": 507,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 499,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 544,
+            "rest": 499,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 505,
+            "first20": 0,
+            "holdout": 523,
+            "rest": 505
+          },
+          "knn48": {
+            "correct": 519,
+            "first20": 0,
+            "holdout": 502,
+            "rest": 519
+          },
+          "local": {
+            "correct": 507,
+            "first20": 0,
+            "rest": 507
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 440,
+            "f1": 0.579610538373425,
+            "first20": 0,
+            "holdout": 385,
+            "rest": 440,
+            "switches": 179
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 521,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 532,
+            "rest": 521,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 522,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 534,
+            "rest": 522,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 514,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 550,
+            "rest": 514,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 511,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 537,
+            "rest": 511,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 508,
+            "first20": 0,
+            "holdout": 553,
+            "rest": 508
+          },
+          "knn48": {
+            "correct": 530,
+            "first20": 0,
+            "holdout": 573,
+            "rest": 530
+          },
+          "local": {
+            "correct": 514,
+            "first20": 0,
+            "rest": 514
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 457,
+            "f1": 0.5114045618247299,
+            "first20": 0,
+            "holdout": 590,
+            "rest": 457,
+            "switches": 169
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 504,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 517,
+            "rest": 504,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 517,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 538,
+            "rest": 517,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 516,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 525,
+            "rest": 516,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 497,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 507,
+            "rest": 497,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 510,
+            "first20": 0,
+            "holdout": 541,
+            "rest": 510
+          },
+          "knn48": {
+            "correct": 532,
+            "first20": 0,
+            "holdout": 538,
+            "rest": 532
+          },
+          "local": {
+            "correct": 516,
+            "first20": 0,
+            "rest": 516
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 466,
+            "f1": 0.6373626373626373,
+            "first20": 0,
+            "holdout": 543,
+            "rest": 466,
+            "switches": 155
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 504,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 525,
+            "rest": 504,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 498,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 520,
+            "rest": 498,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 496,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 520,
+            "rest": 496,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 488,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 515,
+            "rest": 488,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 498,
+            "first20": 0,
+            "holdout": 484,
+            "rest": 498
+          },
+          "knn48": {
+            "correct": 516,
+            "first20": 0,
+            "holdout": 541,
+            "rest": 516
+          },
+          "local": {
+            "correct": 496,
+            "first20": 0,
+            "rest": 496
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 449,
+            "f1": 0.4634448574969021,
+            "first20": 0,
+            "holdout": 547,
+            "rest": 449,
+            "switches": 169
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 519,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 477,
+            "rest": 519,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 517,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 524,
+            "rest": 517,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 524,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 525,
+            "rest": 524,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 514,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 513,
+            "rest": 514,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 511,
+            "first20": 0,
+            "holdout": 471,
+            "rest": 511
+          },
+          "knn48": {
+            "correct": 531,
+            "first20": 0,
+            "holdout": 530,
+            "rest": 531
+          },
+          "local": {
+            "correct": 526,
+            "first20": 0,
+            "rest": 526
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 457,
+            "f1": 0.4933171324422843,
+            "first20": 0,
+            "holdout": 559,
+            "rest": 457,
+            "switches": 178
+          }
+        },
+        {
+          "cue": {
+            "contexts": 1,
+            "correct": 525,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 548,
+            "rest": 525,
+            "switches": 0
+          },
+          "cue_all": {
+            "contexts": 1,
+            "correct": 526,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 533,
+            "rest": 526,
+            "switches": 0
+          },
+          "cue_all_hot": {
+            "contexts": 1,
+            "correct": 521,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 529,
+            "rest": 521,
+            "switches": 0
+          },
+          "cue_hot": {
+            "contexts": 1,
+            "correct": 500,
+            "f1": 1.0,
+            "first20": 0,
+            "holdout": 543,
+            "rest": 500,
+            "switches": 0
+          },
+          "knn24": {
+            "correct": 519,
+            "first20": 0,
+            "holdout": 557,
+            "rest": 519
+          },
+          "knn48": {
+            "correct": 525,
+            "first20": 0,
+            "holdout": 553,
+            "rest": 525
+          },
+          "local": {
+            "correct": 521,
+            "first20": 0,
+            "rest": 521
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 496,
+            "f1": 0.4841075794621027,
+            "first20": 0,
+            "holdout": 570,
+            "rest": 496,
+            "switches": 121
+          }
+        }
+      ],
+      "totals": {
+        "cue": {
+          "contexts": 20,
+          "correct": 10321,
+          "f1": 1.0,
+          "first20": 0,
+          "holdout": 10394,
+          "rest": 10321,
+          "switches": 0
+        },
+        "cue_all": {
+          "contexts": 20,
+          "correct": 10306,
+          "f1": 1.0,
+          "first20": 0,
+          "holdout": 10412,
+          "rest": 10306,
+          "switches": 0
+        },
+        "cue_all_hot": {
+          "contexts": 20,
+          "correct": 10242,
+          "f1": 1.0,
+          "first20": 0,
+          "holdout": 10536,
+          "rest": 10242,
+          "switches": 0
+        },
+        "cue_hot": {
+          "contexts": 20,
+          "correct": 10079,
+          "f1": 1.0,
+          "first20": 0,
+          "holdout": 10402,
+          "rest": 10079,
+          "switches": 0
+        },
+        "knn24": {
+          "correct": 10187,
+          "first20": 0,
+          "holdout": 10587,
+          "rest": 10187
+        },
+        "knn48": {
+          "correct": 10493,
+          "first20": 0,
+          "holdout": 10665,
+          "rest": 10493
+        },
+        "local": {
+          "correct": 10249,
+          "first20": 0,
+          "rest": 10249
+        },
+        "native": {
+          "contexts": 111,
+          "correct": 9164,
+          "f1": 0.5062647768805275,
+          "first20": 0,
+          "holdout": 10205,
+          "rest": 9164,
+          "switches": 3343
+        }
+      }
+    },
+    "real/reversing": {
+      "contrasts": {
+        "knn48": {
+          "ci95": [
+            0.0857258064516129,
+            0.09758064516129032
+          ],
+          "delta": 0.09169354838709677,
+          "losses": 0,
+          "ties": 0,
+          "wins": 20
+        },
+        "native": {
+          "ci95": [
+            0.14983870967741936,
+            0.18008064516129033
+          ],
+          "delta": 0.16475806451612904,
+          "losses": 0,
+          "ties": 0,
+          "wins": 20
+        }
+      },
+      "scores": [
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 511,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 482,
+            "rest": 443,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 504,
+            "f1": 1.0,
+            "first20": 66,
+            "holdout": 497,
+            "rest": 438,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 500,
+            "f1": 1.0,
+            "first20": 67,
+            "holdout": 504,
+            "rest": 433,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 495,
+            "f1": 1.0,
+            "first20": 62,
+            "holdout": 370,
+            "rest": 433,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 483,
+            "first20": 34,
+            "holdout": 557,
+            "rest": 449
+          },
+          "knn48": {
+            "correct": 459,
+            "first20": 18,
+            "holdout": 525,
+            "rest": 441
+          },
+          "local": {
+            "correct": 464,
+            "first20": 32,
+            "rest": 432
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 376,
+            "f1": 0.6241066900272028,
+            "first20": 38,
+            "holdout": 230,
+            "rest": 338,
+            "switches": 237
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 519,
+            "f1": 1.0,
+            "first20": 64,
+            "holdout": 472,
+            "rest": 455,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 518,
+            "f1": 1.0,
+            "first20": 66,
+            "holdout": 510,
+            "rest": 452,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 523,
+            "f1": 1.0,
+            "first20": 67,
+            "holdout": 515,
+            "rest": 456,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 513,
+            "f1": 1.0,
+            "first20": 63,
+            "holdout": 506,
+            "rest": 450,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 488,
+            "first20": 40,
+            "holdout": 573,
+            "rest": 448
+          },
+          "knn48": {
+            "correct": 468,
+            "first20": 24,
+            "holdout": 527,
+            "rest": 444
+          },
+          "local": {
+            "correct": 499,
+            "first20": 44,
+            "rest": 455
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 426,
+            "f1": 0.6717111841466862,
+            "first20": 48,
+            "holdout": 205,
+            "rest": 378,
+            "switches": 197
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 525,
+            "f1": 1.0,
+            "first20": 67,
+            "holdout": 539,
+            "rest": 458,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 525,
+            "f1": 1.0,
+            "first20": 69,
+            "holdout": 559,
+            "rest": 456,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 523,
+            "f1": 1.0,
+            "first20": 70,
+            "holdout": 585,
+            "rest": 453,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 517,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 563,
+            "rest": 452,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 474,
+            "first20": 30,
+            "holdout": 567,
+            "rest": 444
+          },
+          "knn48": {
+            "correct": 464,
+            "first20": 17,
+            "holdout": 577,
+            "rest": 447
+          },
+          "local": {
+            "correct": 478,
+            "first20": 25,
+            "rest": 453
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 411,
+            "f1": 0.5830739980987643,
+            "first20": 51,
+            "holdout": 478,
+            "rest": 360,
+            "switches": 210
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 512,
+            "f1": 1.0,
+            "first20": 57,
+            "holdout": 550,
+            "rest": 455,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 509,
+            "f1": 1.0,
+            "first20": 60,
+            "holdout": 547,
+            "rest": 449,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 508,
+            "f1": 1.0,
+            "first20": 62,
+            "holdout": 559,
+            "rest": 446,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 506,
+            "f1": 1.0,
+            "first20": 57,
+            "holdout": 576,
+            "rest": 449,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 472,
+            "first20": 28,
+            "holdout": 532,
+            "rest": 444
+          },
+          "knn48": {
+            "correct": 459,
+            "first20": 23,
+            "holdout": 554,
+            "rest": 436
+          },
+          "local": {
+            "correct": 474,
+            "first20": 29,
+            "rest": 445
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 418,
+            "f1": 0.6717965874874541,
+            "first20": 52,
+            "holdout": 474,
+            "rest": 366,
+            "switches": 200
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 507,
+            "f1": 1.0,
+            "first20": 59,
+            "holdout": 533,
+            "rest": 448,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 499,
+            "f1": 1.0,
+            "first20": 59,
+            "holdout": 506,
+            "rest": 440,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 494,
+            "f1": 1.0,
+            "first20": 57,
+            "holdout": 537,
+            "rest": 437,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 501,
+            "f1": 1.0,
+            "first20": 62,
+            "holdout": 562,
+            "rest": 439,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 462,
+            "first20": 24,
+            "holdout": 520,
+            "rest": 438
+          },
+          "knn48": {
+            "correct": 443,
+            "first20": 19,
+            "holdout": 535,
+            "rest": 424
+          },
+          "local": {
+            "correct": 466,
+            "first20": 29,
+            "rest": 437
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 419,
+            "f1": 0.6089084277177461,
+            "first20": 46,
+            "holdout": 484,
+            "rest": 373,
+            "switches": 208
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 525,
+            "f1": 1.0,
+            "first20": 63,
+            "holdout": 521,
+            "rest": 462,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 518,
+            "f1": 1.0,
+            "first20": 64,
+            "holdout": 472,
+            "rest": 454,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 512,
+            "f1": 1.0,
+            "first20": 64,
+            "holdout": 476,
+            "rest": 448,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 500,
+            "f1": 1.0,
+            "first20": 58,
+            "holdout": 513,
+            "rest": 442,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 477,
+            "first20": 31,
+            "holdout": 484,
+            "rest": 446
+          },
+          "knn48": {
+            "correct": 464,
+            "first20": 19,
+            "holdout": 496,
+            "rest": 445
+          },
+          "local": {
+            "correct": 477,
+            "first20": 29,
+            "rest": 448
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 379,
+            "f1": 0.6769746452420702,
+            "first20": 42,
+            "holdout": 321,
+            "rest": 337,
+            "switches": 252
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 528,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 500,
+            "rest": 460,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 516,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 524,
+            "rest": 448,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 517,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 515,
+            "rest": 449,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 509,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 490,
+            "rest": 444,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 481,
+            "first20": 38,
+            "holdout": 546,
+            "rest": 443
+          },
+          "knn48": {
+            "correct": 467,
+            "first20": 19,
+            "holdout": 514,
+            "rest": 448
+          },
+          "local": {
+            "correct": 486,
+            "first20": 38,
+            "rest": 448
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 395,
+            "f1": 0.6432486594315623,
+            "first20": 53,
+            "holdout": 442,
+            "rest": 342,
+            "switches": 230
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 510,
+            "f1": 1.0,
+            "first20": 62,
+            "holdout": 473,
+            "rest": 448,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 508,
+            "f1": 1.0,
+            "first20": 60,
+            "holdout": 506,
+            "rest": 448,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 500,
+            "f1": 1.0,
+            "first20": 59,
+            "holdout": 517,
+            "rest": 441,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 495,
+            "f1": 1.0,
+            "first20": 62,
+            "holdout": 469,
+            "rest": 433,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 479,
+            "first20": 33,
+            "holdout": 494,
+            "rest": 446
+          },
+          "knn48": {
+            "correct": 453,
+            "first20": 18,
+            "holdout": 474,
+            "rest": 435
+          },
+          "local": {
+            "correct": 474,
+            "first20": 32,
+            "rest": 442
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 386,
+            "f1": 0.6466803083536028,
+            "first20": 50,
+            "holdout": 470,
+            "rest": 336,
+            "switches": 250
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 511,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 508,
+            "rest": 443,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 508,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 485,
+            "rest": 440,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 506,
+            "f1": 1.0,
+            "first20": 66,
+            "holdout": 491,
+            "rest": 440,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 494,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 481,
+            "rest": 429,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 484,
+            "first20": 38,
+            "holdout": 494,
+            "rest": 446
+          },
+          "knn48": {
+            "correct": 450,
+            "first20": 20,
+            "holdout": 520,
+            "rest": 430
+          },
+          "local": {
+            "correct": 480,
+            "first20": 40,
+            "rest": 440
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 426,
+            "f1": 0.6986497699328656,
+            "first20": 48,
+            "holdout": 508,
+            "rest": 378,
+            "switches": 197
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 519,
+            "f1": 1.0,
+            "first20": 69,
+            "holdout": 543,
+            "rest": 450,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 527,
+            "f1": 1.0,
+            "first20": 67,
+            "holdout": 531,
+            "rest": 460,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 525,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 547,
+            "rest": 457,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 521,
+            "f1": 1.0,
+            "first20": 72,
+            "holdout": 526,
+            "rest": 449,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 483,
+            "first20": 34,
+            "holdout": 536,
+            "rest": 449
+          },
+          "knn48": {
+            "correct": 471,
+            "first20": 16,
+            "holdout": 547,
+            "rest": 455
+          },
+          "local": {
+            "correct": 489,
+            "first20": 34,
+            "rest": 455
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 455,
+            "f1": 0.6995213365035665,
+            "first20": 60,
+            "holdout": 550,
+            "rest": 395,
+            "switches": 178
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 503,
+            "f1": 1.0,
+            "first20": 62,
+            "holdout": 571,
+            "rest": 441,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 513,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 503,
+            "rest": 448,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 508,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 503,
+            "rest": 443,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 502,
+            "f1": 1.0,
+            "first20": 64,
+            "holdout": 542,
+            "rest": 438,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 473,
+            "first20": 30,
+            "holdout": 477,
+            "rest": 443
+          },
+          "knn48": {
+            "correct": 450,
+            "first20": 18,
+            "holdout": 540,
+            "rest": 432
+          },
+          "local": {
+            "correct": 473,
+            "first20": 30,
+            "rest": 443
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 392,
+            "f1": 0.6903370786516854,
+            "first20": 50,
+            "holdout": 503,
+            "rest": 342,
+            "switches": 237
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 523,
+            "f1": 1.0,
+            "first20": 62,
+            "holdout": 500,
+            "rest": 461,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 501,
+            "f1": 1.0,
+            "first20": 59,
+            "holdout": 513,
+            "rest": 442,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 500,
+            "f1": 1.0,
+            "first20": 59,
+            "holdout": 517,
+            "rest": 441,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 514,
+            "f1": 1.0,
+            "first20": 62,
+            "holdout": 510,
+            "rest": 452,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 462,
+            "first20": 31,
+            "holdout": 573,
+            "rest": 431
+          },
+          "knn48": {
+            "correct": 454,
+            "first20": 19,
+            "holdout": 523,
+            "rest": 435
+          },
+          "local": {
+            "correct": 475,
+            "first20": 33,
+            "rest": 442
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 411,
+            "f1": 0.6557743825252436,
+            "first20": 42,
+            "holdout": 522,
+            "rest": 369,
+            "switches": 209
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 507,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 539,
+            "rest": 442,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 514,
+            "f1": 1.0,
+            "first20": 64,
+            "holdout": 525,
+            "rest": 450,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 508,
+            "f1": 1.0,
+            "first20": 64,
+            "holdout": 534,
+            "rest": 444,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 501,
+            "f1": 1.0,
+            "first20": 60,
+            "holdout": 522,
+            "rest": 441,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 483,
+            "first20": 39,
+            "holdout": 538,
+            "rest": 444
+          },
+          "knn48": {
+            "correct": 452,
+            "first20": 16,
+            "holdout": 535,
+            "rest": 436
+          },
+          "local": {
+            "correct": 481,
+            "first20": 37,
+            "rest": 444
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 401,
+            "f1": 0.6695116793156008,
+            "first20": 53,
+            "holdout": 476,
+            "rest": 348,
+            "switches": 219
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 508,
+            "f1": 1.0,
+            "first20": 61,
+            "holdout": 541,
+            "rest": 447,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 512,
+            "f1": 1.0,
+            "first20": 61,
+            "holdout": 558,
+            "rest": 451,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 511,
+            "f1": 1.0,
+            "first20": 63,
+            "holdout": 564,
+            "rest": 448,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 495,
+            "f1": 1.0,
+            "first20": 57,
+            "holdout": 555,
+            "rest": 438,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 478,
+            "first20": 35,
+            "holdout": 567,
+            "rest": 443
+          },
+          "knn48": {
+            "correct": 458,
+            "first20": 26,
+            "holdout": 561,
+            "rest": 432
+          },
+          "local": {
+            "correct": 483,
+            "first20": 34,
+            "rest": 449
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 423,
+            "f1": 0.6393540318451556,
+            "first20": 53,
+            "holdout": 523,
+            "rest": 370,
+            "switches": 193
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 501,
+            "f1": 1.0,
+            "first20": 56,
+            "holdout": 518,
+            "rest": 445,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 504,
+            "f1": 1.0,
+            "first20": 53,
+            "holdout": 513,
+            "rest": 451,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 500,
+            "f1": 1.0,
+            "first20": 50,
+            "holdout": 523,
+            "rest": 450,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 491,
+            "f1": 1.0,
+            "first20": 53,
+            "holdout": 506,
+            "rest": 438,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 479,
+            "first20": 30,
+            "holdout": 523,
+            "rest": 449
+          },
+          "knn48": {
+            "correct": 452,
+            "first20": 22,
+            "holdout": 502,
+            "rest": 430
+          },
+          "local": {
+            "correct": 478,
+            "first20": 31,
+            "rest": 447
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 396,
+            "f1": 0.5689490635810569,
+            "first20": 36,
+            "holdout": 448,
+            "rest": 360,
+            "switches": 229
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 522,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 569,
+            "rest": 457,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 521,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 534,
+            "rest": 456,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 515,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 550,
+            "rest": 450,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 517,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 544,
+            "rest": 452,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 475,
+            "first20": 34,
+            "holdout": 553,
+            "rest": 441
+          },
+          "knn48": {
+            "correct": 468,
+            "first20": 19,
+            "holdout": 573,
+            "rest": 449
+          },
+          "local": {
+            "correct": 482,
+            "first20": 33,
+            "rest": 449
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 422,
+            "f1": 0.6433295422677843,
+            "first20": 47,
+            "holdout": 530,
+            "rest": 375,
+            "switches": 193
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 516,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 487,
+            "rest": 448,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 515,
+            "f1": 1.0,
+            "first20": 66,
+            "holdout": 538,
+            "rest": 449,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 519,
+            "f1": 1.0,
+            "first20": 70,
+            "holdout": 525,
+            "rest": 449,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 506,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 528,
+            "rest": 438,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 467,
+            "first20": 30,
+            "holdout": 541,
+            "rest": 437
+          },
+          "knn48": {
+            "correct": 454,
+            "first20": 11,
+            "holdout": 538,
+            "rest": 443
+          },
+          "local": {
+            "correct": 481,
+            "first20": 33,
+            "rest": 448
+          },
+          "native": {
+            "contexts": 4,
+            "correct": 405,
+            "f1": 0.7115165606908987,
+            "first20": 51,
+            "holdout": 555,
+            "rest": 354,
+            "switches": 217
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 492,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 510,
+            "rest": 424,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 497,
+            "f1": 1.0,
+            "first20": 65,
+            "holdout": 520,
+            "rest": 432,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 494,
+            "f1": 1.0,
+            "first20": 64,
+            "holdout": 520,
+            "rest": 430,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 483,
+            "f1": 1.0,
+            "first20": 63,
+            "holdout": 551,
+            "rest": 420,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 474,
+            "first20": 40,
+            "holdout": 484,
+            "rest": 434
+          },
+          "knn48": {
+            "correct": 456,
+            "first20": 25,
+            "holdout": 541,
+            "rest": 431
+          },
+          "local": {
+            "correct": 466,
+            "first20": 37,
+            "rest": 429
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 420,
+            "f1": 0.6943049207226213,
+            "first20": 58,
+            "holdout": 470,
+            "rest": 362,
+            "switches": 199
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 524,
+            "f1": 1.0,
+            "first20": 68,
+            "holdout": 494,
+            "rest": 456,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 520,
+            "f1": 1.0,
+            "first20": 66,
+            "holdout": 525,
+            "rest": 454,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 525,
+            "f1": 1.0,
+            "first20": 64,
+            "holdout": 525,
+            "rest": 461,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 510,
+            "f1": 1.0,
+            "first20": 62,
+            "holdout": 504,
+            "rest": 448,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 481,
+            "first20": 34,
+            "holdout": 471,
+            "rest": 447
+          },
+          "knn48": {
+            "correct": 457,
+            "first20": 15,
+            "holdout": 530,
+            "rest": 442
+          },
+          "local": {
+            "correct": 499,
+            "first20": 37,
+            "rest": 462
+          },
+          "native": {
+            "contexts": 5,
+            "correct": 430,
+            "f1": 0.5929698174139859,
+            "first20": 55,
+            "holdout": 374,
+            "rest": 375,
+            "switches": 212
+          }
+        },
+        {
+          "cue": {
+            "contexts": 2,
+            "correct": 522,
+            "f1": 1.0,
+            "first20": 69,
+            "holdout": 542,
+            "rest": 453,
+            "switches": 4
+          },
+          "cue_all": {
+            "contexts": 2,
+            "correct": 524,
+            "f1": 1.0,
+            "first20": 67,
+            "holdout": 532,
+            "rest": 457,
+            "switches": 4
+          },
+          "cue_all_hot": {
+            "contexts": 2,
+            "correct": 517,
+            "f1": 1.0,
+            "first20": 63,
+            "holdout": 529,
+            "rest": 454,
+            "switches": 4
+          },
+          "cue_hot": {
+            "contexts": 2,
+            "correct": 509,
+            "f1": 1.0,
+            "first20": 67,
+            "holdout": 516,
+            "rest": 442,
+            "switches": 4
+          },
+          "knn24": {
+            "correct": 485,
+            "first20": 35,
+            "holdout": 557,
+            "rest": 450
+          },
+          "knn48": {
+            "correct": 449,
+            "first20": 13,
+            "holdout": 553,
+            "rest": 436
+          },
+          "local": {
+            "correct": 490,
+            "first20": 38,
+            "rest": 452
+          },
+          "native": {
+            "contexts": 6,
+            "correct": 451,
+            "f1": 0.7032452181388351,
+            "first20": 50,
+            "holdout": 549,
+            "rest": 401,
+            "switches": 167
+          }
+        }
+      ],
+      "totals": {
+        "cue": {
+          "contexts": 40,
+          "correct": 10285,
+          "f1": 1.0,
+          "first20": 1289,
+          "holdout": 10392,
+          "rest": 8996,
+          "switches": 80
+        },
+        "cue_all": {
+          "contexts": 40,
+          "correct": 10253,
+          "f1": 1.0,
+          "first20": 1278,
+          "holdout": 10398,
+          "rest": 8975,
+          "switches": 80
+        },
+        "cue_all_hot": {
+          "contexts": 40,
+          "correct": 10205,
+          "f1": 1.0,
+          "first20": 1275,
+          "holdout": 10536,
+          "rest": 8930,
+          "switches": 80
+        },
+        "cue_hot": {
+          "contexts": 40,
+          "correct": 10079,
+          "f1": 1.0,
+          "first20": 1252,
+          "holdout": 10334,
+          "rest": 8827,
+          "switches": 80
+        },
+        "knn24": {
+          "correct": 9540,
+          "first20": 668,
+          "holdout": 10587,
+          "rest": 8872
+        },
+        "knn48": {
+          "correct": 9148,
+          "first20": 377,
+          "holdout": 10665,
+          "rest": 8771
+        },
+        "local": {
+          "correct": 9595,
+          "first20": 675,
+          "rest": 8920
+        },
+        "native": {
+          "contexts": 105,
+          "correct": 8242,
+          "f1": 0.6546981951047195,
+          "first20": 983,
+          "holdout": 9112,
+          "rest": 7259,
+          "switches": 4234
+        }
+      }
+    }
+  },
+  "har": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+  "hard": "ce9d03b9f7170cfbce66ebdb5fa97c029b6ad827c30d9f64c550e4032060d725",
+  "ledger": "1e12d76c7248a63e93537b89c2cccca572b8280f0b60b7ff98f69f8b140b7db2",
+  "oracle_reaches_knn": false,
+  "protocol": "193888ca8bec625eb1ec23ef7fe3ee81ee4eaf8d665ff434b1120031cb922402"
+}

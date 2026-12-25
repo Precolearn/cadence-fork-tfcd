@@ -1,0 +1,160 @@
+{
+  "binaries": {
+    "bin/arch": "aaf631698ae5160ceb04a97681a14887fdcab47cd6e0f163c87485b3b1340b62",
+    "bin/tfcd-probe": "431c70559432a207e91de203cb8352662debdef7716b11b118eeabaf2da9212e",
+    "bin/tfcd-replay": "1e18a04bb5a4839f97d419958edc2964ee0509350beab535463df2bf8fbb5c58",
+    "bin/tfcd-soak": "514d45836ca0074c21fc1ea5daf93e1d50a7990ec94e1224c0f01fba806bc832",
+    "libtfcd_ans.so": "970e5d85350f7cd3fa420e74414dacaa71781159530fa6e45311e435e0161534",
+    "libtfcd_s1.so": "c277754303575b866bd06f8105ed0b986f69e8f02ff66d16b4b6250d964e223a",
+    "libtfcd_signal.so": "5830633d599455256a2e3c5c518537a4bd349228ce6e77740b979d6a7acbfeff"
+  },
+  "blockers": [
+    "virtualization or container detected",
+    "PREEMPT_RT required",
+    "two online isolated logical CPUs required",
+    "both requested CPUs must be in isolated, allowed and online sets",
+    "unisolated SMT sibling",
+    "SCHED_FIFO capability or priority limit missing",
+    "perf_event_open errno 2",
+    "enable scheduler statistics for queue accounting",
+    "expected one independent package-0 RAPL meter, found 0"
+  ],
+  "exit_code": 0,
+  "founder": 200,
+  "hashes": {
+    "meter.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "resource.jsonl": "58b21235e7614429e550b122c2c4b1ccc1aa15d9c33ae10369f7885c4e7be007",
+    "stats.json": "dacec5245614ffdf090d004c8a6d61e39726ca80f112dc9d7dd5cb29966cc157",
+    "tail.bin": "f6cda0267f193e987a04c5b3bde8e40240bafccba1b6ea4030c8fe85496c5461"
+  },
+  "host": {
+    "allowed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "background": 4,
+    "cap_effective": "0x0",
+    "counter": null,
+    "counter_identity": null,
+    "foreground": 2,
+    "housekeeping": 0,
+    "idle_poll": false,
+    "isolated": [],
+    "memlock": 67108864,
+    "package": "0",
+    "perf_errno": 2,
+    "platform": "x86_64",
+    "preempt_rt": false,
+    "rtprio": 0,
+    "schedstats": "0",
+    "siblings": [
+      3,
+      5
+    ],
+    "version": "Linux version 6.6.87.2-microsoft-standard-WSL2 (root@439a258ad544) (gcc (GCC) 11.2.0, GNU ld (GNU Binutils) 2.37) #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025",
+    "virtualization": [
+      "hypervisor",
+      "/run/systemd/container"
+    ]
+  },
+  "initial_memory_bytes": [
+    2920448,
+    0
+  ],
+  "meter_limits": {
+    "lag_ns": 10000000,
+    "quantum_uj": 1000,
+    "watts": 4096
+  },
+  "metrics": {
+    "aborted": 0,
+    "awake": 1428,
+    "calm": 117158,
+    "completed": 120000,
+    "consumer_peak": 6,
+    "deadline_misses": 28,
+    "dispatch_late": 26,
+    "expired_at_return": 0,
+    "failure": 0,
+    "fallback": 2,
+    "faults": 0,
+    "feedback": 119999,
+    "finish_ns": 13518471478105,
+    "foreground_cpu_ns": 2237760781,
+    "late_in_core": 2,
+    "max_core_ns": 1066666,
+    "max_dispatch_ns": 5088762,
+    "max_latency_ns": 5094926,
+    "max_micro_ns": 415475,
+    "over_wall": 0,
+    "replayed": 1414,
+    "rest": 1414,
+    "s2_end_ns": 13518471547973,
+    "s2_ns": 2304757319,
+    "s2_start_ns": 13398472614158,
+    "start_ns": 13398472443179,
+    "worst_compute_ns": 6164,
+    "worst_dispatch_ns": 5088762,
+    "worst_tick": 11173
+  },
+  "peak_bytes": [
+    2920448,
+    0
+  ],
+  "period_ns": 1000000,
+  "physical_authority": false,
+  "profile": "diagnostic",
+  "qualified": false,
+  "requested": 120000,
+  "samples": 120,
+  "schema": "soak.v1",
+  "source": {
+    "affine.json": "8ead1bedcd772936b2b2ff8d8b3047b0477bc5d2d34eefddc507e17d2b54fcf7",
+    "imu.json": "e54de98ae74a5c6ac769e199d5529bcf0e876b899b8d9402fb939e4b714fe4d9",
+    "imu.npz": "c947dbf9fe90291dc746cc077336556086754100c4f69876a607c2dab0db1cbd",
+    "inputs.bin": "82786acfb6c473a8249adc18c2b9f962e9600813d8a88c0fcd3876b65b07ca1e",
+    "isa.json": "e986af5352ef84ca8d4bf1f685419a10c2847f8d72b67257e2bb38caf94598b4",
+    "models.bin": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+    "proofs.json": "eb94e5dbd29fb73edb9d59a705aebaa35da10872b319db5a511af78e7bccdcbf"
+  },
+  "status": "DIAGNOSTIC_ONLY",
+  "tail": {
+    "completed": 120000,
+    "finish_ns": 13518471478105,
+    "first": 115904,
+    "frames": 4096,
+    "misses": 0,
+    "reason": "OK",
+    "start_ns": 13398472443179
+  },
+  "tail_capacity": 4096,
+  "temperature_file": null,
+  "tenfold_claim": false,
+  "worker": {
+    "cpu_clocks_consistent": true,
+    "cpu_fraction": 0.019206481638855216,
+    "foreground_overlap_ns": 119998863947,
+    "in_window_cpu_lower_ns": 2304687451,
+    "in_window_fraction_lower": 0.019205883217487837,
+    "load_qualified": false
+  }
+}
