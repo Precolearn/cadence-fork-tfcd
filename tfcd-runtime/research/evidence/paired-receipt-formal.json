@@ -1,0 +1,23 @@
+{
+  "axioms": {
+    "TFCD.receiptClaims": "propext, Quot.sound",
+    "TFCD.receiptClean": "propext",
+    "TFCD.receiptCost": "propext, Classical.choice, Quot.sound",
+    "TFCD.receiptCount": "propext, Classical.choice, Quot.sound",
+    "TFCD.receiptPairClose": "",
+    "TFCD.receiptRoom": "propext, Classical.choice, Quot.sound",
+    "TFCD.receiptSame": "propext",
+    "TFCD.receiptUnsafe": ""
+  },
+  "checked_sha256": "c634719a8bc9fc5f878ee52fc5508256c21aaea0bbcf2da9a8da9030bb888d15",
+  "checker": "bfd532669e86756266d3a85f1ec83801ac93db9bf08b15230e57c981ef017a68",
+  "exact_equalities_and_inequalities": 320,
+  "examples": 320,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "implementation": "361c3f103b232bd61983f1b49c58f56a1805781164caab718c595ff0afe8492e",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "protocol": "d9df2365a85772d2ee4437e7aebf95fa8312fe2a97b6b4684f12b5378b2f27c1",
+  "schema": "tfcd.paired-receipt-formal.v1",
+  "scope": "Distinct claims on executed loans, at most one false positive once reserved. The clean rule rechecks a positive current reply after a negative past reply. The replay independently checks timing and one claim per loan.",
+  "source_sha256": "8f388d20e669147a896e10e74e048723e82e2b7f6cffa7b5b815d58e5c75c54f"
+}

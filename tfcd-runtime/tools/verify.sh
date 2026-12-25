@@ -74,6 +74,12 @@ python tools/check_pair_support_bound.py
 python tools/check_recovery_hold_bound.py
 python tools/check_after_action_bound.py
 python tools/check_deferred_check_bound.py
+python tools/check_paired_receipt_bound.py
+python tools/check_owner_balance_bound.py
+python tools/check_realized_reserve_bound.py
+python tools/check_reserve_model_bound.py
+python tools/check_personal_limit_bound.py
+python tools/check_weight_action_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

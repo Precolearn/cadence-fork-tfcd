@@ -102,6 +102,14 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 動作前後的回報時序 | `bash tools/run_after_action.sh qualified` |
 | 舊題逐一結算 | `bash tools/run_deferred_check.sh qualified` |
 | 分開移除情境切換的原因 | `bash tools/run_switch_cause.sh capacity/first/events.jsonl` |
+| 先前回報能省幾張票 | `bash tools/run_paired_receipt.sh qualified` |
+| 少付票後的個人反例 | `bash tools/run_paired_replay.sh` |
+| 同一人才能沿用餘額 | `bash tools/run_owner_balance.sh qualified` |
+| 從零開始的事後回報 | `bash tools/run_realized_reserve.sh qualified` |
+| 從本地觀察推回共享 | `bash tools/run_reserve_model.sh` |
+| 每人最多落後一題 | `bash tools/run_personal_limit.sh qualified paired` |
+| 權重能保證動作嗎 | `bash tools/run_weight_action.sh qualified realized` |
+| 勝方多久換一次 | `bash tools/run_order_effect.sh qualified realized` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -166,6 +174,22 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [舊題逐一結算](DEFERRED_CHECK_RESULTS.md)重用入選試驗的六份壓縮紀錄。第一次借用的必要條件及路徑容量下限另由 `formal/DeferredCheck.lean` 檢查。
 
 [移除切換](SWITCH_CAUSE_RESULTS.md)用容量試驗的 `events.jsonl` 及 HAR。可在原參數前加 `--verify first`，讀取先前輸出目錄中的 `first/switches.gz` 和 `first/variants.json`。兩個入口都會獨立編譯 22 個暫存版本和重播全部作答。
+
+[補查先前採納](PAIRED_RECEIPT_RESULTS.md)讀取六組已入選試驗的原始分歧目錄，逐一嘗試補問時機和錯票位置。
+
+[配對查核換排列](PAIRED_REPLAY_RESULTS.md)由 HAR 和 WISDM 重建第 393 至 440 號。若已有原始分歧目錄可加 `--verify first`，仍會獨立重建。
+
+[逐人使用餘額](OWNER_BALANCE_RESULTS.md)沿用同一份六組分歧，依接收者追蹤逐條、逐人餘額與預算下限。
+
+[按實際答對數記帳](REALIZED_RESERVE_RESULTS.md)另從 HAR 和 WISDM 產生全程本地答覆，包含從未分歧的時刻。保留 `first` 作為後面命令的 `realized`。
+
+[同一參數的手算對照](RESERVE_MODEL_RESULTS.md)不另讀外部資料，驗證開始時刻、共同估計區間與反轉後的逐步實得。
+
+[限制個人損失](PERSONAL_LIMIT_RESULTS.md)讀取原六組與第 393 至 440 號分歧，再重建第 441 至 464 號五組，列舉舊票、本題票及補查錯誤。
+
+[機率與動作](WEIGHT_ACTION_RESULTS.md)用六組原始分歧與完整的 H 回報。兩次整數比判定後，以同一終點的權重獨立核對。
+
+[勝方順序對照](ORDER_EFFECT_RESULTS.md)沿用完整 H 與六組分歧，窮舉相同勝負數的不同排列。核對原樣、最少與最多交換及兩種結尾。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
