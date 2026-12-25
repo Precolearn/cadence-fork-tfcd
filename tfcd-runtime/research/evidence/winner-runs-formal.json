@@ -1,0 +1,29 @@
+{
+  "axioms": {
+    "TFCD.runsAdmitted": "propext",
+    "TFCD.runsBuffer": "propext, Quot.sound",
+    "TFCD.runsCold": "propext, Quot.sound",
+    "TFCD.runsDense": "propext, Quot.sound",
+    "TFCD.runsDenseBuffer": "propext, Quot.sound",
+    "TFCD.runsFault": "propext, Classical.choice, Quot.sound",
+    "TFCD.runsLast": "propext, Quot.sound",
+    "TFCD.runsNoStart": "propext, Quot.sound",
+    "TFCD.runsPossible": "propext, Quot.sound",
+    "TFCD.runsSafe": "propext, Quot.sound",
+    "TFCD.runsSeen": "propext, Classical.choice, Quot.sound",
+    "TFCD.runsSharp": "propext, Classical.choice, Quot.sound",
+    "TFCD.runsTail": "propext, Quot.sound",
+    "TFCD.runsWidth": "propext, Quot.sound"
+  },
+  "checked_sha256": "2ea94439dcac1382ed347a4a1e305176b20465732ac598cea8c2dd947f22d594",
+  "checker": "9654071ee1965ceee4695a11442cfc1f2047e5c0f8d875292668d163691537be",
+  "exact_equalities_and_inequalities": 240,
+  "examples": 240,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "implementation": "fe059d9981bce947b9fc1930627f9f79c7ee9c208dfb50dd58dfe8abd7d92169",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "protocol": "59b08ae689a2149242a6dec9d9f97650e430f5c60ffa68fd844422d525abcb62",
+  "schema": "tfcd.winner-runs-formal.v1",
+  "scope": "Run budgets, stale decision indices, the width of one fault and admission from the supplied minimum. The sequence argument, compatible-word search and replay are outside Lean.",
+  "source_sha256": "fec99c6259d9030b80400fa348a3b24d28dfbab43e238e31b40a99208f559ca8"
+}

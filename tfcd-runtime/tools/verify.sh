@@ -80,6 +80,17 @@ python tools/check_realized_reserve_bound.py
 python tools/check_reserve_model_bound.py
 python tools/check_personal_limit_bound.py
 python tools/check_weight_action_bound.py
+python tools/check_veto_memory_bound.py
+python tools/check_winner_runs_bound.py
+python tools/check_default_value_bound.py
+python tools/check_split_alarm_bound.py
+python tools/check_frozen_context_bound.py
+python tools/check_finite_risk_bound.py
+python tools/check_file_order_bound.py
+python tools/check_dispute_delay_bound.py
+python tools/check_label_count_bound.py
+python tools/check_last_vote_bound.py
+python tools/check_entry_signal_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

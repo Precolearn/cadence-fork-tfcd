@@ -110,6 +110,18 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 每人最多落後一題 | `bash tools/run_personal_limit.sh qualified paired` |
 | 權重能保證動作嗎 | `bash tools/run_weight_action.sh qualified realized` |
 | 勝方多久換一次 | `bash tools/run_order_effect.sh qualified realized` |
+| 否決後是否還能免查 | `bash tools/run_veto_memory.sh qualified paired limit` |
+| 勝方要持續多久 | `bash tools/run_winner_runs.sh qualified realized` |
+| 把平均值當成每次收益的代價 | `bash tools/run_default_value.sh qualified realized` |
+| 移除兩側共有票值 | `bash tools/run_vote_offset.sh capacity/first/events.jsonl` |
+| 分組後能否辨認知識失效 | `bash tools/run_split_alarm.sh tree/first` |
+| 選回舊情境能否補足差距 | `bash tools/run_frozen_context.sh offset/first/offsets.gz` |
+| 前二十題能否保障下一段 | `bash tools/run_finite_risk.sh frozen/first` |
+| 姿勢比例能否排除改選風險 | `bash tools/run_file_order.sh frozen/first` |
+| 查核分歧能否再等四步 | `bash tools/run_dispute_delay.sh single/first/paths.bin.gz` |
+| 事後能查清哪一方較準 | `bash tools/run_label_count.sh frozen/first` |
+| 每條各錯一票的代價 | `bash tools/run_last_vote.sh qualified paired limit veto` |
+| 第一次入選能否分開 | `bash tools/run_entry_signal.sh qualified paired limit veto` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -190,6 +202,30 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [機率與動作](WEIGHT_ACTION_RESULTS.md)用六組原始分歧與完整的 H 回報。兩次整數比判定後，以同一終點的權重獨立核對。
 
 [勝方順序對照](ORDER_EFFECT_RESULTS.md)沿用完整 H 與六組分歧，窮舉相同勝負數的不同排列。核對原樣、最少與最多交換及兩種結尾。
+
+[記住同人否決](VETO_MEMORY_RESULTS.md)的 limit 是個人下限產生的 first 目錄。另重播第 465 至 512 號，對比六種免查條件。可在參數前加 `--verify first` 讀取本次的原始紀錄。
+
+[連勝長度](WINNER_RUNS_RESULTS.md)重算六組分歧與完整 H。從可見紀錄重建相容勝方歷史，核對首次改選和下一次判斷前的反例。
+
+[本地實得分](DEFAULT_VALUE_RESULTS.md)用同一份完整回報及分歧，分開比較固定平均、本地實際結果及只看已選動作。
+
+[固定票差](VOTE_OFFSET_RESULTS.md)讀容量試驗第一輪的原始事件及 HAR ZIP。64 種隔離建置各自重播，對照動作、觸發、還原及凍結答案。
+
+[按預測分組的警示](SPLIT_ALARM_RESULTS.md)的 tree/first 是樹警示的原始目錄。用原始 WISDM 各人紀錄再驗檔案順序，獨立重算所有單一錯報。
+
+[換人後的情境上限](FROZEN_CONTEXT_RESULTS.md)取票差試驗輸出的 offsets.gz，逐個讀取既有情境與本地記憶。用 ZIP 另做抽樣及拆分介面回放。
+
+[抽樣下的個人風險](FINITE_RISK_RESULTS.md)使用凍結情境的含 contexts.gz 目錄。獨立檢查 386 組計數界線、各次選擇及單一錯報。
+
+[相同題目的不同排列](FILE_ORDER_RESULTS.md)以相同目錄與 HAR ZIP 核對列號、重複半窗、逐類成績、七種排列與所有一次修正。
+
+[第三票也有延遲](DISPUTE_DELAY_RESULTS.md)用單一錯票試驗的 paths.bin.gz。重建四種處理的發問、按序寫入及凍結結果。可加 `--verify first` 使用本次首輪目錄。
+
+[按分歧回報總數](LABEL_COUNT_RESULTS.md)以凍結目錄與同一份 HAR ZIP 重建分組，逐一比對同段勝負範圍、報告修正和跨段改選。
+
+[最後一票的下限](LAST_VOTE_RESULTS.md)分別以入選、配對重播、個人下限、同人否決的原始檔重建每條容量，對照整數分配與小型決策樹。
+
+[第一次的辨識費](ENTRY_SIGNAL_RESULTS.md)也讀取這四個目錄。逐組計入所有世界的必要首題費用，重建各行每個票數的淨勝上界。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
