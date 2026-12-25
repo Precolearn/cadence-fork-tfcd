@@ -75,7 +75,12 @@ def opportunities(out, shown, owners, knn, mask, initial):
     ).astype("u1")
 
 
-def extract(har, folder, repetitions=range(9, 57)):
+def extract(har, folder, repetitions=range(9, 57), *, origin=0):
+    """Offset only the stored byte. Sampling, cuts and group membership use the original draw."""
+    demand(
+        origin >= 0 and origin % 24 == 0 and all(9 <= rep - origin <= 255 for rep in repetitions),
+        "draw encoding",
+    )
     models = fixture()[0]
     data = banks(har)
     layouts = json.loads((ROOT / "research/evidence/capacity.json").read_bytes())["source"]
@@ -104,7 +109,7 @@ def extract(har, folder, repetitions=range(9, 57)):
                     trace.update(knn.astype("u1").tobytes())
                     for row in opportunities(out, shown, p, knn, mask, r):
                         t = 256 * int(row[1]) + int(row[2])
-                        tape.extend((kind, side, rep, i, r, g, *row[:4], truth[t], *row[4:]))
+                        tape.extend((kind, side, rep - origin, i, r, g, *row[:4], truth[t], *row[4:]))
                     n += 1
                 if (rep - 8) % 6 == 0 and i == 19 and r:
                     print(name, side, rep, n, "streams", flush=True)

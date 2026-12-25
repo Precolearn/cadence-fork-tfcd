@@ -65,6 +65,7 @@ python tools/check_verdict_bound.py
 python tools/check_borrow_bound.py
 python tools/check_query_veto.py
 python tools/check_credit_bound.py
+python tools/check_borrow_credit_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

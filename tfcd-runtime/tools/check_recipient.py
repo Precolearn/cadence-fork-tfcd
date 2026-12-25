@@ -71,7 +71,9 @@ def decisions(records, shown, owners, near, c, d, r):
         history.append((p, q, h, shown[j]))
 
 
-def reconstruct(folder, har, repetitions=range(9, 57)):
+def reconstruct(folder, har, repetitions=range(9, 57), *, origin=0):
+    require(origin % 24 == 0 and origin >= 0, "draw cycle")
+    require(all(origin + 8 < rep < origin + 256 for rep in repetitions), "draw range")
     sources = list(parse(har))
     models = fixture()[0]
     log = hashlib.sha256()
@@ -98,7 +100,7 @@ def reconstruct(folder, har, repetitions=range(9, 57)):
                     for j, phase, owner, a, h, q, m, v, n, self_net, u in decisions(
                         records, shown, p, k, c, d, r
                     ):
-                        tape.extend(bytes([arm, side, rep, i, r, g, phase]))
+                        tape.extend(bytes([arm, side, rep - origin, i, r, g, phase]))
                         tape.extend(j.to_bytes(2, "big"))
                         tape.extend(bytes([owner, truth[j], a, h, q, m, v, n, 8 + self_net, 8 + u]))
                     count += 1
