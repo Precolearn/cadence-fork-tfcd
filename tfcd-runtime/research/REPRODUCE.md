@@ -91,6 +91,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 免查方案換裝置 | `bash tools/run_wear_transfer.sh` |
 | 任意身分的逐人查核下限 | `bash tools/run_identity_cost.sh prior/opportunities.bin.gz middle/opportunities.bin.gz recent/opportunities.bin.gz last/opportunities.bin.gz confirm/opportunities.bin.gz mixed/opportunities.bin.gz settled/opportunities.bin.gz saving/opportunities.bin.gz wear` |
 | 入選條件與免查成本 | `bash tools/run_qualified_check.sh` |
+| 固定參照與錯報位置 | `bash tools/run_frozen_alarm.sh` |
+| 前後相似輸入與反轉 | `bash tools/run_tree_alarm.sh` |
+| 個人與同步錯票 | `bash tools/run_path_failure.sh qualified` |
+| 先後配對與單錯可分性 | `bash tools/run_pair_support.sh` |
+| 本地記憶長度與距離 | `bash tools/run_local_geometry.sh capacity/first` |
+| 長記憶與共享能否互證 | `bash tools/run_local_witness.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -133,6 +139,18 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [任意身分的查核下限](IDENTITY_COST_RESULTS.md)使用八份既有分歧、換裝置的 `wear` 目錄和 HAR。已有第 297 至 344 號紀錄時，在八份分歧前加 `--verify floor`。最後可接 `har.zip`。腳本一併檢查 `formal/IdentityCost.lean`，再以獨立整數動態規劃重算費用。
 
 [入選條件](QUALIFIED_CHECK_RESULTS.md)用 HAR 與 WISDM。已有六份壓縮紀錄和摘要時用 `bash tools/run_qualified_check.sh --verify qualified`。兩種方式都能在最後接 `har.zip wisdm-uci.zip`。
+
+[固定參照](FROZEN_ALARM_RESULTS.md)可在指令後加 `--verify frozen`，再接原始 HAR 與 WISDM 壓縮檔。重建 C 路徑、列舉每一份單錯、核對 `formal/FrozenAlarm.lean`。初算的簡化已撤回。
+
+[前後輸入關係](TREE_ALARM_RESULTS.md)也使用 HAR 和 WISDM。可加 `--verify tree` 並在最後接兩個原始封存。核對 `formal/TreeAlarm.lean`、兩個建樹算法、每次首次警示與逐人原檔順序。
+
+[個人與同步錯票](PATH_FAILURE_RESULTS.md)所用的 `qualified` 是上方入選試驗的第一份紀錄目錄。兩次重算、分叉核對並檢查 `formal/PathFailure.lean`。
+
+[前後配對](PAIR_SUPPORT_RESULTS.md)只需 WISDM 壓縮檔。可在指令後指定路徑。兩次重跑、逐條核對全部單錯與可分性，另檢查 `formal/PairSupport.lean`。
+
+[本地長度與比對方式](LOCAL_GEOMETRY_RESULTS.md)用容量試驗的第一份目錄及 HAR。兩輪重做，再獨立重建每個儲存槽與改動順序。
+
+[長記憶與共享](LOCAL_WITNESS_RESULTS.md)可接 HAR 與 WISDM 原始壓縮檔，重新計算並用 `tools/local_witness.c` 核對原生回放。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
