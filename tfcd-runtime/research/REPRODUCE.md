@@ -64,6 +64,7 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 逐人清空記憶，原檔與打散配對 | `TFCD_TRANSFER=personal bash tools/run_handover.sh` |
 | 單題、兩題與時限的兩輪重建 | `bash tools/run_probe_controls.sh` |
 | 原生兩路上限、票差及跨人共享 | `bash tools/run_native_choice.sh` |
+| 單次錯報、最後情境與第二票 | `bash tools/run_single_fault.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -76,6 +77,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [重問與回退](PROBE_RESULTS.md)預設從 HAR 重建上游，再逐一以另一套程式核對單題、兩題、時限，兩輪核對原始紀錄與封存摘要。已有同一輪的兩份上游紀錄，可以依序把 `disjoint/first/events.jsonl`、`personal-first/events.jsonl` 的路徑傳給 `bash tools/run_probe_controls.sh`，第三個參數可指定 HAR ZIP。需使用上方的 Lean 環境。
 
 [原生兩路選擇](NATIVE_CHOICE_RESULTS.md)、[票差](VOTE_STRENGTH_RESULTS.md)和[跨人共享](CHOICE_TRANSFER_RESULTS.md)合用 `run_native_choice.sh`。預設先重跑兩輪 capacity，再各自重建兩輪選擇研究。已有先前的 `capacity/first/events.jsonl` 時，可傳其路徑作第一個參數，另可傳 HAR ZIP 作第二個參數。兩種入口都驗算同一份封存摘要與逐條雜湊。
+
+[逐一錯報](SINGLE_FAULT_RESULTS.md)、[最後情境](FINAL_CUE_RESULTS.md)及[第二票](SECOND_VOTE_RESULTS.md)只用套件內既有的創始者資料。`bash tools/run_single_fault.sh` 以兩個工作行程獨立建置兩輪，重跑原生決策、比較查核與讀出、另算風險界，再逐位元比較。每輪的 `paths.bin.gz` 依即時原生、延遲原生、延遲雙門檻，逐排、逐人先寫無錯再依查核時刻寫各單錯分支。每條解壓後為 255 位元組。依次為 680 位元的動作、查核旗標和保留答案，每位元組由低位到高位讀取。保有上次輸出的 `first/paths.bin.gz`，可把該檔完整路徑接在 `bash tools/run_single_fault.sh --verify` 後，只核對壓縮紀錄與封存摘要。驗算仍需本機原生工具鏈。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

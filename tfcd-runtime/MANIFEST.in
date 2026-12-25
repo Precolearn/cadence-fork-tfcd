@@ -4,6 +4,7 @@ recursive-include tools *.ps1
 recursive-include tools *.py
 recursive-include tools *.mjs
 include tools/state_endurance.c
+include tools/single_fault.c
 include tools/doors-requirements.txt
 recursive-include tools/rta *.rs Cargo.toml Cargo.lock
 recursive-include formal *.lean
