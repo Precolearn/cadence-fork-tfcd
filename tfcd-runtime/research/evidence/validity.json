@@ -1,0 +1,6935 @@
+{
+  "audits": {
+    "har": {
+      "fallible": {
+        "fixed": {
+          "clear": {},
+          "detect": {},
+          "events": {
+            "alarms": 34,
+            "checks": 792,
+            "ever_alarm": 3,
+            "n": 5184,
+            "streams": 72
+          }
+        },
+        "masked": {
+          "clear": {
+            "10": 7,
+            "11": 14,
+            "12": 8,
+            "13": 12,
+            "14": 7,
+            "15": 3,
+            "16": 6,
+            "7": 1,
+            "9": 14
+          },
+          "detect": {
+            "1": 10,
+            "2": 7,
+            "3": 5,
+            "4": 12,
+            "5": 6,
+            "6": 8,
+            "7": 12,
+            "8": 11,
+            "already": 1
+          },
+          "events": {
+            "alarms": 2946,
+            "checks": 792,
+            "ever_alarm": 72,
+            "n": 5184,
+            "streams": 72
+          }
+        }
+      },
+      "perfect": {
+        "fixed": {
+          "clear": {},
+          "detect": {},
+          "events": {
+            "alarms": 0,
+            "checks": 792,
+            "ever_alarm": 0,
+            "n": 5184,
+            "streams": 72
+          }
+        },
+        "masked": {
+          "clear": {
+            "10": 7,
+            "11": 14,
+            "12": 8,
+            "13": 12,
+            "14": 7,
+            "15": 4,
+            "16": 6,
+            "9": 14
+          },
+          "detect": {
+            "1": 10,
+            "2": 8,
+            "3": 5,
+            "4": 12,
+            "5": 6,
+            "6": 8,
+            "7": 12,
+            "8": 11
+          },
+          "events": {
+            "alarms": 2936,
+            "checks": 792,
+            "ever_alarm": 72,
+            "n": 5184,
+            "streams": 72
+          }
+        }
+      }
+    },
+    "motion": {
+      "fallible": {
+        "fixed": {
+          "clear": {},
+          "detect": {},
+          "events": {
+            "alarms": 219,
+            "checks": 1728,
+            "ever_alarm": 16,
+            "n": 11520,
+            "streams": 96
+          }
+        },
+        "masked": {
+          "clear": {
+            "10": 10,
+            "11": 9,
+            "12": 11,
+            "13": 6,
+            "14": 12,
+            "15": 24,
+            "16": 10,
+            "29": 1,
+            "30": 1,
+            "31": 1,
+            "9": 11
+          },
+          "detect": {
+            "1": 9,
+            "2": 8,
+            "3": 12,
+            "4": 16,
+            "5": 12,
+            "6": 16,
+            "7": 14,
+            "8": 7,
+            "already": 2
+          },
+          "events": {
+            "alarms": 6115,
+            "checks": 1728,
+            "ever_alarm": 96,
+            "n": 11520,
+            "streams": 96
+          }
+        }
+      },
+      "perfect": {
+        "fixed": {
+          "clear": {},
+          "detect": {},
+          "events": {
+            "alarms": 0,
+            "checks": 1728,
+            "ever_alarm": 0,
+            "n": 11520,
+            "streams": 96
+          }
+        },
+        "masked": {
+          "clear": {
+            "10": 10,
+            "11": 9,
+            "12": 11,
+            "13": 7,
+            "14": 13,
+            "15": 25,
+            "16": 10,
+            "9": 11
+          },
+          "detect": {
+            "1": 9,
+            "2": 8,
+            "3": 13,
+            "4": 17,
+            "5": 12,
+            "6": 16,
+            "7": 14,
+            "8": 7
+          },
+          "events": {
+            "alarms": 5984,
+            "checks": 1728,
+            "ever_alarm": 96,
+            "n": 11520,
+            "streams": 96
+          }
+        }
+      }
+    }
+  },
+  "eligible": false,
+  "groups": {
+    "har": {
+      "native": {
+        "fixed": {
+          "all": {
+            "candidate": 3997,
+            "gate": 4923,
+            "invert": 3870,
+            "knn48": 4934,
+            "local": 4931,
+            "n": 5184,
+            "recent": 4905,
+            "relative": 4923,
+            "veto": 4145
+          },
+          "by_person": {
+            "10": {
+              "candidate": 405,
+              "gate": 524,
+              "invert": 377,
+              "knn48": 543,
+              "local": 526,
+              "n": 576,
+              "recent": 520,
+              "relative": 524,
+              "veto": 410
+            },
+            "12": {
+              "candidate": 469,
+              "gate": 575,
+              "invert": 445,
+              "knn48": 575,
+              "local": 575,
+              "n": 576,
+              "recent": 575,
+              "relative": 575,
+              "veto": 487
+            },
+            "13": {
+              "candidate": 433,
+              "gate": 561,
+              "invert": 407,
+              "knn48": 564,
+              "local": 561,
+              "n": 576,
+              "recent": 559,
+              "relative": 561,
+              "veto": 436
+            },
+            "18": {
+              "candidate": 476,
+              "gate": 560,
+              "invert": 469,
+              "knn48": 560,
+              "local": 560,
+              "n": 576,
+              "recent": 558,
+              "relative": 560,
+              "veto": 480
+            },
+            "2": {
+              "candidate": 440,
+              "gate": 576,
+              "invert": 414,
+              "knn48": 576,
+              "local": 576,
+              "n": 576,
+              "recent": 576,
+              "relative": 576,
+              "veto": 487
+            },
+            "20": {
+              "candidate": 474,
+              "gate": 550,
+              "invert": 465,
+              "knn48": 548,
+              "local": 551,
+              "n": 576,
+              "recent": 545,
+              "relative": 550,
+              "veto": 476
+            },
+            "24": {
+              "candidate": 552,
+              "gate": 576,
+              "invert": 552,
+              "knn48": 576,
+              "local": 576,
+              "n": 576,
+              "recent": 576,
+              "relative": 576,
+              "veto": 552
+            },
+            "4": {
+              "candidate": 452,
+              "gate": 565,
+              "invert": 448,
+              "knn48": 561,
+              "local": 566,
+              "n": 576,
+              "recent": 564,
+              "relative": 565,
+              "veto": 452
+            },
+            "9": {
+              "candidate": 296,
+              "gate": 436,
+              "invert": 293,
+              "knn48": 431,
+              "local": 440,
+              "n": 576,
+              "recent": 432,
+              "relative": 436,
+              "veto": 365
+            }
+          },
+          "changed": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "clear": {},
+          "detect": {},
+          "disagreements": {
+            "advantage": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 6
+            },
+            "both_bad": {
+              "candidate": 3,
+              "gate": 6,
+              "n": 9
+            },
+            "candidate_bad": {
+              "candidate": 37,
+              "gate": 182,
+              "n": 219
+            },
+            "default": {
+              "candidate": 68,
+              "gate": 846,
+              "n": 914
+            },
+            "local_bad_wait": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "local_bad_win": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 2
+            }
+          },
+          "early": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "events": {
+            "adopt": 8,
+            "alarm": 591,
+            "both_alarm": 14,
+            "both_wrong": 145,
+            "disagree": 1150,
+            "ever_alarm": 34,
+            "forced": 0,
+            "local_alarm": 21,
+            "lost_vs_candidate": 108,
+            "lost_vs_local": 8,
+            "review": 15,
+            "saved_vs_candidate": 1034,
+            "saved_vs_local": 0,
+            "streams": 72,
+            "use": 22
+          },
+          "fallback": {},
+          "rest": {
+            "candidate": 3997,
+            "gate": 4923,
+            "invert": 3870,
+            "knn48": 4934,
+            "local": 4931,
+            "n": 5184,
+            "recent": 4905,
+            "relative": 4923,
+            "veto": 4145
+          },
+          "reuse": {}
+        },
+        "masked": {
+          "all": {
+            "candidate": 2758,
+            "gate": 2752,
+            "invert": 2713,
+            "knn48": 2709,
+            "local": 2752,
+            "n": 5184,
+            "recent": 2746,
+            "relative": 2752,
+            "veto": 2706
+          },
+          "by_person": {
+            "10": {
+              "candidate": 313,
+              "gate": 296,
+              "invert": 303,
+              "knn48": 295,
+              "local": 296,
+              "n": 576,
+              "recent": 298,
+              "relative": 296,
+              "veto": 308
+            },
+            "12": {
+              "candidate": 318,
+              "gate": 310,
+              "invert": 322,
+              "knn48": 308,
+              "local": 310,
+              "n": 576,
+              "recent": 310,
+              "relative": 310,
+              "veto": 316
+            },
+            "13": {
+              "candidate": 290,
+              "gate": 302,
+              "invert": 296,
+              "knn48": 299,
+              "local": 302,
+              "n": 576,
+              "recent": 302,
+              "relative": 302,
+              "veto": 285
+            },
+            "18": {
+              "candidate": 287,
+              "gate": 297,
+              "invert": 280,
+              "knn48": 291,
+              "local": 297,
+              "n": 576,
+              "recent": 295,
+              "relative": 297,
+              "veto": 291
+            },
+            "2": {
+              "candidate": 332,
+              "gate": 310,
+              "invert": 322,
+              "knn48": 310,
+              "local": 310,
+              "n": 576,
+              "recent": 310,
+              "relative": 310,
+              "veto": 315
+            },
+            "20": {
+              "candidate": 299,
+              "gate": 313,
+              "invert": 298,
+              "knn48": 305,
+              "local": 312,
+              "n": 576,
+              "recent": 310,
+              "relative": 313,
+              "veto": 299
+            },
+            "24": {
+              "candidate": 317,
+              "gate": 315,
+              "invert": 317,
+              "knn48": 315,
+              "local": 315,
+              "n": 576,
+              "recent": 315,
+              "relative": 315,
+              "veto": 317
+            },
+            "4": {
+              "candidate": 307,
+              "gate": 318,
+              "invert": 303,
+              "knn48": 310,
+              "local": 319,
+              "n": 576,
+              "recent": 317,
+              "relative": 318,
+              "veto": 307
+            },
+            "9": {
+              "candidate": 295,
+              "gate": 291,
+              "invert": 272,
+              "knn48": 276,
+              "local": 291,
+              "n": 576,
+              "recent": 289,
+              "relative": 291,
+              "veto": 268
+            }
+          },
+          "changed": {
+            "candidate": 590,
+            "gate": 124,
+            "invert": 631,
+            "knn48": 97,
+            "local": 120,
+            "n": 2419,
+            "recent": 130,
+            "relative": 124,
+            "veto": 490
+          },
+          "clear": {
+            "1": 1,
+            "2": 3,
+            "29": 1,
+            "4": 1,
+            "5": 1,
+            "already": 65
+          },
+          "detect": {
+            "10": 1,
+            "11": 1,
+            "13": 1,
+            "14": 1,
+            "16": 1,
+            "2": 1,
+            "20": 1,
+            "27": 1,
+            "3": 2,
+            "4": 2,
+            "5": 1,
+            "already": 9,
+            "missed": 50
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 4,
+              "gate": 4,
+              "n": 6
+            },
+            "both_bad": {
+              "candidate": 3,
+              "gate": 6,
+              "n": 9
+            },
+            "candidate_bad": {
+              "candidate": 137,
+              "gate": 82,
+              "n": 219
+            },
+            "default": {
+              "candidate": 434,
+              "gate": 480,
+              "n": 914
+            },
+            "local_bad_wait": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "local_bad_win": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 2
+            }
+          },
+          "early": {
+            "candidate": 607,
+            "gate": 578,
+            "invert": 608,
+            "knn48": 585,
+            "local": 577,
+            "n": 1152,
+            "recent": 583,
+            "relative": 578,
+            "veto": 594
+          },
+          "events": {
+            "adopt": 8,
+            "alarm": 591,
+            "both_alarm": 14,
+            "both_wrong": 1854,
+            "disagree": 1150,
+            "ever_alarm": 34,
+            "forced": 0,
+            "local_alarm": 21,
+            "lost_vs_candidate": 574,
+            "lost_vs_local": 4,
+            "review": 15,
+            "saved_vs_candidate": 568,
+            "saved_vs_local": 4,
+            "streams": 72,
+            "use": 22
+          },
+          "fallback": {
+            "2": 1,
+            "already": 71
+          },
+          "rest": {
+            "candidate": 2151,
+            "gate": 2174,
+            "invert": 2105,
+            "knn48": 2124,
+            "local": 2175,
+            "n": 4032,
+            "recent": 2163,
+            "relative": 2174,
+            "veto": 2112
+          },
+          "reuse": {
+            "missed": 72
+          }
+        },
+        "noisy": {
+          "all": {
+            "candidate": 3095,
+            "gate": 3372,
+            "invert": 2877,
+            "knn48": 2189,
+            "local": 3241,
+            "n": 5184,
+            "recent": 3403,
+            "relative": 3383,
+            "veto": 3120
+          },
+          "by_person": {
+            "10": {
+              "candidate": 337,
+              "gate": 357,
+              "invert": 315,
+              "knn48": 245,
+              "local": 342,
+              "n": 576,
+              "recent": 364,
+              "relative": 362,
+              "veto": 325
+            },
+            "12": {
+              "candidate": 334,
+              "gate": 397,
+              "invert": 322,
+              "knn48": 270,
+              "local": 385,
+              "n": 576,
+              "recent": 401,
+              "relative": 401,
+              "veto": 362
+            },
+            "13": {
+              "candidate": 344,
+              "gate": 388,
+              "invert": 315,
+              "knn48": 257,
+              "local": 379,
+              "n": 576,
+              "recent": 396,
+              "relative": 391,
+              "veto": 349
+            },
+            "18": {
+              "candidate": 401,
+              "gate": 396,
+              "invert": 369,
+              "knn48": 241,
+              "local": 365,
+              "n": 576,
+              "recent": 401,
+              "relative": 395,
+              "veto": 392
+            },
+            "2": {
+              "candidate": 340,
+              "gate": 379,
+              "invert": 320,
+              "knn48": 235,
+              "local": 363,
+              "n": 576,
+              "recent": 378,
+              "relative": 372,
+              "veto": 352
+            },
+            "20": {
+              "candidate": 347,
+              "gate": 383,
+              "invert": 320,
+              "knn48": 250,
+              "local": 359,
+              "n": 576,
+              "recent": 380,
+              "relative": 379,
+              "veto": 363
+            },
+            "24": {
+              "candidate": 376,
+              "gate": 381,
+              "invert": 340,
+              "knn48": 205,
+              "local": 355,
+              "n": 576,
+              "recent": 390,
+              "relative": 388,
+              "veto": 353
+            },
+            "4": {
+              "candidate": 334,
+              "gate": 383,
+              "invert": 300,
+              "knn48": 240,
+              "local": 378,
+              "n": 576,
+              "recent": 387,
+              "relative": 388,
+              "veto": 348
+            },
+            "9": {
+              "candidate": 282,
+              "gate": 308,
+              "invert": 276,
+              "knn48": 246,
+              "local": 315,
+              "n": 576,
+              "recent": 306,
+              "relative": 307,
+              "veto": 276
+            }
+          },
+          "changed": {
+            "candidate": 1362,
+            "gate": 1506,
+            "invert": 1264,
+            "knn48": 868,
+            "local": 1474,
+            "n": 2419,
+            "recent": 1530,
+            "relative": 1515,
+            "veto": 1400
+          },
+          "clear": {
+            "1": 1,
+            "10": 2,
+            "11": 1,
+            "12": 2,
+            "17": 2,
+            "18": 1,
+            "22": 1,
+            "23": 1,
+            "26": 1,
+            "3": 3,
+            "4": 4,
+            "5": 4,
+            "6": 1,
+            "8": 3,
+            "already": 44,
+            "missed": 1
+          },
+          "detect": {
+            "1": 2,
+            "10": 2,
+            "11": 1,
+            "12": 3,
+            "15": 1,
+            "16": 1,
+            "17": 2,
+            "18": 1,
+            "19": 1,
+            "2": 2,
+            "21": 1,
+            "23": 2,
+            "24": 2,
+            "25": 2,
+            "27": 1,
+            "28": 1,
+            "29": 1,
+            "3": 3,
+            "33": 1,
+            "4": 6,
+            "5": 1,
+            "6": 3,
+            "9": 1,
+            "already": 18,
+            "missed": 13
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 47,
+              "gate": 47,
+              "n": 73
+            },
+            "both_bad": {
+              "candidate": 171,
+              "gate": 123,
+              "n": 294
+            },
+            "candidate_bad": {
+              "candidate": 175,
+              "gate": 248,
+              "n": 423
+            },
+            "default": {
+              "candidate": 284,
+              "gate": 515,
+              "n": 799
+            },
+            "local_bad_wait": {
+              "candidate": 31,
+              "gate": 52,
+              "n": 83
+            },
+            "local_bad_win": {
+              "candidate": 307,
+              "gate": 307,
+              "n": 504
+            }
+          },
+          "early": {
+            "candidate": 629,
+            "gate": 285,
+            "invert": 597,
+            "knn48": 201,
+            "local": 184,
+            "n": 1152,
+            "recent": 346,
+            "relative": 274,
+            "veto": 471
+          },
+          "events": {
+            "adopt": 577,
+            "alarm": 1592,
+            "both_alarm": 657,
+            "both_wrong": 928,
+            "disagree": 2176,
+            "ever_alarm": 68,
+            "forced": 0,
+            "local_alarm": 1965,
+            "lost_vs_candidate": 661,
+            "lost_vs_local": 223,
+            "review": 864,
+            "saved_vs_candidate": 938,
+            "saved_vs_local": 354,
+            "streams": 72,
+            "use": 1261
+          },
+          "fallback": {
+            "already": 72
+          },
+          "rest": {
+            "candidate": 2466,
+            "gate": 3087,
+            "invert": 2280,
+            "knn48": 1988,
+            "local": 3057,
+            "n": 4032,
+            "recent": 3057,
+            "relative": 3109,
+            "veto": 2649
+          },
+          "reuse": {
+            "10": 2,
+            "11": 4,
+            "12": 2,
+            "13": 1,
+            "14": 1,
+            "17": 2,
+            "19": 1,
+            "2": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "3": 8,
+            "4": 10,
+            "5": 12,
+            "6": 7,
+            "7": 6,
+            "8": 4,
+            "9": 1,
+            "already": 3,
+            "missed": 4
+          }
+        },
+        "partial": {
+          "all": {
+            "candidate": 3188,
+            "gate": 3680,
+            "invert": 3038,
+            "knn48": 3481,
+            "local": 3687,
+            "n": 5184,
+            "recent": 3679,
+            "relative": 3698,
+            "veto": 3287
+          },
+          "by_person": {
+            "10": {
+              "candidate": 351,
+              "gate": 400,
+              "invert": 319,
+              "knn48": 382,
+              "local": 400,
+              "n": 576,
+              "recent": 408,
+              "relative": 402,
+              "veto": 366
+            },
+            "12": {
+              "candidate": 376,
+              "gate": 410,
+              "invert": 342,
+              "knn48": 411,
+              "local": 420,
+              "n": 576,
+              "recent": 418,
+              "relative": 420,
+              "veto": 366
+            },
+            "13": {
+              "candidate": 339,
+              "gate": 416,
+              "invert": 326,
+              "knn48": 377,
+              "local": 418,
+              "n": 576,
+              "recent": 418,
+              "relative": 419,
+              "veto": 350
+            },
+            "18": {
+              "candidate": 394,
+              "gate": 416,
+              "invert": 370,
+              "knn48": 369,
+              "local": 407,
+              "n": 576,
+              "recent": 416,
+              "relative": 418,
+              "veto": 390
+            },
+            "2": {
+              "candidate": 337,
+              "gate": 421,
+              "invert": 337,
+              "knn48": 404,
+              "local": 422,
+              "n": 576,
+              "recent": 420,
+              "relative": 419,
+              "veto": 368
+            },
+            "20": {
+              "candidate": 361,
+              "gate": 420,
+              "invert": 338,
+              "knn48": 399,
+              "local": 423,
+              "n": 576,
+              "recent": 417,
+              "relative": 424,
+              "veto": 375
+            },
+            "24": {
+              "candidate": 397,
+              "gate": 434,
+              "invert": 394,
+              "knn48": 400,
+              "local": 422,
+              "n": 576,
+              "recent": 428,
+              "relative": 431,
+              "veto": 399
+            },
+            "4": {
+              "candidate": 356,
+              "gate": 402,
+              "invert": 346,
+              "knn48": 377,
+              "local": 402,
+              "n": 576,
+              "recent": 401,
+              "relative": 404,
+              "veto": 358
+            },
+            "9": {
+              "candidate": 277,
+              "gate": 361,
+              "invert": 266,
+              "knn48": 362,
+              "local": 373,
+              "n": 576,
+              "recent": 353,
+              "relative": 361,
+              "veto": 315
+            }
+          },
+          "changed": {
+            "candidate": 1232,
+            "gate": 1371,
+            "invert": 1217,
+            "knn48": 1277,
+            "local": 1378,
+            "n": 2419,
+            "recent": 1378,
+            "relative": 1378,
+            "veto": 1292
+          },
+          "clear": {
+            "1": 1,
+            "12": 2,
+            "13": 1,
+            "14": 1,
+            "2": 3,
+            "20": 1,
+            "24": 1,
+            "26": 1,
+            "3": 1,
+            "4": 3,
+            "5": 4,
+            "6": 6,
+            "7": 3,
+            "8": 5,
+            "9": 3,
+            "already": 35,
+            "missed": 1
+          },
+          "detect": {
+            "10": 4,
+            "11": 4,
+            "12": 5,
+            "14": 1,
+            "15": 2,
+            "17": 1,
+            "18": 3,
+            "2": 1,
+            "20": 4,
+            "21": 3,
+            "23": 2,
+            "24": 2,
+            "25": 2,
+            "29": 2,
+            "3": 2,
+            "30": 1,
+            "31": 1,
+            "33": 1,
+            "4": 1,
+            "5": 4,
+            "6": 2,
+            "7": 1,
+            "8": 1,
+            "9": 1,
+            "already": 9,
+            "missed": 12
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 42,
+              "gate": 42,
+              "n": 85
+            },
+            "both_bad": {
+              "candidate": 67,
+              "gate": 66,
+              "n": 133
+            },
+            "candidate_bad": {
+              "candidate": 202,
+              "gate": 302,
+              "n": 504
+            },
+            "default": {
+              "candidate": 283,
+              "gate": 667,
+              "n": 950
+            },
+            "local_bad_wait": {
+              "candidate": 13,
+              "gate": 22,
+              "n": 35
+            },
+            "local_bad_win": {
+              "candidate": 94,
+              "gate": 94,
+              "n": 194
+            }
+          },
+          "early": {
+            "candidate": 673,
+            "gate": 630,
+            "invert": 599,
+            "knn48": 682,
+            "local": 628,
+            "n": 1152,
+            "recent": 648,
+            "relative": 637,
+            "veto": 641
+          },
+          "events": {
+            "adopt": 279,
+            "alarm": 1442,
+            "both_alarm": 298,
+            "both_wrong": 796,
+            "disagree": 1901,
+            "ever_alarm": 64,
+            "forced": 0,
+            "local_alarm": 819,
+            "lost_vs_candidate": 565,
+            "lost_vs_local": 143,
+            "review": 380,
+            "saved_vs_candidate": 1057,
+            "saved_vs_local": 136,
+            "streams": 72,
+            "use": 701
+          },
+          "fallback": {
+            "2": 1,
+            "already": 71
+          },
+          "rest": {
+            "candidate": 2515,
+            "gate": 3050,
+            "invert": 2439,
+            "knn48": 2799,
+            "local": 3059,
+            "n": 4032,
+            "recent": 3031,
+            "relative": 3061,
+            "veto": 2646
+          },
+          "reuse": {
+            "1": 1,
+            "10": 1,
+            "12": 2,
+            "15": 1,
+            "17": 1,
+            "2": 1,
+            "21": 1,
+            "3": 2,
+            "4": 2,
+            "5": 5,
+            "6": 7,
+            "7": 3,
+            "8": 5,
+            "9": 4,
+            "already": 7,
+            "missed": 29
+          }
+        },
+        "random": {
+          "all": {
+            "candidate": 2534,
+            "gate": 2552,
+            "invert": 2604,
+            "knn48": 2545,
+            "local": 2570,
+            "n": 5184,
+            "recent": 2540,
+            "relative": 2573,
+            "veto": 2580
+          },
+          "by_person": {
+            "10": {
+              "candidate": 282,
+              "gate": 274,
+              "invert": 281,
+              "knn48": 288,
+              "local": 277,
+              "n": 576,
+              "recent": 277,
+              "relative": 283,
+              "veto": 281
+            },
+            "12": {
+              "candidate": 278,
+              "gate": 284,
+              "invert": 279,
+              "knn48": 266,
+              "local": 290,
+              "n": 576,
+              "recent": 276,
+              "relative": 292,
+              "veto": 288
+            },
+            "13": {
+              "candidate": 245,
+              "gate": 275,
+              "invert": 304,
+              "knn48": 294,
+              "local": 270,
+              "n": 576,
+              "recent": 272,
+              "relative": 274,
+              "veto": 277
+            },
+            "18": {
+              "candidate": 291,
+              "gate": 287,
+              "invert": 305,
+              "knn48": 278,
+              "local": 287,
+              "n": 576,
+              "recent": 277,
+              "relative": 281,
+              "veto": 298
+            },
+            "2": {
+              "candidate": 272,
+              "gate": 276,
+              "invert": 281,
+              "knn48": 281,
+              "local": 286,
+              "n": 576,
+              "recent": 273,
+              "relative": 276,
+              "veto": 271
+            },
+            "20": {
+              "candidate": 302,
+              "gate": 296,
+              "invert": 292,
+              "knn48": 286,
+              "local": 288,
+              "n": 576,
+              "recent": 298,
+              "relative": 295,
+              "veto": 293
+            },
+            "24": {
+              "candidate": 278,
+              "gate": 296,
+              "invert": 289,
+              "knn48": 268,
+              "local": 302,
+              "n": 576,
+              "recent": 297,
+              "relative": 298,
+              "veto": 299
+            },
+            "4": {
+              "candidate": 287,
+              "gate": 285,
+              "invert": 277,
+              "knn48": 295,
+              "local": 285,
+              "n": 576,
+              "recent": 286,
+              "relative": 293,
+              "veto": 277
+            },
+            "9": {
+              "candidate": 299,
+              "gate": 279,
+              "invert": 296,
+              "knn48": 289,
+              "local": 285,
+              "n": 576,
+              "recent": 284,
+              "relative": 281,
+              "veto": 296
+            }
+          },
+          "changed": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "clear": {},
+          "detect": {},
+          "disagreements": {
+            "advantage": {
+              "candidate": 42,
+              "gate": 42,
+              "n": 84
+            },
+            "both_bad": {
+              "candidate": 281,
+              "gate": 303,
+              "n": 584
+            },
+            "candidate_bad": {
+              "candidate": 260,
+              "gate": 284,
+              "n": 544
+            },
+            "default": {
+              "candidate": 248,
+              "gate": 242,
+              "n": 490
+            },
+            "local_bad_wait": {
+              "candidate": 74,
+              "gate": 52,
+              "n": 126
+            },
+            "local_bad_win": {
+              "candidate": 228,
+              "gate": 228,
+              "n": 474
+            }
+          },
+          "early": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "events": {
+            "adopt": 558,
+            "alarm": 2532,
+            "both_alarm": 1278,
+            "both_wrong": 1481,
+            "disagree": 2302,
+            "ever_alarm": 71,
+            "forced": 0,
+            "local_alarm": 2616,
+            "lost_vs_candidate": 863,
+            "lost_vs_local": 288,
+            "review": 1561,
+            "saved_vs_candidate": 881,
+            "saved_vs_local": 270,
+            "streams": 72,
+            "use": 1236
+          },
+          "fallback": {},
+          "rest": {
+            "candidate": 2534,
+            "gate": 2552,
+            "invert": 2604,
+            "knn48": 2545,
+            "local": 2570,
+            "n": 5184,
+            "recent": 2540,
+            "relative": 2573,
+            "veto": 2580
+          },
+          "reuse": {}
+        },
+        "reverse": {
+          "all": {
+            "candidate": 3395,
+            "gate": 3651,
+            "invert": 3219,
+            "knn48": 2047,
+            "local": 3290,
+            "n": 5184,
+            "recent": 3736,
+            "relative": 3666,
+            "veto": 3428
+          },
+          "by_person": {
+            "10": {
+              "candidate": 349,
+              "gate": 371,
+              "invert": 301,
+              "knn48": 208,
+              "local": 339,
+              "n": 576,
+              "recent": 383,
+              "relative": 375,
+              "veto": 352
+            },
+            "12": {
+              "candidate": 387,
+              "gate": 422,
+              "invert": 363,
+              "knn48": 239,
+              "local": 383,
+              "n": 576,
+              "recent": 433,
+              "relative": 430,
+              "veto": 386
+            },
+            "13": {
+              "candidate": 386,
+              "gate": 417,
+              "invert": 374,
+              "knn48": 223,
+              "local": 372,
+              "n": 576,
+              "recent": 428,
+              "relative": 420,
+              "veto": 381
+            },
+            "18": {
+              "candidate": 442,
+              "gate": 435,
+              "invert": 427,
+              "knn48": 227,
+              "local": 369,
+              "n": 576,
+              "recent": 446,
+              "relative": 432,
+              "veto": 441
+            },
+            "2": {
+              "candidate": 328,
+              "gate": 388,
+              "invert": 298,
+              "knn48": 234,
+              "local": 382,
+              "n": 576,
+              "recent": 401,
+              "relative": 396,
+              "veto": 337
+            },
+            "20": {
+              "candidate": 378,
+              "gate": 406,
+              "invert": 360,
+              "knn48": 234,
+              "local": 363,
+              "n": 576,
+              "recent": 415,
+              "relative": 410,
+              "veto": 378
+            },
+            "24": {
+              "candidate": 466,
+              "gate": 462,
+              "invert": 456,
+              "knn48": 216,
+              "local": 371,
+              "n": 576,
+              "recent": 476,
+              "relative": 461,
+              "veto": 456
+            },
+            "4": {
+              "candidate": 372,
+              "gate": 415,
+              "invert": 357,
+              "knn48": 230,
+              "local": 371,
+              "n": 576,
+              "recent": 417,
+              "relative": 408,
+              "veto": 383
+            },
+            "9": {
+              "candidate": 287,
+              "gate": 335,
+              "invert": 283,
+              "knn48": 236,
+              "local": 340,
+              "n": 576,
+              "recent": 337,
+              "relative": 334,
+              "veto": 314
+            }
+          },
+          "changed": {
+            "candidate": 1447,
+            "gate": 1626,
+            "invert": 1375,
+            "knn48": 823,
+            "local": 1489,
+            "n": 2419,
+            "recent": 1661,
+            "relative": 1624,
+            "veto": 1535
+          },
+          "clear": {
+            "1": 2,
+            "11": 2,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "17": 1,
+            "18": 1,
+            "20": 1,
+            "21": 1,
+            "3": 1,
+            "4": 1,
+            "5": 5,
+            "6": 1,
+            "7": 1,
+            "9": 1,
+            "already": 48,
+            "missed": 3
+          },
+          "detect": {
+            "1": 2,
+            "10": 2,
+            "12": 1,
+            "13": 1,
+            "16": 3,
+            "17": 1,
+            "18": 1,
+            "19": 1,
+            "21": 2,
+            "23": 3,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1,
+            "28": 1,
+            "4": 4,
+            "5": 1,
+            "6": 2,
+            "7": 2,
+            "8": 3,
+            "9": 2,
+            "already": 9,
+            "missed": 27
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 31,
+              "gate": 31,
+              "n": 48
+            },
+            "both_bad": {
+              "candidate": 143,
+              "gate": 89,
+              "n": 232
+            },
+            "candidate_bad": {
+              "candidate": 124,
+              "gate": 211,
+              "n": 335
+            },
+            "default": {
+              "candidate": 262,
+              "gate": 479,
+              "n": 741
+            },
+            "local_bad_wait": {
+              "candidate": 24,
+              "gate": 30,
+              "n": 54
+            },
+            "local_bad_win": {
+              "candidate": 532,
+              "gate": 532,
+              "n": 717
+            }
+          },
+          "early": {
+            "candidate": 686,
+            "gate": 341,
+            "invert": 634,
+            "knn48": 134,
+            "local": 121,
+            "n": 1152,
+            "recent": 419,
+            "relative": 328,
+            "veto": 558
+          },
+          "events": {
+            "adopt": 765,
+            "alarm": 1172,
+            "both_alarm": 445,
+            "both_wrong": 778,
+            "disagree": 2127,
+            "ever_alarm": 52,
+            "forced": 0,
+            "local_alarm": 2028,
+            "lost_vs_candidate": 553,
+            "lost_vs_local": 202,
+            "review": 574,
+            "saved_vs_candidate": 809,
+            "saved_vs_local": 563,
+            "streams": 72,
+            "use": 1616
+          },
+          "fallback": {
+            "23": 1,
+            "already": 71
+          },
+          "rest": {
+            "candidate": 2709,
+            "gate": 3310,
+            "invert": 2585,
+            "knn48": 1913,
+            "local": 3169,
+            "n": 4032,
+            "recent": 3317,
+            "relative": 3338,
+            "veto": 2870
+          },
+          "reuse": {
+            "11": 2,
+            "12": 3,
+            "13": 1,
+            "14": 1,
+            "17": 1,
+            "18": 1,
+            "2": 1,
+            "3": 9,
+            "4": 21,
+            "5": 10,
+            "6": 7,
+            "7": 5,
+            "8": 1,
+            "9": 3,
+            "missed": 6
+          }
+        }
+      },
+      "shared": {
+        "fixed": {
+          "all": {
+            "candidate": 4174,
+            "gate": 4925,
+            "invert": 4106,
+            "knn48": 4934,
+            "local": 4931,
+            "n": 5184,
+            "recent": 4909,
+            "relative": 4925,
+            "veto": 4422
+          },
+          "by_person": {
+            "10": {
+              "candidate": 292,
+              "gate": 523,
+              "invert": 263,
+              "knn48": 543,
+              "local": 526,
+              "n": 576,
+              "recent": 517,
+              "relative": 523,
+              "veto": 415
+            },
+            "12": {
+              "candidate": 576,
+              "gate": 575,
+              "invert": 576,
+              "knn48": 575,
+              "local": 575,
+              "n": 576,
+              "recent": 575,
+              "relative": 575,
+              "veto": 576
+            },
+            "13": {
+              "candidate": 510,
+              "gate": 561,
+              "invert": 510,
+              "knn48": 564,
+              "local": 561,
+              "n": 576,
+              "recent": 559,
+              "relative": 561,
+              "veto": 510
+            },
+            "18": {
+              "candidate": 505,
+              "gate": 560,
+              "invert": 505,
+              "knn48": 560,
+              "local": 560,
+              "n": 576,
+              "recent": 560,
+              "relative": 560,
+              "veto": 505
+            },
+            "2": {
+              "candidate": 355,
+              "gate": 576,
+              "invert": 336,
+              "knn48": 576,
+              "local": 576,
+              "n": 576,
+              "recent": 576,
+              "relative": 576,
+              "veto": 416
+            },
+            "20": {
+              "candidate": 510,
+              "gate": 551,
+              "invert": 510,
+              "knn48": 548,
+              "local": 551,
+              "n": 576,
+              "recent": 551,
+              "relative": 551,
+              "veto": 510
+            },
+            "24": {
+              "candidate": 576,
+              "gate": 576,
+              "invert": 576,
+              "knn48": 576,
+              "local": 576,
+              "n": 576,
+              "recent": 576,
+              "relative": 576,
+              "veto": 576
+            },
+            "4": {
+              "candidate": 559,
+              "gate": 566,
+              "invert": 559,
+              "knn48": 561,
+              "local": 566,
+              "n": 576,
+              "recent": 565,
+              "relative": 566,
+              "veto": 559
+            },
+            "9": {
+              "candidate": 291,
+              "gate": 437,
+              "invert": 271,
+              "knn48": 431,
+              "local": 440,
+              "n": 576,
+              "recent": 430,
+              "relative": 437,
+              "veto": 355
+            }
+          },
+          "changed": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "clear": {},
+          "detect": {},
+          "disagreements": {
+            "advantage": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 5
+            },
+            "both_bad": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "candidate_bad": {
+              "candidate": 65,
+              "gate": 313,
+              "n": 378
+            },
+            "default": {
+              "candidate": 55,
+              "gate": 557,
+              "n": 612
+            },
+            "local_bad_wait": {
+              "candidate": 1,
+              "gate": 2,
+              "n": 3
+            },
+            "local_bad_win": {
+              "candidate": 3,
+              "gate": 3,
+              "n": 7
+            }
+          },
+          "early": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "events": {
+            "adopt": 12,
+            "alarm": 754,
+            "both_alarm": 1,
+            "both_wrong": 129,
+            "disagree": 1005,
+            "ever_alarm": 24,
+            "forced": 0,
+            "local_alarm": 21,
+            "lost_vs_candidate": 121,
+            "lost_vs_local": 9,
+            "review": 5,
+            "saved_vs_candidate": 872,
+            "saved_vs_local": 3,
+            "streams": 72,
+            "use": 47
+          },
+          "fallback": {},
+          "rest": {
+            "candidate": 4174,
+            "gate": 4925,
+            "invert": 4106,
+            "knn48": 4934,
+            "local": 4931,
+            "n": 5184,
+            "recent": 4909,
+            "relative": 4925,
+            "veto": 4422
+          },
+          "reuse": {}
+        },
+        "masked": {
+          "all": {
+            "candidate": 2715,
+            "gate": 2748,
+            "invert": 2707,
+            "knn48": 2709,
+            "local": 2752,
+            "n": 5184,
+            "recent": 2740,
+            "relative": 2748,
+            "veto": 2685
+          },
+          "by_person": {
+            "10": {
+              "candidate": 310,
+              "gate": 295,
+              "invert": 297,
+              "knn48": 295,
+              "local": 296,
+              "n": 576,
+              "recent": 291,
+              "relative": 295,
+              "veto": 287
+            },
+            "12": {
+              "candidate": 309,
+              "gate": 310,
+              "invert": 309,
+              "knn48": 308,
+              "local": 310,
+              "n": 576,
+              "recent": 310,
+              "relative": 310,
+              "veto": 309
+            },
+            "13": {
+              "candidate": 291,
+              "gate": 302,
+              "invert": 291,
+              "knn48": 299,
+              "local": 302,
+              "n": 576,
+              "recent": 300,
+              "relative": 302,
+              "veto": 291
+            },
+            "18": {
+              "candidate": 288,
+              "gate": 297,
+              "invert": 288,
+              "knn48": 291,
+              "local": 297,
+              "n": 576,
+              "recent": 297,
+              "relative": 297,
+              "veto": 288
+            },
+            "2": {
+              "candidate": 307,
+              "gate": 310,
+              "invert": 312,
+              "knn48": 310,
+              "local": 310,
+              "n": 576,
+              "recent": 310,
+              "relative": 310,
+              "veto": 296
+            },
+            "20": {
+              "candidate": 305,
+              "gate": 312,
+              "invert": 305,
+              "knn48": 305,
+              "local": 312,
+              "n": 576,
+              "recent": 312,
+              "relative": 312,
+              "veto": 305
+            },
+            "24": {
+              "candidate": 315,
+              "gate": 315,
+              "invert": 315,
+              "knn48": 315,
+              "local": 315,
+              "n": 576,
+              "recent": 315,
+              "relative": 315,
+              "veto": 315
+            },
+            "4": {
+              "candidate": 312,
+              "gate": 319,
+              "invert": 312,
+              "knn48": 310,
+              "local": 319,
+              "n": 576,
+              "recent": 320,
+              "relative": 319,
+              "veto": 312
+            },
+            "9": {
+              "candidate": 278,
+              "gate": 288,
+              "invert": 278,
+              "knn48": 276,
+              "local": 291,
+              "n": 576,
+              "recent": 285,
+              "relative": 288,
+              "veto": 282
+            }
+          },
+          "changed": {
+            "candidate": 480,
+            "gate": 121,
+            "invert": 510,
+            "knn48": 97,
+            "local": 120,
+            "n": 2419,
+            "recent": 125,
+            "relative": 121,
+            "veto": 341
+          },
+          "clear": {
+            "1": 1,
+            "10": 1,
+            "13": 1,
+            "14": 2,
+            "15": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "8": 1,
+            "9": 1,
+            "already": 60
+          },
+          "detect": {
+            "12": 2,
+            "14": 1,
+            "22": 1,
+            "24": 1,
+            "28": 2,
+            "3": 2,
+            "30": 1,
+            "5": 1,
+            "9": 1,
+            "already": 11,
+            "missed": 49
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 1,
+              "gate": 1,
+              "n": 5
+            },
+            "both_bad": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "candidate_bad": {
+              "candidate": 204,
+              "gate": 174,
+              "n": 378
+            },
+            "default": {
+              "candidate": 275,
+              "gate": 337,
+              "n": 612
+            },
+            "local_bad_wait": {
+              "candidate": 1,
+              "gate": 2,
+              "n": 3
+            },
+            "local_bad_win": {
+              "candidate": 3,
+              "gate": 3,
+              "n": 7
+            }
+          },
+          "early": {
+            "candidate": 572,
+            "gate": 578,
+            "invert": 566,
+            "knn48": 585,
+            "local": 577,
+            "n": 1152,
+            "recent": 578,
+            "relative": 578,
+            "veto": 563
+          },
+          "events": {
+            "adopt": 12,
+            "alarm": 754,
+            "both_alarm": 1,
+            "both_wrong": 1948,
+            "disagree": 1005,
+            "ever_alarm": 24,
+            "forced": 0,
+            "local_alarm": 21,
+            "lost_vs_candidate": 480,
+            "lost_vs_local": 8,
+            "review": 5,
+            "saved_vs_candidate": 513,
+            "saved_vs_local": 4,
+            "streams": 72,
+            "use": 47
+          },
+          "fallback": {
+            "1": 1,
+            "already": 71
+          },
+          "rest": {
+            "candidate": 2143,
+            "gate": 2170,
+            "invert": 2141,
+            "knn48": 2124,
+            "local": 2175,
+            "n": 4032,
+            "recent": 2162,
+            "relative": 2170,
+            "veto": 2122
+          },
+          "reuse": {
+            "12": 1,
+            "13": 1,
+            "20": 1,
+            "missed": 69
+          }
+        },
+        "noisy": {
+          "all": {
+            "candidate": 2715,
+            "gate": 3538,
+            "invert": 3672,
+            "knn48": 2189,
+            "local": 3241,
+            "n": 5184,
+            "recent": 3566,
+            "relative": 3540,
+            "veto": 3482
+          },
+          "by_person": {
+            "10": {
+              "candidate": 310,
+              "gate": 353,
+              "invert": 289,
+              "knn48": 245,
+              "local": 342,
+              "n": 576,
+              "recent": 349,
+              "relative": 351,
+              "veto": 334
+            },
+            "12": {
+              "candidate": 309,
+              "gate": 435,
+              "invert": 505,
+              "knn48": 270,
+              "local": 385,
+              "n": 576,
+              "recent": 441,
+              "relative": 434,
+              "veto": 450
+            },
+            "13": {
+              "candidate": 291,
+              "gate": 414,
+              "invert": 444,
+              "knn48": 257,
+              "local": 379,
+              "n": 576,
+              "recent": 418,
+              "relative": 418,
+              "veto": 409
+            },
+            "18": {
+              "candidate": 288,
+              "gate": 403,
+              "invert": 432,
+              "knn48": 241,
+              "local": 365,
+              "n": 576,
+              "recent": 406,
+              "relative": 404,
+              "veto": 392
+            },
+            "2": {
+              "candidate": 307,
+              "gate": 374,
+              "invert": 298,
+              "knn48": 235,
+              "local": 363,
+              "n": 576,
+              "recent": 387,
+              "relative": 380,
+              "veto": 338
+            },
+            "20": {
+              "candidate": 305,
+              "gate": 404,
+              "invert": 442,
+              "knn48": 250,
+              "local": 359,
+              "n": 576,
+              "recent": 409,
+              "relative": 402,
+              "veto": 402
+            },
+            "24": {
+              "candidate": 315,
+              "gate": 427,
+              "invert": 499,
+              "knn48": 205,
+              "local": 355,
+              "n": 576,
+              "recent": 428,
+              "relative": 422,
+              "veto": 440
+            },
+            "4": {
+              "candidate": 312,
+              "gate": 429,
+              "invert": 490,
+              "knn48": 240,
+              "local": 378,
+              "n": 576,
+              "recent": 432,
+              "relative": 424,
+              "veto": 434
+            },
+            "9": {
+              "candidate": 278,
+              "gate": 299,
+              "invert": 273,
+              "knn48": 246,
+              "local": 315,
+              "n": 576,
+              "recent": 296,
+              "relative": 305,
+              "veto": 283
+            }
+          },
+          "changed": {
+            "candidate": 480,
+            "gate": 1472,
+            "invert": 1697,
+            "knn48": 868,
+            "local": 1474,
+            "n": 2419,
+            "recent": 1468,
+            "relative": 1475,
+            "veto": 1437
+          },
+          "clear": {
+            "10": 4,
+            "11": 1,
+            "16": 1,
+            "17": 2,
+            "3": 6,
+            "4": 22,
+            "5": 6,
+            "6": 8,
+            "7": 4,
+            "8": 1,
+            "9": 1,
+            "already": 14,
+            "missed": 2
+          },
+          "detect": {
+            "1": 1,
+            "11": 1,
+            "12": 1,
+            "15": 1,
+            "16": 1,
+            "19": 1,
+            "2": 2,
+            "21": 1,
+            "23": 1,
+            "29": 1,
+            "3": 5,
+            "4": 19,
+            "5": 8,
+            "6": 10,
+            "7": 2,
+            "8": 4,
+            "9": 2,
+            "already": 10,
+            "missed": 1
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 52,
+              "gate": 52,
+              "n": 72
+            },
+            "both_bad": {
+              "candidate": 119,
+              "gate": 388,
+              "n": 507
+            },
+            "candidate_bad": {
+              "candidate": 308,
+              "gate": 806,
+              "n": 1114
+            },
+            "default": {
+              "candidate": 150,
+              "gate": 215,
+              "n": 365
+            },
+            "local_bad_wait": {
+              "candidate": 31,
+              "gate": 22,
+              "n": 53
+            },
+            "local_bad_win": {
+              "candidate": 355,
+              "gate": 355,
+              "n": 445
+            }
+          },
+          "early": {
+            "candidate": 572,
+            "gate": 276,
+            "invert": 495,
+            "knn48": 201,
+            "local": 184,
+            "n": 1152,
+            "recent": 314,
+            "relative": 276,
+            "veto": 346
+          },
+          "events": {
+            "adopt": 517,
+            "alarm": 2385,
+            "both_alarm": 912,
+            "both_wrong": 928,
+            "disagree": 2556,
+            "ever_alarm": 72,
+            "forced": 0,
+            "local_alarm": 1965,
+            "lost_vs_candidate": 608,
+            "lost_vs_local": 110,
+            "review": 1008,
+            "saved_vs_candidate": 1431,
+            "saved_vs_local": 407,
+            "streams": 72,
+            "use": 1190
+          },
+          "fallback": {
+            "1": 2,
+            "5": 1,
+            "already": 69
+          },
+          "rest": {
+            "candidate": 2143,
+            "gate": 3262,
+            "invert": 3177,
+            "knn48": 1988,
+            "local": 3057,
+            "n": 4032,
+            "recent": 3252,
+            "relative": 3264,
+            "veto": 3136
+          },
+          "reuse": {
+            "10": 3,
+            "11": 2,
+            "12": 1,
+            "15": 1,
+            "16": 1,
+            "17": 2,
+            "18": 1,
+            "19": 1,
+            "3": 1,
+            "4": 9,
+            "5": 15,
+            "6": 16,
+            "7": 13,
+            "8": 1,
+            "9": 2,
+            "missed": 3
+          }
+        },
+        "partial": {
+          "all": {
+            "candidate": 3396,
+            "gate": 3744,
+            "invert": 3380,
+            "knn48": 3481,
+            "local": 3687,
+            "n": 5184,
+            "recent": 3724,
+            "relative": 3739,
+            "veto": 3534
+          },
+          "by_person": {
+            "10": {
+              "candidate": 313,
+              "gate": 399,
+              "invert": 280,
+              "knn48": 382,
+              "local": 400,
+              "n": 576,
+              "recent": 385,
+              "relative": 394,
+              "veto": 344
+            },
+            "12": {
+              "candidate": 447,
+              "gate": 436,
+              "invert": 444,
+              "knn48": 411,
+              "local": 420,
+              "n": 576,
+              "recent": 445,
+              "relative": 439,
+              "veto": 441
+            },
+            "13": {
+              "candidate": 373,
+              "gate": 421,
+              "invert": 388,
+              "knn48": 377,
+              "local": 418,
+              "n": 576,
+              "recent": 420,
+              "relative": 419,
+              "veto": 391
+            },
+            "18": {
+              "candidate": 375,
+              "gate": 418,
+              "invert": 394,
+              "knn48": 369,
+              "local": 407,
+              "n": 576,
+              "recent": 415,
+              "relative": 418,
+              "veto": 398
+            },
+            "2": {
+              "candidate": 328,
+              "gate": 419,
+              "invert": 312,
+              "knn48": 404,
+              "local": 422,
+              "n": 576,
+              "recent": 406,
+              "relative": 424,
+              "veto": 359
+            },
+            "20": {
+              "candidate": 405,
+              "gate": 425,
+              "invert": 398,
+              "knn48": 399,
+              "local": 423,
+              "n": 576,
+              "recent": 435,
+              "relative": 427,
+              "veto": 406
+            },
+            "24": {
+              "candidate": 445,
+              "gate": 436,
+              "invert": 440,
+              "knn48": 400,
+              "local": 422,
+              "n": 576,
+              "recent": 436,
+              "relative": 436,
+              "veto": 438
+            },
+            "4": {
+              "candidate": 415,
+              "gate": 422,
+              "invert": 429,
+              "knn48": 377,
+              "local": 402,
+              "n": 576,
+              "recent": 426,
+              "relative": 420,
+              "veto": 429
+            },
+            "9": {
+              "candidate": 295,
+              "gate": 368,
+              "invert": 295,
+              "knn48": 362,
+              "local": 373,
+              "n": 576,
+              "recent": 356,
+              "relative": 362,
+              "veto": 328
+            }
+          },
+          "changed": {
+            "candidate": 1161,
+            "gate": 1362,
+            "invert": 1263,
+            "knn48": 1277,
+            "local": 1378,
+            "n": 2419,
+            "recent": 1333,
+            "relative": 1365,
+            "veto": 1270
+          },
+          "clear": {
+            "1": 2,
+            "10": 1,
+            "11": 1,
+            "14": 1,
+            "2": 2,
+            "20": 1,
+            "3": 8,
+            "4": 9,
+            "5": 5,
+            "6": 1,
+            "7": 2,
+            "9": 1,
+            "already": 38
+          },
+          "detect": {
+            "10": 1,
+            "11": 1,
+            "12": 6,
+            "14": 4,
+            "15": 2,
+            "16": 1,
+            "17": 3,
+            "18": 1,
+            "19": 1,
+            "2": 1,
+            "20": 2,
+            "23": 1,
+            "24": 2,
+            "25": 1,
+            "26": 1,
+            "27": 1,
+            "28": 1,
+            "29": 1,
+            "3": 3,
+            "4": 3,
+            "5": 2,
+            "6": 3,
+            "7": 1,
+            "8": 4,
+            "9": 3,
+            "already": 11,
+            "missed": 11
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 67,
+              "gate": 67,
+              "n": 105
+            },
+            "both_bad": {
+              "candidate": 85,
+              "gate": 107,
+              "n": 192
+            },
+            "candidate_bad": {
+              "candidate": 223,
+              "gate": 339,
+              "n": 562
+            },
+            "default": {
+              "candidate": 243,
+              "gate": 443,
+              "n": 686
+            },
+            "local_bad_wait": {
+              "candidate": 7,
+              "gate": 17,
+              "n": 24
+            },
+            "local_bad_win": {
+              "candidate": 82,
+              "gate": 82,
+              "n": 136
+            }
+          },
+          "early": {
+            "candidate": 739,
+            "gate": 657,
+            "invert": 661,
+            "knn48": 682,
+            "local": 628,
+            "n": 1152,
+            "recent": 675,
+            "relative": 656,
+            "veto": 692
+          },
+          "events": {
+            "adopt": 241,
+            "alarm": 1438,
+            "both_alarm": 415,
+            "both_wrong": 790,
+            "disagree": 1705,
+            "ever_alarm": 63,
+            "forced": 0,
+            "local_alarm": 819,
+            "lost_vs_candidate": 558,
+            "lost_vs_local": 92,
+            "review": 469,
+            "saved_vs_candidate": 906,
+            "saved_vs_local": 149,
+            "streams": 72,
+            "use": 700
+          },
+          "fallback": {
+            "1": 1,
+            "already": 71
+          },
+          "rest": {
+            "candidate": 2657,
+            "gate": 3087,
+            "invert": 2719,
+            "knn48": 2799,
+            "local": 3059,
+            "n": 4032,
+            "recent": 3049,
+            "relative": 3083,
+            "veto": 2842
+          },
+          "reuse": {
+            "1": 2,
+            "10": 1,
+            "11": 2,
+            "15": 1,
+            "2": 3,
+            "3": 3,
+            "4": 11,
+            "5": 11,
+            "6": 3,
+            "7": 4,
+            "8": 3,
+            "9": 2,
+            "already": 6,
+            "missed": 20
+          }
+        },
+        "random": {
+          "all": {
+            "candidate": 2616,
+            "gate": 2584,
+            "invert": 2616,
+            "knn48": 2545,
+            "local": 2570,
+            "n": 5184,
+            "recent": 2561,
+            "relative": 2535,
+            "veto": 2609
+          },
+          "by_person": {
+            "10": {
+              "candidate": 286,
+              "gate": 285,
+              "invert": 298,
+              "knn48": 288,
+              "local": 277,
+              "n": 576,
+              "recent": 285,
+              "relative": 280,
+              "veto": 292
+            },
+            "12": {
+              "candidate": 297,
+              "gate": 281,
+              "invert": 285,
+              "knn48": 266,
+              "local": 290,
+              "n": 576,
+              "recent": 278,
+              "relative": 284,
+              "veto": 290
+            },
+            "13": {
+              "candidate": 272,
+              "gate": 284,
+              "invert": 282,
+              "knn48": 294,
+              "local": 270,
+              "n": 576,
+              "recent": 270,
+              "relative": 274,
+              "veto": 285
+            },
+            "18": {
+              "candidate": 307,
+              "gate": 297,
+              "invert": 279,
+              "knn48": 278,
+              "local": 287,
+              "n": 576,
+              "recent": 295,
+              "relative": 288,
+              "veto": 297
+            },
+            "2": {
+              "candidate": 293,
+              "gate": 288,
+              "invert": 300,
+              "knn48": 281,
+              "local": 286,
+              "n": 576,
+              "recent": 288,
+              "relative": 280,
+              "veto": 297
+            },
+            "20": {
+              "candidate": 284,
+              "gate": 292,
+              "invert": 317,
+              "knn48": 286,
+              "local": 288,
+              "n": 576,
+              "recent": 286,
+              "relative": 287,
+              "veto": 302
+            },
+            "24": {
+              "candidate": 304,
+              "gate": 293,
+              "invert": 286,
+              "knn48": 268,
+              "local": 302,
+              "n": 576,
+              "recent": 297,
+              "relative": 287,
+              "veto": 287
+            },
+            "4": {
+              "candidate": 284,
+              "gate": 285,
+              "invert": 275,
+              "knn48": 295,
+              "local": 285,
+              "n": 576,
+              "recent": 284,
+              "relative": 281,
+              "veto": 277
+            },
+            "9": {
+              "candidate": 289,
+              "gate": 279,
+              "invert": 294,
+              "knn48": 289,
+              "local": 285,
+              "n": 576,
+              "recent": 278,
+              "relative": 274,
+              "veto": 282
+            }
+          },
+          "changed": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "clear": {},
+          "detect": {},
+          "disagreements": {
+            "advantage": {
+              "candidate": 31,
+              "gate": 31,
+              "n": 65
+            },
+            "both_bad": {
+              "candidate": 364,
+              "gate": 382,
+              "n": 746
+            },
+            "candidate_bad": {
+              "candidate": 389,
+              "gate": 364,
+              "n": 753
+            },
+            "default": {
+              "candidate": 223,
+              "gate": 202,
+              "n": 425
+            },
+            "local_bad_wait": {
+              "candidate": 60,
+              "gate": 56,
+              "n": 116
+            },
+            "local_bad_win": {
+              "candidate": 228,
+              "gate": 228,
+              "n": 439
+            }
+          },
+          "early": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "events": {
+            "adopt": 504,
+            "alarm": 2476,
+            "both_alarm": 1239,
+            "both_wrong": 1319,
+            "disagree": 2544,
+            "ever_alarm": 72,
+            "forced": 0,
+            "local_alarm": 2616,
+            "lost_vs_candidate": 1036,
+            "lost_vs_local": 245,
+            "review": 1501,
+            "saved_vs_candidate": 1004,
+            "saved_vs_local": 259,
+            "streams": 72,
+            "use": 1321
+          },
+          "fallback": {},
+          "rest": {
+            "candidate": 2616,
+            "gate": 2584,
+            "invert": 2616,
+            "knn48": 2545,
+            "local": 2570,
+            "n": 5184,
+            "recent": 2561,
+            "relative": 2535,
+            "veto": 2609
+          },
+          "reuse": {}
+        },
+        "reverse": {
+          "all": {
+            "candidate": 2715,
+            "gate": 3616,
+            "invert": 3715,
+            "knn48": 2047,
+            "local": 3290,
+            "n": 5184,
+            "recent": 3636,
+            "relative": 3646,
+            "veto": 3501
+          },
+          "by_person": {
+            "10": {
+              "candidate": 310,
+              "gate": 356,
+              "invert": 274,
+              "knn48": 208,
+              "local": 339,
+              "n": 576,
+              "recent": 364,
+              "relative": 367,
+              "veto": 315
+            },
+            "12": {
+              "candidate": 309,
+              "gate": 437,
+              "invert": 512,
+              "knn48": 239,
+              "local": 383,
+              "n": 576,
+              "recent": 439,
+              "relative": 436,
+              "veto": 446
+            },
+            "13": {
+              "candidate": 291,
+              "gate": 415,
+              "invert": 451,
+              "knn48": 223,
+              "local": 372,
+              "n": 576,
+              "recent": 412,
+              "relative": 417,
+              "veto": 407
+            },
+            "18": {
+              "candidate": 288,
+              "gate": 412,
+              "invert": 446,
+              "knn48": 227,
+              "local": 369,
+              "n": 576,
+              "recent": 415,
+              "relative": 415,
+              "veto": 402
+            },
+            "2": {
+              "candidate": 307,
+              "gate": 389,
+              "invert": 304,
+              "knn48": 234,
+              "local": 382,
+              "n": 576,
+              "recent": 406,
+              "relative": 401,
+              "veto": 337
+            },
+            "20": {
+              "candidate": 305,
+              "gate": 414,
+              "invert": 450,
+              "knn48": 234,
+              "local": 363,
+              "n": 576,
+              "recent": 410,
+              "relative": 411,
+              "veto": 413
+            },
+            "24": {
+              "candidate": 315,
+              "gate": 439,
+              "invert": 512,
+              "knn48": 216,
+              "local": 371,
+              "n": 576,
+              "recent": 439,
+              "relative": 439,
+              "veto": 447
+            },
+            "4": {
+              "candidate": 312,
+              "gate": 423,
+              "invert": 496,
+              "knn48": 230,
+              "local": 371,
+              "n": 576,
+              "recent": 426,
+              "relative": 423,
+              "veto": 433
+            },
+            "9": {
+              "candidate": 278,
+              "gate": 331,
+              "invert": 270,
+              "knn48": 236,
+              "local": 340,
+              "n": 576,
+              "recent": 325,
+              "relative": 337,
+              "veto": 301
+            }
+          },
+          "changed": {
+            "candidate": 480,
+            "gate": 1496,
+            "invert": 1713,
+            "knn48": 823,
+            "local": 1489,
+            "n": 2419,
+            "recent": 1495,
+            "relative": 1513,
+            "veto": 1454
+          },
+          "clear": {
+            "10": 4,
+            "20": 1,
+            "3": 2,
+            "4": 37,
+            "5": 3,
+            "6": 6,
+            "7": 3,
+            "8": 2,
+            "9": 1,
+            "already": 11,
+            "missed": 2
+          },
+          "detect": {
+            "1": 1,
+            "11": 2,
+            "17": 1,
+            "2": 1,
+            "21": 2,
+            "25": 1,
+            "3": 4,
+            "37": 1,
+            "4": 38,
+            "5": 2,
+            "6": 4,
+            "7": 2,
+            "8": 2,
+            "already": 11
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 28,
+              "gate": 28,
+              "n": 43
+            },
+            "both_bad": {
+              "candidate": 140,
+              "gate": 366,
+              "n": 506
+            },
+            "candidate_bad": {
+              "candidate": 284,
+              "gate": 844,
+              "n": 1128
+            },
+            "default": {
+              "candidate": 87,
+              "gate": 216,
+              "n": 303
+            },
+            "local_bad_wait": {
+              "candidate": 31,
+              "gate": 17,
+              "n": 48
+            },
+            "local_bad_win": {
+              "candidate": 405,
+              "gate": 405,
+              "n": 497
+            }
+          },
+          "early": {
+            "candidate": 572,
+            "gate": 254,
+            "invert": 539,
+            "knn48": 134,
+            "local": 121,
+            "n": 1152,
+            "recent": 279,
+            "relative": 260,
+            "veto": 324
+          },
+          "events": {
+            "adopt": 540,
+            "alarm": 2442,
+            "both_alarm": 986,
+            "both_wrong": 919,
+            "disagree": 2525,
+            "ever_alarm": 72,
+            "forced": 0,
+            "local_alarm": 2028,
+            "lost_vs_candidate": 542,
+            "lost_vs_local": 107,
+            "review": 1063,
+            "saved_vs_candidate": 1443,
+            "saved_vs_local": 433,
+            "streams": 72,
+            "use": 1152
+          },
+          "fallback": {
+            "24": 1,
+            "already": 71
+          },
+          "rest": {
+            "candidate": 2143,
+            "gate": 3362,
+            "invert": 3176,
+            "knn48": 1913,
+            "local": 3169,
+            "n": 4032,
+            "recent": 3357,
+            "relative": 3386,
+            "veto": 3177
+          },
+          "reuse": {
+            "10": 4,
+            "12": 1,
+            "13": 1,
+            "16": 1,
+            "17": 1,
+            "2": 1,
+            "20": 1,
+            "4": 10,
+            "5": 30,
+            "6": 10,
+            "7": 6,
+            "8": 2,
+            "9": 1,
+            "missed": 3
+          }
+        }
+      }
+    },
+    "motion": {
+      "native": {
+        "fixed": {
+          "all": {
+            "candidate": 11363,
+            "gate": 11390,
+            "invert": 11363,
+            "knn48": 11436,
+            "local": 11390,
+            "n": 11520,
+            "recent": 11388,
+            "relative": 11390,
+            "veto": 11363
+          },
+          "by_person": {
+            "13": {
+              "candidate": 953,
+              "gate": 955,
+              "invert": 953,
+              "knn48": 959,
+              "local": 955,
+              "n": 960,
+              "recent": 955,
+              "relative": 955,
+              "veto": 953
+            },
+            "14": {
+              "candidate": 949,
+              "gate": 951,
+              "invert": 949,
+              "knn48": 952,
+              "local": 951,
+              "n": 960,
+              "recent": 951,
+              "relative": 951,
+              "veto": 949
+            },
+            "15": {
+              "candidate": 955,
+              "gate": 940,
+              "invert": 955,
+              "knn48": 940,
+              "local": 940,
+              "n": 960,
+              "recent": 942,
+              "relative": 940,
+              "veto": 955
+            },
+            "16": {
+              "candidate": 919,
+              "gate": 942,
+              "invert": 919,
+              "knn48": 942,
+              "local": 942,
+              "n": 960,
+              "recent": 939,
+              "relative": 942,
+              "veto": 919
+            },
+            "17": {
+              "candidate": 960,
+              "gate": 955,
+              "invert": 960,
+              "knn48": 960,
+              "local": 955,
+              "n": 960,
+              "recent": 955,
+              "relative": 955,
+              "veto": 960
+            },
+            "18": {
+              "candidate": 923,
+              "gate": 931,
+              "invert": 923,
+              "knn48": 937,
+              "local": 931,
+              "n": 960,
+              "recent": 930,
+              "relative": 931,
+              "veto": 923
+            },
+            "19": {
+              "candidate": 937,
+              "gate": 952,
+              "invert": 937,
+              "knn48": 956,
+              "local": 952,
+              "n": 960,
+              "recent": 952,
+              "relative": 952,
+              "veto": 937
+            },
+            "20": {
+              "candidate": 950,
+              "gate": 950,
+              "invert": 950,
+              "knn48": 959,
+              "local": 950,
+              "n": 960,
+              "recent": 950,
+              "relative": 950,
+              "veto": 950
+            },
+            "21": {
+              "candidate": 945,
+              "gate": 952,
+              "invert": 945,
+              "knn48": 957,
+              "local": 952,
+              "n": 960,
+              "recent": 952,
+              "relative": 952,
+              "veto": 945
+            },
+            "22": {
+              "candidate": 956,
+              "gate": 956,
+              "invert": 956,
+              "knn48": 956,
+              "local": 956,
+              "n": 960,
+              "recent": 956,
+              "relative": 956,
+              "veto": 956
+            },
+            "23": {
+              "candidate": 960,
+              "gate": 948,
+              "invert": 960,
+              "knn48": 960,
+              "local": 948,
+              "n": 960,
+              "recent": 948,
+              "relative": 948,
+              "veto": 960
+            },
+            "24": {
+              "candidate": 956,
+              "gate": 958,
+              "invert": 956,
+              "knn48": 958,
+              "local": 958,
+              "n": 960,
+              "recent": 958,
+              "relative": 958,
+              "veto": 956
+            }
+          },
+          "changed": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "clear": {},
+          "detect": {},
+          "disagreements": {
+            "advantage": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "both_bad": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "candidate_bad": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "default": {
+              "candidate": 75,
+              "gate": 102,
+              "n": 177
+            },
+            "local_bad_wait": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "local_bad_win": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            }
+          },
+          "early": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "events": {
+            "adopt": 0,
+            "alarm": 0,
+            "both_alarm": 0,
+            "both_wrong": 55,
+            "disagree": 177,
+            "ever_alarm": 0,
+            "forced": 0,
+            "local_alarm": 0,
+            "lost_vs_candidate": 75,
+            "lost_vs_local": 0,
+            "review": 0,
+            "saved_vs_candidate": 102,
+            "saved_vs_local": 0,
+            "streams": 96,
+            "use": 14
+          },
+          "fallback": {},
+          "rest": {
+            "candidate": 11363,
+            "gate": 11390,
+            "invert": 11363,
+            "knn48": 11436,
+            "local": 11390,
+            "n": 11520,
+            "recent": 11388,
+            "relative": 11390,
+            "veto": 11363
+          },
+          "reuse": {}
+        },
+        "masked": {
+          "all": {
+            "candidate": 6331,
+            "gate": 6342,
+            "invert": 6331,
+            "knn48": 6332,
+            "local": 6342,
+            "n": 11520,
+            "recent": 6342,
+            "relative": 6342,
+            "veto": 6331
+          },
+          "by_person": {
+            "13": {
+              "candidate": 519,
+              "gate": 523,
+              "invert": 519,
+              "knn48": 521,
+              "local": 523,
+              "n": 960,
+              "recent": 523,
+              "relative": 523,
+              "veto": 519
+            },
+            "14": {
+              "candidate": 529,
+              "gate": 525,
+              "invert": 529,
+              "knn48": 526,
+              "local": 525,
+              "n": 960,
+              "recent": 525,
+              "relative": 525,
+              "veto": 529
+            },
+            "15": {
+              "candidate": 527,
+              "gate": 534,
+              "invert": 527,
+              "knn48": 536,
+              "local": 534,
+              "n": 960,
+              "recent": 532,
+              "relative": 534,
+              "veto": 527
+            },
+            "16": {
+              "candidate": 531,
+              "gate": 538,
+              "invert": 531,
+              "knn48": 532,
+              "local": 538,
+              "n": 960,
+              "recent": 539,
+              "relative": 538,
+              "veto": 531
+            },
+            "17": {
+              "candidate": 510,
+              "gate": 513,
+              "invert": 510,
+              "knn48": 510,
+              "local": 513,
+              "n": 960,
+              "recent": 513,
+              "relative": 513,
+              "veto": 510
+            },
+            "18": {
+              "candidate": 527,
+              "gate": 525,
+              "invert": 527,
+              "knn48": 523,
+              "local": 525,
+              "n": 960,
+              "recent": 526,
+              "relative": 525,
+              "veto": 527
+            },
+            "19": {
+              "candidate": 506,
+              "gate": 505,
+              "invert": 506,
+              "knn48": 503,
+              "local": 505,
+              "n": 960,
+              "recent": 505,
+              "relative": 505,
+              "veto": 506
+            },
+            "20": {
+              "candidate": 532,
+              "gate": 532,
+              "invert": 532,
+              "knn48": 533,
+              "local": 532,
+              "n": 960,
+              "recent": 532,
+              "relative": 532,
+              "veto": 532
+            },
+            "21": {
+              "candidate": 545,
+              "gate": 550,
+              "invert": 545,
+              "knn48": 547,
+              "local": 550,
+              "n": 960,
+              "recent": 550,
+              "relative": 550,
+              "veto": 545
+            },
+            "22": {
+              "candidate": 543,
+              "gate": 543,
+              "invert": 543,
+              "knn48": 541,
+              "local": 543,
+              "n": 960,
+              "recent": 543,
+              "relative": 543,
+              "veto": 543
+            },
+            "23": {
+              "candidate": 513,
+              "gate": 509,
+              "invert": 513,
+              "knn48": 513,
+              "local": 509,
+              "n": 960,
+              "recent": 509,
+              "relative": 509,
+              "veto": 513
+            },
+            "24": {
+              "candidate": 549,
+              "gate": 545,
+              "invert": 549,
+              "knn48": 547,
+              "local": 545,
+              "n": 960,
+              "recent": 545,
+              "relative": 545,
+              "veto": 549
+            }
+          },
+          "changed": {
+            "candidate": 78,
+            "gate": 70,
+            "invert": 78,
+            "knn48": 42,
+            "local": 70,
+            "n": 5188,
+            "recent": 71,
+            "relative": 70,
+            "veto": 78
+          },
+          "clear": {
+            "already": 96
+          },
+          "detect": {
+            "missed": 96
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "both_bad": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "candidate_bad": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "default": {
+              "candidate": 83,
+              "gate": 94,
+              "n": 177
+            },
+            "local_bad_wait": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "local_bad_win": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            }
+          },
+          "early": {
+            "candidate": 775,
+            "gate": 777,
+            "invert": 775,
+            "knn48": 770,
+            "local": 777,
+            "n": 1536,
+            "recent": 778,
+            "relative": 777,
+            "veto": 775
+          },
+          "events": {
+            "adopt": 0,
+            "alarm": 0,
+            "both_alarm": 0,
+            "both_wrong": 5095,
+            "disagree": 177,
+            "ever_alarm": 0,
+            "forced": 0,
+            "local_alarm": 0,
+            "lost_vs_candidate": 83,
+            "lost_vs_local": 0,
+            "review": 0,
+            "saved_vs_candidate": 94,
+            "saved_vs_local": 0,
+            "streams": 96,
+            "use": 14
+          },
+          "fallback": {
+            "already": 96
+          },
+          "rest": {
+            "candidate": 5556,
+            "gate": 5565,
+            "invert": 5556,
+            "knn48": 5562,
+            "local": 5565,
+            "n": 9984,
+            "recent": 5564,
+            "relative": 5565,
+            "veto": 5556
+          },
+          "reuse": {
+            "already": 1,
+            "missed": 95
+          }
+        },
+        "noisy": {
+          "all": {
+            "candidate": 9432,
+            "gate": 9678,
+            "invert": 9044,
+            "knn48": 6720,
+            "local": 8849,
+            "n": 11520,
+            "recent": 9814,
+            "relative": 9667,
+            "veto": 9404
+          },
+          "by_person": {
+            "13": {
+              "candidate": 778,
+              "gate": 809,
+              "invert": 745,
+              "knn48": 572,
+              "local": 749,
+              "n": 960,
+              "recent": 829,
+              "relative": 809,
+              "veto": 776
+            },
+            "14": {
+              "candidate": 802,
+              "gate": 800,
+              "invert": 760,
+              "knn48": 544,
+              "local": 728,
+              "n": 960,
+              "recent": 811,
+              "relative": 798,
+              "veto": 792
+            },
+            "15": {
+              "candidate": 772,
+              "gate": 789,
+              "invert": 741,
+              "knn48": 543,
+              "local": 732,
+              "n": 960,
+              "recent": 801,
+              "relative": 791,
+              "veto": 777
+            },
+            "16": {
+              "candidate": 776,
+              "gate": 806,
+              "invert": 735,
+              "knn48": 542,
+              "local": 729,
+              "n": 960,
+              "recent": 817,
+              "relative": 799,
+              "veto": 761
+            },
+            "17": {
+              "candidate": 822,
+              "gate": 808,
+              "invert": 792,
+              "knn48": 557,
+              "local": 734,
+              "n": 960,
+              "recent": 819,
+              "relative": 815,
+              "veto": 808
+            },
+            "18": {
+              "candidate": 762,
+              "gate": 797,
+              "invert": 728,
+              "knn48": 571,
+              "local": 744,
+              "n": 960,
+              "recent": 801,
+              "relative": 797,
+              "veto": 759
+            },
+            "19": {
+              "candidate": 662,
+              "gate": 794,
+              "invert": 629,
+              "knn48": 581,
+              "local": 745,
+              "n": 960,
+              "recent": 795,
+              "relative": 793,
+              "veto": 700
+            },
+            "20": {
+              "candidate": 802,
+              "gate": 819,
+              "invert": 766,
+              "knn48": 560,
+              "local": 746,
+              "n": 960,
+              "recent": 830,
+              "relative": 809,
+              "veto": 805
+            },
+            "21": {
+              "candidate": 822,
+              "gate": 837,
+              "invert": 807,
+              "knn48": 580,
+              "local": 745,
+              "n": 960,
+              "recent": 844,
+              "relative": 835,
+              "veto": 813
+            },
+            "22": {
+              "candidate": 790,
+              "gate": 785,
+              "invert": 756,
+              "knn48": 538,
+              "local": 712,
+              "n": 960,
+              "recent": 792,
+              "relative": 780,
+              "veto": 791
+            },
+            "23": {
+              "candidate": 808,
+              "gate": 813,
+              "invert": 789,
+              "knn48": 576,
+              "local": 746,
+              "n": 960,
+              "recent": 833,
+              "relative": 813,
+              "veto": 808
+            },
+            "24": {
+              "candidate": 836,
+              "gate": 821,
+              "invert": 796,
+              "knn48": 556,
+              "local": 739,
+              "n": 960,
+              "recent": 842,
+              "relative": 828,
+              "veto": 814
+            }
+          },
+          "changed": {
+            "candidate": 4136,
+            "gate": 4211,
+            "invert": 3931,
+            "knn48": 2786,
+            "local": 3870,
+            "n": 5188,
+            "recent": 4272,
+            "relative": 4207,
+            "veto": 4109
+          },
+          "clear": {
+            "10": 1,
+            "15": 1,
+            "30": 1,
+            "4": 1,
+            "7": 1,
+            "already": 91
+          },
+          "detect": {
+            "1": 2,
+            "10": 2,
+            "11": 1,
+            "13": 1,
+            "16": 2,
+            "17": 1,
+            "2": 3,
+            "21": 1,
+            "22": 2,
+            "29": 1,
+            "3": 4,
+            "30": 2,
+            "32": 1,
+            "4": 5,
+            "40": 1,
+            "43": 1,
+            "5": 1,
+            "51": 2,
+            "53": 1,
+            "56": 1,
+            "58": 1,
+            "6": 4,
+            "7": 2,
+            "8": 4,
+            "9": 6,
+            "already": 4,
+            "missed": 40
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 155,
+              "gate": 155,
+              "n": 199
+            },
+            "both_bad": {
+              "candidate": 140,
+              "gate": 60,
+              "n": 200
+            },
+            "candidate_bad": {
+              "candidate": 86,
+              "gate": 138,
+              "n": 224
+            },
+            "default": {
+              "candidate": 604,
+              "gate": 888,
+              "n": 1492
+            },
+            "local_bad_wait": {
+              "candidate": 17,
+              "gate": 7,
+              "n": 24
+            },
+            "local_bad_win": {
+              "candidate": 849,
+              "gate": 849,
+              "n": 980
+            }
+          },
+          "early": {
+            "candidate": 1028,
+            "gate": 577,
+            "invert": 962,
+            "knn48": 47,
+            "local": 203,
+            "n": 1536,
+            "recent": 738,
+            "relative": 557,
+            "veto": 943
+          },
+          "events": {
+            "adopt": 1179,
+            "alarm": 1032,
+            "both_alarm": 390,
+            "both_wrong": 820,
+            "disagree": 3119,
+            "ever_alarm": 74,
+            "forced": 0,
+            "local_alarm": 2528,
+            "lost_vs_candidate": 847,
+            "lost_vs_local": 175,
+            "review": 486,
+            "saved_vs_candidate": 1093,
+            "saved_vs_local": 1004,
+            "streams": 96,
+            "use": 2633
+          },
+          "fallback": {
+            "already": 96
+          },
+          "rest": {
+            "candidate": 8404,
+            "gate": 9101,
+            "invert": 8082,
+            "knn48": 6673,
+            "local": 8646,
+            "n": 9984,
+            "recent": 9076,
+            "relative": 9110,
+            "veto": 8461
+          },
+          "reuse": {
+            "1": 2,
+            "10": 2,
+            "13": 1,
+            "14": 1,
+            "18": 1,
+            "2": 8,
+            "22": 1,
+            "3": 26,
+            "4": 25,
+            "5": 15,
+            "6": 6,
+            "7": 3,
+            "8": 2,
+            "already": 1,
+            "missed": 2
+          }
+        },
+        "partial": {
+          "all": {
+            "candidate": 9382,
+            "gate": 9946,
+            "invert": 9117,
+            "knn48": 9025,
+            "local": 9822,
+            "n": 11520,
+            "recent": 9981,
+            "relative": 9953,
+            "veto": 9550
+          },
+          "by_person": {
+            "13": {
+              "candidate": 743,
+              "gate": 814,
+              "invert": 723,
+              "knn48": 724,
+              "local": 802,
+              "n": 960,
+              "recent": 811,
+              "relative": 813,
+              "veto": 778
+            },
+            "14": {
+              "candidate": 837,
+              "gate": 853,
+              "invert": 831,
+              "knn48": 756,
+              "local": 841,
+              "n": 960,
+              "recent": 858,
+              "relative": 854,
+              "veto": 843
+            },
+            "15": {
+              "candidate": 776,
+              "gate": 821,
+              "invert": 748,
+              "knn48": 752,
+              "local": 820,
+              "n": 960,
+              "recent": 825,
+              "relative": 821,
+              "veto": 778
+            },
+            "16": {
+              "candidate": 766,
+              "gate": 813,
+              "invert": 742,
+              "knn48": 722,
+              "local": 800,
+              "n": 960,
+              "recent": 818,
+              "relative": 815,
+              "veto": 777
+            },
+            "17": {
+              "candidate": 779,
+              "gate": 841,
+              "invert": 765,
+              "knn48": 782,
+              "local": 825,
+              "n": 960,
+              "recent": 838,
+              "relative": 842,
+              "veto": 799
+            },
+            "18": {
+              "candidate": 760,
+              "gate": 819,
+              "invert": 743,
+              "knn48": 772,
+              "local": 824,
+              "n": 960,
+              "recent": 825,
+              "relative": 819,
+              "veto": 767
+            },
+            "19": {
+              "candidate": 736,
+              "gate": 798,
+              "invert": 708,
+              "knn48": 725,
+              "local": 781,
+              "n": 960,
+              "recent": 805,
+              "relative": 798,
+              "veto": 771
+            },
+            "20": {
+              "candidate": 804,
+              "gate": 825,
+              "invert": 783,
+              "knn48": 747,
+              "local": 813,
+              "n": 960,
+              "recent": 826,
+              "relative": 824,
+              "veto": 817
+            },
+            "21": {
+              "candidate": 758,
+              "gate": 834,
+              "invert": 722,
+              "knn48": 766,
+              "local": 828,
+              "n": 960,
+              "recent": 831,
+              "relative": 836,
+              "veto": 777
+            },
+            "22": {
+              "candidate": 848,
+              "gate": 841,
+              "invert": 841,
+              "knn48": 729,
+              "local": 820,
+              "n": 960,
+              "recent": 855,
+              "relative": 844,
+              "veto": 846
+            },
+            "23": {
+              "candidate": 767,
+              "gate": 834,
+              "invert": 739,
+              "knn48": 792,
+              "local": 831,
+              "n": 960,
+              "recent": 832,
+              "relative": 834,
+              "veto": 779
+            },
+            "24": {
+              "candidate": 808,
+              "gate": 853,
+              "invert": 772,
+              "knn48": 758,
+              "local": 837,
+              "n": 960,
+              "recent": 857,
+              "relative": 853,
+              "veto": 818
+            }
+          },
+          "changed": {
+            "candidate": 3235,
+            "gate": 3984,
+            "invert": 3023,
+            "knn48": 3662,
+            "local": 4018,
+            "n": 5188,
+            "recent": 3944,
+            "relative": 3993,
+            "veto": 3421
+          },
+          "clear": {
+            "1": 1,
+            "2": 2,
+            "3": 4,
+            "4": 2,
+            "5": 5,
+            "6": 1,
+            "7": 1,
+            "already": 80
+          },
+          "detect": {
+            "10": 4,
+            "11": 4,
+            "12": 2,
+            "13": 3,
+            "14": 2,
+            "15": 4,
+            "16": 1,
+            "17": 2,
+            "18": 1,
+            "19": 2,
+            "20": 1,
+            "21": 1,
+            "22": 2,
+            "23": 1,
+            "24": 4,
+            "26": 1,
+            "27": 1,
+            "28": 1,
+            "30": 1,
+            "32": 3,
+            "36": 3,
+            "39": 1,
+            "4": 3,
+            "40": 1,
+            "42": 2,
+            "45": 1,
+            "47": 1,
+            "5": 2,
+            "6": 8,
+            "7": 1,
+            "8": 3,
+            "missed": 29
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 165,
+              "gate": 165,
+              "n": 221
+            },
+            "both_bad": {
+              "candidate": 8,
+              "gate": 14,
+              "n": 22
+            },
+            "candidate_bad": {
+              "candidate": 119,
+              "gate": 281,
+              "n": 400
+            },
+            "default": {
+              "candidate": 555,
+              "gate": 948,
+              "n": 1503
+            },
+            "local_bad_wait": {
+              "candidate": 7,
+              "gate": 10,
+              "n": 17
+            },
+            "local_bad_win": {
+              "candidate": 64,
+              "gate": 64,
+              "n": 113
+            }
+          },
+          "early": {
+            "candidate": 1127,
+            "gate": 943,
+            "invert": 1064,
+            "knn48": 851,
+            "local": 900,
+            "n": 1536,
+            "recent": 997,
+            "relative": 942,
+            "veto": 1102
+          },
+          "events": {
+            "adopt": 334,
+            "alarm": 1067,
+            "both_alarm": 72,
+            "both_wrong": 780,
+            "disagree": 2276,
+            "ever_alarm": 68,
+            "forced": 0,
+            "local_alarm": 377,
+            "lost_vs_candidate": 689,
+            "lost_vs_local": 105,
+            "review": 106,
+            "saved_vs_candidate": 1253,
+            "saved_vs_local": 229,
+            "streams": 96,
+            "use": 1146
+          },
+          "fallback": {
+            "already": 96
+          },
+          "rest": {
+            "candidate": 8255,
+            "gate": 9003,
+            "invert": 8053,
+            "knn48": 8174,
+            "local": 8922,
+            "n": 9984,
+            "recent": 8984,
+            "relative": 9011,
+            "veto": 8448
+          },
+          "reuse": {
+            "10": 3,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "16": 2,
+            "19": 1,
+            "2": 2,
+            "20": 1,
+            "3": 5,
+            "4": 8,
+            "5": 14,
+            "6": 9,
+            "7": 11,
+            "8": 14,
+            "9": 9,
+            "missed": 11
+          }
+        },
+        "random": {
+          "all": {
+            "candidate": 5765,
+            "gate": 5837,
+            "invert": 5785,
+            "knn48": 5800,
+            "local": 5803,
+            "n": 11520,
+            "recent": 5808,
+            "relative": 5802,
+            "veto": 5781
+          },
+          "by_person": {
+            "13": {
+              "candidate": 501,
+              "gate": 504,
+              "invert": 517,
+              "knn48": 472,
+              "local": 481,
+              "n": 960,
+              "recent": 498,
+              "relative": 500,
+              "veto": 512
+            },
+            "14": {
+              "candidate": 472,
+              "gate": 479,
+              "invert": 469,
+              "knn48": 489,
+              "local": 485,
+              "n": 960,
+              "recent": 481,
+              "relative": 488,
+              "veto": 472
+            },
+            "15": {
+              "candidate": 479,
+              "gate": 501,
+              "invert": 446,
+              "knn48": 483,
+              "local": 515,
+              "n": 960,
+              "recent": 497,
+              "relative": 498,
+              "veto": 485
+            },
+            "16": {
+              "candidate": 475,
+              "gate": 491,
+              "invert": 460,
+              "knn48": 484,
+              "local": 501,
+              "n": 960,
+              "recent": 479,
+              "relative": 491,
+              "veto": 480
+            },
+            "17": {
+              "candidate": 482,
+              "gate": 507,
+              "invert": 483,
+              "knn48": 489,
+              "local": 471,
+              "n": 960,
+              "recent": 492,
+              "relative": 495,
+              "veto": 487
+            },
+            "18": {
+              "candidate": 480,
+              "gate": 465,
+              "invert": 500,
+              "knn48": 463,
+              "local": 473,
+              "n": 960,
+              "recent": 473,
+              "relative": 459,
+              "veto": 481
+            },
+            "19": {
+              "candidate": 488,
+              "gate": 489,
+              "invert": 466,
+              "knn48": 486,
+              "local": 490,
+              "n": 960,
+              "recent": 491,
+              "relative": 488,
+              "veto": 477
+            },
+            "20": {
+              "candidate": 485,
+              "gate": 484,
+              "invert": 467,
+              "knn48": 473,
+              "local": 477,
+              "n": 960,
+              "recent": 489,
+              "relative": 484,
+              "veto": 464
+            },
+            "21": {
+              "candidate": 483,
+              "gate": 480,
+              "invert": 483,
+              "knn48": 493,
+              "local": 492,
+              "n": 960,
+              "recent": 480,
+              "relative": 486,
+              "veto": 484
+            },
+            "22": {
+              "candidate": 485,
+              "gate": 485,
+              "invert": 497,
+              "knn48": 501,
+              "local": 481,
+              "n": 960,
+              "recent": 480,
+              "relative": 470,
+              "veto": 485
+            },
+            "23": {
+              "candidate": 463,
+              "gate": 460,
+              "invert": 496,
+              "knn48": 479,
+              "local": 451,
+              "n": 960,
+              "recent": 464,
+              "relative": 453,
+              "veto": 454
+            },
+            "24": {
+              "candidate": 472,
+              "gate": 492,
+              "invert": 501,
+              "knn48": 488,
+              "local": 486,
+              "n": 960,
+              "recent": 484,
+              "relative": 490,
+              "veto": 500
+            }
+          },
+          "changed": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "clear": {},
+          "detect": {},
+          "disagreements": {
+            "advantage": {
+              "candidate": 84,
+              "gate": 84,
+              "n": 192
+            },
+            "both_bad": {
+              "candidate": 663,
+              "gate": 657,
+              "n": 1320
+            },
+            "candidate_bad": {
+              "candidate": 612,
+              "gate": 634,
+              "n": 1246
+            },
+            "default": {
+              "candidate": 587,
+              "gate": 613,
+              "n": 1200
+            },
+            "local_bad_wait": {
+              "candidate": 86,
+              "gate": 116,
+              "n": 202
+            },
+            "local_bad_win": {
+              "candidate": 495,
+              "gate": 495,
+              "n": 932
+            }
+          },
+          "early": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "events": {
+            "adopt": 1124,
+            "alarm": 5636,
+            "both_alarm": 2882,
+            "both_wrong": 3190,
+            "disagree": 5092,
+            "ever_alarm": 96,
+            "forced": 0,
+            "local_alarm": 5471,
+            "lost_vs_candidate": 1948,
+            "lost_vs_local": 545,
+            "review": 3371,
+            "saved_vs_candidate": 2020,
+            "saved_vs_local": 579,
+            "streams": 96,
+            "use": 2561
+          },
+          "fallback": {},
+          "rest": {
+            "candidate": 5765,
+            "gate": 5837,
+            "invert": 5785,
+            "knn48": 5800,
+            "local": 5803,
+            "n": 11520,
+            "recent": 5808,
+            "relative": 5802,
+            "veto": 5781
+          },
+          "reuse": {}
+        },
+        "reverse": {
+          "all": {
+            "candidate": 11003,
+            "gate": 10674,
+            "invert": 10989,
+            "knn48": 6777,
+            "local": 9048,
+            "n": 11520,
+            "recent": 10866,
+            "relative": 10663,
+            "veto": 11000
+          },
+          "by_person": {
+            "13": {
+              "candidate": 935,
+              "gate": 901,
+              "invert": 935,
+              "knn48": 572,
+              "local": 766,
+              "n": 960,
+              "recent": 919,
+              "relative": 900,
+              "veto": 935
+            },
+            "14": {
+              "candidate": 917,
+              "gate": 888,
+              "invert": 917,
+              "knn48": 562,
+              "local": 762,
+              "n": 960,
+              "recent": 905,
+              "relative": 888,
+              "veto": 917
+            },
+            "15": {
+              "candidate": 916,
+              "gate": 879,
+              "invert": 916,
+              "knn48": 546,
+              "local": 747,
+              "n": 960,
+              "recent": 893,
+              "relative": 877,
+              "veto": 916
+            },
+            "16": {
+              "candidate": 900,
+              "gate": 870,
+              "invert": 896,
+              "knn48": 548,
+              "local": 748,
+              "n": 960,
+              "recent": 887,
+              "relative": 869,
+              "veto": 897
+            },
+            "17": {
+              "candidate": 937,
+              "gate": 903,
+              "invert": 937,
+              "knn48": 578,
+              "local": 751,
+              "n": 960,
+              "recent": 921,
+              "relative": 903,
+              "veto": 937
+            },
+            "18": {
+              "candidate": 884,
+              "gate": 867,
+              "invert": 884,
+              "knn48": 572,
+              "local": 748,
+              "n": 960,
+              "recent": 886,
+              "relative": 866,
+              "veto": 884
+            },
+            "19": {
+              "candidate": 870,
+              "gate": 872,
+              "invert": 860,
+              "knn48": 571,
+              "local": 749,
+              "n": 960,
+              "recent": 881,
+              "relative": 870,
+              "veto": 870
+            },
+            "20": {
+              "candidate": 925,
+              "gate": 895,
+              "invert": 925,
+              "knn48": 578,
+              "local": 762,
+              "n": 960,
+              "recent": 912,
+              "relative": 895,
+              "veto": 925
+            },
+            "21": {
+              "candidate": 922,
+              "gate": 898,
+              "invert": 922,
+              "knn48": 560,
+              "local": 749,
+              "n": 960,
+              "recent": 914,
+              "relative": 898,
+              "veto": 922
+            },
+            "22": {
+              "candidate": 928,
+              "gate": 898,
+              "invert": 928,
+              "knn48": 554,
+              "local": 751,
+              "n": 960,
+              "recent": 913,
+              "relative": 896,
+              "veto": 928
+            },
+            "23": {
+              "candidate": 937,
+              "gate": 901,
+              "invert": 937,
+              "knn48": 568,
+              "local": 755,
+              "n": 960,
+              "recent": 917,
+              "relative": 901,
+              "veto": 937
+            },
+            "24": {
+              "candidate": 932,
+              "gate": 902,
+              "invert": 932,
+              "knn48": 568,
+              "local": 760,
+              "n": 960,
+              "recent": 918,
+              "relative": 900,
+              "veto": 932
+            }
+          },
+          "changed": {
+            "candidate": 4859,
+            "gate": 4719,
+            "invert": 4849,
+            "knn48": 2803,
+            "local": 3950,
+            "n": 5188,
+            "recent": 4805,
+            "relative": 4708,
+            "veto": 4859
+          },
+          "clear": {
+            "already": 96
+          },
+          "detect": {
+            "11": 1,
+            "12": 1,
+            "21": 1,
+            "missed": 93
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 223,
+              "gate": 223,
+              "n": 225
+            },
+            "both_bad": {
+              "candidate": 3,
+              "gate": 1,
+              "n": 4
+            },
+            "candidate_bad": {
+              "candidate": 4,
+              "gate": 3,
+              "n": 7
+            },
+            "default": {
+              "candidate": 443,
+              "gate": 117,
+              "n": 560
+            },
+            "local_bad_wait": {
+              "candidate": 2,
+              "gate": 2,
+              "n": 4
+            },
+            "local_bad_win": {
+              "candidate": 1436,
+              "gate": 1436,
+              "n": 1467
+            }
+          },
+          "early": {
+            "candidate": 1235,
+            "gate": 861,
+            "invert": 1234,
+            "knn48": 14,
+            "local": 124,
+            "n": 1536,
+            "recent": 1039,
+            "relative": 849,
+            "veto": 1233
+          },
+          "events": {
+            "adopt": 1692,
+            "alarm": 26,
+            "both_alarm": 11,
+            "both_wrong": 361,
+            "disagree": 2267,
+            "ever_alarm": 4,
+            "forced": 0,
+            "local_alarm": 2705,
+            "lost_vs_candidate": 452,
+            "lost_vs_local": 33,
+            "review": 23,
+            "saved_vs_candidate": 123,
+            "saved_vs_local": 1659,
+            "streams": 96,
+            "use": 3561
+          },
+          "fallback": {
+            "already": 96
+          },
+          "rest": {
+            "candidate": 9768,
+            "gate": 9813,
+            "invert": 9755,
+            "knn48": 6763,
+            "local": 8924,
+            "n": 9984,
+            "recent": 9827,
+            "relative": 9814,
+            "veto": 9767
+          },
+          "reuse": {
+            "2": 3,
+            "3": 83,
+            "4": 7,
+            "5": 2,
+            "already": 1
+          }
+        }
+      },
+      "shared": {
+        "fixed": {
+          "all": {
+            "candidate": 10056,
+            "gate": 11390,
+            "invert": 10043,
+            "knn48": 11436,
+            "local": 11390,
+            "n": 11520,
+            "recent": 11393,
+            "relative": 11390,
+            "veto": 10564
+          },
+          "by_person": {
+            "13": {
+              "candidate": 485,
+              "gate": 955,
+              "invert": 506,
+              "knn48": 959,
+              "local": 955,
+              "n": 960,
+              "recent": 955,
+              "relative": 955,
+              "veto": 735
+            },
+            "14": {
+              "candidate": 911,
+              "gate": 951,
+              "invert": 911,
+              "knn48": 952,
+              "local": 951,
+              "n": 960,
+              "recent": 951,
+              "relative": 951,
+              "veto": 911
+            },
+            "15": {
+              "candidate": 960,
+              "gate": 940,
+              "invert": 960,
+              "knn48": 940,
+              "local": 940,
+              "n": 960,
+              "recent": 942,
+              "relative": 940,
+              "veto": 960
+            },
+            "16": {
+              "candidate": 940,
+              "gate": 942,
+              "invert": 940,
+              "knn48": 942,
+              "local": 942,
+              "n": 960,
+              "recent": 944,
+              "relative": 942,
+              "veto": 940
+            },
+            "17": {
+              "candidate": 960,
+              "gate": 955,
+              "invert": 960,
+              "knn48": 960,
+              "local": 955,
+              "n": 960,
+              "recent": 955,
+              "relative": 955,
+              "veto": 960
+            },
+            "18": {
+              "candidate": 633,
+              "gate": 931,
+              "invert": 620,
+              "knn48": 937,
+              "local": 931,
+              "n": 960,
+              "recent": 931,
+              "relative": 931,
+              "veto": 671
+            },
+            "19": {
+              "candidate": 481,
+              "gate": 952,
+              "invert": 460,
+              "knn48": 956,
+              "local": 952,
+              "n": 960,
+              "recent": 951,
+              "relative": 952,
+              "veto": 701
+            },
+            "20": {
+              "candidate": 960,
+              "gate": 950,
+              "invert": 960,
+              "knn48": 959,
+              "local": 950,
+              "n": 960,
+              "recent": 950,
+              "relative": 950,
+              "veto": 960
+            },
+            "21": {
+              "candidate": 960,
+              "gate": 952,
+              "invert": 960,
+              "knn48": 957,
+              "local": 952,
+              "n": 960,
+              "recent": 952,
+              "relative": 952,
+              "veto": 960
+            },
+            "22": {
+              "candidate": 960,
+              "gate": 956,
+              "invert": 960,
+              "knn48": 956,
+              "local": 956,
+              "n": 960,
+              "recent": 956,
+              "relative": 956,
+              "veto": 960
+            },
+            "23": {
+              "candidate": 960,
+              "gate": 948,
+              "invert": 960,
+              "knn48": 960,
+              "local": 948,
+              "n": 960,
+              "recent": 948,
+              "relative": 948,
+              "veto": 960
+            },
+            "24": {
+              "candidate": 846,
+              "gate": 958,
+              "invert": 846,
+              "knn48": 958,
+              "local": 958,
+              "n": 960,
+              "recent": 958,
+              "relative": 958,
+              "veto": 846
+            }
+          },
+          "changed": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "clear": {},
+          "detect": {},
+          "disagreements": {
+            "advantage": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "both_bad": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "candidate_bad": {
+              "candidate": 8,
+              "gate": 516,
+              "n": 524
+            },
+            "default": {
+              "candidate": 80,
+              "gate": 906,
+              "n": 986
+            },
+            "local_bad_wait": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "local_bad_win": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            }
+          },
+          "early": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "events": {
+            "adopt": 0,
+            "alarm": 1057,
+            "both_alarm": 0,
+            "both_wrong": 42,
+            "disagree": 1510,
+            "ever_alarm": 22,
+            "forced": 0,
+            "local_alarm": 0,
+            "lost_vs_candidate": 88,
+            "lost_vs_local": 0,
+            "review": 0,
+            "saved_vs_candidate": 1422,
+            "saved_vs_local": 0,
+            "streams": 96,
+            "use": 7
+          },
+          "fallback": {},
+          "rest": {
+            "candidate": 10056,
+            "gate": 11390,
+            "invert": 10043,
+            "knn48": 11436,
+            "local": 11390,
+            "n": 11520,
+            "recent": 11393,
+            "relative": 11390,
+            "veto": 10564
+          },
+          "reuse": {}
+        },
+        "masked": {
+          "all": {
+            "candidate": 6194,
+            "gate": 6342,
+            "invert": 6259,
+            "knn48": 6332,
+            "local": 6342,
+            "n": 11520,
+            "recent": 6343,
+            "relative": 6342,
+            "veto": 6276
+          },
+          "by_person": {
+            "13": {
+              "candidate": 457,
+              "gate": 523,
+              "invert": 496,
+              "knn48": 521,
+              "local": 523,
+              "n": 960,
+              "recent": 523,
+              "relative": 523,
+              "veto": 515
+            },
+            "14": {
+              "candidate": 521,
+              "gate": 525,
+              "invert": 521,
+              "knn48": 526,
+              "local": 525,
+              "n": 960,
+              "recent": 525,
+              "relative": 525,
+              "veto": 521
+            },
+            "15": {
+              "candidate": 526,
+              "gate": 534,
+              "invert": 526,
+              "knn48": 536,
+              "local": 534,
+              "n": 960,
+              "recent": 532,
+              "relative": 534,
+              "veto": 526
+            },
+            "16": {
+              "candidate": 540,
+              "gate": 538,
+              "invert": 540,
+              "knn48": 532,
+              "local": 538,
+              "n": 960,
+              "recent": 540,
+              "relative": 538,
+              "veto": 540
+            },
+            "17": {
+              "candidate": 510,
+              "gate": 513,
+              "invert": 510,
+              "knn48": 510,
+              "local": 513,
+              "n": 960,
+              "recent": 513,
+              "relative": 513,
+              "veto": 510
+            },
+            "18": {
+              "candidate": 491,
+              "gate": 525,
+              "invert": 492,
+              "knn48": 523,
+              "local": 525,
+              "n": 960,
+              "recent": 525,
+              "relative": 525,
+              "veto": 493
+            },
+            "19": {
+              "candidate": 472,
+              "gate": 505,
+              "invert": 497,
+              "knn48": 503,
+              "local": 505,
+              "n": 960,
+              "recent": 506,
+              "relative": 505,
+              "veto": 494
+            },
+            "20": {
+              "candidate": 532,
+              "gate": 532,
+              "invert": 532,
+              "knn48": 533,
+              "local": 532,
+              "n": 960,
+              "recent": 532,
+              "relative": 532,
+              "veto": 532
+            },
+            "21": {
+              "candidate": 548,
+              "gate": 550,
+              "invert": 548,
+              "knn48": 547,
+              "local": 550,
+              "n": 960,
+              "recent": 550,
+              "relative": 550,
+              "veto": 548
+            },
+            "22": {
+              "candidate": 545,
+              "gate": 543,
+              "invert": 545,
+              "knn48": 541,
+              "local": 543,
+              "n": 960,
+              "recent": 543,
+              "relative": 543,
+              "veto": 545
+            },
+            "23": {
+              "candidate": 513,
+              "gate": 509,
+              "invert": 513,
+              "knn48": 513,
+              "local": 509,
+              "n": 960,
+              "recent": 509,
+              "relative": 509,
+              "veto": 513
+            },
+            "24": {
+              "candidate": 539,
+              "gate": 545,
+              "invert": 539,
+              "knn48": 547,
+              "local": 545,
+              "n": 960,
+              "recent": 545,
+              "relative": 545,
+              "veto": 539
+            }
+          },
+          "changed": {
+            "candidate": 663,
+            "gate": 70,
+            "invert": 702,
+            "knn48": 42,
+            "local": 70,
+            "n": 5188,
+            "recent": 69,
+            "relative": 70,
+            "veto": 450
+          },
+          "clear": {
+            "1": 1,
+            "12": 1,
+            "13": 1,
+            "16": 1,
+            "17": 1,
+            "2": 1,
+            "24": 1,
+            "39": 1,
+            "4": 1,
+            "6": 1,
+            "7": 1,
+            "already": 85
+          },
+          "detect": {
+            "13": 1,
+            "23": 1,
+            "24": 1,
+            "27": 1,
+            "28": 1,
+            "30": 1,
+            "37": 1,
+            "4": 1,
+            "5": 2,
+            "52": 1,
+            "8": 1,
+            "already": 8,
+            "missed": 76
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "both_bad": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "candidate_bad": {
+              "candidate": 221,
+              "gate": 303,
+              "n": 524
+            },
+            "default": {
+              "candidate": 460,
+              "gate": 526,
+              "n": 986
+            },
+            "local_bad_wait": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "local_bad_win": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            }
+          },
+          "early": {
+            "candidate": 758,
+            "gate": 777,
+            "invert": 761,
+            "knn48": 770,
+            "local": 777,
+            "n": 1536,
+            "recent": 778,
+            "relative": 777,
+            "veto": 768
+          },
+          "events": {
+            "adopt": 0,
+            "alarm": 1057,
+            "both_alarm": 0,
+            "both_wrong": 4497,
+            "disagree": 1510,
+            "ever_alarm": 22,
+            "forced": 0,
+            "local_alarm": 0,
+            "lost_vs_candidate": 681,
+            "lost_vs_local": 0,
+            "review": 0,
+            "saved_vs_candidate": 829,
+            "saved_vs_local": 0,
+            "streams": 96,
+            "use": 7
+          },
+          "fallback": {
+            "already": 96
+          },
+          "rest": {
+            "candidate": 5436,
+            "gate": 5565,
+            "invert": 5498,
+            "knn48": 5562,
+            "local": 5565,
+            "n": 9984,
+            "recent": 5565,
+            "relative": 5565,
+            "veto": 5508
+          },
+          "reuse": {
+            "missed": 96
+          }
+        },
+        "noisy": {
+          "all": {
+            "candidate": 6194,
+            "gate": 9316,
+            "invert": 9327,
+            "knn48": 6720,
+            "local": 8849,
+            "n": 11520,
+            "recent": 9348,
+            "relative": 9318,
+            "veto": 9107
+          },
+          "by_person": {
+            "13": {
+              "candidate": 457,
+              "gate": 752,
+              "invert": 481,
+              "knn48": 572,
+              "local": 749,
+              "n": 960,
+              "recent": 747,
+              "relative": 758,
+              "veto": 613
+            },
+            "14": {
+              "candidate": 521,
+              "gate": 777,
+              "invert": 825,
+              "knn48": 544,
+              "local": 728,
+              "n": 960,
+              "recent": 784,
+              "relative": 774,
+              "veto": 786
+            },
+            "15": {
+              "candidate": 526,
+              "gate": 776,
+              "invert": 884,
+              "knn48": 543,
+              "local": 732,
+              "n": 960,
+              "recent": 785,
+              "relative": 778,
+              "veto": 802
+            },
+            "16": {
+              "candidate": 540,
+              "gate": 777,
+              "invert": 869,
+              "knn48": 542,
+              "local": 729,
+              "n": 960,
+              "recent": 783,
+              "relative": 777,
+              "veto": 795
+            },
+            "17": {
+              "candidate": 510,
+              "gate": 799,
+              "invert": 892,
+              "knn48": 557,
+              "local": 734,
+              "n": 960,
+              "recent": 804,
+              "relative": 798,
+              "veto": 817
+            },
+            "18": {
+              "candidate": 491,
+              "gate": 743,
+              "invert": 574,
+              "knn48": 571,
+              "local": 744,
+              "n": 960,
+              "recent": 732,
+              "relative": 742,
+              "veto": 648
+            },
+            "19": {
+              "candidate": 472,
+              "gate": 748,
+              "invert": 506,
+              "knn48": 581,
+              "local": 745,
+              "n": 960,
+              "recent": 745,
+              "relative": 753,
+              "veto": 646
+            },
+            "20": {
+              "candidate": 532,
+              "gate": 805,
+              "invert": 890,
+              "knn48": 560,
+              "local": 746,
+              "n": 960,
+              "recent": 809,
+              "relative": 803,
+              "veto": 821
+            },
+            "21": {
+              "candidate": 548,
+              "gate": 794,
+              "invert": 883,
+              "knn48": 580,
+              "local": 745,
+              "n": 960,
+              "recent": 801,
+              "relative": 794,
+              "veto": 813
+            },
+            "22": {
+              "candidate": 545,
+              "gate": 767,
+              "invert": 877,
+              "knn48": 538,
+              "local": 712,
+              "n": 960,
+              "recent": 776,
+              "relative": 765,
+              "veto": 799
+            },
+            "23": {
+              "candidate": 513,
+              "gate": 804,
+              "invert": 879,
+              "knn48": 576,
+              "local": 746,
+              "n": 960,
+              "recent": 812,
+              "relative": 805,
+              "veto": 818
+            },
+            "24": {
+              "candidate": 539,
+              "gate": 774,
+              "invert": 767,
+              "knn48": 556,
+              "local": 739,
+              "n": 960,
+              "recent": 770,
+              "relative": 771,
+              "veto": 749
+            }
+          },
+          "changed": {
+            "candidate": 663,
+            "gate": 3860,
+            "invert": 4143,
+            "knn48": 2786,
+            "local": 3870,
+            "n": 5188,
+            "recent": 3827,
+            "relative": 3863,
+            "veto": 3719
+          },
+          "clear": {
+            "10": 3,
+            "2": 1,
+            "20": 1,
+            "23": 1,
+            "3": 6,
+            "36": 1,
+            "4": 39,
+            "5": 8,
+            "6": 14,
+            "7": 1,
+            "8": 5,
+            "9": 2,
+            "already": 13,
+            "missed": 1
+          },
+          "detect": {
+            "1": 1,
+            "10": 2,
+            "11": 2,
+            "13": 1,
+            "14": 1,
+            "15": 2,
+            "3": 7,
+            "33": 1,
+            "35": 1,
+            "4": 39,
+            "5": 9,
+            "6": 10,
+            "7": 3,
+            "8": 6,
+            "already": 11
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 71,
+              "gate": 71,
+              "n": 81
+            },
+            "both_bad": {
+              "candidate": 115,
+              "gate": 559,
+              "n": 674
+            },
+            "candidate_bad": {
+              "candidate": 427,
+              "gate": 2896,
+              "n": 3323
+            },
+            "default": {
+              "candidate": 244,
+              "gate": 470,
+              "n": 714
+            },
+            "local_bad_wait": {
+              "candidate": 34,
+              "gate": 17,
+              "n": 51
+            },
+            "local_bad_win": {
+              "candidate": 468,
+              "gate": 468,
+              "n": 530
+            }
+          },
+          "early": {
+            "candidate": 758,
+            "gate": 351,
+            "invert": 656,
+            "knn48": 47,
+            "local": 203,
+            "n": 1536,
+            "recent": 383,
+            "relative": 347,
+            "veto": 427
+          },
+          "events": {
+            "adopt": 611,
+            "alarm": 5359,
+            "both_alarm": 1274,
+            "both_wrong": 1312,
+            "disagree": 5373,
+            "ever_alarm": 96,
+            "forced": 0,
+            "local_alarm": 2528,
+            "lost_vs_candidate": 820,
+            "lost_vs_local": 72,
+            "review": 1354,
+            "saved_vs_candidate": 3942,
+            "saved_vs_local": 539,
+            "streams": 96,
+            "use": 1616
+          },
+          "fallback": {
+            "4": 2,
+            "6": 1,
+            "7": 1,
+            "already": 92
+          },
+          "rest": {
+            "candidate": 5436,
+            "gate": 8965,
+            "invert": 8671,
+            "knn48": 6673,
+            "local": 8646,
+            "n": 9984,
+            "recent": 8965,
+            "relative": 8971,
+            "veto": 8680
+          },
+          "reuse": {
+            "1": 1,
+            "10": 3,
+            "12": 1,
+            "15": 1,
+            "20": 1,
+            "3": 2,
+            "4": 13,
+            "5": 27,
+            "6": 29,
+            "7": 5,
+            "8": 4,
+            "9": 2,
+            "missed": 7
+          }
+        },
+        "partial": {
+          "all": {
+            "candidate": 8075,
+            "gate": 9922,
+            "invert": 8339,
+            "knn48": 9025,
+            "local": 9822,
+            "n": 11520,
+            "recent": 9944,
+            "relative": 9924,
+            "veto": 9129
+          },
+          "by_person": {
+            "13": {
+              "candidate": 381,
+              "gate": 797,
+              "invert": 560,
+              "knn48": 724,
+              "local": 802,
+              "n": 960,
+              "recent": 790,
+              "relative": 796,
+              "veto": 685
+            },
+            "14": {
+              "candidate": 733,
+              "gate": 855,
+              "invert": 726,
+              "knn48": 756,
+              "local": 841,
+              "n": 960,
+              "recent": 855,
+              "relative": 855,
+              "veto": 786
+            },
+            "15": {
+              "candidate": 740,
+              "gate": 830,
+              "invert": 735,
+              "knn48": 752,
+              "local": 820,
+              "n": 960,
+              "recent": 836,
+              "relative": 829,
+              "veto": 800
+            },
+            "16": {
+              "candidate": 740,
+              "gate": 820,
+              "invert": 748,
+              "knn48": 722,
+              "local": 800,
+              "n": 960,
+              "recent": 823,
+              "relative": 821,
+              "veto": 787
+            },
+            "17": {
+              "candidate": 772,
+              "gate": 845,
+              "invert": 759,
+              "knn48": 782,
+              "local": 825,
+              "n": 960,
+              "recent": 847,
+              "relative": 844,
+              "veto": 788
+            },
+            "18": {
+              "candidate": 519,
+              "gate": 814,
+              "invert": 569,
+              "knn48": 772,
+              "local": 824,
+              "n": 960,
+              "recent": 817,
+              "relative": 815,
+              "veto": 658
+            },
+            "19": {
+              "candidate": 505,
+              "gate": 774,
+              "invert": 515,
+              "knn48": 725,
+              "local": 781,
+              "n": 960,
+              "recent": 764,
+              "relative": 777,
+              "veto": 639
+            },
+            "20": {
+              "candidate": 755,
+              "gate": 824,
+              "invert": 756,
+              "knn48": 747,
+              "local": 813,
+              "n": 960,
+              "recent": 829,
+              "relative": 824,
+              "veto": 796
+            },
+            "21": {
+              "candidate": 756,
+              "gate": 839,
+              "invert": 776,
+              "knn48": 766,
+              "local": 828,
+              "n": 960,
+              "recent": 844,
+              "relative": 839,
+              "veto": 817
+            },
+            "22": {
+              "candidate": 731,
+              "gate": 844,
+              "invert": 728,
+              "knn48": 729,
+              "local": 820,
+              "n": 960,
+              "recent": 848,
+              "relative": 844,
+              "veto": 802
+            },
+            "23": {
+              "candidate": 782,
+              "gate": 839,
+              "invert": 774,
+              "knn48": 792,
+              "local": 831,
+              "n": 960,
+              "recent": 844,
+              "relative": 839,
+              "veto": 804
+            },
+            "24": {
+              "candidate": 661,
+              "gate": 841,
+              "invert": 693,
+              "knn48": 758,
+              "local": 837,
+              "n": 960,
+              "recent": 847,
+              "relative": 841,
+              "veto": 767
+            }
+          },
+          "changed": {
+            "candidate": 2544,
+            "gate": 4006,
+            "invert": 2884,
+            "knn48": 3662,
+            "local": 4018,
+            "n": 5188,
+            "recent": 3983,
+            "relative": 4009,
+            "veto": 3391
+          },
+          "clear": {
+            "1": 8,
+            "13": 3,
+            "16": 1,
+            "17": 1,
+            "2": 6,
+            "23": 1,
+            "24": 1,
+            "3": 9,
+            "39": 1,
+            "4": 14,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1,
+            "already": 46,
+            "missed": 1
+          },
+          "detect": {
+            "10": 2,
+            "11": 4,
+            "12": 3,
+            "13": 2,
+            "14": 5,
+            "15": 2,
+            "16": 3,
+            "17": 4,
+            "18": 3,
+            "19": 2,
+            "20": 3,
+            "21": 3,
+            "22": 2,
+            "23": 1,
+            "24": 1,
+            "26": 2,
+            "27": 1,
+            "29": 1,
+            "3": 2,
+            "30": 1,
+            "31": 1,
+            "34": 2,
+            "35": 1,
+            "38": 2,
+            "39": 1,
+            "4": 3,
+            "41": 1,
+            "42": 1,
+            "43": 3,
+            "44": 1,
+            "5": 5,
+            "56": 1,
+            "57": 1,
+            "6": 2,
+            "7": 3,
+            "8": 3,
+            "9": 2,
+            "already": 8,
+            "missed": 8
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 110,
+              "gate": 110,
+              "n": 139
+            },
+            "both_bad": {
+              "candidate": 14,
+              "gate": 66,
+              "n": 80
+            },
+            "candidate_bad": {
+              "candidate": 258,
+              "gate": 1260,
+              "n": 1518
+            },
+            "default": {
+              "candidate": 328,
+              "gate": 1123,
+              "n": 1451
+            },
+            "local_bad_wait": {
+              "candidate": 4,
+              "gate": 2,
+              "n": 6
+            },
+            "local_bad_win": {
+              "candidate": 33,
+              "gate": 33,
+              "n": 47
+            }
+          },
+          "early": {
+            "candidate": 1070,
+            "gate": 937,
+            "invert": 982,
+            "knn48": 851,
+            "local": 900,
+            "n": 1536,
+            "recent": 965,
+            "relative": 936,
+            "veto": 1033
+          },
+          "events": {
+            "adopt": 186,
+            "alarm": 2962,
+            "both_alarm": 215,
+            "both_wrong": 951,
+            "disagree": 3241,
+            "ever_alarm": 89,
+            "forced": 0,
+            "local_alarm": 377,
+            "lost_vs_candidate": 604,
+            "lost_vs_local": 43,
+            "review": 230,
+            "saved_vs_candidate": 2451,
+            "saved_vs_local": 143,
+            "streams": 96,
+            "use": 755
+          },
+          "fallback": {
+            "already": 96
+          },
+          "rest": {
+            "candidate": 7005,
+            "gate": 8985,
+            "invert": 7357,
+            "knn48": 8174,
+            "local": 8922,
+            "n": 9984,
+            "recent": 8979,
+            "relative": 8988,
+            "veto": 8096
+          },
+          "reuse": {
+            "1": 1,
+            "10": 1,
+            "12": 2,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "2": 4,
+            "3": 4,
+            "4": 8,
+            "5": 10,
+            "6": 15,
+            "7": 10,
+            "8": 11,
+            "9": 4,
+            "missed": 22
+          }
+        },
+        "random": {
+          "all": {
+            "candidate": 5786,
+            "gate": 5763,
+            "invert": 5735,
+            "knn48": 5800,
+            "local": 5803,
+            "n": 11520,
+            "recent": 5804,
+            "relative": 5824,
+            "veto": 5760
+          },
+          "by_person": {
+            "13": {
+              "candidate": 476,
+              "gate": 480,
+              "invert": 499,
+              "knn48": 472,
+              "local": 481,
+              "n": 960,
+              "recent": 486,
+              "relative": 478,
+              "veto": 478
+            },
+            "14": {
+              "candidate": 498,
+              "gate": 488,
+              "invert": 451,
+              "knn48": 489,
+              "local": 485,
+              "n": 960,
+              "recent": 507,
+              "relative": 495,
+              "veto": 474
+            },
+            "15": {
+              "candidate": 458,
+              "gate": 503,
+              "invert": 500,
+              "knn48": 483,
+              "local": 515,
+              "n": 960,
+              "recent": 501,
+              "relative": 507,
+              "veto": 503
+            },
+            "16": {
+              "candidate": 474,
+              "gate": 498,
+              "invert": 480,
+              "knn48": 484,
+              "local": 501,
+              "n": 960,
+              "recent": 484,
+              "relative": 499,
+              "veto": 493
+            },
+            "17": {
+              "candidate": 494,
+              "gate": 472,
+              "invert": 458,
+              "knn48": 489,
+              "local": 471,
+              "n": 960,
+              "recent": 482,
+              "relative": 487,
+              "veto": 471
+            },
+            "18": {
+              "candidate": 495,
+              "gate": 470,
+              "invert": 479,
+              "knn48": 463,
+              "local": 473,
+              "n": 960,
+              "recent": 474,
+              "relative": 476,
+              "veto": 483
+            },
+            "19": {
+              "candidate": 480,
+              "gate": 481,
+              "invert": 469,
+              "knn48": 486,
+              "local": 490,
+              "n": 960,
+              "recent": 487,
+              "relative": 488,
+              "veto": 472
+            },
+            "20": {
+              "candidate": 489,
+              "gate": 484,
+              "invert": 477,
+              "knn48": 473,
+              "local": 477,
+              "n": 960,
+              "recent": 487,
+              "relative": 488,
+              "veto": 484
+            },
+            "21": {
+              "candidate": 465,
+              "gate": 478,
+              "invert": 487,
+              "knn48": 493,
+              "local": 492,
+              "n": 960,
+              "recent": 470,
+              "relative": 485,
+              "veto": 473
+            },
+            "22": {
+              "candidate": 518,
+              "gate": 490,
+              "invert": 498,
+              "knn48": 501,
+              "local": 481,
+              "n": 960,
+              "recent": 496,
+              "relative": 485,
+              "veto": 504
+            },
+            "23": {
+              "candidate": 472,
+              "gate": 445,
+              "invert": 476,
+              "knn48": 479,
+              "local": 451,
+              "n": 960,
+              "recent": 463,
+              "relative": 464,
+              "veto": 458
+            },
+            "24": {
+              "candidate": 467,
+              "gate": 474,
+              "invert": 461,
+              "knn48": 488,
+              "local": 486,
+              "n": 960,
+              "recent": 467,
+              "relative": 472,
+              "veto": 467
+            }
+          },
+          "changed": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "clear": {},
+          "detect": {},
+          "disagreements": {
+            "advantage": {
+              "candidate": 84,
+              "gate": 84,
+              "n": 187
+            },
+            "both_bad": {
+              "candidate": 801,
+              "gate": 726,
+              "n": 1527
+            },
+            "candidate_bad": {
+              "candidate": 856,
+              "gate": 905,
+              "n": 1761
+            },
+            "default": {
+              "candidate": 526,
+              "gate": 530,
+              "n": 1056
+            },
+            "local_bad_wait": {
+              "candidate": 129,
+              "gate": 128,
+              "n": 257
+            },
+            "local_bad_win": {
+              "candidate": 473,
+              "gate": 473,
+              "n": 967
+            }
+          },
+          "early": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "events": {
+            "adopt": 1154,
+            "alarm": 5585,
+            "both_alarm": 2680,
+            "both_wrong": 2848,
+            "disagree": 5755,
+            "ever_alarm": 96,
+            "forced": 0,
+            "local_alarm": 5471,
+            "lost_vs_candidate": 2312,
+            "lost_vs_local": 597,
+            "review": 3216,
+            "saved_vs_candidate": 2289,
+            "saved_vs_local": 557,
+            "streams": 96,
+            "use": 2683
+          },
+          "fallback": {},
+          "rest": {
+            "candidate": 5786,
+            "gate": 5763,
+            "invert": 5735,
+            "knn48": 5800,
+            "local": 5803,
+            "n": 11520,
+            "recent": 5804,
+            "relative": 5824,
+            "veto": 5760
+          },
+          "reuse": {}
+        },
+        "reverse": {
+          "all": {
+            "candidate": 6194,
+            "gate": 9554,
+            "invert": 9440,
+            "knn48": 6777,
+            "local": 9048,
+            "n": 11520,
+            "recent": 9583,
+            "relative": 9570,
+            "veto": 9193
+          },
+          "by_person": {
+            "13": {
+              "candidate": 457,
+              "gate": 765,
+              "invert": 491,
+              "knn48": 572,
+              "local": 766,
+              "n": 960,
+              "recent": 774,
+              "relative": 775,
+              "veto": 619
+            },
+            "14": {
+              "candidate": 521,
+              "gate": 817,
+              "invert": 851,
+              "knn48": 562,
+              "local": 762,
+              "n": 960,
+              "recent": 815,
+              "relative": 815,
+              "veto": 807
+            },
+            "15": {
+              "candidate": 526,
+              "gate": 799,
+              "invert": 896,
+              "knn48": 546,
+              "local": 747,
+              "n": 960,
+              "recent": 801,
+              "relative": 799,
+              "veto": 815
+            },
+            "16": {
+              "candidate": 540,
+              "gate": 797,
+              "invert": 876,
+              "knn48": 548,
+              "local": 748,
+              "n": 960,
+              "recent": 800,
+              "relative": 797,
+              "veto": 808
+            },
+            "17": {
+              "candidate": 510,
+              "gate": 813,
+              "invert": 896,
+              "knn48": 578,
+              "local": 751,
+              "n": 960,
+              "recent": 814,
+              "relative": 812,
+              "veto": 822
+            },
+            "18": {
+              "candidate": 491,
+              "gate": 750,
+              "invert": 576,
+              "knn48": 572,
+              "local": 748,
+              "n": 960,
+              "recent": 751,
+              "relative": 753,
+              "veto": 640
+            },
+            "19": {
+              "candidate": 472,
+              "gate": 754,
+              "invert": 484,
+              "knn48": 571,
+              "local": 749,
+              "n": 960,
+              "recent": 763,
+              "relative": 761,
+              "veto": 617
+            },
+            "20": {
+              "candidate": 532,
+              "gate": 822,
+              "invert": 896,
+              "knn48": 578,
+              "local": 762,
+              "n": 960,
+              "recent": 823,
+              "relative": 822,
+              "veto": 832
+            },
+            "21": {
+              "candidate": 548,
+              "gate": 810,
+              "invert": 896,
+              "knn48": 560,
+              "local": 749,
+              "n": 960,
+              "recent": 811,
+              "relative": 808,
+              "veto": 818
+            },
+            "22": {
+              "candidate": 545,
+              "gate": 809,
+              "invert": 896,
+              "knn48": 554,
+              "local": 751,
+              "n": 960,
+              "recent": 811,
+              "relative": 808,
+              "veto": 821
+            },
+            "23": {
+              "candidate": 513,
+              "gate": 815,
+              "invert": 896,
+              "knn48": 568,
+              "local": 755,
+              "n": 960,
+              "recent": 815,
+              "relative": 815,
+              "veto": 825
+            },
+            "24": {
+              "candidate": 539,
+              "gate": 803,
+              "invert": 786,
+              "knn48": 568,
+              "local": 760,
+              "n": 960,
+              "recent": 805,
+              "relative": 805,
+              "veto": 769
+            }
+          },
+          "changed": {
+            "candidate": 663,
+            "gate": 3942,
+            "invert": 4177,
+            "knn48": 2803,
+            "local": 3950,
+            "n": 5188,
+            "recent": 3946,
+            "relative": 3949,
+            "veto": 3782
+          },
+          "clear": {
+            "10": 1,
+            "13": 2,
+            "16": 1,
+            "23": 1,
+            "3": 6,
+            "4": 66,
+            "5": 1,
+            "6": 3,
+            "7": 1,
+            "9": 1,
+            "already": 11,
+            "missed": 2
+          },
+          "detect": {
+            "1": 1,
+            "16": 1,
+            "2": 1,
+            "3": 3,
+            "37": 1,
+            "4": 68,
+            "5": 2,
+            "6": 5,
+            "7": 2,
+            "8": 1,
+            "9": 3,
+            "already": 8
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 33,
+              "gate": 33,
+              "n": 40
+            },
+            "both_bad": {
+              "candidate": 126,
+              "gate": 553,
+              "n": 679
+            },
+            "candidate_bad": {
+              "candidate": 361,
+              "gate": 2933,
+              "n": 3294
+            },
+            "default": {
+              "candidate": 106,
+              "gate": 520,
+              "n": 626
+            },
+            "local_bad_wait": {
+              "candidate": 63,
+              "gate": 10,
+              "n": 73
+            },
+            "local_bad_win": {
+              "candidate": 536,
+              "gate": 536,
+              "n": 592
+            }
+          },
+          "early": {
+            "candidate": 758,
+            "gate": 321,
+            "invert": 740,
+            "knn48": 14,
+            "local": 124,
+            "n": 1536,
+            "recent": 347,
+            "relative": 319,
+            "veto": 420
+          },
+          "events": {
+            "adopt": 632,
+            "alarm": 5280,
+            "both_alarm": 1394,
+            "both_wrong": 1247,
+            "disagree": 5304,
+            "ever_alarm": 96,
+            "forced": 0,
+            "local_alarm": 2705,
+            "lost_vs_candidate": 656,
+            "lost_vs_local": 63,
+            "review": 1498,
+            "saved_vs_candidate": 4016,
+            "saved_vs_local": 569,
+            "streams": 96,
+            "use": 1495
+          },
+          "fallback": {
+            "already": 96
+          },
+          "rest": {
+            "candidate": 5436,
+            "gate": 9233,
+            "invert": 8700,
+            "knn48": 6763,
+            "local": 8924,
+            "n": 9984,
+            "recent": 9236,
+            "relative": 9251,
+            "veto": 8773
+          },
+          "reuse": {
+            "10": 1,
+            "13": 3,
+            "16": 1,
+            "19": 1,
+            "4": 13,
+            "5": 62,
+            "6": 8,
+            "7": 1,
+            "9": 1,
+            "missed": 5
+          }
+        }
+      }
+    },
+    "original": {
+      "native": {
+        "fixed": {
+          "all": {
+            "candidate": 9164,
+            "gate": 10206,
+            "invert": 8846,
+            "knn48": 10493,
+            "local": 10249,
+            "n": 12400,
+            "recent": 10079,
+            "relative": 10206,
+            "veto": 9260
+          },
+          "by_person": {
+            "200": {
+              "candidate": 443,
+              "gate": 497,
+              "invert": 427,
+              "knn48": 526,
+              "local": 500,
+              "n": 620,
+              "recent": 500,
+              "relative": 498,
+              "veto": 445
+            },
+            "201": {
+              "candidate": 466,
+              "gate": 515,
+              "invert": 456,
+              "knn48": 522,
+              "local": 517,
+              "n": 620,
+              "recent": 507,
+              "relative": 515,
+              "veto": 465
+            },
+            "202": {
+              "candidate": 444,
+              "gate": 524,
+              "invert": 424,
+              "knn48": 536,
+              "local": 526,
+              "n": 620,
+              "recent": 511,
+              "relative": 524,
+              "veto": 458
+            },
+            "203": {
+              "candidate": 441,
+              "gate": 512,
+              "invert": 414,
+              "knn48": 527,
+              "local": 514,
+              "n": 620,
+              "recent": 501,
+              "relative": 512,
+              "veto": 452
+            },
+            "204": {
+              "candidate": 471,
+              "gate": 498,
+              "invert": 455,
+              "knn48": 511,
+              "local": 501,
+              "n": 620,
+              "recent": 498,
+              "relative": 498,
+              "veto": 479
+            },
+            "205": {
+              "candidate": 456,
+              "gate": 509,
+              "invert": 429,
+              "knn48": 529,
+              "local": 513,
+              "n": 620,
+              "recent": 501,
+              "relative": 509,
+              "veto": 461
+            },
+            "206": {
+              "candidate": 462,
+              "gate": 510,
+              "invert": 447,
+              "knn48": 532,
+              "local": 513,
+              "n": 620,
+              "recent": 504,
+              "relative": 510,
+              "veto": 459
+            },
+            "207": {
+              "candidate": 454,
+              "gate": 500,
+              "invert": 446,
+              "knn48": 520,
+              "local": 504,
+              "n": 620,
+              "recent": 497,
+              "relative": 500,
+              "veto": 455
+            },
+            "208": {
+              "candidate": 448,
+              "gate": 507,
+              "invert": 437,
+              "knn48": 516,
+              "local": 510,
+              "n": 620,
+              "recent": 498,
+              "relative": 507,
+              "veto": 456
+            },
+            "209": {
+              "candidate": 498,
+              "gate": 527,
+              "invert": 498,
+              "knn48": 539,
+              "local": 527,
+              "n": 620,
+              "recent": 527,
+              "relative": 527,
+              "veto": 498
+            },
+            "210": {
+              "candidate": 434,
+              "gate": 507,
+              "invert": 401,
+              "knn48": 526,
+              "local": 512,
+              "n": 620,
+              "recent": 501,
+              "relative": 506,
+              "veto": 443
+            },
+            "211": {
+              "candidate": 477,
+              "gate": 505,
+              "invert": 469,
+              "knn48": 512,
+              "local": 506,
+              "n": 620,
+              "recent": 497,
+              "relative": 506,
+              "veto": 477
+            },
+            "212": {
+              "candidate": 462,
+              "gate": 514,
+              "invert": 440,
+              "knn48": 527,
+              "local": 515,
+              "n": 620,
+              "recent": 501,
+              "relative": 514,
+              "veto": 464
+            },
+            "213": {
+              "candidate": 443,
+              "gate": 507,
+              "invert": 430,
+              "knn48": 517,
+              "local": 511,
+              "n": 620,
+              "recent": 502,
+              "relative": 507,
+              "veto": 451
+            },
+            "214": {
+              "candidate": 440,
+              "gate": 507,
+              "invert": 426,
+              "knn48": 519,
+              "local": 507,
+              "n": 620,
+              "recent": 503,
+              "relative": 507,
+              "veto": 449
+            },
+            "215": {
+              "candidate": 457,
+              "gate": 512,
+              "invert": 427,
+              "knn48": 530,
+              "local": 514,
+              "n": 620,
+              "recent": 501,
+              "relative": 512,
+              "veto": 460
+            },
+            "216": {
+              "candidate": 466,
+              "gate": 513,
+              "invert": 462,
+              "knn48": 532,
+              "local": 516,
+              "n": 620,
+              "recent": 509,
+              "relative": 513,
+              "veto": 466
+            },
+            "217": {
+              "candidate": 449,
+              "gate": 495,
+              "invert": 427,
+              "knn48": 516,
+              "local": 496,
+              "n": 620,
+              "recent": 491,
+              "relative": 494,
+              "veto": 461
+            },
+            "218": {
+              "candidate": 457,
+              "gate": 524,
+              "invert": 444,
+              "knn48": 531,
+              "local": 526,
+              "n": 620,
+              "recent": 514,
+              "relative": 524,
+              "veto": 463
+            },
+            "219": {
+              "candidate": 496,
+              "gate": 523,
+              "invert": 487,
+              "knn48": 525,
+              "local": 521,
+              "n": 620,
+              "recent": 516,
+              "relative": 523,
+              "veto": 498
+            }
+          },
+          "changed": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "clear": {},
+          "detect": {},
+          "disagreements": {
+            "advantage": {
+              "candidate": 43,
+              "gate": 43,
+              "n": 122
+            },
+            "both_bad": {
+              "candidate": 1,
+              "gate": 3,
+              "n": 4
+            },
+            "candidate_bad": {
+              "candidate": 64,
+              "gate": 158,
+              "n": 222
+            },
+            "default": {
+              "candidate": 784,
+              "gate": 1730,
+              "n": 2514
+            },
+            "local_bad_wait": {
+              "candidate": 0,
+              "gate": 0,
+              "n": 0
+            },
+            "local_bad_win": {
+              "candidate": 3,
+              "gate": 3,
+              "n": 13
+            }
+          },
+          "early": {
+            "candidate": 0,
+            "gate": 0,
+            "invert": 0,
+            "knn48": 0,
+            "local": 0,
+            "n": 0,
+            "recent": 0,
+            "relative": 0,
+            "veto": 0
+          },
+          "events": {
+            "adopt": 135,
+            "alarm": 770,
+            "both_alarm": 13,
+            "both_wrong": 1256,
+            "disagree": 2875,
+            "ever_alarm": 19,
+            "forced": 0,
+            "local_alarm": 56,
+            "lost_vs_candidate": 849,
+            "lost_vs_local": 89,
+            "review": 20,
+            "saved_vs_candidate": 1891,
+            "saved_vs_local": 46,
+            "streams": 20,
+            "use": 543
+          },
+          "fallback": {},
+          "rest": {
+            "candidate": 9164,
+            "gate": 10206,
+            "invert": 8846,
+            "knn48": 10493,
+            "local": 10249,
+            "n": 12400,
+            "recent": 10079,
+            "relative": 10206,
+            "veto": 9260
+          },
+          "reuse": {}
+        },
+        "reversing": {
+          "all": {
+            "candidate": 8242,
+            "gate": 9698,
+            "invert": 7789,
+            "knn48": 9148,
+            "local": 9595,
+            "n": 12400,
+            "recent": 9609,
+            "relative": 9709,
+            "veto": 8510
+          },
+          "by_person": {
+            "200": {
+              "candidate": 376,
+              "gate": 467,
+              "invert": 361,
+              "knn48": 459,
+              "local": 464,
+              "n": 620,
+              "recent": 466,
+              "relative": 466,
+              "veto": 412
+            },
+            "201": {
+              "candidate": 426,
+              "gate": 501,
+              "invert": 415,
+              "knn48": 468,
+              "local": 499,
+              "n": 620,
+              "recent": 492,
+              "relative": 501,
+              "veto": 440
+            },
+            "202": {
+              "candidate": 411,
+              "gate": 488,
+              "invert": 374,
+              "knn48": 464,
+              "local": 478,
+              "n": 620,
+              "recent": 490,
+              "relative": 495,
+              "veto": 404
+            },
+            "203": {
+              "candidate": 418,
+              "gate": 482,
+              "invert": 386,
+              "knn48": 459,
+              "local": 474,
+              "n": 620,
+              "recent": 467,
+              "relative": 483,
+              "veto": 428
+            },
+            "204": {
+              "candidate": 419,
+              "gate": 464,
+              "invert": 390,
+              "knn48": 443,
+              "local": 466,
+              "n": 620,
+              "recent": 469,
+              "relative": 467,
+              "veto": 427
+            },
+            "205": {
+              "candidate": 379,
+              "gate": 483,
+              "invert": 348,
+              "knn48": 464,
+              "local": 477,
+              "n": 620,
+              "recent": 477,
+              "relative": 484,
+              "veto": 405
+            },
+            "206": {
+              "candidate": 395,
+              "gate": 489,
+              "invert": 377,
+              "knn48": 467,
+              "local": 486,
+              "n": 620,
+              "recent": 486,
+              "relative": 489,
+              "veto": 413
+            },
+            "207": {
+              "candidate": 386,
+              "gate": 480,
+              "invert": 353,
+              "knn48": 453,
+              "local": 474,
+              "n": 620,
+              "recent": 476,
+              "relative": 483,
+              "veto": 389
+            },
+            "208": {
+              "candidate": 426,
+              "gate": 482,
+              "invert": 414,
+              "knn48": 450,
+              "local": 480,
+              "n": 620,
+              "recent": 478,
+              "relative": 480,
+              "veto": 434
+            },
+            "209": {
+              "candidate": 455,
+              "gate": 509,
+              "invert": 444,
+              "knn48": 471,
+              "local": 489,
+              "n": 620,
+              "recent": 507,
+              "relative": 506,
+              "veto": 459
+            },
+            "210": {
+              "candidate": 392,
+              "gate": 477,
+              "invert": 359,
+              "knn48": 450,
+              "local": 473,
+              "n": 620,
+              "recent": 476,
+              "relative": 480,
+              "veto": 411
+            },
+            "211": {
+              "candidate": 411,
+              "gate": 474,
+              "invert": 400,
+              "knn48": 454,
+              "local": 475,
+              "n": 620,
+              "recent": 467,
+              "relative": 475,
+              "veto": 423
+            },
+            "212": {
+              "candidate": 401,
+              "gate": 490,
+              "invert": 384,
+              "knn48": 452,
+              "local": 481,
+              "n": 620,
+              "recent": 483,
+              "relative": 488,
+              "veto": 421
+            },
+            "213": {
+              "candidate": 423,
+              "gate": 488,
+              "invert": 412,
+              "knn48": 458,
+              "local": 483,
+              "n": 620,
+              "recent": 487,
+              "relative": 487,
+              "veto": 439
+            },
+            "214": {
+              "candidate": 396,
+              "gate": 477,
+              "invert": 383,
+              "knn48": 452,
+              "local": 478,
+              "n": 620,
+              "recent": 470,
+              "relative": 477,
+              "veto": 424
+            },
+            "215": {
+              "candidate": 422,
+              "gate": 491,
+              "invert": 375,
+              "knn48": 468,
+              "local": 482,
+              "n": 620,
+              "recent": 484,
+              "relative": 491,
+              "veto": 432
+            },
+            "216": {
+              "candidate": 405,
+              "gate": 479,
+              "invert": 383,
+              "knn48": 454,
+              "local": 481,
+              "n": 620,
+              "recent": 479,
+              "relative": 482,
+              "veto": 416
+            },
+            "217": {
+              "candidate": 420,
+              "gate": 473,
+              "invert": 405,
+              "knn48": 456,
+              "local": 466,
+              "n": 620,
+              "recent": 471,
+              "relative": 472,
+              "veto": 439
+            },
+            "218": {
+              "candidate": 430,
+              "gate": 507,
+              "invert": 396,
+              "knn48": 457,
+              "local": 499,
+              "n": 620,
+              "recent": 495,
+              "relative": 508,
+              "veto": 440
+            },
+            "219": {
+              "candidate": 451,
+              "gate": 497,
+              "invert": 430,
+              "knn48": 449,
+              "local": 490,
+              "n": 620,
+              "recent": 489,
+              "relative": 495,
+              "veto": 454
+            }
+          },
+          "changed": {
+            "candidate": 3554,
+            "gate": 4308,
+            "invert": 3362,
+            "knn48": 4026,
+            "local": 4280,
+            "n": 5600,
+            "recent": 4266,
+            "relative": 4311,
+            "veto": 3744
+          },
+          "clear": {
+            "2": 1,
+            "4": 1,
+            "5": 1,
+            "6": 2,
+            "7": 1,
+            "9": 2,
+            "already": 32
+          },
+          "detect": {
+            "1": 1,
+            "10": 3,
+            "11": 1,
+            "112": 1,
+            "12": 1,
+            "124": 1,
+            "14": 1,
+            "18": 1,
+            "19": 1,
+            "2": 1,
+            "21": 1,
+            "26": 1,
+            "3": 2,
+            "31": 1,
+            "33": 1,
+            "35": 1,
+            "36": 1,
+            "4": 1,
+            "43": 1,
+            "47": 1,
+            "50": 1,
+            "61": 1,
+            "62": 1,
+            "7": 4,
+            "74": 1,
+            "76": 1,
+            "87": 1,
+            "already": 5,
+            "missed": 2
+          },
+          "disagreements": {
+            "advantage": {
+              "candidate": 52,
+              "gate": 52,
+              "n": 113
+            },
+            "both_bad": {
+              "candidate": 87,
+              "gate": 63,
+              "n": 150
+            },
+            "candidate_bad": {
+              "candidate": 190,
+              "gate": 482,
+              "n": 672
+            },
+            "default": {
+              "candidate": 709,
+              "gate": 1901,
+              "n": 2610
+            },
+            "local_bad_wait": {
+              "candidate": 16,
+              "gate": 12,
+              "n": 28
+            },
+            "local_bad_win": {
+              "candidate": 220,
+              "gate": 220,
+              "n": 328
+            }
+          },
+          "early": {
+            "candidate": 373,
+            "gate": 233,
+            "invert": 345,
+            "knn48": 111,
+            "local": 164,
+            "n": 640,
+            "recent": 267,
+            "relative": 230,
+            "veto": 322
+          },
+          "events": {
+            "adopt": 441,
+            "alarm": 2089,
+            "both_alarm": 302,
+            "both_wrong": 1531,
+            "disagree": 3901,
+            "ever_alarm": 20,
+            "forced": 0,
+            "local_alarm": 1082,
+            "lost_vs_candidate": 1002,
+            "lost_vs_local": 169,
+            "review": 382,
+            "saved_vs_candidate": 2458,
+            "saved_vs_local": 272,
+            "streams": 20,
+            "use": 1045
+          },
+          "fallback": {
+            "2": 1,
+            "already": 39
+          },
+          "rest": {
+            "candidate": 7869,
+            "gate": 9465,
+            "invert": 7444,
+            "knn48": 9037,
+            "local": 9431,
+            "n": 11760,
+            "recent": 9342,
+            "relative": 9479,
+            "veto": 8188
+          },
+          "reuse": {
+            "1": 1,
+            "12": 2,
+            "13": 1,
+            "17": 1,
+            "2": 1,
+            "3": 5,
+            "36": 1,
+            "4": 9,
+            "5": 5,
+            "50": 1,
+            "52": 1,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 3,
+            "already": 1,
+            "missed": 2
+          }
+        }
+      }
+    }
+  },
+  "har": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+  "motion": "0bf7446dd2e6aca6f7a6ea55012c7e3d7a43887c34c6d05d480473f3216ee07b",
+  "protocol": "57baf43f4a6a5da5049dd97b6502348de01f2bf2f628f524c1b4784121a48504",
+  "sensors": {
+    "har": {
+      "clear8": 0.7361111111111112,
+      "detect8": 0.75,
+      "false_fraction": 0.14544753086419754,
+      "pass": false
+    },
+    "motion": {
+      "clear8": 0.8020833333333334,
+      "detect8": 0.8645833333333334,
+      "false_fraction": 0.09175347222222222,
+      "pass": false
+    }
+  },
+  "streams": 1048,
+  "tests": [
+    {
+      "bound": -0.02,
+      "ci95": [
+        0.01848741319444444,
+        0.2315993923611111
+      ],
+      "har": 0.14486882716049385,
+      "motion": 0.11579861111111112,
+      "other": "candidate",
+      "p": 0.00048828125,
+      "p_holm": 0.001220703125,
+      "pass": true,
+      "test": "fixed"
+    },
+    {
+      "bound": -0.02,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "har": -0.0011574074074074073,
+      "motion": 0.0,
+      "other": "local",
+      "p": 0.000244140625,
+      "p_holm": 0.001220703125,
+      "pass": true,
+      "test": "fixed"
+    },
+    {
+      "bound": 0.0,
+      "ci95": [
+        0.2697916666666667,
+        0.2931423611111111
+      ],
+      "har": 0.16628086419753088,
+      "motion": 0.28133680555555557,
+      "other": "candidate",
+      "p": 0.000244140625,
+      "p_holm": 0.001220703125,
+      "pass": true,
+      "test": "changed"
+    },
+    {
+      "bound": 0.0,
+      "ci95": [
+        0.028081597222222223,
+        0.054904513888888895
+      ],
+      "har": 0.06008873456790123,
+      "motion": 0.04223090277777778,
+      "other": "local",
+      "p": 0.000244140625,
+      "p_holm": 0.001220703125,
+      "pass": true,
+      "test": "changed"
+    },
+    {
+      "bound": 0.0,
+      "ci95": [
+        -0.004123263888888889,
+        -0.0007812500000000002
+      ],
+      "har": -0.0046296296296296285,
+      "motion": -0.002647569444444444,
+      "other": "recent",
+      "p": 0.9921875,
+      "p_holm": 0.9921875,
+      "pass": false,
+      "test": "changed"
+    }
+  ],
+  "ticks": 148160,
+  "trace": "7468b1d9ccc8c4540eabe896bd319c5ca1f8ee69fc246779411ef77e3703270f"
+}

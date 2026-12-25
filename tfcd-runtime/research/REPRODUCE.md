@@ -34,6 +34,16 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 
 `tools/repeats.py` 使用各次的 SHA256SUMS，重算跨輪比較表及連動統計，檢查個人感測、投票與串流的決策是否與首輪一致。它比對指定封存紀錄，不能替新測量判定合格。三個重跑目錄及原始時序軌跡另存本機，未隨原始碼包分發。
 
+### 重現決策、回饋與情境對照
+
+在同一個 Linux 建置環境執行 `bash tools/run_applicability.sh`。預設讀取 `~/tfcd-work/har.zip` 與 `~/tfcd-work/motion.zip`，也能依序傳入兩個 ZIP 路徑。沿用[既有資料來源](SOURCES.md)，不會自動下載。腳本在新暫存目錄執行兩輪，逐位元比較並獨立重算，需預留約 210 MiB 給兩份逐步紀錄。輸出的 `eligible: False` 表示多情境候選未通過[採用門檻](APPLICABILITY_PROTOCOL.md)。腳本結束碼另反映有無成功重現[封存結果](APPLICABILITY_RESULTS.md)。
+
+### 重現知識失效與本地回退
+
+在同一個 Linux 建置環境執行 `bash tools/run_validity.sh`。預設使用上述兩份 ZIP，也可依序傳入 HAR 與 MotionSense 路徑。腳本在新的暫存目錄產生 `validity` 和 `qualification` 兩組，每組各有 `first`、`second` 兩輪逐步紀錄與統計，預留約 50 MiB，建置空間另計。它會核對[第一組](VALIDITY_PROTOCOL.md)與[第二組](QUALIFICATION_PROTOCOL.md)規則和來源雜湊，從原始感測檔重建選項，獨立重算狀態與統計，逐位元比較兩輪及封存結果。
+
+兩組都應顯示 `Meets screening criteria: False`。末行 `Both ledgers and reports match` 代表已重現[通過與未通過的項目](VALIDITY_RESULTS.md)。任何資料、雜湊或分數不一致會中止並回傳非零結束碼。
+
 ## 2　直接使用
 
 ```bash
