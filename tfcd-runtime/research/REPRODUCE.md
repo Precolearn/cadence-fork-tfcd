@@ -87,6 +87,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 核實過去的淨勝 | `bash tools/run_settled_credit.sh prior/opportunities.bin.gz middle/opportunities.bin.gz recent/opportunities.bin.gz last/opportunities.bin.gz confirm/opportunities.bin.gz mixed/opportunities.bin.gz` |
 | 反轉警示分四批重跑 | `bash tools/run_rank_repeat.sh` |
 | 以已核實的餘額節省回票 | `bash tools/run_borrow_credit.sh prior/opportunities.bin.gz middle/opportunities.bin.gz recent/opportunities.bin.gz last/opportunities.bin.gz confirm/opportunities.bin.gz mixed/opportunities.bin.gz settled/opportunities.bin.gz` |
+| WISDM 完整重複只計一次 | `bash tools/run_window_identity.sh` |
+| 免查方案換裝置 | `bash tools/run_wear_transfer.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -123,6 +125,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [回訪反轉](CONTEXT_SHIFT_RESULTS.md)用 `--verify revisit.bin.gz` 從原始前史驗算。[核實後改選](SETTLED_CREDIT_RESULTS.md)在五份路徑後面再接逐類複核產生的 `mixed/opportunities.bin.gz`，有第七份紀錄時在六份路徑前加 `--verify settled/opportunities.bin.gz`。這一項也會核對 `formal/SettledCredit.lean`。兩項均能在命令最後指定 HAR 壓縮檔。
 
 [另四批反轉](RANK_REPEAT_RESULTS.md)有本試驗自己的 `revisit.bin.gz` 時，可用 `--verify revisit.bin.gz` 驗算。[動用餘額](BORROW_CREDIT_RESULTS.md)在六份路徑後接核實後改選的 `settled/opportunities.bin.gz`，有第八份紀錄時在七個參數之前加 `--verify saving/opportunities.bin.gz`，同時檢查 `formal/BorrowCredit.lean`。兩項均可在最後加上 HAR 壓縮檔。
+
+[視窗重複](WINDOW_IDENTITY_RESULTS.md)與[免查換裝置](WEAR_TRANSFER_RESULTS.md)分別使用 WISDM 同一個封存。兩個指令皆可在最後接 `wisdm-uci.zip`。已有完整的實驗目錄時，在壓縮檔前分別加 `--verify identity` 或 `--verify wear`，用各自五份及兩份壓縮紀錄驗算。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

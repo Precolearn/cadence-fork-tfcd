@@ -75,14 +75,14 @@ def opportunities(out, shown, owners, knn, mask, initial):
     ).astype("u1")
 
 
-def extract(har, folder, repetitions=range(9, 57), *, origin=0):
+def extract(har, folder, repetitions=range(9, 57), *, origin=0, loader=banks):
     """Offset only the stored byte. Sampling, cuts and group membership use the original draw."""
     demand(
         origin >= 0 and origin % 24 == 0 and all(9 <= rep - origin <= 255 for rep in repetitions),
         "draw encoding",
     )
     models = fixture()[0]
-    data = banks(har)
+    data = loader(har)
     layouts = json.loads((ROOT / "research/evidence/capacity.json").read_bytes())["source"]
     tape = bytearray()
     trace = hashlib.sha256()

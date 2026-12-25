@@ -71,10 +71,10 @@ def decisions(records, shown, owners, near, c, d, r):
         history.append((p, q, h, shown[j]))
 
 
-def reconstruct(folder, har, repetitions=range(9, 57), *, origin=0):
+def reconstruct(folder, har, repetitions=range(9, 57), *, origin=0, loader=parse):
     require(origin % 24 == 0 and origin >= 0, "draw cycle")
     require(all(origin + 8 < rep < origin + 256 for rep in repetitions), "draw range")
-    sources = list(parse(har))
+    sources = list(loader(har))
     models = fixture()[0]
     log = hashlib.sha256()
     tape = bytearray()
