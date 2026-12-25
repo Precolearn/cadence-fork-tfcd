@@ -78,6 +78,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 正解查核的次數和風險 | `bash tools/run_query_cost.sh prior/opportunities.bin.gz middle/opportunities.bin.gz` |
 | 無提示回訪 | `bash tools/run_uncued.sh` |
 | 保留舊存檔對照重新啟動 | `bash tools/run_restart_value.sh prior/branches.bin.gz` |
+| 四個切點獨立挪動 | `bash tools/run_independent_cuts.sh first/native/branches.bin.gz first/dual64/branches.bin.gz` |
+| 付費查核可能出錯 | `bash tools/run_query_tolerance.sh prior/opportunities.bin.gz middle/opportunities.bin.gz recent/opportunities.bin.gz` |
+| 只確認改選或每題複核 | `bash tools/run_query_confirmation.sh prior/opportunities.bin.gz middle/opportunities.bin.gz recent/opportunities.bin.gz last/opportunities.bin.gz` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -106,6 +109,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [借用表](BORROW_TABLE_RESULTS.md)需要[分歧試驗](RECIPIENT_RESULTS.md)產出的舊版 `opportunities.bin.gz` 和同一份 HAR。將表內的 `prior/opportunities.bin.gz` 換成該檔路徑。預設另跑新排列兩輪，再用另一套程式獨立重播核對。已有兩份紀錄時，`bash tools/run_borrow_table.sh --verify new/opportunities.bin.gz prior/opportunities.bin.gz` 依新、舊順序傳入。HAR 壓縮檔可放在指令最後。`python tools/check_borrow_bound.py` 只驗上界，資料來源由前述完整腳本檢查。
 
 [查核成本](QUERY_COST_RESULTS.md)依序接收分歧試驗和借用表各自的 `opportunities.bin.gz`。[無提示回訪](UNCUED_RESULTS.md)產生的 `branches.bin.gz` 是[重啟對照](RESTART_VALUE_RESULTS.md)的輸入。表中的 `prior/` 和 `middle/` 請換成實際目錄。三項都可把 HAR 壓縮檔放在最後。要單獨驗算舊檔，在原參數之前加 `--verify` 和該項的紀錄路徑，三項的檔名依序為 `opportunities.bin.gz`、`branches.bin.gz`、`restart.bin.gz`。
+
+[獨立切點](INDEPENDENT_CUTS_RESULTS.md)依序需要輪替相位的原生和隔離版紀錄。已有完整結果時，可在這兩條路徑前加 `--verify cuts/native.bin.gz cuts/dual64.bin.gz`，省略兩輪全量產生。[付費查核耐錯](QUERY_TOLERANCE_RESULTS.md)再傳入查核成本的紀錄 `recent/`。[改選前複核](QUERY_CONFIRMATION_RESULTS.md)多傳入耐錯試驗的 `last/`。兩項均可在第一個路徑前加 `--verify new/opportunities.bin.gz`，最後可另傳 HAR。這裡的目錄名皆指各輪實際產物，不能調換順序。`python tools/check_query_veto.py` 在標準回歸中核對單錯反例和 Lean 證明。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

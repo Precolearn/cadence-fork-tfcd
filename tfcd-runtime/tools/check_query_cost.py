@@ -64,7 +64,7 @@ def tree(amounts, restrictions, needs, alphabet):
     return dict(count=total, best=list(cheapest) if cheapest else None)
 
 
-def prepare(rows):
+def prepare(rows, *, draws=range(9, 105)):
     bins = defaultdict(list)
     result = []
     for item in rows:
@@ -72,7 +72,7 @@ def prepare(rows):
             item
         )
         require(0 < person <= 30 and side == 1 - person % 2 and 60 <= 256 * hi + lo < 680, "receiver")
-        require(r in [0, 1] and 9 <= rep <= 104 and model < 20 and kind < 4 and phase < 3, "sample")
+        require(r in [0, 1] and rep in draws and model < 20 and kind < 4 and phase < 3, "sample")
         require(
             max(own, signed) <= 16 and seen <= 8 and set([actual, a, h, c, m, k]) == {0, 1} and h != c,
             "votes",

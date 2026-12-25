@@ -97,7 +97,7 @@ static void emit(const unsigned char *bits) {
     check(fwrite(bytes, 1, BYTES, stdout) == BYTES, "record");
 }
 
-static void run(int delayed) {
+static void run(int delayed, int exposed) {
     unsigned char actions[HISTORY], queries[HISTORY], frozen[HISTORY];
     int until = -1, good = 0, lies = 0;
     unsigned reward = 2, context = 0;
@@ -133,8 +133,21 @@ static void run(int delayed) {
         }
     }
     check(fault < 0 || queries[fault], "unasked flip");
-    if (fault < 0)
+    if (fault < 0) {
         memcpy(clean, queries, sizeof(clean));
+        if (exposed) {
+            /* A single wrong first ballot can escape review only on a true failure
+               with no failure among the three previously settled checks. */
+            unsigned recent = 0;
+            for (int j = 0; j < HISTORY; j++) {
+                if (!queries[j])
+                    continue;
+                unsigned failed = actions[j] != stream.y[j];
+                clean[j] = (unsigned char)(failed && !recent);
+                recent = ((recent << 1) | failed) & 7u;
+            }
+        }
+    }
     if (!delayed)
         context = (unsigned)advance(&core, stream.x[0], reward).context;
     for (int t = 0; t < HISTORY; t++)
@@ -151,7 +164,8 @@ static void release(Machine *s) {
 }
 
 int main(int argc, char **argv) {
-    check(argc == 2 && (!strcmp(argv[1], "instant") || !strcmp(argv[1], "delayed")), "mode");
+    int exposed = argc == 2 && !strcmp(argv[1], "exposed");
+    check(argc == 2 && (exposed || !strcmp(argv[1], "instant") || !strcmp(argv[1], "delayed")), "mode");
     int delayed = !strcmp(argv[1], "delayed");
     check(tfcd_abi() == TFCD_ABI && tfcd_size(3) == sizeof(model) &&
               tfcd_size(4) == sizeof(TfcdDecision) && tfcd_size(5) == sizeof(TfcdUpdate),
@@ -159,13 +173,22 @@ int main(int argc, char **argv) {
     check(fread(&model, sizeof(model), 1, stdin) == 1 &&
               fread(&stream, sizeof(stream), 1, stdin) == 1 &&
               fread(&hold, sizeof(hold), 1, stdin) == 1 && fread(plan, sizeof(plan), 1, stdin) == 1 &&
-              fgetc(stdin) == EOF && !ferror(stdin),
+              (exposed || (fgetc(stdin) == EOF && !ferror(stdin))),
           "input");
-    for (int j = 0; j < HISTORY; j++)
-        check(plan[j] < 2 && (!delayed || j >= 64 || plan[j]) && stream.y[j] < 2, "schedule");
-    for (fault = -1; fault < HISTORY; fault++)
-        if (fault < 0 || clean[fault])
-            run(delayed);
+    for (;;) {
+        for (int j = 0; j < HISTORY; j++)
+            check(plan[j] < 2 && (!delayed || j >= 64 || plan[j]) && stream.y[j] < 2, "schedule");
+        for (fault = -1; fault < HISTORY; fault++)
+            if (fault < 0 || clean[fault])
+                run(delayed, exposed);
+        if (!exposed)
+            break;
+        /* Each remaining block supplies just the labels. Never reuse learned state. */
+        size_t n = fread(stream.y, 1, sizeof(stream.y), stdin);
+        if (!n && feof(stdin) && !ferror(stdin))
+            break;
+        check(n == sizeof(stream.y) && !ferror(stdin), "label block");
+    }
     release(&core);
     release(&branch);
     check(!fflush(stdout), "flush");

@@ -63,6 +63,7 @@ python tools/check_attribution_bound.py
 python tools/check_vote_origin_bound.py
 python tools/check_verdict_bound.py
 python tools/check_borrow_bound.py
+python tools/check_query_veto.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py
