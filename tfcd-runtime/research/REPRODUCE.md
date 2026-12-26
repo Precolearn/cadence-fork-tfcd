@@ -156,6 +156,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 提議歷史 | `bash tools/run_proposal_effect.sh` |
 | 等量借用 | `bash tools/run_equal_origin.sh` |
 | 首次時機 | `bash tools/run_start_timing.sh` |
+| 舊方向 | `bash tools/run_old_direction.sh` |
+| 刺激門檻 | `bash tools/run_impulse_limit.sh` |
+| 雙底線 | `bash tools/run_dual_floor.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -328,6 +331,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [等量借用](EQUAL_ORIGIN_RESULTS.md)重新抽取不重疊的兩組，另解線性參照並逐步比較封存前後的七種動作。
 
 [首次時機](START_TIMING_RESULTS.md)對每條按機會次序比較四種首次採用條件，以精確分派數核對對照。
+
+[舊方向](OLD_DIRECTION_RESULTS.md)以動態規劃和位元集合交叉檢查兩種誤差上限及所有時窗。
+
+[刺激門檻](IMPULSE_LIMIT_RESULTS.md)預設重建兩輪，可用 --verify 搭配已有完整原始資料的目錄。另從公開介面重播 800 條。
+
+[雙底線](DUAL_FLOOR_RESULTS.md)倒推 2,592 個有限賽局起點，再比較實際發出的動作與獨立重算。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

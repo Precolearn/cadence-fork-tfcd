@@ -125,6 +125,9 @@ python tools/check_live_proposal_bound.py
 python tools/check_proposal_effect_bound.py
 python tools/check_equal_origin_bound.py
 python tools/check_start_timing_bound.py
+python tools/check_old_direction_bound.py
+python tools/check_impulse_limit_bound.py
+python tools/check_dual_floor_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py
