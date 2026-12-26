@@ -54,6 +54,8 @@ def dataset(group, raw, i, start, which, world):
 
 
 def comparators(x, y):
+    # Wire labels may be unsigned. Zero must vote -1 in 2*y-1.
+    y = np.asarray(y, dtype=np.int64)
     ring, sim = neighbors(x)
     weight = np.maximum(0, (sim[:-1] * UNIT).astype(np.int64) - CUT)
     check(np.max(sim) <= 1.001, "grid")

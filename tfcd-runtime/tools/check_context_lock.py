@@ -73,6 +73,8 @@ def as_bits(v):
 
 
 def votes(x, y, q, *, lengths=(24, 48)):
+    # Wire labels may be unsigned. Zero must vote -1 in 2*y-1.
+    y = np.asarray(y, dtype=np.int64)
     # Rows contain the newest observation first, so stable ties break towards recency.
     ix = np.minimum(np.arange(len(x) + len(q)), len(x))[:, None] - 1 - np.arange(max(lengths))
     data = np.vstack((x, q))

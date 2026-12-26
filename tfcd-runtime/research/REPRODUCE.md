@@ -159,6 +159,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 舊方向 | `bash tools/run_old_direction.sh` |
 | 刺激門檻 | `bash tools/run_impulse_limit.sh` |
 | 雙底線 | `bash tools/run_dual_floor.sh` |
+| 交接順序 | `bash tools/run_cascade_order.sh` |
+| 移動反轉時刻 | `bash tools/run_shifted_delay.sh dispute/first/delayed.gz` |
+| 扣除最新刺激 | `bash tools/run_quiet_history.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -337,6 +340,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [刺激門檻](IMPULSE_LIMIT_RESULTS.md)預設重建兩輪，可用 --verify 搭配已有完整原始資料的目錄。另從公開介面重播 800 條。
 
 [雙底線](DUAL_FLOOR_RESULTS.md)倒推 2,592 個有限賽局起點，再比較實際發出的動作與獨立重算。
+
+[交接順序](CASCADE_ORDER_RESULTS.md)重新擬合與逐人重播兩個順序及五種替代來源。固定每條路徑的兩個備案。比較器另以無號 0、1 重跑，避免把標記 0 的負票算成極大的正值。
+
+[移動反轉時刻](SHIFTED_DELAY_RESULTS.md)需兩票分歧試驗的第一輪紀錄。按查核的聯集合併等效時刻，驗算 75,344 條非代表路徑和 400 條公開介面路徑。
+
+[扣除最新刺激](QUIET_HISTORY_RESULTS.md)以同一個觀測器讀出各組的狀態，再用無觀測器的公開介面重播 960 條延遲路徑。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

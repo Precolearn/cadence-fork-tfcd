@@ -128,6 +128,9 @@ python tools/check_start_timing_bound.py
 python tools/check_old_direction_bound.py
 python tools/check_impulse_limit_bound.py
 python tools/check_dual_floor_bound.py
+python tools/check_cascade_order_bound.py
+python tools/check_shifted_delay_bound.py
+python tools/check_quiet_history_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py
