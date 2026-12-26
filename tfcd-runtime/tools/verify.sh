@@ -153,6 +153,10 @@ python tools/check_cut_followup_bound.py
 python tools/check_alert_clock_bound.py
 python tools/check_cut_held_bound.py
 python tools/check_cut_stress_bound.py
+python tools/check_entry_swap_bound.py
+python tools/check_disagreement_route_bound.py
+python tools/check_intent_timing_bound.py
+python tools/check_zero_point_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

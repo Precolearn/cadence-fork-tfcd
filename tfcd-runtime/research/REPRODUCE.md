@@ -184,6 +184,10 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 警示錯配 | `bash tools/run_alert_clock.sh` |
 | 全段確認 | `bash tools/run_cut_held.sh "$HOME/tfcd-work/har.zip"` |
 | 新增壓力 | `bash tools/run_cut_stress.sh "$HOME/tfcd-work/har.zip"` |
+| 逐筆交換 | `bash tools/run_entry_swap.sh "$HOME/tfcd-work/har.zip"` |
+| 分歧選擇 | `bash tools/run_disagreement_route.sh "$HOME/tfcd-work/har.zip"` |
+| 意圖時機 | `bash tools/run_intent_timing.sh "$HOME/tfcd-work/har.zip"` |
+| 零分把關 | `bash tools/run_zero_point.sh "$HOME/tfcd-work/har.zip"` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -412,6 +416,14 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [全段確認](CUT_HELD_RESULTS.md)重建 64 組、14,425 條原生路徑，核對五段的全部交集與逐人中點分數。
 
 [新增壓力](CUT_STRESS_RESULTS.md)比對 15,520 份新舊抽樣、22,255 條新路徑、20,480 筆逐人成績和首次完全否決。
+
+[逐筆交換](ENTRY_SWAP_RESULTS.md)核對 3,368 條寫入干預、五段差額與正反兩種順序。
+
+[分歧選擇](DISAGREEMENT_ROUTE_RESULTS.md)重播 41,280 條原生歷程，逐筆驗算 4,835,274 次分歧與八個對照。
+
+[意圖時機](INTENT_TIMING_RESULTS.md)核對 412,800 條意圖路徑和 82,560 次首次觸底期望。
+
+[零分把關](ZERO_POINT_RESULTS.md)核對新舊 30,880 份抽樣及十四種控制的 864,640 條帳目。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
