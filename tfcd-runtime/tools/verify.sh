@@ -134,6 +134,10 @@ python tools/check_quiet_history_bound.py
 python tools/check_balanced_origin_bound.py
 python tools/check_bank_count_bound.py
 python tools/check_bank_delay_bound.py
+python tools/check_rotating_source_bound.py
+python tools/check_margin_grid_bound.py
+python tools/check_advice_timing_bound.py
+python tools/check_margin_witness_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

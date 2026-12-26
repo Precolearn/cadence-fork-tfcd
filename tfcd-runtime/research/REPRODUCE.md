@@ -165,6 +165,10 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 均衡來源 | `bash tools/run_balanced_origin.sh` |
 | 情境數與容量 | `bash tools/run_bank_count.sh` |
 | 容量與延遲 | `bash tools/run_bank_delay.sh` |
+| 角色輪換 | `bash tools/run_rotating_source.sh` |
+| 十組門檻 | `bash tools/run_margin_grid.sh` |
+| 交接分解 | `bash tools/run_advice_timing.sh` |
+| 門檻反例 | `bash tools/run_margin_witness.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -355,6 +359,14 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [情境數與容量](BANK_COUNT_RESULTS.md)分開驗算寬度、情境數和寫入方式，從封存狀態重算 46,080 條原生路徑。
 
 [容量與延遲](BANK_DELAY_RESULTS.md)逐一檢查 118,937 條正常與分歧路徑，從另一套原生副本另跑 960 條。
+
+[角色輪換](ROTATING_SOURCE_RESULTS.md)核對每十輪的職責計數、5,220 組有向配對、15,120 條實際重播與逐人移除。
+
+[十組門檻](MARGIN_GRID_RESULTS.md)重建 2,080 個抽樣次序、41,600 條即時與 197,757 條延遲路徑。可用 `--verify` 指定原始目錄及即時摘要，仍會獨立重播。
+
+[交接分解](ADVICE_TIMING_RESULTS.md)逐人驗算資格、兩個交接時刻、四格建議與停借修正。交叉格只用於說明已知差額。
+
+[門檻反例](MARGIN_WITNESS_RESULTS.md)按精確雙精度界線檢查 2,383 條即時重播及五組延遲案例，掃過每欄，並核對實際不落後區域的交集。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
