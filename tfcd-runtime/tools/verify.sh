@@ -160,6 +160,8 @@ python tools/check_zero_point_bound.py
 python tools/check_intent_quota_bound.py
 python tools/check_triad_route_bound.py
 python tools/check_resolve_split_bound.py
+python tools/check_closed_alert_bound.py
+python tools/check_support_table_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py
