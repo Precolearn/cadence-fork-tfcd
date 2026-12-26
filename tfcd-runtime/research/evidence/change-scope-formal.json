@@ -1,0 +1,27 @@
+{
+  "axioms": {
+    "TFCD.csBoth": "propext, Quot.sound",
+    "TFCD.csCollision": "",
+    "TFCD.csDelay": "propext, Quot.sound",
+    "TFCD.csHamming": "propext, Quot.sound",
+    "TFCD.csLower": "propext, Quot.sound",
+    "TFCD.csNoEight": "propext, Quot.sound",
+    "TFCD.csOne": "propext, Classical.choice, Quot.sound",
+    "TFCD.csOpt": "propext, Quot.sound",
+    "TFCD.csOrder": "propext, Classical.choice, Quot.sound",
+    "TFCD.csSix": "propext, Quot.sound",
+    "TFCD.csThree": "propext, Classical.choice, Quot.sound",
+    "TFCD.csXor": ""
+  },
+  "checked_sha256": "e1c1b9d716547d25c9ea6c7e63f3923f8e86e8b635fe3f16c4373216c6ecd384",
+  "checker": "7e574a7748528482d2dffd3be15170c0e36cb6d60972e4b5cada396100ac06be",
+  "exact_equalities_and_inequalities": 396,
+  "examples": 396,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "implementation": "cfe8fa1053b973353e50286af8f2a5fc4c61b5474d416c7ed39214498d82cd95",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "protocol": "81562addb6c0304bde0d19d722ddb6b492ae181efcb5aa2450d87313b5234493",
+  "schema": "tfcd.change-scope-formal.v1",
+  "scope": "Single persistent change with two fixed regions, one shared budget for old and new errors, and one visible item per tick. No sensor model or reference accuracy assumption is established here.",
+  "source_sha256": "ecc4f8259cb0996e558d61c34c0498fe1ff13875ceae8be02f1b490d4a1ac36b"
+}

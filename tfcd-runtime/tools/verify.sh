@@ -91,6 +91,11 @@ python tools/check_dispute_delay_bound.py
 python tools/check_label_count_bound.py
 python tools/check_last_vote_bound.py
 python tools/check_entry_signal_bound.py
+python tools/check_issued_outcome_bound.py
+python tools/check_outcome_range_bound.py
+python tools/check_shadow_receipt_bound.py
+python tools/check_change_scope_bound.py
+python tools/check_probe_timing_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

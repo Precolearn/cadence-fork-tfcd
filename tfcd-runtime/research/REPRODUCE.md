@@ -122,6 +122,11 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 事後能查清哪一方較準 | `bash tools/run_label_count.sh frozen/first` |
 | 每條各錯一票的代價 | `bash tools/run_last_vote.sh qualified paired limit veto` |
 | 第一次入選能否分開 | `bash tools/run_entry_signal.sh qualified paired limit veto` |
+| 只學同一次動作 | `bash tools/run_issued_outcome.sh dispute/first/delayed.gz` |
+| 事後成敗能證明什麼 | `bash tools/run_outcome_range.sh` |
+| 當前不輸和以後不輸 | `bash tools/run_shadow_receipt.sh` |
+| 改變範圍和退回本地 | `bash tools/run_change_scope.sh` |
+| 八步內需要幾次同時查核 | `bash tools/run_probe_timing.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -226,6 +231,16 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [最後一票的下限](LAST_VOTE_RESULTS.md)分別以入選、配對重播、個人下限、同人否決的原始檔重建每條容量，對照整數分配與小型決策樹。
 
 [第一次的辨識費](ENTRY_SIGNAL_RESULTS.md)也讀取這四個目錄。逐組計入所有世界的必要首題費用，重建各行每個票數的淨勝上界。
+
+[回報屬於哪個動作](ISSUED_OUTCOME_RESULTS.md)讀取衝突延遲試驗第一輪的 delayed.gz，重建五種成敗假設的原始動作、票、費用與保留結果。
+
+[沒做的動作值幾分](OUTCOME_RANGE_RESULTS.md)與後面兩個感測回放都讀取同一對 HAR 和 WISDM 封存，預設取自 $HOME/tfcd-work。核對當時已到的回報與從未借用的對照。
+
+[還原本地回報](SHADOW_RECEIPT_RESULTS.md)重建兩情境的短例和感測資料的局部記憶，另核對相異錯報是否導致回填失真。
+
+[局部失效的證據](CHANGE_SCOPE_RESULTS.md)重算配對、所有候選起點和新舊錯誤位置，另比較整體與局部回退得失。
+
+[重問時刻的下限](PROBE_TIMING_RESULTS.md)不需感測封存。檢查短例和完整排程，另測一區慢兩步或兩區都沒跟上現場的反例。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
