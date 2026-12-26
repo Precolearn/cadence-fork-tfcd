@@ -170,6 +170,9 @@ python tools/check_ticket_cap_bound.py
 python tools/check_reserved_rounds_bound.py
 python tools/check_probe_wait_bound.py
 python tools/check_learned_correction_bound.py
+python tools/check_person_chain_bound.py
+python tools/check_paired_shift_bound.py
+python tools/check_reported_pass_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

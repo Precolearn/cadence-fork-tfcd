@@ -201,6 +201,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 預留例行查核 | `bash tools/run_reserved_rounds.sh` |
 | 查一題再換 | `bash tools/run_probe_wait.sh` |
 | 從修正學習 | `bash tools/run_learned_correction.sh "$HOME/tfcd-work/har.zip"` |
+| 跨段的個人帳 | `bash tools/run_person_chain.sh "$HOME/tfcd-work/har.zip"` |
+| 配對風險 | `bash tools/run_paired_shift.sh` |
+| 回報總說對 | `bash tools/run_reported_pass.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -463,6 +466,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [查一題再換](PROBE_WAIT_RESULTS.md)重建 122,880 條後續。使用 `--verify` 時依序給本次查核與分叉前預測的原始目錄。
 
 [從修正學習](LEARNED_CORRECTION_RESULTS.md)以 HAR 壓縮檔重建三批人員，封存先驗，再按四步延遲重播兩套帳和全部同狀態分叉。
+
+[跨段的個人帳](PERSON_CHAIN_RESULTS.md)用 HAR 重建 768 段，按時間線逐題核對已發出與在途回報、兩套帳及重啟。
+
+[配對風險](PAIRED_SHIFT_RESULTS.md)從三份感測資料重建既有 17,664 條紀錄。已有核對過的紀錄時可用 `--verify` 指定 `events.jsonl`。
+
+[回報總說對](REPORTED_PASS_RESULTS.md)以相同感測紀錄核對查核錯誤、回報延遲及可見上限。可用 `--verify` 指定同一份 `events.jsonl`。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
