@@ -162,6 +162,10 @@ python tools/check_triad_route_bound.py
 python tools/check_resolve_split_bound.py
 python tools/check_closed_alert_bound.py
 python tools/check_support_table_bound.py
+python tools/check_mode_site_bound.py
+python tools/check_vote_state_bound.py
+python tools/check_search_reward_bound.py
+python tools/check_fork_forecast_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

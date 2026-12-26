@@ -193,6 +193,10 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 分歧補驗 | `bash tools/run_resolve_split.sh` |
 | 警示回放 | `bash tools/run_closed_alert.sh` |
 | 支持組合 | `bash tools/run_support_table.sh "$HOME/tfcd-work/har.zip"` |
+| 單題撤回 | `bash tools/run_mode_site.sh` |
+| 同答票值 | `bash tools/run_vote_state.sh` |
+| 成功後的情境搜尋 | `bash tools/run_search_reward.sh` |
+| 分叉前預測 | `bash tools/run_fork_forecast.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -439,6 +443,14 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [警示回放](CLOSED_ALERT_RESULTS.md)檢查 1,968 份獨立歷程、1,338,240 次實發及 453,328 次採納。已有記錄可用 `--verify` 指定閉環與原狀態兩個目錄。
 
 [支持組合](SUPPORT_TABLE_RESULTS.md)在舊五批選定後，核對 10,240 份新抽樣及新舊 82,240 條 × 256 種選法。`--verify` 依序指定新檢核、原分歧、零分目錄及 HAR 檔。
+
+[單題撤回](MODE_SITE_RESULTS.md)逐筆核對 5,816 條時序，另重建 509 條原生投影。加上 `--verify` 時依序給此批原始目錄和警示回放目錄。
+
+[同答票值](VOTE_STATE_RESULTS.md)重建兩種前史，核對四種組合的檢查點與實發。`--verify` 只需給單題撤回的原始目錄。
+
+[成功後的情境搜尋](SEARCH_REWARD_RESULTS.md)先核對原 m7，再從三種搜尋條件各重跑八種策略。使用 `--verify` 時依序給新紀錄和警示回放目錄。
+
+[分叉前預測](FORK_FORECAST_RESULTS.md)重建 15,360 個決策點，先封存預測，再核對 76,800 條後續和五種觀察長度。使用 `--verify` 時給原始分叉目錄。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
