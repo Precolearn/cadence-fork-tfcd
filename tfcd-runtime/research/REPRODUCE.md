@@ -140,6 +140,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 早四步結算能追回幾題 | `bash tools/run_settlement_order.sh frozen/first` |
 | 還原下一步結算要查幾張 | `bash tools/run_early_settlement.sh frozen/first` |
 | 快速結算容許幾張說反 | `bash tools/run_fast_receipt.sh frozen/first` |
+| 學習中改選情境 | `bash tools/run_live_context.sh offsets.gz "$HOME/tfcd-work/har.zip"` |
+| 前後分人驗證 | `bash tools/run_person_match.sh live/first` |
+| 延後一筆複核 | `bash tools/run_owed_check.sh frozen/first` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -280,6 +283,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [提早查已借題](EARLY_SETTLEMENT_RESULTS.md)使用凍結資料與 HAR。逐步比對動作，並用動態規劃驗算事後最低成本。
 
 [快速票錯一張](FAST_RECEIPT_RESULTS.md)使用凍結資料與 HAR。枚舉所有可達單錯，從相容的未到真值重算每次付費時刻與決定，另以四個等待位置檢查單步上限。
+
+[學習中改選情境](LIVE_CONTEXT_RESULTS.md)沿用票差試驗產生的 `offsets.gz`。重建當時已知的情境和本地讀出，逐題查核可用資訊、已到的回報、每人餘額和事後上限。
+
+[前後分人驗證](PERSON_MATCH_RESULTS.md)使用前項產生的 `first`，內含 `live.gz` 和 `live.json`。分人查核 33 種前半指派與後半借用，另查全段事後挑選的差距。
+
+[延後一筆複核](OWED_CHECK_RESULTS.md)使用凍結資料與 HAR。逐一翻轉可達付費位置，另從單查時刻表重排每筆款項、比對問題和所有停點的累計張數。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

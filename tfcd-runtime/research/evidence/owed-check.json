@@ -1,0 +1,4197 @@
+{
+  "cells": {
+    "check1/fixed": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 3600,
+              "asked": 401,
+              "cases": 581,
+              "cheaper": 29,
+              "cheaper_worst": 29,
+              "later": 43,
+              "peak": 3,
+              "personal": 23,
+              "plain": 432,
+              "plain_worst": 525,
+              "skipped": 31,
+              "third": 356,
+              "unrepeated_fault": 7,
+              "worst": 493
+            },
+            "reserve": {
+              "all_cost": 3540,
+              "asked": 397,
+              "cases": 577,
+              "cheaper": 31,
+              "cheaper_worst": 31,
+              "later": 56,
+              "peak": 3,
+              "personal": 23,
+              "plain": 432,
+              "plain_worst": 525,
+              "skipped": 35,
+              "third": 356,
+              "unrepeated_fault": 23,
+              "worst": 487
+            }
+          },
+          "sums": {
+            "borrow": 716,
+            "fast": 458,
+            "first_loss": 48,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 7260,
+              "asked": 737,
+              "cases": 917,
+              "cheaper": 17,
+              "cheaper_worst": 17,
+              "later": 151,
+              "peak": 3,
+              "personal": 20,
+              "plain": 754,
+              "plain_worst": 880,
+              "skipped": 17,
+              "third": 718,
+              "unrepeated_fault": 1,
+              "worst": 862
+            },
+            "reserve": {
+              "all_cost": 7234,
+              "asked": 736,
+              "cases": 916,
+              "cheaper": 17,
+              "cheaper_worst": 17,
+              "later": 162,
+              "peak": 3,
+              "personal": 20,
+              "plain": 754,
+              "plain_worst": 880,
+              "skipped": 18,
+              "third": 718,
+              "unrepeated_fault": 15,
+              "worst": 862
+            }
+          },
+          "sums": {
+            "borrow": 687,
+            "fast": 385,
+            "first_loss": 65,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 1846,
+              "asked": 264,
+              "cases": 444,
+              "cheaper": 15,
+              "cheaper_worst": 15,
+              "later": 20,
+              "peak": 3,
+              "personal": 16,
+              "plain": 280,
+              "plain_worst": 355,
+              "skipped": 16,
+              "third": 246,
+              "unrepeated_fault": 1,
+              "worst": 338
+            },
+            "reserve": {
+              "all_cost": 1839,
+              "asked": 264,
+              "cases": 444,
+              "cheaper": 15,
+              "cheaper_worst": 15,
+              "later": 23,
+              "peak": 3,
+              "personal": 16,
+              "plain": 280,
+              "plain_worst": 355,
+              "skipped": 16,
+              "third": 246,
+              "unrepeated_fault": 8,
+              "worst": 338
+            }
+          },
+          "sums": {
+            "borrow": 359,
+            "fast": 205,
+            "first_loss": 47,
+            "people": 180,
+            "size": 4775
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 3390,
+              "asked": 422,
+              "cases": 602,
+              "cheaper": 12,
+              "cheaper_worst": 16,
+              "later": 65,
+              "peak": 3,
+              "personal": 16,
+              "plain": 434,
+              "plain_worst": 524,
+              "skipped": 12,
+              "third": 402,
+              "unrepeated_fault": 4,
+              "worst": 508
+            },
+            "reserve": {
+              "all_cost": 3350,
+              "asked": 419,
+              "cases": 599,
+              "cheaper": 15,
+              "cheaper_worst": 16,
+              "later": 69,
+              "peak": 3,
+              "personal": 16,
+              "plain": 434,
+              "plain_worst": 524,
+              "skipped": 15,
+              "third": 402,
+              "unrepeated_fault": 13,
+              "worst": 508
+            }
+          },
+          "sums": {
+            "borrow": 402,
+            "fast": 176,
+            "first_loss": 55,
+            "people": 180,
+            "size": 4775
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 3892,
+              "asked": 497,
+              "cases": 677,
+              "cheaper": 41,
+              "cheaper_worst": 41,
+              "later": 56,
+              "peak": 3,
+              "personal": 19,
+              "plain": 542,
+              "plain_worst": 653,
+              "skipped": 45,
+              "third": 444,
+              "unrepeated_fault": 4,
+              "worst": 608
+            },
+            "reserve": {
+              "all_cost": 3864,
+              "asked": 496,
+              "cases": 676,
+              "cheaper": 41,
+              "cheaper_worst": 41,
+              "later": 63,
+              "peak": 3,
+              "personal": 19,
+              "plain": 542,
+              "plain_worst": 653,
+              "skipped": 46,
+              "third": 444,
+              "unrepeated_fault": 23,
+              "worst": 605
+            }
+          },
+          "sums": {
+            "borrow": 946,
+            "fast": 724,
+            "first_loss": 38,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 7339,
+              "asked": 733,
+              "cases": 913,
+              "cheaper": 18,
+              "cheaper_worst": 18,
+              "later": 143,
+              "peak": 3,
+              "personal": 23,
+              "plain": 752,
+              "plain_worst": 884,
+              "skipped": 19,
+              "third": 714,
+              "unrepeated_fault": 0,
+              "worst": 865
+            },
+            "reserve": {
+              "all_cost": 7322,
+              "asked": 733,
+              "cases": 913,
+              "cheaper": 18,
+              "cheaper_worst": 18,
+              "later": 157,
+              "peak": 3,
+              "personal": 23,
+              "plain": 752,
+              "plain_worst": 884,
+              "skipped": 19,
+              "third": 714,
+              "unrepeated_fault": 17,
+              "worst": 865
+            }
+          },
+          "sums": {
+            "borrow": 678,
+            "fast": 392,
+            "first_loss": 78,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 4334,
+              "asked": 446,
+              "cases": 626,
+              "cheaper": 24,
+              "cheaper_worst": 24,
+              "later": 41,
+              "peak": 3,
+              "personal": 31,
+              "plain": 472,
+              "plain_worst": 568,
+              "skipped": 26,
+              "third": 416,
+              "unrepeated_fault": 2,
+              "worst": 542
+            },
+            "reserve": {
+              "all_cost": 4307,
+              "asked": 445,
+              "cases": 625,
+              "cheaper": 25,
+              "cheaper_worst": 25,
+              "later": 52,
+              "peak": 3,
+              "personal": 31,
+              "plain": 472,
+              "plain_worst": 568,
+              "skipped": 27,
+              "third": 416,
+              "unrepeated_fault": 8,
+              "worst": 541
+            }
+          },
+          "sums": {
+            "borrow": 508,
+            "fast": 346,
+            "first_loss": 37,
+            "people": 180,
+            "size": 4775
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 3972,
+              "asked": 479,
+              "cases": 659,
+              "cheaper": 11,
+              "cheaper_worst": 11,
+              "later": 76,
+              "peak": 3,
+              "personal": 19,
+              "plain": 490,
+              "plain_worst": 599,
+              "skipped": 11,
+              "third": 468,
+              "unrepeated_fault": 0,
+              "worst": 588
+            },
+            "reserve": {
+              "all_cost": 3965,
+              "asked": 479,
+              "cases": 659,
+              "cheaper": 11,
+              "cheaper_worst": 11,
+              "later": 80,
+              "peak": 3,
+              "personal": 19,
+              "plain": 490,
+              "plain_worst": 599,
+              "skipped": 11,
+              "third": 468,
+              "unrepeated_fault": 7,
+              "worst": 588
+            }
+          },
+          "sums": {
+            "borrow": 432,
+            "fast": 182,
+            "first_loss": 66,
+            "people": 180,
+            "size": 4775
+          }
+        }
+      },
+      "trace": "621436abb4f019f3e3220d74cab61eb9b5f34bdbd4c1ba7ee8c06b860a119889"
+    },
+    "check1/reversing": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 3253,
+              "asked": 361,
+              "cases": 541,
+              "cheaper": 23,
+              "cheaper_worst": 24,
+              "later": 34,
+              "peak": 3,
+              "personal": 31,
+              "plain": 386,
+              "plain_worst": 471,
+              "skipped": 25,
+              "third": 328,
+              "unrepeated_fault": 4,
+              "worst": 445
+            },
+            "reserve": {
+              "all_cost": 3231,
+              "asked": 360,
+              "cases": 540,
+              "cheaper": 24,
+              "cheaper_worst": 24,
+              "later": 40,
+              "peak": 3,
+              "personal": 31,
+              "plain": 386,
+              "plain_worst": 471,
+              "skipped": 26,
+              "third": 328,
+              "unrepeated_fault": 14,
+              "worst": 443
+            }
+          },
+          "sums": {
+            "borrow": 620,
+            "fast": 376,
+            "first_loss": 50,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 7463,
+              "asked": 748,
+              "cases": 928,
+              "cheaper": 20,
+              "cheaper_worst": 21,
+              "later": 153,
+              "peak": 3,
+              "personal": 19,
+              "plain": 768,
+              "plain_worst": 898,
+              "skipped": 20,
+              "third": 724,
+              "unrepeated_fault": 2,
+              "worst": 876
+            },
+            "reserve": {
+              "all_cost": 7441,
+              "asked": 747,
+              "cases": 927,
+              "cheaper": 20,
+              "cheaper_worst": 21,
+              "later": 166,
+              "peak": 3,
+              "personal": 19,
+              "plain": 768,
+              "plain_worst": 898,
+              "skipped": 21,
+              "third": 724,
+              "unrepeated_fault": 16,
+              "worst": 876
+            }
+          },
+          "sums": {
+            "borrow": 683,
+            "fast": 393,
+            "first_loss": 79,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 1986,
+              "asked": 271,
+              "cases": 451,
+              "cheaper": 9,
+              "cheaper_worst": 9,
+              "later": 20,
+              "peak": 3,
+              "personal": 19,
+              "plain": 280,
+              "plain_worst": 354,
+              "skipped": 9,
+              "third": 260,
+              "unrepeated_fault": 1,
+              "worst": 344
+            },
+            "reserve": {
+              "all_cost": 1975,
+              "asked": 270,
+              "cases": 450,
+              "cheaper": 9,
+              "cheaper_worst": 9,
+              "later": 23,
+              "peak": 3,
+              "personal": 19,
+              "plain": 280,
+              "plain_worst": 354,
+              "skipped": 10,
+              "third": 260,
+              "unrepeated_fault": 2,
+              "worst": 344
+            }
+          },
+          "sums": {
+            "borrow": 344,
+            "fast": 180,
+            "first_loss": 44,
+            "people": 180,
+            "size": 4775
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 4537,
+              "asked": 515,
+              "cases": 695,
+              "cheaper": 15,
+              "cheaper_worst": 16,
+              "later": 78,
+              "peak": 3,
+              "personal": 19,
+              "plain": 530,
+              "plain_worst": 629,
+              "skipped": 15,
+              "third": 496,
+              "unrepeated_fault": 2,
+              "worst": 612
+            },
+            "reserve": {
+              "all_cost": 4512,
+              "asked": 514,
+              "cases": 694,
+              "cheaper": 16,
+              "cheaper_worst": 16,
+              "later": 87,
+              "peak": 3,
+              "personal": 19,
+              "plain": 530,
+              "plain_worst": 629,
+              "skipped": 16,
+              "third": 496,
+              "unrepeated_fault": 12,
+              "worst": 612
+            }
+          },
+          "sums": {
+            "borrow": 432,
+            "fast": 200,
+            "first_loss": 63,
+            "people": 180,
+            "size": 4775
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 4456,
+              "asked": 458,
+              "cases": 638,
+              "cheaper": 31,
+              "cheaper_worst": 31,
+              "later": 51,
+              "peak": 3,
+              "personal": 25,
+              "plain": 492,
+              "plain_worst": 585,
+              "skipped": 34,
+              "third": 412,
+              "unrepeated_fault": 6,
+              "worst": 551
+            },
+            "reserve": {
+              "all_cost": 4389,
+              "asked": 456,
+              "cases": 636,
+              "cheaper": 33,
+              "cheaper_worst": 33,
+              "later": 61,
+              "peak": 3,
+              "personal": 24,
+              "plain": 492,
+              "plain_worst": 585,
+              "skipped": 36,
+              "third": 412,
+              "unrepeated_fault": 22,
+              "worst": 547
+            }
+          },
+          "sums": {
+            "borrow": 752,
+            "fast": 454,
+            "first_loss": 51,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 7474,
+              "asked": 731,
+              "cases": 911,
+              "cheaper": 16,
+              "cheaper_worst": 16,
+              "later": 128,
+              "peak": 3,
+              "personal": 25,
+              "plain": 748,
+              "plain_worst": 894,
+              "skipped": 17,
+              "third": 714,
+              "unrepeated_fault": 0,
+              "worst": 877
+            },
+            "reserve": {
+              "all_cost": 7460,
+              "asked": 731,
+              "cases": 911,
+              "cheaper": 16,
+              "cheaper_worst": 16,
+              "later": 149,
+              "peak": 3,
+              "personal": 25,
+              "plain": 748,
+              "plain_worst": 894,
+              "skipped": 17,
+              "third": 714,
+              "unrepeated_fault": 14,
+              "worst": 877
+            }
+          },
+          "sums": {
+            "borrow": 635,
+            "fast": 261,
+            "first_loss": 103,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 3916,
+              "asked": 384,
+              "cases": 564,
+              "cheaper": 19,
+              "cheaper_worst": 20,
+              "later": 41,
+              "peak": 3,
+              "personal": 29,
+              "plain": 404,
+              "plain_worst": 482,
+              "skipped": 20,
+              "third": 360,
+              "unrepeated_fault": 2,
+              "worst": 461
+            },
+            "reserve": {
+              "all_cost": 3906,
+              "asked": 384,
+              "cases": 564,
+              "cheaper": 19,
+              "cheaper_worst": 20,
+              "later": 54,
+              "peak": 3,
+              "personal": 29,
+              "plain": 404,
+              "plain_worst": 482,
+              "skipped": 20,
+              "third": 360,
+              "unrepeated_fault": 12,
+              "worst": 461
+            }
+          },
+          "sums": {
+            "borrow": 409,
+            "fast": 217,
+            "first_loss": 44,
+            "people": 180,
+            "size": 4775
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 5358,
+              "asked": 582,
+              "cases": 762,
+              "cheaper": 18,
+              "cheaper_worst": 19,
+              "later": 85,
+              "peak": 3,
+              "personal": 23,
+              "plain": 600,
+              "plain_worst": 722,
+              "skipped": 18,
+              "third": 560,
+              "unrepeated_fault": 2,
+              "worst": 703
+            },
+            "reserve": {
+              "all_cost": 5315,
+              "asked": 580,
+              "cases": 760,
+              "cheaper": 20,
+              "cheaper_worst": 20,
+              "later": 98,
+              "peak": 3,
+              "personal": 23,
+              "plain": 600,
+              "plain_worst": 722,
+              "skipped": 20,
+              "third": 560,
+              "unrepeated_fault": 14,
+              "worst": 702
+            }
+          },
+          "sums": {
+            "borrow": 464,
+            "fast": 130,
+            "first_loss": 83,
+            "people": 180,
+            "size": 4775
+          }
+        }
+      },
+      "trace": "4798ee8a5fbe2c07cda4584513ff0df1cdfff19b1473af0259ce7b7d45ed694f"
+    },
+    "check2/fixed": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2449,
+              "asked": 305,
+              "cases": 485,
+              "cheaper": 22,
+              "cheaper_worst": 23,
+              "later": 21,
+              "peak": 3,
+              "personal": 23,
+              "plain": 330,
+              "plain_worst": 414,
+              "skipped": 25,
+              "third": 274,
+              "unrepeated_fault": 3,
+              "worst": 388
+            },
+            "reserve": {
+              "all_cost": 2439,
+              "asked": 305,
+              "cases": 485,
+              "cheaper": 22,
+              "cheaper_worst": 23,
+              "later": 25,
+              "peak": 3,
+              "personal": 23,
+              "plain": 330,
+              "plain_worst": 414,
+              "skipped": 25,
+              "third": 274,
+              "unrepeated_fault": 13,
+              "worst": 387
+            }
+          },
+          "sums": {
+            "borrow": 523,
+            "fast": 293,
+            "first_loss": 58,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 5709,
+              "asked": 611,
+              "cases": 791,
+              "cheaper": 15,
+              "cheaper_worst": 15,
+              "later": 117,
+              "peak": 3,
+              "personal": 22,
+              "plain": 626,
+              "plain_worst": 744,
+              "skipped": 15,
+              "third": 596,
+              "unrepeated_fault": 0,
+              "worst": 729
+            },
+            "reserve": {
+              "all_cost": 5696,
+              "asked": 611,
+              "cases": 791,
+              "cheaper": 15,
+              "cheaper_worst": 15,
+              "later": 125,
+              "peak": 3,
+              "personal": 22,
+              "plain": 626,
+              "plain_worst": 744,
+              "skipped": 15,
+              "third": 596,
+              "unrepeated_fault": 13,
+              "worst": 729
+            }
+          },
+          "sums": {
+            "borrow": 525,
+            "fast": 295,
+            "first_loss": 74,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 1461,
+              "asked": 239,
+              "cases": 419,
+              "cheaper": 12,
+              "cheaper_worst": 12,
+              "later": 7,
+              "peak": 3,
+              "personal": 13,
+              "plain": 254,
+              "plain_worst": 325,
+              "skipped": 15,
+              "third": 222,
+              "unrepeated_fault": 1,
+              "worst": 310
+            },
+            "reserve": {
+              "all_cost": 1457,
+              "asked": 239,
+              "cases": 419,
+              "cheaper": 12,
+              "cheaper_worst": 12,
+              "later": 7,
+              "peak": 3,
+              "personal": 13,
+              "plain": 254,
+              "plain_worst": 325,
+              "skipped": 15,
+              "third": 222,
+              "unrepeated_fault": 5,
+              "worst": 310
+            }
+          },
+          "sums": {
+            "borrow": 308,
+            "fast": 158,
+            "first_loss": 45,
+            "people": 180,
+            "size": 4763
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 2874,
+              "asked": 375,
+              "cases": 555,
+              "cheaper": 13,
+              "cheaper_worst": 15,
+              "later": 42,
+              "peak": 3,
+              "personal": 23,
+              "plain": 388,
+              "plain_worst": 479,
+              "skipped": 13,
+              "third": 358,
+              "unrepeated_fault": 2,
+              "worst": 464
+            },
+            "reserve": {
+              "all_cost": 2853,
+              "asked": 373,
+              "cases": 553,
+              "cheaper": 15,
+              "cheaper_worst": 15,
+              "later": 48,
+              "peak": 3,
+              "personal": 23,
+              "plain": 388,
+              "plain_worst": 479,
+              "skipped": 15,
+              "third": 358,
+              "unrepeated_fault": 7,
+              "worst": 464
+            }
+          },
+          "sums": {
+            "borrow": 316,
+            "fast": 144,
+            "first_loss": 60,
+            "people": 180,
+            "size": 4763
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 4513,
+              "asked": 429,
+              "cases": 609,
+              "cheaper": 38,
+              "cheaper_worst": 40,
+              "later": 39,
+              "peak": 3,
+              "personal": 48,
+              "plain": 476,
+              "plain_worst": 576,
+              "skipped": 47,
+              "third": 372,
+              "unrepeated_fault": 5,
+              "worst": 527
+            },
+            "reserve": {
+              "all_cost": 4469,
+              "asked": 426,
+              "cases": 606,
+              "cheaper": 39,
+              "cheaper_worst": 40,
+              "later": 43,
+              "peak": 3,
+              "personal": 48,
+              "plain": 476,
+              "plain_worst": 576,
+              "skipped": 50,
+              "third": 372,
+              "unrepeated_fault": 27,
+              "worst": 521
+            }
+          },
+          "sums": {
+            "borrow": 797,
+            "fast": 583,
+            "first_loss": 37,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 5826,
+              "asked": 650,
+              "cases": 830,
+              "cheaper": 16,
+              "cheaper_worst": 16,
+              "later": 123,
+              "peak": 3,
+              "personal": 18,
+              "plain": 668,
+              "plain_worst": 806,
+              "skipped": 18,
+              "third": 630,
+              "unrepeated_fault": 1,
+              "worst": 787
+            },
+            "reserve": {
+              "all_cost": 5813,
+              "asked": 650,
+              "cases": 830,
+              "cheaper": 16,
+              "cheaper_worst": 16,
+              "later": 129,
+              "peak": 3,
+              "personal": 18,
+              "plain": 668,
+              "plain_worst": 806,
+              "skipped": 18,
+              "third": 630,
+              "unrepeated_fault": 14,
+              "worst": 787
+            }
+          },
+          "sums": {
+            "borrow": 558,
+            "fast": 340,
+            "first_loss": 85,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 3086,
+              "asked": 366,
+              "cases": 546,
+              "cheaper": 20,
+              "cheaper_worst": 21,
+              "later": 37,
+              "peak": 3,
+              "personal": 23,
+              "plain": 386,
+              "plain_worst": 473,
+              "skipped": 20,
+              "third": 344,
+              "unrepeated_fault": 1,
+              "worst": 452
+            },
+            "reserve": {
+              "all_cost": 3080,
+              "asked": 366,
+              "cases": 546,
+              "cheaper": 20,
+              "cheaper_worst": 21,
+              "later": 43,
+              "peak": 3,
+              "personal": 23,
+              "plain": 386,
+              "plain_worst": 473,
+              "skipped": 20,
+              "third": 344,
+              "unrepeated_fault": 7,
+              "worst": 452
+            }
+          },
+          "sums": {
+            "borrow": 448,
+            "fast": 286,
+            "first_loss": 37,
+            "people": 180,
+            "size": 4763
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 3293,
+              "asked": 434,
+              "cases": 614,
+              "cheaper": 19,
+              "cheaper_worst": 19,
+              "later": 52,
+              "peak": 3,
+              "personal": 14,
+              "plain": 454,
+              "plain_worst": 561,
+              "skipped": 20,
+              "third": 414,
+              "unrepeated_fault": 0,
+              "worst": 541
+            },
+            "reserve": {
+              "all_cost": 3281,
+              "asked": 434,
+              "cases": 614,
+              "cheaper": 19,
+              "cheaper_worst": 19,
+              "later": 56,
+              "peak": 3,
+              "personal": 14,
+              "plain": 454,
+              "plain_worst": 561,
+              "skipped": 20,
+              "third": 414,
+              "unrepeated_fault": 12,
+              "worst": 541
+            }
+          },
+          "sums": {
+            "borrow": 349,
+            "fast": 123,
+            "first_loss": 69,
+            "people": 180,
+            "size": 4763
+          }
+        }
+      },
+      "trace": "d687121a20278d484bc48ec2373a5c68295d153f075c8b7ac089760489ac18f8"
+    },
+    "check2/reversing": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 5465,
+              "asked": 410,
+              "cases": 590,
+              "cheaper": 27,
+              "cheaper_worst": 28,
+              "later": 45,
+              "peak": 3,
+              "personal": 43,
+              "plain": 442,
+              "plain_worst": 529,
+              "skipped": 32,
+              "third": 370,
+              "unrepeated_fault": 4,
+              "worst": 496
+            },
+            "reserve": {
+              "all_cost": 5432,
+              "asked": 408,
+              "cases": 588,
+              "cheaper": 28,
+              "cheaper_worst": 28,
+              "later": 64,
+              "peak": 3,
+              "personal": 43,
+              "plain": 442,
+              "plain_worst": 529,
+              "skipped": 34,
+              "third": 370,
+              "unrepeated_fault": 19,
+              "worst": 491
+            }
+          },
+          "sums": {
+            "borrow": 622,
+            "fast": 326,
+            "first_loss": 51,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 5843,
+              "asked": 606,
+              "cases": 786,
+              "cheaper": 18,
+              "cheaper_worst": 19,
+              "later": 122,
+              "peak": 3,
+              "personal": 21,
+              "plain": 624,
+              "plain_worst": 734,
+              "skipped": 18,
+              "third": 580,
+              "unrepeated_fault": 4,
+              "worst": 712
+            },
+            "reserve": {
+              "all_cost": 5790,
+              "asked": 602,
+              "cases": 782,
+              "cheaper": 19,
+              "cheaper_worst": 19,
+              "later": 127,
+              "peak": 3,
+              "personal": 21,
+              "plain": 624,
+              "plain_worst": 734,
+              "skipped": 22,
+              "third": 580,
+              "unrepeated_fault": 18,
+              "worst": 712
+            }
+          },
+          "sums": {
+            "borrow": 578,
+            "fast": 292,
+            "first_loss": 71,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2757,
+              "asked": 310,
+              "cases": 490,
+              "cheaper": 10,
+              "cheaper_worst": 10,
+              "later": 24,
+              "peak": 3,
+              "personal": 26,
+              "plain": 322,
+              "plain_worst": 394,
+              "skipped": 12,
+              "third": 296,
+              "unrepeated_fault": 1,
+              "worst": 382
+            },
+            "reserve": {
+              "all_cost": 2754,
+              "asked": 310,
+              "cases": 490,
+              "cheaper": 10,
+              "cheaper_worst": 10,
+              "later": 35,
+              "peak": 3,
+              "personal": 26,
+              "plain": 322,
+              "plain_worst": 394,
+              "skipped": 12,
+              "third": 296,
+              "unrepeated_fault": 4,
+              "worst": 382
+            }
+          },
+          "sums": {
+            "borrow": 345,
+            "fast": 143,
+            "first_loss": 50,
+            "people": 180,
+            "size": 4763
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 3827,
+              "asked": 445,
+              "cases": 625,
+              "cheaper": 11,
+              "cheaper_worst": 11,
+              "later": 70,
+              "peak": 3,
+              "personal": 17,
+              "plain": 456,
+              "plain_worst": 542,
+              "skipped": 11,
+              "third": 430,
+              "unrepeated_fault": 2,
+              "worst": 529
+            },
+            "reserve": {
+              "all_cost": 3811,
+              "asked": 444,
+              "cases": 624,
+              "cheaper": 11,
+              "cheaper_worst": 11,
+              "later": 77,
+              "peak": 3,
+              "personal": 17,
+              "plain": 456,
+              "plain_worst": 542,
+              "skipped": 12,
+              "third": 430,
+              "unrepeated_fault": 10,
+              "worst": 529
+            }
+          },
+          "sums": {
+            "borrow": 399,
+            "fast": 185,
+            "first_loss": 49,
+            "people": 180,
+            "size": 4763
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 6239,
+              "asked": 436,
+              "cases": 616,
+              "cheaper": 30,
+              "cheaper_worst": 30,
+              "later": 42,
+              "peak": 3,
+              "personal": 48,
+              "plain": 474,
+              "plain_worst": 562,
+              "skipped": 38,
+              "third": 382,
+              "unrepeated_fault": 8,
+              "worst": 523
+            },
+            "reserve": {
+              "all_cost": 6154,
+              "asked": 433,
+              "cases": 613,
+              "cheaper": 30,
+              "cheaper_worst": 30,
+              "later": 53,
+              "peak": 3,
+              "personal": 48,
+              "plain": 474,
+              "plain_worst": 562,
+              "skipped": 41,
+              "third": 382,
+              "unrepeated_fault": 27,
+              "worst": 517
+            }
+          },
+          "sums": {
+            "borrow": 657,
+            "fast": 347,
+            "first_loss": 53,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 5510,
+              "asked": 607,
+              "cases": 787,
+              "cheaper": 5,
+              "cheaper_worst": 5,
+              "later": 95,
+              "peak": 3,
+              "personal": 20,
+              "plain": 612,
+              "plain_worst": 755,
+              "skipped": 5,
+              "third": 600,
+              "unrepeated_fault": 1,
+              "worst": 750
+            },
+            "reserve": {
+              "all_cost": 5489,
+              "asked": 606,
+              "cases": 786,
+              "cheaper": 6,
+              "cheaper_worst": 6,
+              "later": 106,
+              "peak": 3,
+              "personal": 20,
+              "plain": 612,
+              "plain_worst": 755,
+              "skipped": 6,
+              "third": 600,
+              "unrepeated_fault": 6,
+              "worst": 749
+            }
+          },
+          "sums": {
+            "borrow": 492,
+            "fast": 166,
+            "first_loss": 110,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 3142,
+              "asked": 335,
+              "cases": 515,
+              "cheaper": 13,
+              "cheaper_worst": 13,
+              "later": 39,
+              "peak": 3,
+              "personal": 23,
+              "plain": 350,
+              "plain_worst": 421,
+              "skipped": 15,
+              "third": 316,
+              "unrepeated_fault": 2,
+              "worst": 406
+            },
+            "reserve": {
+              "all_cost": 3117,
+              "asked": 334,
+              "cases": 514,
+              "cheaper": 13,
+              "cheaper_worst": 13,
+              "later": 44,
+              "peak": 3,
+              "personal": 23,
+              "plain": 350,
+              "plain_worst": 421,
+              "skipped": 16,
+              "third": 316,
+              "unrepeated_fault": 11,
+              "worst": 405
+            }
+          },
+          "sums": {
+            "borrow": 354,
+            "fast": 176,
+            "first_loss": 45,
+            "people": 180,
+            "size": 4763
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 4032,
+              "asked": 478,
+              "cases": 658,
+              "cheaper": 12,
+              "cheaper_worst": 12,
+              "later": 68,
+              "peak": 3,
+              "personal": 19,
+              "plain": 490,
+              "plain_worst": 603,
+              "skipped": 12,
+              "third": 466,
+              "unrepeated_fault": 0,
+              "worst": 591
+            },
+            "reserve": {
+              "all_cost": 4022,
+              "asked": 478,
+              "cases": 658,
+              "cheaper": 12,
+              "cheaper_worst": 12,
+              "later": 76,
+              "peak": 3,
+              "personal": 19,
+              "plain": 490,
+              "plain_worst": 603,
+              "skipped": 12,
+              "third": 466,
+              "unrepeated_fault": 10,
+              "worst": 591
+            }
+          },
+          "sums": {
+            "borrow": 374,
+            "fast": 86,
+            "first_loss": 89,
+            "people": 180,
+            "size": 4763
+          }
+        }
+      },
+      "trace": "85b6bfba4dcbda47871591101b8a2d63c038c7cced422fab3fd7a21300b77279"
+    },
+    "fresh1/fixed": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2240,
+              "asked": 319,
+              "cases": 499,
+              "cheaper": 26,
+              "cheaper_worst": 28,
+              "later": 33,
+              "peak": 3,
+              "personal": 16,
+              "plain": 348,
+              "plain_worst": 430,
+              "skipped": 29,
+              "third": 282,
+              "unrepeated_fault": 4,
+              "worst": 399
+            },
+            "reserve": {
+              "all_cost": 2208,
+              "asked": 316,
+              "cases": 496,
+              "cheaper": 29,
+              "cheaper_worst": 29,
+              "later": 33,
+              "peak": 3,
+              "personal": 16,
+              "plain": 348,
+              "plain_worst": 430,
+              "skipped": 32,
+              "third": 282,
+              "unrepeated_fault": 18,
+              "worst": 396
+            }
+          },
+          "sums": {
+            "borrow": 661,
+            "fast": 475,
+            "first_loss": 50,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 8041,
+              "asked": 772,
+              "cases": 952,
+              "cheaper": 29,
+              "cheaper_worst": 32,
+              "later": 165,
+              "peak": 3,
+              "personal": 22,
+              "plain": 802,
+              "plain_worst": 920,
+              "skipped": 30,
+              "third": 732,
+              "unrepeated_fault": 5,
+              "worst": 887
+            },
+            "reserve": {
+              "all_cost": 7982,
+              "asked": 770,
+              "cases": 950,
+              "cheaper": 30,
+              "cheaper_worst": 33,
+              "later": 176,
+              "peak": 3,
+              "personal": 21,
+              "plain": 802,
+              "plain_worst": 920,
+              "skipped": 32,
+              "third": 732,
+              "unrepeated_fault": 28,
+              "worst": 885
+            }
+          },
+          "sums": {
+            "borrow": 754,
+            "fast": 460,
+            "first_loss": 65,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2104,
+              "asked": 293,
+              "cases": 473,
+              "cheaper": 23,
+              "cheaper_worst": 24,
+              "later": 19,
+              "peak": 3,
+              "personal": 22,
+              "plain": 318,
+              "plain_worst": 397,
+              "skipped": 25,
+              "third": 262,
+              "unrepeated_fault": 3,
+              "worst": 370
+            },
+            "reserve": {
+              "all_cost": 2075,
+              "asked": 291,
+              "cases": 471,
+              "cheaper": 23,
+              "cheaper_worst": 24,
+              "later": 21,
+              "peak": 3,
+              "personal": 22,
+              "plain": 318,
+              "plain_worst": 397,
+              "skipped": 27,
+              "third": 262,
+              "unrepeated_fault": 11,
+              "worst": 369
+            }
+          },
+          "sums": {
+            "borrow": 360,
+            "fast": 200,
+            "first_loss": 44,
+            "people": 180,
+            "size": 4772
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 3196,
+              "asked": 415,
+              "cases": 595,
+              "cheaper": 11,
+              "cheaper_worst": 12,
+              "later": 60,
+              "peak": 3,
+              "personal": 17,
+              "plain": 426,
+              "plain_worst": 521,
+              "skipped": 11,
+              "third": 400,
+              "unrepeated_fault": 2,
+              "worst": 508
+            },
+            "reserve": {
+              "all_cost": 3188,
+              "asked": 415,
+              "cases": 595,
+              "cheaper": 11,
+              "cheaper_worst": 12,
+              "later": 66,
+              "peak": 3,
+              "personal": 17,
+              "plain": 426,
+              "plain_worst": 521,
+              "skipped": 11,
+              "third": 400,
+              "unrepeated_fault": 10,
+              "worst": 508
+            }
+          },
+          "sums": {
+            "borrow": 369,
+            "fast": 187,
+            "first_loss": 58,
+            "people": 180,
+            "size": 4772
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 4067,
+              "asked": 523,
+              "cases": 703,
+              "cheaper": 46,
+              "cheaper_worst": 48,
+              "later": 59,
+              "peak": 3,
+              "personal": 21,
+              "plain": 574,
+              "plain_worst": 692,
+              "skipped": 51,
+              "third": 462,
+              "unrepeated_fault": 5,
+              "worst": 639
+            },
+            "reserve": {
+              "all_cost": 3976,
+              "asked": 520,
+              "cases": 700,
+              "cheaper": 48,
+              "cheaper_worst": 49,
+              "later": 62,
+              "peak": 3,
+              "personal": 20,
+              "plain": 574,
+              "plain_worst": 692,
+              "skipped": 54,
+              "third": 462,
+              "unrepeated_fault": 31,
+              "worst": 635
+            }
+          },
+          "sums": {
+            "borrow": 1071,
+            "fast": 853,
+            "first_loss": 41,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 9875,
+              "asked": 935,
+              "cases": 1115,
+              "cheaper": 16,
+              "cheaper_worst": 19,
+              "later": 210,
+              "peak": 3,
+              "personal": 23,
+              "plain": 952,
+              "plain_worst": 1102,
+              "skipped": 17,
+              "third": 912,
+              "unrepeated_fault": 3,
+              "worst": 1082
+            },
+            "reserve": {
+              "all_cost": 9826,
+              "asked": 933,
+              "cases": 1113,
+              "cheaper": 18,
+              "cheaper_worst": 19,
+              "later": 227,
+              "peak": 3,
+              "personal": 23,
+              "plain": 952,
+              "plain_worst": 1102,
+              "skipped": 19,
+              "third": 912,
+              "unrepeated_fault": 16,
+              "worst": 1082
+            }
+          },
+          "sums": {
+            "borrow": 909,
+            "fast": 549,
+            "first_loss": 81,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2907,
+              "asked": 413,
+              "cases": 593,
+              "cheaper": 34,
+              "cheaper_worst": 34,
+              "later": 26,
+              "peak": 3,
+              "personal": 17,
+              "plain": 450,
+              "plain_worst": 559,
+              "skipped": 37,
+              "third": 376,
+              "unrepeated_fault": 0,
+              "worst": 522
+            },
+            "reserve": {
+              "all_cost": 2892,
+              "asked": 413,
+              "cases": 593,
+              "cheaper": 34,
+              "cheaper_worst": 34,
+              "later": 30,
+              "peak": 3,
+              "personal": 17,
+              "plain": 450,
+              "plain_worst": 559,
+              "skipped": 37,
+              "third": 376,
+              "unrepeated_fault": 15,
+              "worst": 522
+            }
+          },
+          "sums": {
+            "borrow": 507,
+            "fast": 347,
+            "first_loss": 44,
+            "people": 180,
+            "size": 4772
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 5371,
+              "asked": 603,
+              "cases": 783,
+              "cheaper": 17,
+              "cheaper_worst": 17,
+              "later": 86,
+              "peak": 3,
+              "personal": 23,
+              "plain": 620,
+              "plain_worst": 740,
+              "skipped": 17,
+              "third": 584,
+              "unrepeated_fault": 1,
+              "worst": 723
+            },
+            "reserve": {
+              "all_cost": 5348,
+              "asked": 602,
+              "cases": 782,
+              "cheaper": 17,
+              "cheaper_worst": 17,
+              "later": 102,
+              "peak": 3,
+              "personal": 23,
+              "plain": 620,
+              "plain_worst": 740,
+              "skipped": 18,
+              "third": 584,
+              "unrepeated_fault": 11,
+              "worst": 722
+            }
+          },
+          "sums": {
+            "borrow": 521,
+            "fast": 209,
+            "first_loss": 64,
+            "people": 180,
+            "size": 4772
+          }
+        }
+      },
+      "trace": "18d3f93fbbe991ab7be0808dff55b8edd9442713cb9702e7fa248b1159ddceac"
+    },
+    "fresh1/reversing": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 8297,
+              "asked": 567,
+              "cases": 747,
+              "cheaper": 29,
+              "cheaper_worst": 31,
+              "later": 67,
+              "peak": 3,
+              "personal": 59,
+              "plain": 602,
+              "plain_worst": 707,
+              "skipped": 35,
+              "third": 510,
+              "unrepeated_fault": 11,
+              "worst": 667
+            },
+            "reserve": {
+              "all_cost": 8169,
+              "asked": 561,
+              "cases": 741,
+              "cheaper": 30,
+              "cheaper_worst": 32,
+              "later": 91,
+              "peak": 3,
+              "personal": 59,
+              "plain": 602,
+              "plain_worst": 707,
+              "skipped": 41,
+              "third": 510,
+              "unrepeated_fault": 20,
+              "worst": 663
+            }
+          },
+          "sums": {
+            "borrow": 759,
+            "fast": 417,
+            "first_loss": 52,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 6229,
+              "asked": 653,
+              "cases": 833,
+              "cheaper": 22,
+              "cheaper_worst": 23,
+              "later": 121,
+              "peak": 3,
+              "personal": 18,
+              "plain": 676,
+              "plain_worst": 795,
+              "skipped": 23,
+              "third": 622,
+              "unrepeated_fault": 4,
+              "worst": 770
+            },
+            "reserve": {
+              "all_cost": 6167,
+              "asked": 650,
+              "cases": 830,
+              "cheaper": 24,
+              "cheaper_worst": 24,
+              "later": 131,
+              "peak": 3,
+              "personal": 18,
+              "plain": 676,
+              "plain_worst": 795,
+              "skipped": 26,
+              "third": 622,
+              "unrepeated_fault": 20,
+              "worst": 768
+            }
+          },
+          "sums": {
+            "borrow": 608,
+            "fast": 346,
+            "first_loss": 68,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2301,
+              "asked": 301,
+              "cases": 481,
+              "cheaper": 20,
+              "cheaper_worst": 20,
+              "later": 16,
+              "peak": 3,
+              "personal": 21,
+              "plain": 324,
+              "plain_worst": 401,
+              "skipped": 23,
+              "third": 278,
+              "unrepeated_fault": 0,
+              "worst": 378
+            },
+            "reserve": {
+              "all_cost": 2293,
+              "asked": 301,
+              "cases": 481,
+              "cheaper": 20,
+              "cheaper_worst": 20,
+              "later": 22,
+              "peak": 3,
+              "personal": 21,
+              "plain": 324,
+              "plain_worst": 401,
+              "skipped": 23,
+              "third": 278,
+              "unrepeated_fault": 8,
+              "worst": 378
+            }
+          },
+          "sums": {
+            "borrow": 349,
+            "fast": 175,
+            "first_loss": 48,
+            "people": 180,
+            "size": 4772
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 4966,
+              "asked": 520,
+              "cases": 700,
+              "cheaper": 14,
+              "cheaper_worst": 14,
+              "later": 75,
+              "peak": 3,
+              "personal": 23,
+              "plain": 534,
+              "plain_worst": 635,
+              "skipped": 14,
+              "third": 500,
+              "unrepeated_fault": 3,
+              "worst": 619
+            },
+            "reserve": {
+              "all_cost": 4937,
+              "asked": 518,
+              "cases": 698,
+              "cheaper": 15,
+              "cheaper_worst": 15,
+              "later": 92,
+              "peak": 3,
+              "personal": 23,
+              "plain": 534,
+              "plain_worst": 635,
+              "skipped": 16,
+              "third": 500,
+              "unrepeated_fault": 12,
+              "worst": 618
+            }
+          },
+          "sums": {
+            "borrow": 434,
+            "fast": 166,
+            "first_loss": 61,
+            "people": 180,
+            "size": 4772
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 4578,
+              "asked": 476,
+              "cases": 656,
+              "cheaper": 30,
+              "cheaper_worst": 32,
+              "later": 49,
+              "peak": 3,
+              "personal": 40,
+              "plain": 512,
+              "plain_worst": 610,
+              "skipped": 36,
+              "third": 428,
+              "unrepeated_fault": 6,
+              "worst": 572
+            },
+            "reserve": {
+              "all_cost": 4484,
+              "asked": 474,
+              "cases": 654,
+              "cheaper": 30,
+              "cheaper_worst": 32,
+              "later": 59,
+              "peak": 3,
+              "personal": 39,
+              "plain": 512,
+              "plain_worst": 610,
+              "skipped": 38,
+              "third": 428,
+              "unrepeated_fault": 29,
+              "worst": 568
+            }
+          },
+          "sums": {
+            "borrow": 688,
+            "fast": 430,
+            "first_loss": 45,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 6975,
+              "asked": 719,
+              "cases": 899,
+              "cheaper": 17,
+              "cheaper_worst": 18,
+              "later": 122,
+              "peak": 3,
+              "personal": 23,
+              "plain": 736,
+              "plain_worst": 882,
+              "skipped": 17,
+              "third": 696,
+              "unrepeated_fault": 3,
+              "worst": 863
+            },
+            "reserve": {
+              "all_cost": 6930,
+              "asked": 716,
+              "cases": 896,
+              "cheaper": 19,
+              "cheaper_worst": 19,
+              "later": 134,
+              "peak": 3,
+              "personal": 23,
+              "plain": 736,
+              "plain_worst": 882,
+              "skipped": 20,
+              "third": 696,
+              "unrepeated_fault": 14,
+              "worst": 862
+            }
+          },
+          "sums": {
+            "borrow": 607,
+            "fast": 253,
+            "first_loss": 98,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 4624,
+              "asked": 464,
+              "cases": 644,
+              "cheaper": 16,
+              "cheaper_worst": 20,
+              "later": 36,
+              "peak": 3,
+              "personal": 33,
+              "plain": 482,
+              "plain_worst": 572,
+              "skipped": 18,
+              "third": 426,
+              "unrepeated_fault": 10,
+              "worst": 550
+            },
+            "reserve": {
+              "all_cost": 4577,
+              "asked": 462,
+              "cases": 642,
+              "cheaper": 18,
+              "cheaper_worst": 20,
+              "later": 47,
+              "peak": 3,
+              "personal": 33,
+              "plain": 482,
+              "plain_worst": 572,
+              "skipped": 20,
+              "third": 426,
+              "unrepeated_fault": 17,
+              "worst": 549
+            }
+          },
+          "sums": {
+            "borrow": 421,
+            "fast": 183,
+            "first_loss": 43,
+            "people": 180,
+            "size": 4772
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 5042,
+              "asked": 560,
+              "cases": 740,
+              "cheaper": 21,
+              "cheaper_worst": 24,
+              "later": 68,
+              "peak": 3,
+              "personal": 21,
+              "plain": 582,
+              "plain_worst": 700,
+              "skipped": 22,
+              "third": 532,
+              "unrepeated_fault": 3,
+              "worst": 675
+            },
+            "reserve": {
+              "all_cost": 5018,
+              "asked": 559,
+              "cases": 739,
+              "cheaper": 22,
+              "cheaper_worst": 24,
+              "later": 87,
+              "peak": 3,
+              "personal": 21,
+              "plain": 582,
+              "plain_worst": 700,
+              "skipped": 23,
+              "third": 532,
+              "unrepeated_fault": 18,
+              "worst": 675
+            }
+          },
+          "sums": {
+            "borrow": 451,
+            "fast": 95,
+            "first_loss": 78,
+            "people": 180,
+            "size": 4772
+          }
+        }
+      },
+      "trace": "96d3e2c942c30e9905ea4ef73df62bf17f06c0d3a07f137db3645ae209aebd10"
+    },
+    "fresh2/fixed": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2399,
+              "asked": 331,
+              "cases": 511,
+              "cheaper": 34,
+              "cheaper_worst": 35,
+              "later": 32,
+              "peak": 3,
+              "personal": 18,
+              "plain": 370,
+              "plain_worst": 456,
+              "skipped": 39,
+              "third": 278,
+              "unrepeated_fault": 7,
+              "worst": 416
+            },
+            "reserve": {
+              "all_cost": 2339,
+              "asked": 328,
+              "cases": 508,
+              "cheaper": 35,
+              "cheaper_worst": 35,
+              "later": 36,
+              "peak": 3,
+              "personal": 17,
+              "plain": 370,
+              "plain_worst": 456,
+              "skipped": 42,
+              "third": 278,
+              "unrepeated_fault": 20,
+              "worst": 413
+            }
+          },
+          "sums": {
+            "borrow": 629,
+            "fast": 417,
+            "first_loss": 52,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 6235,
+              "asked": 674,
+              "cases": 854,
+              "cheaper": 25,
+              "cheaper_worst": 26,
+              "later": 122,
+              "peak": 3,
+              "personal": 18,
+              "plain": 700,
+              "plain_worst": 820,
+              "skipped": 26,
+              "third": 642,
+              "unrepeated_fault": 3,
+              "worst": 792
+            },
+            "reserve": {
+              "all_cost": 6192,
+              "asked": 672,
+              "cases": 852,
+              "cheaper": 25,
+              "cheaper_worst": 26,
+              "later": 128,
+              "peak": 3,
+              "personal": 18,
+              "plain": 700,
+              "plain_worst": 820,
+              "skipped": 28,
+              "third": 642,
+              "unrepeated_fault": 23,
+              "worst": 791
+            }
+          },
+          "sums": {
+            "borrow": 636,
+            "fast": 378,
+            "first_loss": 68,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2012,
+              "asked": 271,
+              "cases": 451,
+              "cheaper": 23,
+              "cheaper_worst": 24,
+              "later": 16,
+              "peak": 3,
+              "personal": 22,
+              "plain": 298,
+              "plain_worst": 369,
+              "skipped": 27,
+              "third": 238,
+              "unrepeated_fault": 3,
+              "worst": 341
+            },
+            "reserve": {
+              "all_cost": 1991,
+              "asked": 270,
+              "cases": 450,
+              "cheaper": 23,
+              "cheaper_worst": 24,
+              "later": 18,
+              "peak": 3,
+              "personal": 22,
+              "plain": 298,
+              "plain_worst": 369,
+              "skipped": 28,
+              "third": 238,
+              "unrepeated_fault": 15,
+              "worst": 340
+            }
+          },
+          "sums": {
+            "borrow": 349,
+            "fast": 183,
+            "first_loss": 44,
+            "people": 180,
+            "size": 4770
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 2593,
+              "asked": 369,
+              "cases": 549,
+              "cheaper": 9,
+              "cheaper_worst": 11,
+              "later": 47,
+              "peak": 3,
+              "personal": 14,
+              "plain": 378,
+              "plain_worst": 475,
+              "skipped": 9,
+              "third": 356,
+              "unrepeated_fault": 2,
+              "worst": 464
+            },
+            "reserve": {
+              "all_cost": 2587,
+              "asked": 369,
+              "cases": 549,
+              "cheaper": 9,
+              "cheaper_worst": 11,
+              "later": 49,
+              "peak": 3,
+              "personal": 14,
+              "plain": 378,
+              "plain_worst": 475,
+              "skipped": 9,
+              "third": 356,
+              "unrepeated_fault": 8,
+              "worst": 464
+            }
+          },
+          "sums": {
+            "borrow": 333,
+            "fast": 141,
+            "first_loss": 70,
+            "people": 180,
+            "size": 4770
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 6284,
+              "asked": 621,
+              "cases": 801,
+              "cheaper": 48,
+              "cheaper_worst": 48,
+              "later": 75,
+              "peak": 3,
+              "personal": 44,
+              "plain": 672,
+              "plain_worst": 795,
+              "skipped": 51,
+              "third": 564,
+              "unrepeated_fault": 3,
+              "worst": 744
+            },
+            "reserve": {
+              "all_cost": 6224,
+              "asked": 619,
+              "cases": 799,
+              "cheaper": 49,
+              "cheaper_worst": 49,
+              "later": 82,
+              "peak": 3,
+              "personal": 44,
+              "plain": 672,
+              "plain_worst": 795,
+              "skipped": 53,
+              "third": 564,
+              "unrepeated_fault": 30,
+              "worst": 739
+            }
+          },
+          "sums": {
+            "borrow": 1126,
+            "fast": 908,
+            "first_loss": 31,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 10195,
+              "asked": 961,
+              "cases": 1141,
+              "cheaper": 21,
+              "cheaper_worst": 23,
+              "later": 204,
+              "peak": 3,
+              "personal": 23,
+              "plain": 982,
+              "plain_worst": 1131,
+              "skipped": 21,
+              "third": 936,
+              "unrepeated_fault": 2,
+              "worst": 1108
+            },
+            "reserve": {
+              "all_cost": 10163,
+              "asked": 960,
+              "cases": 1140,
+              "cheaper": 22,
+              "cheaper_worst": 23,
+              "later": 227,
+              "peak": 3,
+              "personal": 23,
+              "plain": 982,
+              "plain_worst": 1131,
+              "skipped": 22,
+              "third": 936,
+              "unrepeated_fault": 17,
+              "worst": 1108
+            }
+          },
+          "sums": {
+            "borrow": 923,
+            "fast": 587,
+            "first_loss": 79,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 3207,
+              "asked": 448,
+              "cases": 628,
+              "cheaper": 39,
+              "cheaper_worst": 40,
+              "later": 31,
+              "peak": 3,
+              "personal": 19,
+              "plain": 490,
+              "plain_worst": 600,
+              "skipped": 42,
+              "third": 400,
+              "unrepeated_fault": 3,
+              "worst": 557
+            },
+            "reserve": {
+              "all_cost": 3191,
+              "asked": 448,
+              "cases": 628,
+              "cheaper": 39,
+              "cheaper_worst": 40,
+              "later": 34,
+              "peak": 3,
+              "personal": 19,
+              "plain": 490,
+              "plain_worst": 600,
+              "skipped": 42,
+              "third": 400,
+              "unrepeated_fault": 19,
+              "worst": 557
+            }
+          },
+          "sums": {
+            "borrow": 541,
+            "fast": 389,
+            "first_loss": 36,
+            "people": 180,
+            "size": 4770
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 4786,
+              "asked": 574,
+              "cases": 754,
+              "cheaper": 16,
+              "cheaper_worst": 17,
+              "later": 76,
+              "peak": 3,
+              "personal": 23,
+              "plain": 590,
+              "plain_worst": 718,
+              "skipped": 16,
+              "third": 556,
+              "unrepeated_fault": 1,
+              "worst": 701
+            },
+            "reserve": {
+              "all_cost": 4759,
+              "asked": 573,
+              "cases": 753,
+              "cheaper": 17,
+              "cheaper_worst": 17,
+              "later": 86,
+              "peak": 3,
+              "personal": 23,
+              "plain": 590,
+              "plain_worst": 718,
+              "skipped": 17,
+              "third": 556,
+              "unrepeated_fault": 11,
+              "worst": 701
+            }
+          },
+          "sums": {
+            "borrow": 482,
+            "fast": 216,
+            "first_loss": 75,
+            "people": 180,
+            "size": 4770
+          }
+        }
+      },
+      "trace": "bdf0df71dea724080cc3f14ee86a9ae98a6e959f38355b75474bc1ea100481c5"
+    },
+    "fresh2/reversing": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 7586,
+              "asked": 510,
+              "cases": 690,
+              "cheaper": 26,
+              "cheaper_worst": 26,
+              "later": 70,
+              "peak": 3,
+              "personal": 59,
+              "plain": 540,
+              "plain_worst": 639,
+              "skipped": 30,
+              "third": 474,
+              "unrepeated_fault": 3,
+              "worst": 608
+            },
+            "reserve": {
+              "all_cost": 7556,
+              "asked": 509,
+              "cases": 689,
+              "cheaper": 26,
+              "cheaper_worst": 26,
+              "later": 94,
+              "peak": 3,
+              "personal": 59,
+              "plain": 540,
+              "plain_worst": 639,
+              "skipped": 31,
+              "third": 474,
+              "unrepeated_fault": 11,
+              "worst": 607
+            }
+          },
+          "sums": {
+            "borrow": 712,
+            "fast": 402,
+            "first_loss": 52,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 8125,
+              "asked": 772,
+              "cases": 952,
+              "cheaper": 24,
+              "cheaper_worst": 25,
+              "later": 148,
+              "peak": 3,
+              "personal": 23,
+              "plain": 796,
+              "plain_worst": 920,
+              "skipped": 24,
+              "third": 742,
+              "unrepeated_fault": 3,
+              "worst": 894
+            },
+            "reserve": {
+              "all_cost": 8089,
+              "asked": 771,
+              "cases": 951,
+              "cheaper": 24,
+              "cheaper_worst": 25,
+              "later": 168,
+              "peak": 3,
+              "personal": 23,
+              "plain": 796,
+              "plain_worst": 920,
+              "skipped": 25,
+              "third": 742,
+              "unrepeated_fault": 21,
+              "worst": 893
+            }
+          },
+          "sums": {
+            "borrow": 749,
+            "fast": 405,
+            "first_loss": 71,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2153,
+              "asked": 307,
+              "cases": 487,
+              "cheaper": 22,
+              "cheaper_worst": 25,
+              "later": 19,
+              "peak": 3,
+              "personal": 22,
+              "plain": 332,
+              "plain_worst": 415,
+              "skipped": 25,
+              "third": 272,
+              "unrepeated_fault": 5,
+              "worst": 387
+            },
+            "reserve": {
+              "all_cost": 2133,
+              "asked": 306,
+              "cases": 486,
+              "cheaper": 23,
+              "cheaper_worst": 25,
+              "later": 23,
+              "peak": 3,
+              "personal": 22,
+              "plain": 332,
+              "plain_worst": 415,
+              "skipped": 26,
+              "third": 272,
+              "unrepeated_fault": 16,
+              "worst": 387
+            }
+          },
+          "sums": {
+            "borrow": 349,
+            "fast": 181,
+            "first_loss": 42,
+            "people": 180,
+            "size": 4770
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 3898,
+              "asked": 479,
+              "cases": 659,
+              "cheaper": 11,
+              "cheaper_worst": 13,
+              "later": 69,
+              "peak": 3,
+              "personal": 19,
+              "plain": 490,
+              "plain_worst": 592,
+              "skipped": 11,
+              "third": 462,
+              "unrepeated_fault": 3,
+              "worst": 579
+            },
+            "reserve": {
+              "all_cost": 3892,
+              "asked": 479,
+              "cases": 659,
+              "cheaper": 11,
+              "cheaper_worst": 13,
+              "later": 75,
+              "peak": 3,
+              "personal": 19,
+              "plain": 490,
+              "plain_worst": 592,
+              "skipped": 11,
+              "third": 462,
+              "unrepeated_fault": 9,
+              "worst": 579
+            }
+          },
+          "sums": {
+            "borrow": 426,
+            "fast": 196,
+            "first_loss": 56,
+            "people": 180,
+            "size": 4770
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 5398,
+              "asked": 491,
+              "cases": 671,
+              "cheaper": 29,
+              "cheaper_worst": 32,
+              "later": 58,
+              "peak": 3,
+              "personal": 37,
+              "plain": 522,
+              "plain_worst": 615,
+              "skipped": 31,
+              "third": 440,
+              "unrepeated_fault": 10,
+              "worst": 581
+            },
+            "reserve": {
+              "all_cost": 5299,
+              "asked": 486,
+              "cases": 666,
+              "cheaper": 32,
+              "cheaper_worst": 33,
+              "later": 73,
+              "peak": 3,
+              "personal": 37,
+              "plain": 522,
+              "plain_worst": 615,
+              "skipped": 36,
+              "third": 440,
+              "unrepeated_fault": 25,
+              "worst": 578
+            }
+          },
+          "sums": {
+            "borrow": 681,
+            "fast": 385,
+            "first_loss": 48,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 6796,
+              "asked": 668,
+              "cases": 848,
+              "cheaper": 14,
+              "cheaper_worst": 16,
+              "later": 101,
+              "peak": 3,
+              "personal": 23,
+              "plain": 682,
+              "plain_worst": 823,
+              "skipped": 14,
+              "third": 648,
+              "unrepeated_fault": 3,
+              "worst": 806
+            },
+            "reserve": {
+              "all_cost": 6753,
+              "asked": 665,
+              "cases": 845,
+              "cheaper": 16,
+              "cheaper_worst": 16,
+              "later": 122,
+              "peak": 3,
+              "personal": 23,
+              "plain": 682,
+              "plain_worst": 823,
+              "skipped": 17,
+              "third": 648,
+              "unrepeated_fault": 12,
+              "worst": 806
+            }
+          },
+          "sums": {
+            "borrow": 561,
+            "fast": 165,
+            "first_loss": 106,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 3596,
+              "asked": 415,
+              "cases": 595,
+              "cheaper": 17,
+              "cheaper_worst": 20,
+              "later": 30,
+              "peak": 3,
+              "personal": 21,
+              "plain": 432,
+              "plain_worst": 521,
+              "skipped": 17,
+              "third": 380,
+              "unrepeated_fault": 9,
+              "worst": 500
+            },
+            "reserve": {
+              "all_cost": 3572,
+              "asked": 414,
+              "cases": 594,
+              "cheaper": 17,
+              "cheaper_worst": 20,
+              "later": 37,
+              "peak": 3,
+              "personal": 21,
+              "plain": 432,
+              "plain_worst": 521,
+              "skipped": 18,
+              "third": 380,
+              "unrepeated_fault": 21,
+              "worst": 500
+            }
+          },
+          "sums": {
+            "borrow": 381,
+            "fast": 145,
+            "first_loss": 45,
+            "people": 180,
+            "size": 4770
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 4033,
+              "asked": 481,
+              "cases": 661,
+              "cheaper": 17,
+              "cheaper_worst": 17,
+              "later": 48,
+              "peak": 3,
+              "personal": 18,
+              "plain": 498,
+              "plain_worst": 613,
+              "skipped": 17,
+              "third": 462,
+              "unrepeated_fault": 1,
+              "worst": 595
+            },
+            "reserve": {
+              "all_cost": 4022,
+              "asked": 481,
+              "cases": 661,
+              "cheaper": 17,
+              "cheaper_worst": 17,
+              "later": 59,
+              "peak": 3,
+              "personal": 18,
+              "plain": 498,
+              "plain_worst": 613,
+              "skipped": 17,
+              "third": 462,
+              "unrepeated_fault": 12,
+              "worst": 595
+            }
+          },
+          "sums": {
+            "borrow": 377,
+            "fast": 41,
+            "first_loss": 86,
+            "people": 180,
+            "size": 4770
+          }
+        }
+      },
+      "trace": "d0370c0f82a04f29d0d80090915b0a7cb504f4394cea004577670abf0c8cd551"
+    },
+    "real/fixed": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 3007,
+              "asked": 378,
+              "cases": 558,
+              "cheaper": 34,
+              "cheaper_worst": 36,
+              "later": 37,
+              "peak": 3,
+              "personal": 21,
+              "plain": 418,
+              "plain_worst": 506,
+              "skipped": 40,
+              "third": 326,
+              "unrepeated_fault": 6,
+              "worst": 463
+            },
+            "reserve": {
+              "all_cost": 2979,
+              "asked": 377,
+              "cases": 557,
+              "cheaper": 34,
+              "cheaper_worst": 36,
+              "later": 41,
+              "peak": 3,
+              "personal": 21,
+              "plain": 418,
+              "plain_worst": 506,
+              "skipped": 41,
+              "third": 326,
+              "unrepeated_fault": 26,
+              "worst": 463
+            }
+          },
+          "sums": {
+            "borrow": 753,
+            "fast": 525,
+            "first_loss": 45,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 7484,
+              "asked": 752,
+              "cases": 932,
+              "cheaper": 23,
+              "cheaper_worst": 26,
+              "later": 166,
+              "peak": 3,
+              "personal": 21,
+              "plain": 776,
+              "plain_worst": 891,
+              "skipped": 24,
+              "third": 716,
+              "unrepeated_fault": 6,
+              "worst": 862
+            },
+            "reserve": {
+              "all_cost": 7424,
+              "asked": 748,
+              "cases": 928,
+              "cheaper": 25,
+              "cheaper_worst": 27,
+              "later": 171,
+              "peak": 3,
+              "personal": 21,
+              "plain": 776,
+              "plain_worst": 891,
+              "skipped": 28,
+              "third": 716,
+              "unrepeated_fault": 24,
+              "worst": 861
+            }
+          },
+          "sums": {
+            "borrow": 748,
+            "fast": 518,
+            "first_loss": 55,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 1612,
+              "asked": 254,
+              "cases": 434,
+              "cheaper": 17,
+              "cheaper_worst": 20,
+              "later": 16,
+              "peak": 3,
+              "personal": 14,
+              "plain": 274,
+              "plain_worst": 348,
+              "skipped": 20,
+              "third": 222,
+              "unrepeated_fault": 6,
+              "worst": 323
+            },
+            "reserve": {
+              "all_cost": 1577,
+              "asked": 251,
+              "cases": 431,
+              "cheaper": 19,
+              "cheaper_worst": 20,
+              "later": 19,
+              "peak": 3,
+              "personal": 14,
+              "plain": 274,
+              "plain_worst": 348,
+              "skipped": 23,
+              "third": 222,
+              "unrepeated_fault": 13,
+              "worst": 323
+            }
+          },
+          "sums": {
+            "borrow": 348,
+            "fast": 204,
+            "first_loss": 43,
+            "people": 180,
+            "size": 4808
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 3873,
+              "asked": 485,
+              "cases": 665,
+              "cheaper": 17,
+              "cheaper_worst": 17,
+              "later": 67,
+              "peak": 3,
+              "personal": 16,
+              "plain": 502,
+              "plain_worst": 603,
+              "skipped": 17,
+              "third": 466,
+              "unrepeated_fault": 1,
+              "worst": 585
+            },
+            "reserve": {
+              "all_cost": 3863,
+              "asked": 485,
+              "cases": 665,
+              "cheaper": 17,
+              "cheaper_worst": 17,
+              "later": 75,
+              "peak": 3,
+              "personal": 16,
+              "plain": 502,
+              "plain_worst": 603,
+              "skipped": 17,
+              "third": 466,
+              "unrepeated_fault": 11,
+              "worst": 585
+            }
+          },
+          "sums": {
+            "borrow": 420,
+            "fast": 268,
+            "first_loss": 39,
+            "people": 180,
+            "size": 4808
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 5821,
+              "asked": 591,
+              "cases": 771,
+              "cheaper": 54,
+              "cheaper_worst": 56,
+              "later": 69,
+              "peak": 3,
+              "personal": 45,
+              "plain": 652,
+              "plain_worst": 768,
+              "skipped": 61,
+              "third": 518,
+              "unrepeated_fault": 6,
+              "worst": 705
+            },
+            "reserve": {
+              "all_cost": 5755,
+              "asked": 588,
+              "cases": 768,
+              "cheaper": 56,
+              "cheaper_worst": 57,
+              "later": 82,
+              "peak": 3,
+              "personal": 45,
+              "plain": 652,
+              "plain_worst": 768,
+              "skipped": 64,
+              "third": 518,
+              "unrepeated_fault": 38,
+              "worst": 699
+            }
+          },
+          "sums": {
+            "borrow": 1148,
+            "fast": 868,
+            "first_loss": 34,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 8604,
+              "asked": 862,
+              "cases": 1042,
+              "cheaper": 32,
+              "cheaper_worst": 34,
+              "later": 175,
+              "peak": 3,
+              "personal": 23,
+              "plain": 896,
+              "plain_worst": 1040,
+              "skipped": 34,
+              "third": 818,
+              "unrepeated_fault": 5,
+              "worst": 1003
+            },
+            "reserve": {
+              "all_cost": 8513,
+              "asked": 858,
+              "cases": 1038,
+              "cheaper": 33,
+              "cheaper_worst": 34,
+              "later": 185,
+              "peak": 3,
+              "personal": 23,
+              "plain": 896,
+              "plain_worst": 1040,
+              "skipped": 38,
+              "third": 818,
+              "unrepeated_fault": 27,
+              "worst": 1001
+            }
+          },
+          "sums": {
+            "borrow": 843,
+            "fast": 573,
+            "first_loss": 70,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2482,
+              "asked": 387,
+              "cases": 567,
+              "cheaper": 22,
+              "cheaper_worst": 23,
+              "later": 26,
+              "peak": 3,
+              "personal": 14,
+              "plain": 410,
+              "plain_worst": 517,
+              "skipped": 23,
+              "third": 360,
+              "unrepeated_fault": 2,
+              "worst": 493
+            },
+            "reserve": {
+              "all_cost": 2446,
+              "asked": 385,
+              "cases": 565,
+              "cheaper": 23,
+              "cheaper_worst": 23,
+              "later": 27,
+              "peak": 3,
+              "personal": 13,
+              "plain": 410,
+              "plain_worst": 517,
+              "skipped": 25,
+              "third": 360,
+              "unrepeated_fault": 8,
+              "worst": 492
+            }
+          },
+          "sums": {
+            "borrow": 460,
+            "fast": 298,
+            "first_loss": 42,
+            "people": 180,
+            "size": 4808
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 3826,
+              "asked": 484,
+              "cases": 664,
+              "cheaper": 8,
+              "cheaper_worst": 8,
+              "later": 71,
+              "peak": 3,
+              "personal": 23,
+              "plain": 492,
+              "plain_worst": 612,
+              "skipped": 8,
+              "third": 476,
+              "unrepeated_fault": 0,
+              "worst": 604
+            },
+            "reserve": {
+              "all_cost": 3822,
+              "asked": 484,
+              "cases": 664,
+              "cheaper": 8,
+              "cheaper_worst": 8,
+              "later": 76,
+              "peak": 3,
+              "personal": 23,
+              "plain": 492,
+              "plain_worst": 612,
+              "skipped": 8,
+              "third": 476,
+              "unrepeated_fault": 4,
+              "worst": 604
+            }
+          },
+          "sums": {
+            "borrow": 409,
+            "fast": 203,
+            "first_loss": 68,
+            "people": 180,
+            "size": 4808
+          }
+        }
+      },
+      "trace": "657da265beb8801bbe5e13b0460333c734e61fe369985c6c9359342e28486d31"
+    },
+    "real/reversing": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 6807,
+              "asked": 545,
+              "cases": 725,
+              "cheaper": 27,
+              "cheaper_worst": 29,
+              "later": 77,
+              "peak": 3,
+              "personal": 37,
+              "plain": 576,
+              "plain_worst": 678,
+              "skipped": 31,
+              "third": 502,
+              "unrepeated_fault": 6,
+              "worst": 644
+            },
+            "reserve": {
+              "all_cost": 6777,
+              "asked": 544,
+              "cases": 724,
+              "cheaper": 27,
+              "cheaper_worst": 29,
+              "later": 99,
+              "peak": 3,
+              "personal": 37,
+              "plain": 576,
+              "plain_worst": 678,
+              "skipped": 32,
+              "third": 502,
+              "unrepeated_fault": 28,
+              "worst": 641
+            }
+          },
+          "sums": {
+            "borrow": 804,
+            "fast": 426,
+            "first_loss": 49,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 7073,
+              "asked": 695,
+              "cases": 875,
+              "cheaper": 23,
+              "cheaper_worst": 23,
+              "later": 147,
+              "peak": 3,
+              "personal": 23,
+              "plain": 718,
+              "plain_worst": 835,
+              "skipped": 23,
+              "third": 668,
+              "unrepeated_fault": 2,
+              "worst": 810
+            },
+            "reserve": {
+              "all_cost": 7044,
+              "asked": 694,
+              "cases": 874,
+              "cheaper": 23,
+              "cheaper_worst": 23,
+              "later": 157,
+              "peak": 3,
+              "personal": 23,
+              "plain": 718,
+              "plain_worst": 835,
+              "skipped": 24,
+              "third": 668,
+              "unrepeated_fault": 21,
+              "worst": 810
+            }
+          },
+          "sums": {
+            "borrow": 726,
+            "fast": 412,
+            "first_loss": 73,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2105,
+              "asked": 307,
+              "cases": 487,
+              "cheaper": 9,
+              "cheaper_worst": 13,
+              "later": 17,
+              "peak": 3,
+              "personal": 17,
+              "plain": 318,
+              "plain_worst": 402,
+              "skipped": 11,
+              "third": 288,
+              "unrepeated_fault": 4,
+              "worst": 387
+            },
+            "reserve": {
+              "all_cost": 2084,
+              "asked": 306,
+              "cases": 486,
+              "cheaper": 10,
+              "cheaper_worst": 13,
+              "later": 21,
+              "peak": 3,
+              "personal": 17,
+              "plain": 318,
+              "plain_worst": 402,
+              "skipped": 12,
+              "third": 288,
+              "unrepeated_fault": 8,
+              "worst": 387
+            }
+          },
+          "sums": {
+            "borrow": 328,
+            "fast": 130,
+            "first_loss": 51,
+            "people": 180,
+            "size": 4808
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 3955,
+              "asked": 459,
+              "cases": 639,
+              "cheaper": 16,
+              "cheaper_worst": 16,
+              "later": 70,
+              "peak": 3,
+              "personal": 17,
+              "plain": 476,
+              "plain_worst": 572,
+              "skipped": 17,
+              "third": 442,
+              "unrepeated_fault": 0,
+              "worst": 555
+            },
+            "reserve": {
+              "all_cost": 3944,
+              "asked": 459,
+              "cases": 639,
+              "cheaper": 16,
+              "cheaper_worst": 16,
+              "later": 77,
+              "peak": 3,
+              "personal": 17,
+              "plain": 476,
+              "plain_worst": 572,
+              "skipped": 17,
+              "third": 442,
+              "unrepeated_fault": 11,
+              "worst": 555
+            }
+          },
+          "sums": {
+            "borrow": 402,
+            "fast": 186,
+            "first_loss": 60,
+            "people": 180,
+            "size": 4808
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 7064,
+              "asked": 526,
+              "cases": 706,
+              "cheaper": 32,
+              "cheaper_worst": 36,
+              "later": 72,
+              "peak": 3,
+              "personal": 50,
+              "plain": 562,
+              "plain_worst": 656,
+              "skipped": 36,
+              "third": 478,
+              "unrepeated_fault": 6,
+              "worst": 615
+            },
+            "reserve": {
+              "all_cost": 7021,
+              "asked": 524,
+              "cases": 704,
+              "cheaper": 33,
+              "cheaper_worst": 36,
+              "later": 92,
+              "peak": 3,
+              "personal": 50,
+              "plain": 562,
+              "plain_worst": 656,
+              "skipped": 38,
+              "third": 478,
+              "unrepeated_fault": 26,
+              "worst": 614
+            }
+          },
+          "sums": {
+            "borrow": 838,
+            "fast": 508,
+            "first_loss": 46,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 6818,
+              "asked": 713,
+              "cases": 893,
+              "cheaper": 21,
+              "cheaper_worst": 21,
+              "later": 146,
+              "peak": 3,
+              "personal": 21,
+              "plain": 734,
+              "plain_worst": 873,
+              "skipped": 21,
+              "third": 692,
+              "unrepeated_fault": 0,
+              "worst": 852
+            },
+            "reserve": {
+              "all_cost": 6802,
+              "asked": 713,
+              "cases": 893,
+              "cheaper": 21,
+              "cheaper_worst": 21,
+              "later": 152,
+              "peak": 3,
+              "personal": 21,
+              "plain": 734,
+              "plain_worst": 873,
+              "skipped": 21,
+              "third": 692,
+              "unrepeated_fault": 16,
+              "worst": 852
+            }
+          },
+          "sums": {
+            "borrow": 704,
+            "fast": 390,
+            "first_loss": 91,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2884,
+              "asked": 370,
+              "cases": 550,
+              "cheaper": 17,
+              "cheaper_worst": 18,
+              "later": 39,
+              "peak": 3,
+              "personal": 21,
+              "plain": 388,
+              "plain_worst": 478,
+              "skipped": 18,
+              "third": 344,
+              "unrepeated_fault": 4,
+              "worst": 459
+            },
+            "reserve": {
+              "all_cost": 2880,
+              "asked": 370,
+              "cases": 550,
+              "cheaper": 17,
+              "cheaper_worst": 18,
+              "later": 44,
+              "peak": 3,
+              "personal": 21,
+              "plain": 388,
+              "plain_worst": 478,
+              "skipped": 18,
+              "third": 344,
+              "unrepeated_fault": 8,
+              "worst": 459
+            }
+          },
+          "sums": {
+            "borrow": 397,
+            "fast": 219,
+            "first_loss": 48,
+            "people": 180,
+            "size": 4808
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 4206,
+              "asked": 523,
+              "cases": 703,
+              "cheaper": 11,
+              "cheaper_worst": 11,
+              "later": 82,
+              "peak": 3,
+              "personal": 15,
+              "plain": 534,
+              "plain_worst": 655,
+              "skipped": 11,
+              "third": 510,
+              "unrepeated_fault": 1,
+              "worst": 643
+            },
+            "reserve": {
+              "all_cost": 4183,
+              "asked": 522,
+              "cases": 702,
+              "cheaper": 11,
+              "cheaper_worst": 11,
+              "later": 86,
+              "peak": 3,
+              "personal": 15,
+              "plain": 534,
+              "plain_worst": 655,
+              "skipped": 12,
+              "third": 510,
+              "unrepeated_fault": 10,
+              "worst": 643
+            }
+          },
+          "sums": {
+            "borrow": 436,
+            "fast": 150,
+            "first_loss": 81,
+            "people": 180,
+            "size": 4808
+          }
+        }
+      },
+      "trace": "d2ce9137833a0e50db27d0ee2e4e8a7f5a6341c083e6184aaff7564a0efd2546"
+    },
+    "repeat/fixed": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 3920,
+              "asked": 410,
+              "cases": 590,
+              "cheaper": 35,
+              "cheaper_worst": 36,
+              "later": 40,
+              "peak": 3,
+              "personal": 38,
+              "plain": 450,
+              "plain_worst": 542,
+              "skipped": 40,
+              "third": 358,
+              "unrepeated_fault": 6,
+              "worst": 501
+            },
+            "reserve": {
+              "all_cost": 3860,
+              "asked": 407,
+              "cases": 587,
+              "cheaper": 36,
+              "cheaper_worst": 36,
+              "later": 48,
+              "peak": 3,
+              "personal": 38,
+              "plain": 450,
+              "plain_worst": 542,
+              "skipped": 43,
+              "third": 358,
+              "unrepeated_fault": 24,
+              "worst": 497
+            }
+          },
+          "sums": {
+            "borrow": 859,
+            "fast": 617,
+            "first_loss": 42,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 9183,
+              "asked": 850,
+              "cases": 1030,
+              "cheaper": 28,
+              "cheaper_worst": 28,
+              "later": 193,
+              "peak": 3,
+              "personal": 23,
+              "plain": 880,
+              "plain_worst": 1005,
+              "skipped": 30,
+              "third": 816,
+              "unrepeated_fault": 2,
+              "worst": 974
+            },
+            "reserve": {
+              "all_cost": 9139,
+              "asked": 848,
+              "cases": 1028,
+              "cheaper": 28,
+              "cheaper_worst": 28,
+              "later": 207,
+              "peak": 3,
+              "personal": 23,
+              "plain": 880,
+              "plain_worst": 1005,
+              "skipped": 32,
+              "third": 816,
+              "unrepeated_fault": 21,
+              "worst": 973
+            }
+          },
+          "sums": {
+            "borrow": 953,
+            "fast": 635,
+            "first_loss": 55,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 1922,
+              "asked": 298,
+              "cases": 478,
+              "cheaper": 27,
+              "cheaper_worst": 28,
+              "later": 17,
+              "peak": 3,
+              "personal": 14,
+              "plain": 326,
+              "plain_worst": 411,
+              "skipped": 28,
+              "third": 268,
+              "unrepeated_fault": 1,
+              "worst": 382
+            },
+            "reserve": {
+              "all_cost": 1899,
+              "asked": 297,
+              "cases": 477,
+              "cheaper": 28,
+              "cheaper_worst": 28,
+              "later": 19,
+              "peak": 3,
+              "personal": 14,
+              "plain": 326,
+              "plain_worst": 411,
+              "skipped": 29,
+              "third": 268,
+              "unrepeated_fault": 11,
+              "worst": 382
+            }
+          },
+          "sums": {
+            "borrow": 424,
+            "fast": 256,
+            "first_loss": 46,
+            "people": 180,
+            "size": 4783
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 4179,
+              "asked": 516,
+              "cases": 696,
+              "cheaper": 12,
+              "cheaper_worst": 12,
+              "later": 85,
+              "peak": 3,
+              "personal": 18,
+              "plain": 528,
+              "plain_worst": 634,
+              "skipped": 12,
+              "third": 504,
+              "unrepeated_fault": 0,
+              "worst": 622
+            },
+            "reserve": {
+              "all_cost": 4170,
+              "asked": 516,
+              "cases": 696,
+              "cheaper": 12,
+              "cheaper_worst": 12,
+              "later": 89,
+              "peak": 3,
+              "personal": 18,
+              "plain": 528,
+              "plain_worst": 634,
+              "skipped": 12,
+              "third": 504,
+              "unrepeated_fault": 9,
+              "worst": 622
+            }
+          },
+          "sums": {
+            "borrow": 483,
+            "fast": 291,
+            "first_loss": 57,
+            "people": 180,
+            "size": 4783
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 4084,
+              "asked": 543,
+              "cases": 723,
+              "cheaper": 47,
+              "cheaper_worst": 48,
+              "later": 62,
+              "peak": 3,
+              "personal": 19,
+              "plain": 596,
+              "plain_worst": 715,
+              "skipped": 53,
+              "third": 478,
+              "unrepeated_fault": 6,
+              "worst": 660
+            },
+            "reserve": {
+              "all_cost": 3996,
+              "asked": 540,
+              "cases": 720,
+              "cheaper": 47,
+              "cheaper_worst": 48,
+              "later": 66,
+              "peak": 3,
+              "personal": 17,
+              "plain": 596,
+              "plain_worst": 715,
+              "skipped": 56,
+              "third": 478,
+              "unrepeated_fault": 27,
+              "worst": 658
+            }
+          },
+          "sums": {
+            "borrow": 1086,
+            "fast": 866,
+            "first_loss": 41,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 10595,
+              "asked": 985,
+              "cases": 1165,
+              "cheaper": 36,
+              "cheaper_worst": 37,
+              "later": 217,
+              "peak": 3,
+              "personal": 22,
+              "plain": 1022,
+              "plain_worst": 1153,
+              "skipped": 37,
+              "third": 940,
+              "unrepeated_fault": 4,
+              "worst": 1114
+            },
+            "reserve": {
+              "all_cost": 10507,
+              "asked": 981,
+              "cases": 1161,
+              "cheaper": 38,
+              "cheaper_worst": 38,
+              "later": 234,
+              "peak": 3,
+              "personal": 22,
+              "plain": 1022,
+              "plain_worst": 1153,
+              "skipped": 41,
+              "third": 940,
+              "unrepeated_fault": 29,
+              "worst": 1112
+            }
+          },
+          "sums": {
+            "borrow": 1068,
+            "fast": 730,
+            "first_loss": 46,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2694,
+              "asked": 402,
+              "cases": 582,
+              "cheaper": 36,
+              "cheaper_worst": 37,
+              "later": 30,
+              "peak": 3,
+              "personal": 17,
+              "plain": 440,
+              "plain_worst": 546,
+              "skipped": 38,
+              "third": 356,
+              "unrepeated_fault": 4,
+              "worst": 507
+            },
+            "reserve": {
+              "all_cost": 2677,
+              "asked": 402,
+              "cases": 582,
+              "cheaper": 36,
+              "cheaper_worst": 37,
+              "later": 33,
+              "peak": 3,
+              "personal": 17,
+              "plain": 440,
+              "plain_worst": 546,
+              "skipped": 38,
+              "third": 356,
+              "unrepeated_fault": 21,
+              "worst": 506
+            }
+          },
+          "sums": {
+            "borrow": 535,
+            "fast": 387,
+            "first_loss": 36,
+            "people": 180,
+            "size": 4783
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 4633,
+              "asked": 541,
+              "cases": 721,
+              "cheaper": 15,
+              "cheaper_worst": 17,
+              "later": 93,
+              "peak": 3,
+              "personal": 19,
+              "plain": 556,
+              "plain_worst": 662,
+              "skipped": 15,
+              "third": 522,
+              "unrepeated_fault": 2,
+              "worst": 645
+            },
+            "reserve": {
+              "all_cost": 4605,
+              "asked": 540,
+              "cases": 720,
+              "cheaper": 16,
+              "cheaper_worst": 17,
+              "later": 98,
+              "peak": 3,
+              "personal": 19,
+              "plain": 556,
+              "plain_worst": 662,
+              "skipped": 16,
+              "third": 522,
+              "unrepeated_fault": 15,
+              "worst": 645
+            }
+          },
+          "sums": {
+            "borrow": 499,
+            "fast": 303,
+            "first_loss": 48,
+            "people": 180,
+            "size": 4783
+          }
+        }
+      },
+      "trace": "9f47f6ab15141c91817207b19575ae245c270f8cb358e8c91b0d2ee013fc5929"
+    },
+    "repeat/reversing": {
+      "groups": {
+        "dual64/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 5770,
+              "asked": 484,
+              "cases": 664,
+              "cheaper": 32,
+              "cheaper_worst": 32,
+              "later": 49,
+              "peak": 3,
+              "personal": 52,
+              "plain": 522,
+              "plain_worst": 626,
+              "skipped": 38,
+              "third": 434,
+              "unrepeated_fault": 6,
+              "worst": 586
+            },
+            "reserve": {
+              "all_cost": 5682,
+              "asked": 482,
+              "cases": 662,
+              "cheaper": 32,
+              "cheaper_worst": 32,
+              "later": 66,
+              "peak": 3,
+              "personal": 52,
+              "plain": 522,
+              "plain_worst": 626,
+              "skipped": 40,
+              "third": 434,
+              "unrepeated_fault": 22,
+              "worst": 583
+            }
+          },
+          "sums": {
+            "borrow": 861,
+            "fast": 583,
+            "first_loss": 51,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 9597,
+              "asked": 879,
+              "cases": 1059,
+              "cheaper": 31,
+              "cheaper_worst": 32,
+              "later": 200,
+              "peak": 3,
+              "personal": 24,
+              "plain": 912,
+              "plain_worst": 1031,
+              "skipped": 33,
+              "third": 834,
+              "unrepeated_fault": 6,
+              "worst": 994
+            },
+            "reserve": {
+              "all_cost": 9488,
+              "asked": 873,
+              "cases": 1053,
+              "cheaper": 33,
+              "cheaper_worst": 33,
+              "later": 216,
+              "peak": 3,
+              "personal": 24,
+              "plain": 912,
+              "plain_worst": 1031,
+              "skipped": 39,
+              "third": 834,
+              "unrepeated_fault": 27,
+              "worst": 992
+            }
+          },
+          "sums": {
+            "borrow": 993,
+            "fast": 645,
+            "first_loss": 50,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "dual64/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 2161,
+              "asked": 308,
+              "cases": 488,
+              "cheaper": 19,
+              "cheaper_worst": 22,
+              "later": 15,
+              "peak": 3,
+              "personal": 17,
+              "plain": 330,
+              "plain_worst": 410,
+              "skipped": 22,
+              "third": 278,
+              "unrepeated_fault": 4,
+              "worst": 385
+            },
+            "reserve": {
+              "all_cost": 2144,
+              "asked": 307,
+              "cases": 487,
+              "cheaper": 20,
+              "cheaper_worst": 22,
+              "later": 19,
+              "peak": 3,
+              "personal": 17,
+              "plain": 330,
+              "plain_worst": 410,
+              "skipped": 23,
+              "third": 278,
+              "unrepeated_fault": 12,
+              "worst": 385
+            }
+          },
+          "sums": {
+            "borrow": 403,
+            "fast": 229,
+            "first_loss": 46,
+            "people": 180,
+            "size": 4783
+          }
+        },
+        "dual64/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 4360,
+              "asked": 536,
+              "cases": 716,
+              "cheaper": 20,
+              "cheaper_worst": 22,
+              "later": 84,
+              "peak": 3,
+              "personal": 15,
+              "plain": 556,
+              "plain_worst": 662,
+              "skipped": 20,
+              "third": 510,
+              "unrepeated_fault": 3,
+              "worst": 639
+            },
+            "reserve": {
+              "all_cost": 4335,
+              "asked": 535,
+              "cases": 715,
+              "cheaper": 21,
+              "cheaper_worst": 22,
+              "later": 91,
+              "peak": 3,
+              "personal": 15,
+              "plain": 556,
+              "plain_worst": 662,
+              "skipped": 21,
+              "third": 510,
+              "unrepeated_fault": 17,
+              "worst": 639
+            }
+          },
+          "sums": {
+            "borrow": 516,
+            "fast": 292,
+            "first_loss": 47,
+            "people": 180,
+            "size": 4783
+          }
+        },
+        "native/all/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 5267,
+              "asked": 507,
+              "cases": 687,
+              "cheaper": 39,
+              "cheaper_worst": 39,
+              "later": 56,
+              "peak": 3,
+              "personal": 41,
+              "plain": 548,
+              "plain_worst": 651,
+              "skipped": 41,
+              "third": 456,
+              "unrepeated_fault": 5,
+              "worst": 609
+            },
+            "reserve": {
+              "all_cost": 5178,
+              "asked": 504,
+              "cases": 684,
+              "cheaper": 40,
+              "cheaper_worst": 40,
+              "later": 69,
+              "peak": 3,
+              "personal": 41,
+              "plain": 548,
+              "plain_worst": 651,
+              "skipped": 44,
+              "third": 456,
+              "unrepeated_fault": 25,
+              "worst": 606
+            }
+          },
+          "sums": {
+            "borrow": 910,
+            "fast": 642,
+            "first_loss": 42,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/all/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 9648,
+              "asked": 904,
+              "cases": 1084,
+              "cheaper": 22,
+              "cheaper_worst": 22,
+              "later": 192,
+              "peak": 3,
+              "personal": 23,
+              "plain": 926,
+              "plain_worst": 1060,
+              "skipped": 22,
+              "third": 878,
+              "unrepeated_fault": 2,
+              "worst": 1038
+            },
+            "reserve": {
+              "all_cost": 9605,
+              "asked": 902,
+              "cases": 1082,
+              "cheaper": 23,
+              "cheaper_worst": 23,
+              "later": 212,
+              "peak": 3,
+              "personal": 23,
+              "plain": 926,
+              "plain_worst": 1060,
+              "skipped": 24,
+              "third": 878,
+              "unrepeated_fault": 18,
+              "worst": 1036
+            }
+          },
+          "sums": {
+            "borrow": 928,
+            "fast": 524,
+            "first_loss": 62,
+            "people": 180,
+            "size": 10000
+          }
+        },
+        "native/unique/draw": {
+          "paid": {
+            "positive": {
+              "all_cost": 1854,
+              "asked": 319,
+              "cases": 499,
+              "cheaper": 23,
+              "cheaper_worst": 23,
+              "later": 14,
+              "peak": 3,
+              "personal": 12,
+              "plain": 344,
+              "plain_worst": 443,
+              "skipped": 25,
+              "third": 294,
+              "unrepeated_fault": 0,
+              "worst": 418
+            },
+            "reserve": {
+              "all_cost": 1840,
+              "asked": 319,
+              "cases": 499,
+              "cheaper": 23,
+              "cheaper_worst": 23,
+              "later": 15,
+              "peak": 3,
+              "personal": 12,
+              "plain": 344,
+              "plain_worst": 443,
+              "skipped": 25,
+              "third": 294,
+              "unrepeated_fault": 14,
+              "worst": 418
+            }
+          },
+          "sums": {
+            "borrow": 414,
+            "fast": 262,
+            "first_loss": 42,
+            "people": 180,
+            "size": 4783
+          }
+        },
+        "native/unique/file": {
+          "paid": {
+            "positive": {
+              "all_cost": 4809,
+              "asked": 553,
+              "cases": 733,
+              "cheaper": 17,
+              "cheaper_worst": 19,
+              "later": 77,
+              "peak": 3,
+              "personal": 17,
+              "plain": 570,
+              "plain_worst": 679,
+              "skipped": 17,
+              "third": 532,
+              "unrepeated_fault": 2,
+              "worst": 660
+            },
+            "reserve": {
+              "all_cost": 4799,
+              "asked": 553,
+              "cases": 733,
+              "cheaper": 17,
+              "cheaper_worst": 19,
+              "later": 90,
+              "peak": 3,
+              "personal": 17,
+              "plain": 570,
+              "plain_worst": 679,
+              "skipped": 17,
+              "third": 532,
+              "unrepeated_fault": 12,
+              "worst": 660
+            }
+          },
+          "sums": {
+            "borrow": 462,
+            "fast": 220,
+            "first_loss": 62,
+            "people": 180,
+            "size": 4783
+          }
+        }
+      },
+      "trace": "28d31af59ccb26a77e9249ed735b73b7d83dd2708e5dc47b4d0a8f922105abca"
+    }
+  },
+  "har": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+  "ledger": "325945506a277ae12d1672b1d7b6ae6a2cfdfa0a1a4da64311238676dc8ce806",
+  "parent": "40c590aac0308eb15c2036c9552a1a9646c4916bd9570bab102f1c0249178513",
+  "protocol": "c54244166bb880486d1a77551aff461e1910dbd414ba9ae95df743af062ecd9b",
+  "schema": "tfcd.owed-check.v1"
+}

@@ -109,6 +109,9 @@ python tools/check_capped_receipt_bound.py
 python tools/check_settlement_order_bound.py
 python tools/check_early_settlement_bound.py
 python tools/check_fast_receipt_bound.py
+python tools/check_live_context_bound.py
+python tools/check_person_match_bound.py
+python tools/check_owed_check_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py
