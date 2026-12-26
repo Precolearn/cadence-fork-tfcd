@@ -146,6 +146,10 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 早期記憶 | `bash tools/run_anchor_return.sh live/first` |
 | 跨組警報 | `bash tools/run_cohort_alarm.sh` |
 | 辨識時窗 | `bash tools/run_scope_window.sh` |
+| 分路借用 | `bash tools/run_route_balance.sh` |
+| 截短個人證據 | `bash tools/run_recent_scope.sh` |
+| 參照來源 | `bash tools/run_reference_size.sh` |
+| 實際發出試驗 | `bash tools/run_issued_history.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -298,6 +302,14 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [跨組警報](COHORT_ALARM_RESULTS.md)從 HAR 交換供給與接收組，經原生介面重跑不同人數的反轉組。
 
 [辨識時窗](SCOPE_WINDOW_RESULTS.md)重建 480 個 42 步時窗，從 HAR 和動態規劃查核兩假設的最近距離與相同回報串。
+
+[分路借用](ROUTE_BALANCE_RESULTS.md)從 HAR 重算分歧路徑與各人餘額，再以原生介面和分人前綴獨立驗算。
+
+[截短個人證據](RECENT_SCOPE_RESULTS.md)從 HAR 重建舊排列和另三批新排列，以個人前綴和核對候選、警報與餘額。
+
+[參照來源](REFERENCE_SIZE_RESULTS.md)從 HAR 重新擬合八個參照，在同一題上比較停借之前與之後。
+
+[實際發出試驗](ISSUED_HISTORY_RESULTS.md)從封存前後兩種介入重建所有行動、延遲成敗、背景更新及終點狀態。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

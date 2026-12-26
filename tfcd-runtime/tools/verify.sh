@@ -115,6 +115,10 @@ python tools/check_owed_check_bound.py
 python tools/check_anchor_return_bound.py
 python tools/check_cohort_alarm_bound.py
 python tools/check_scope_window_bound.py
+python tools/check_route_balance_bound.py
+python tools/check_recent_scope_bound.py
+python tools/check_reference_size_bound.py
+python tools/check_issued_history_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py
