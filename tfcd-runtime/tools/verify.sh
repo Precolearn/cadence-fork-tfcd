@@ -174,6 +174,7 @@ python tools/check_person_chain_bound.py
 python tools/check_paired_shift_bound.py
 python tools/check_reported_pass_bound.py
 python tools/check_core_ablation_bound.py
+python tools/check_clock_transfer_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

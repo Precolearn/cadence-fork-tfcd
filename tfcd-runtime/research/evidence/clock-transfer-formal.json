@@ -1,0 +1,52 @@
+{
+  "axioms": {
+    "TFCD.ctCharge": "propext, Quot.sound",
+    "TFCD.ctFresh": "propext, Quot.sound",
+    "TFCD.ctMature": "propext, Quot.sound",
+    "TFCD.ctMin": "propext, Quot.sound",
+    "TFCD.ctMiss": "propext, Quot.sound",
+    "TFCD.ctOld": "propext, Quot.sound",
+    "TFCD.ctPacking": "propext, Quot.sound",
+    "TFCD.ctPair": "propext, Classical.choice, Quot.sound",
+    "TFCD.ctPhase": "propext, Classical.choice, Quot.sound",
+    "TFCD.ctReaction": "propext, Classical.choice, Quot.sound",
+    "TFCD.ctReject": "propext, Quot.sound",
+    "TFCD.ctRelevant": "propext, Classical.choice, Quot.sound",
+    "TFCD.ctReplace": "propext, Quot.sound",
+    "TFCD.ctRetain": "propext, Quot.sound",
+    "TFCD.ctSeparate": "propext, Classical.choice, Quot.sound",
+    "TFCD.ctTail": "propext, Quot.sound",
+    "TFCD.ctWarm": "propext, Quot.sound",
+    "TFCD.ctWindow": "propext, Quot.sound"
+  },
+  "checked_sha256": "de18d9e8c8c1c81e94bc825d35d4d8c23aac00795ccdd2e05765d9b0a13575cc",
+  "checker": "dcd011ee5c5f927cb88f746a541e85b9bb03a18b459126986366e792595886ed",
+  "dependencies": {
+    "check_clock_transfer.py": "63393bff9ef6184ef069b9dbf1fba50f2357f763c93df08cf49ee50360efb248",
+    "clock_transfer.c": "89fced10dd268e8ade68f78021574939e1384d953d59d5deec8a3978501a6213",
+    "clock_transfer_history.py": "b805e82ce04aba48d551b901c67d19f77d8829e67ec588a8f110771a261296de",
+    "core_ablation_ceiling.py": "a7abfd616d85a3ae24cec036fe9f4a335c044fd65994f2d748fd455dcbb2fcf3",
+    "single_fault_scores.py": "5d31917e6dc0f6a852558752e0ba02e3cb9803d3ee07ee434e4d8b1ac9c28a79"
+  },
+  "exact_equalities_and_inequalities": 258,
+  "fixture": "82786acfb6c473a8249adc18c2b9f962e9600813d8a88c0fcd3876b65b07ca1e",
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "implementation": "5653bd797c8368edff1abe66238038b1fa95147c6bff3cd602c43552d9b2664c",
+  "inputs": {
+    "core-ablation-formal": "78ff1d45caa7358a1bdd82e20fa7e965e78644ff572cb0e55612e8e277a51420",
+    "dispute-delay": "a06e07895e64df51f4a9c5235d774f55d482ccbb8ddcac25f53dbb115143d0c2",
+    "single-fault": "74f45fb04158c522afea0ec58229a0a4c7cf465231141e898e2092e8b1d57a6a"
+  },
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "protocol": "a9965eddb9295b5fba9b8ae459c8494dee576cad3289c361346941d26714a699",
+  "schema": "tfcd.clock-transfer-formal.1",
+  "scope": "Arithmetic conditional on the finite search, fixture and clock. No policy, calibration or field proof.",
+  "scores": "cec62c34845528a078fdbe8788f860e5be66391df748c4b602233bf600de01d3",
+  "source_sha256": "22b6b18c409eb5c6814a3c79c3892114bb59fe5006e37de610f202d7ab09a2b4",
+  "terminal_rescues": [
+    2,
+    2,
+    2,
+    2
+  ]
+}
