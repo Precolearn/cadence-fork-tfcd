@@ -1,0 +1,98 @@
+{
+  "axioms": {
+    "TFCD.frCharge": "propext, Quot.sound",
+    "TFCD.frCoarsen": "propext, Quot.sound",
+    "TFCD.frEnd": "propext, Quot.sound",
+    "TFCD.frHalt": "propext, Quot.sound",
+    "TFCD.frLast": "propext, Quot.sound",
+    "TFCD.frMargin": "propext, Classical.choice, Quot.sound",
+    "TFCD.frOneSide": "propext, Classical.choice, Quot.sound",
+    "TFCD.frReceipt": "propext, Quot.sound",
+    "TFCD.frSingle": "propext, Quot.sound",
+    "TFCD.frSplit": "propext",
+    "TFCD.frStillUnknown": "",
+    "TFCD.frTomorrow": "propext, Quot.sound",
+    "TFCD.frTwo": "propext",
+    "TFCD.frWait": "propext, Classical.choice, Quot.sound",
+    "TFCD.frYes": "propext, Quot.sound"
+  },
+  "checked_sha256": "a9b509ae564f52f7c129f997645b160e38e9f4b5b3c7d69a7338286e5ccd3126",
+  "checker": "ee359bb44cd7adc04402214f7e0097d2536126750440f7e0e83613a5c200c7f1",
+  "exact_equalities_and_inequalities": 390,
+  "examples": 390,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "graphs": {
+    "fresh3": {
+      "edges": 1665,
+      "peak": 3,
+      "states": 422,
+      "stop": 67
+    },
+    "new3": {
+      "edges": 1392,
+      "peak": 3,
+      "states": 351,
+      "stop": 50
+    },
+    "new4": {
+      "edges": 1528,
+      "peak": 4,
+      "states": 379,
+      "stop": 86
+    },
+    "new5": {
+      "edges": 896,
+      "peak": 5,
+      "states": 240,
+      "stop": 82
+    },
+    "new7": {
+      "edges": 887,
+      "peak": 7,
+      "states": 226,
+      "stop": 105
+    },
+    "new9": {
+      "edges": 782,
+      "peak": 9,
+      "states": 197,
+      "stop": 109
+    },
+    "old3": {
+      "edges": 1058,
+      "peak": 3,
+      "states": 280,
+      "stop": 51
+    },
+    "old4": {
+      "edges": 920,
+      "peak": 4,
+      "states": 246,
+      "stop": 77
+    },
+    "old5": {
+      "edges": 721,
+      "peak": 5,
+      "states": 203,
+      "stop": 77
+    },
+    "old7": {
+      "edges": 715,
+      "peak": 7,
+      "states": 198,
+      "stop": 101
+    },
+    "old9": {
+      "edges": 722,
+      "peak": 9,
+      "states": 197,
+      "stop": 109
+    }
+  },
+  "implementation": "77ad3ce8fd12bc03c3b687cae48fb6a0ee58d1a2ef1b45450193a31fa5bc66ca",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "protocol": "33e5c00a319e0ab54129baa82b3832dd12a5c5a1ac984cf9da2db3c80236f244",
+  "schema": "tfcd.fast-receipt-formal.v1",
+  "scope": "One false early ballot, permission and cap arithmetic. State graph enumeration is in Python and not part of the Lean proof.",
+  "source_sha256": "eed73c3d9c17f2f5e2ac998e6d80365b8631d949e928d45ee995b98abdf0e329"
+}

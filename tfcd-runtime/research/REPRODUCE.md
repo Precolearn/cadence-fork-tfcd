@@ -127,6 +127,19 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 當前不輸和以後不輸 | `bash tools/run_shadow_receipt.sh` |
 | 改變範圍和退回本地 | `bash tools/run_change_scope.sh` |
 | 八步內需要幾次同時查核 | `bash tools/run_probe_timing.sh` |
+| 兩張錯票落在同一題 | `bash tools/run_ballot_budget.sh issued/first/issued.gz` |
+| 多少外部答案足以否決超標 | `bash tools/run_truth_cost.sh` |
+| 先確認改變或等到分清區域 | `bash tools/run_lagged_probe.sh` |
+| 可否及時推翻至少一人夠準 | `bash tools/run_candidate_limit.sh frozen/first` |
+| 排除查驗直接加分後的改選 | `bash tools/run_seed_receipt.sh frozen/first` |
+| 不預查時每人最多少對一題 | `bash tools/run_first_risk.sh frozen/first` |
+| 錯一張會破壞多少個人下限 | `bash tools/run_false_return.sh frozen/first` |
+| 何時非重問不可 | `bash tools/run_pivotal_return.sh frozen/first` |
+| 固定暖身與計分題能否消除差距 | `bash tools/run_matched_order.sh frozen/first` |
+| 把同一步重問壓到兩張 | `bash tools/run_capped_receipt.sh frozen/first` |
+| 早四步結算能追回幾題 | `bash tools/run_settlement_order.sh frozen/first` |
+| 還原下一步結算要查幾張 | `bash tools/run_early_settlement.sh frozen/first` |
+| 快速結算容許幾張說反 | `bash tools/run_fast_receipt.sh frozen/first` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -241,6 +254,32 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [局部失效的證據](CHANGE_SCOPE_RESULTS.md)重算配對、所有候選起點和新舊錯誤位置，另比較整體與局部回退得失。
 
 [重問時刻的下限](PROBE_TIMING_RESULTS.md)不需感測封存。檢查短例和完整排程，另測一區慢兩步或兩區都沒跟上現場的反例。
+
+[三票的錯誤上限](BALLOT_BUDGET_RESULTS.md)讀取同一次動作的 issued.gz，逐一核對三票中至多兩張翻轉的位址。
+
+[查核者的查核成本](TRUTH_COST_RESULTS.md)不需感測資料，從完整與部分回報各自重建可能的錯票數，再檢查抽樣下限。
+
+[慢兩步的查核題](LAGGED_PROBE_RESULTS.md)不需感測資料，核對同一份回報對應兩個不同情境的例子，再核對每種排法的時限。
+
+[候選誤差的承諾](CANDIDATE_LIMIT_RESULTS.md)讀取凍結的 contexts.gz 與同目錄摘要，檢查候選誤差是否還能符合承諾，以及最早能否准許借用。
+
+[只驗一次的後續收益](SEED_RECEIPT_RESULTS.md)使用同一份凍結資料，將當下直接查到的正確答案與後續免查借用分開記帳。
+
+[首次借用的代價](FIRST_RISK_RESULTS.md)使用凍結資料與 HAR。以抽樣和原檔次序分開核對首次風險、每一步差額與最差人次。
+
+[一次假成功](FALSE_RETURN_RESULTS.md)使用凍結資料與 HAR，將錯誤依次放到每個可能回報點，檢查後續改選與實得差額。
+
+[只追問關鍵回報](PIVOTAL_RETURN_RESULTS.md)使用凍結資料、HAR 和 C 編譯器。驗算無錯與單一錯報所有可到達的詢問。
+
+[同題換序](MATCHED_ORDER_RESULTS.md)使用凍結資料與 HAR，逐人對齊相同題號，另檢查刪除共用半窗後的配對。
+
+[限制追問尖峰](CAPPED_RECEIPT_RESULTS.md)使用凍結資料、HAR 和 C 編譯器。分開記預查與當步追問，逐一檢查錯票位置與尖峰。
+
+[分開選人與結算](SETTLEMENT_ORDER_RESULTS.md)使用凍結資料與 HAR，比較六種提議，各自改變結算時間和首敗後能否再借。
+
+[提早查已借題](EARLY_SETTLEMENT_RESULTS.md)使用凍結資料與 HAR。逐步比對動作，並用動態規劃驗算事後最低成本。
+
+[快速票錯一張](FAST_RECEIPT_RESULTS.md)使用凍結資料與 HAR。枚舉所有可達單錯，從相容的未到真值重算每次付費時刻與決定，另以四個等待位置檢查單步上限。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
