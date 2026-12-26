@@ -186,7 +186,7 @@ def unpack(blob):
     return data[:, :7].astype(bool), band
 
 
-def verify_trajectory(job):
+def verify_trajectory(job, classify=category):
     name, lib, model, x, frozen, raw, bad = job
     table, codes = unpack(raw)
     sent, asked, held, write, again, _, paid = table[0]
@@ -221,7 +221,7 @@ def verify_trajectory(job):
             else:
                 image = session.checkpoint()
             wire = image[64:] if image else None  # AuditSession prefixes two digests.
-            band = category(wire, name, x[j], session.next_tick - 1, actual.action, reward)
+            band = classify(wire, name, x[j], session.next_tick - 1, actual.action, reward)
             check(band == codes[0, j], "wire decision")
     machine, end = fork(frozen[0])
     prior = machine.checkpoint()

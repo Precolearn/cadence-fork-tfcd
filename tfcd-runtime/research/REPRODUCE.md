@@ -162,6 +162,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 交接順序 | `bash tools/run_cascade_order.sh` |
 | 移動反轉時刻 | `bash tools/run_shifted_delay.sh dispute/first/delayed.gz` |
 | 扣除最新刺激 | `bash tools/run_quiet_history.sh` |
+| 均衡來源 | `bash tools/run_balanced_origin.sh` |
+| 情境數與容量 | `bash tools/run_bank_count.sh` |
+| 容量與延遲 | `bash tools/run_bank_delay.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -346,6 +349,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [移動反轉時刻](SHIFTED_DELAY_RESULTS.md)需兩票分歧試驗的第一輪紀錄。按查核的聯集合併等效時刻，驗算 75,344 條非代表路徑和 400 條公開介面路徑。
 
 [扣除最新刺激](QUIET_HISTORY_RESULTS.md)以同一個觀測器讀出各組的狀態，再用無觀測器的公開介面重播 960 條延遲路徑。
+
+[均衡來源](BALANCED_ORIGIN_RESULTS.md)按人和類別控制配額，從保留列和相鄰列檢查隔離，再核對 7,056 條原生路徑。
+
+[情境數與容量](BANK_COUNT_RESULTS.md)分開驗算寬度、情境數和寫入方式，從封存狀態重算 46,080 條原生路徑。
+
+[容量與延遲](BANK_DELAY_RESULTS.md)逐一檢查 118,937 條正常與分歧路徑，從另一套原生副本另跑 960 條。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
