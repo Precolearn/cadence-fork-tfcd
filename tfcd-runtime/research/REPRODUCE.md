@@ -197,6 +197,10 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 同答票值 | `bash tools/run_vote_state.sh` |
 | 成功後的情境搜尋 | `bash tools/run_search_reward.sh` |
 | 分叉前預測 | `bash tools/run_fork_forecast.sh` |
+| 封頂補驗 | `bash tools/run_ticket_cap.sh` |
+| 預留例行查核 | `bash tools/run_reserved_rounds.sh` |
+| 查一題再換 | `bash tools/run_probe_wait.sh` |
+| 從修正學習 | `bash tools/run_learned_correction.sh "$HOME/tfcd-work/har.zip"` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -451,6 +455,14 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [成功後的情境搜尋](SEARCH_REWARD_RESULTS.md)先核對原 m7，再從三種搜尋條件各重跑八種策略。使用 `--verify` 時依序給新紀錄和警示回放目錄。
 
 [分叉前預測](FORK_FORECAST_RESULTS.md)重建 15,360 個決策點，先封存預測，再核對 76,800 條後續和五種觀察長度。使用 `--verify` 時給原始分叉目錄。
+
+[封頂補驗](TICKET_CAP_RESULTS.md)完整重跑所有切點與首次分歧。使用 `--verify` 時依序給封頂紀錄和舊版價格目錄。
+
+[預留例行查核](RESERVED_ROUNDS_RESULTS.md)重建四組前段長度與預留方式，檢查三個晚切點、兩個情境讀法。使用 `--verify` 時給原始紀錄目錄。
+
+[查一題再換](PROBE_WAIT_RESULTS.md)重建 122,880 條後續。使用 `--verify` 時依序給本次查核與分叉前預測的原始目錄。
+
+[從修正學習](LEARNED_CORRECTION_RESULTS.md)以 HAR 壓縮檔重建三批人員，封存先驗，再按四步延遲重播兩套帳和全部同狀態分叉。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
