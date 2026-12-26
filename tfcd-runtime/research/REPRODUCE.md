@@ -143,6 +143,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 學習中改選情境 | `bash tools/run_live_context.sh offsets.gz "$HOME/tfcd-work/har.zip"` |
 | 前後分人驗證 | `bash tools/run_person_match.sh live/first` |
 | 延後一筆複核 | `bash tools/run_owed_check.sh frozen/first` |
+| 早期記憶 | `bash tools/run_anchor_return.sh live/first` |
+| 跨組警報 | `bash tools/run_cohort_alarm.sh` |
+| 辨識時窗 | `bash tools/run_scope_window.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -289,6 +292,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [前後分人驗證](PERSON_MATCH_RESULTS.md)使用前項產生的 `first`，內含 `live.gz` 和 `live.json`。分人查核 33 種前半指派與後半借用，另查全段事後挑選的差距。
 
 [延後一筆複核](OWED_CHECK_RESULTS.md)使用凍結資料與 HAR。逐一翻轉可達付費位置，另從單查時刻表重排每筆款項、比對問題和所有停點的累計張數。
+
+[早期記憶](ANCHOR_RETURN_RESULTS.md)使用原生情境輸出及 HAR，另以累計和及前綴極值檢查警報與實際採用。
+
+[跨組警報](COHORT_ALARM_RESULTS.md)從 HAR 交換供給與接收組，經原生介面重跑不同人數的反轉組。
+
+[辨識時窗](SCOPE_WINDOW_RESULTS.md)重建 480 個 42 步時窗，從 HAR 和動態規劃查核兩假設的最近距離與相同回報串。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

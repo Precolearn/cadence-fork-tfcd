@@ -112,6 +112,9 @@ python tools/check_fast_receipt_bound.py
 python tools/check_live_context_bound.py
 python tools/check_person_match_bound.py
 python tools/check_owed_check_bound.py
+python tools/check_anchor_return_bound.py
+python tools/check_cohort_alarm_bound.py
+python tools/check_scope_window_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

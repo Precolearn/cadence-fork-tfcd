@@ -1,0 +1,6758 @@
+{
+  "cells": {
+    "check1/fixed": {
+      "alarms": {
+        "hot/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 608,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10396,
+          "outside": 0,
+          "raw": 10396,
+          "wrong": 0
+        },
+        "hot/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 608,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10396,
+          "outside": 0,
+          "raw": 10396,
+          "wrong": 0
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 112,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 2004,
+          "outside": 0,
+          "raw": 2004,
+          "wrong": 0
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 112,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 2004,
+          "outside": 0,
+          "raw": 2004,
+          "wrong": 0
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 609,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10423,
+          "outside": 0,
+          "raw": 10423,
+          "wrong": 0
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 609,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10423,
+          "outside": 0,
+          "raw": 10423,
+          "wrong": 0
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 602,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10298,
+          "outside": 0,
+          "raw": 10298,
+          "wrong": 0
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 602,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10298,
+          "outside": 0,
+          "raw": 10298,
+          "wrong": 0
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 358,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6189,
+          "outside": 0,
+          "raw": 6189,
+          "wrong": 0
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 358,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6189,
+          "outside": 0,
+          "raw": 6189,
+          "wrong": 0
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "ignore": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "reference": {
+            "down": 182,
+            "loss": 316,
+            "net": 342,
+            "wins": 658
+          },
+          "reset": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "retire": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "ignore": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "reference": {
+            "down": 182,
+            "loss": 316,
+            "net": 342,
+            "wins": 658
+          },
+          "reset": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "retire": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "ignore": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "reference": {
+            "down": 182,
+            "loss": 316,
+            "net": 342,
+            "wins": 658
+          },
+          "reset": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "retire": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "ignore": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "reference": {
+            "down": 182,
+            "loss": 316,
+            "net": 342,
+            "wins": 658
+          },
+          "reset": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "retire": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "ignore": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "reference": {
+            "down": 176,
+            "loss": 280,
+            "net": 423,
+            "wins": 703
+          },
+          "reset": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "retire": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "ignore": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "reference": {
+            "down": 176,
+            "loss": 280,
+            "net": 423,
+            "wins": 703
+          },
+          "reset": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "retire": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "ignore": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "reference": {
+            "down": 176,
+            "loss": 280,
+            "net": 423,
+            "wins": 703
+          },
+          "reset": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          },
+          "retire": {
+            "down": 101,
+            "loss": 292,
+            "net": 273,
+            "wins": 565
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "ignore": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "reference": {
+            "down": 176,
+            "loss": 280,
+            "net": 423,
+            "wins": 703
+          },
+          "reset": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          },
+          "retire": {
+            "down": 178,
+            "loss": 362,
+            "net": 131,
+            "wins": 493
+          }
+        }
+      },
+      "home": 10298,
+      "knn": 10534,
+      "rows": [
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          26,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          27,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          28,
+          [],
+          0
+        ],
+        [
+          1,
+          28,
+          [],
+          0
+        ]
+      ],
+      "trace": "9cb5ab968aa0d053faa3c9db556474726c01e1ccfb2b0a7f73d6097d64fce449"
+    },
+    "check1/reversing": {
+      "alarms": {
+        "hot/14": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 608,
+          "exact": 20,
+          "extra": 0,
+          "longest": 37,
+          "on_time": 80,
+          "oriented": 9318,
+          "outside": 0,
+          "raw": 6604,
+          "wrong": 1606
+        },
+        "hot/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 608,
+          "exact": 20,
+          "extra": 0,
+          "longest": 27,
+          "on_time": 80,
+          "oriented": 9798,
+          "outside": 0,
+          "raw": 6604,
+          "wrong": 914
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 112,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5796,
+          "outside": 0,
+          "raw": 5796,
+          "wrong": 5600
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 112,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5796,
+          "outside": 0,
+          "raw": 5796,
+          "wrong": 5600
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 609,
+          "exact": 20,
+          "extra": 0,
+          "longest": 34,
+          "on_time": 80,
+          "oriented": 9337,
+          "outside": 0,
+          "raw": 6565,
+          "wrong": 1546
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 609,
+          "exact": 20,
+          "extra": 0,
+          "longest": 24,
+          "on_time": 80,
+          "oriented": 9817,
+          "outside": 0,
+          "raw": 6565,
+          "wrong": 862
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 2,
+          "calibration": 602,
+          "exact": 0,
+          "extra": 1,
+          "longest": 20,
+          "miss": 79,
+          "on_time": 1,
+          "oriented": 9594,
+          "outside": 0,
+          "raw": 9608,
+          "wrong": 5584
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 74,
+          "calibration": 602,
+          "exact": 0,
+          "extra": 37,
+          "longest": 34,
+          "miss": 43,
+          "on_time": 37,
+          "oriented": 9364,
+          "outside": 0,
+          "raw": 9608,
+          "wrong": 5352
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 358,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6211,
+          "outside": 0,
+          "raw": 6211,
+          "wrong": 5600
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 358,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6211,
+          "outside": 0,
+          "raw": 6211,
+          "wrong": 5600
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 119,
+            "loss": 210,
+            "net": 130,
+            "wins": 340
+          },
+          "ignore": {
+            "down": 180,
+            "loss": 402,
+            "net": 160,
+            "wins": 562
+          },
+          "reference": {
+            "down": 303,
+            "loss": 552,
+            "net": -18,
+            "wins": 534
+          },
+          "reset": {
+            "down": 134,
+            "loss": 241,
+            "net": 108,
+            "wins": 349
+          },
+          "retire": {
+            "down": 36,
+            "loss": 48,
+            "net": 49,
+            "wins": 97
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 198,
+            "loss": 310,
+            "net": -119,
+            "wins": 191
+          },
+          "ignore": {
+            "down": 295,
+            "loss": 503,
+            "net": -236,
+            "wins": 267
+          },
+          "reference": {
+            "down": 303,
+            "loss": 552,
+            "net": -18,
+            "wins": 534
+          },
+          "reset": {
+            "down": 227,
+            "loss": 369,
+            "net": -132,
+            "wins": 237
+          },
+          "retire": {
+            "down": 84,
+            "loss": 111,
+            "net": -18,
+            "wins": 93
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 128,
+            "loss": 216,
+            "net": 119,
+            "wins": 335
+          },
+          "ignore": {
+            "down": 180,
+            "loss": 402,
+            "net": 160,
+            "wins": 562
+          },
+          "reference": {
+            "down": 208,
+            "loss": 443,
+            "net": 335,
+            "wins": 778
+          },
+          "reset": {
+            "down": 147,
+            "loss": 248,
+            "net": 88,
+            "wins": 336
+          },
+          "retire": {
+            "down": 29,
+            "loss": 37,
+            "net": 45,
+            "wins": 82
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 206,
+            "loss": 318,
+            "net": -125,
+            "wins": 193
+          },
+          "ignore": {
+            "down": 295,
+            "loss": 503,
+            "net": -236,
+            "wins": 267
+          },
+          "reference": {
+            "down": 208,
+            "loss": 443,
+            "net": 335,
+            "wins": 778
+          },
+          "reset": {
+            "down": 241,
+            "loss": 384,
+            "net": -153,
+            "wins": 231
+          },
+          "retire": {
+            "down": 74,
+            "loss": 94,
+            "net": -10,
+            "wins": 84
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 120,
+            "loss": 208,
+            "net": 134,
+            "wins": 342
+          },
+          "ignore": {
+            "down": 180,
+            "loss": 402,
+            "net": 160,
+            "wins": 562
+          },
+          "reference": {
+            "down": 290,
+            "loss": 506,
+            "net": 50,
+            "wins": 556
+          },
+          "reset": {
+            "down": 129,
+            "loss": 235,
+            "net": 110,
+            "wins": 345
+          },
+          "retire": {
+            "down": 34,
+            "loss": 45,
+            "net": 52,
+            "wins": 97
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 200,
+            "loss": 314,
+            "net": -122,
+            "wins": 192
+          },
+          "ignore": {
+            "down": 295,
+            "loss": 503,
+            "net": -236,
+            "wins": 267
+          },
+          "reference": {
+            "down": 290,
+            "loss": 506,
+            "net": 50,
+            "wins": 556
+          },
+          "reset": {
+            "down": 223,
+            "loss": 360,
+            "net": -125,
+            "wins": 235
+          },
+          "retire": {
+            "down": 84,
+            "loss": 108,
+            "net": -14,
+            "wins": 94
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 132,
+            "loss": 213,
+            "net": 119,
+            "wins": 332
+          },
+          "ignore": {
+            "down": 180,
+            "loss": 402,
+            "net": 160,
+            "wins": 562
+          },
+          "reference": {
+            "down": 208,
+            "loss": 388,
+            "net": 387,
+            "wins": 775
+          },
+          "reset": {
+            "down": 142,
+            "loss": 253,
+            "net": 96,
+            "wins": 349
+          },
+          "retire": {
+            "down": 28,
+            "loss": 36,
+            "net": 43,
+            "wins": 79
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 204,
+            "loss": 317,
+            "net": -120,
+            "wins": 197
+          },
+          "ignore": {
+            "down": 295,
+            "loss": 503,
+            "net": -236,
+            "wins": 267
+          },
+          "reference": {
+            "down": 208,
+            "loss": 388,
+            "net": 387,
+            "wins": 775
+          },
+          "reset": {
+            "down": 239,
+            "loss": 377,
+            "net": -142,
+            "wins": 235
+          },
+          "retire": {
+            "down": 73,
+            "loss": 92,
+            "net": -7,
+            "wins": 85
+          }
+        }
+      },
+      "home": 9608,
+      "knn": 9087,
+      "rows": [
+        [
+          1,
+          30,
+          [
+            182,
+            322,
+            433,
+            574
+          ],
+          71
+        ],
+        [
+          1,
+          33,
+          [
+            180,
+            320,
+            442,
+            580
+          ],
+          82
+        ],
+        [
+          1,
+          32,
+          [
+            180,
+            320,
+            438,
+            577
+          ],
+          75
+        ],
+        [
+          1,
+          30,
+          [
+            180,
+            323,
+            452,
+            585
+          ],
+          100
+        ],
+        [
+          1,
+          33,
+          [
+            180,
+            316,
+            435,
+            572
+          ],
+          63
+        ],
+        [
+          1,
+          29,
+          [
+            197,
+            318,
+            445,
+            581
+          ],
+          101
+        ],
+        [
+          1,
+          26,
+          [
+            179,
+            333,
+            446,
+            577
+          ],
+          95
+        ],
+        [
+          1,
+          33,
+          [
+            187,
+            323,
+            442,
+            596
+          ],
+          108
+        ],
+        [
+          1,
+          31,
+          [
+            178,
+            314,
+            444,
+            580
+          ],
+          76
+        ],
+        [
+          1,
+          32,
+          [
+            178,
+            317,
+            436,
+            578
+          ],
+          69
+        ],
+        [
+          1,
+          32,
+          [
+            176,
+            320,
+            438,
+            578
+          ],
+          72
+        ],
+        [
+          1,
+          30,
+          [
+            180,
+            320,
+            434,
+            574
+          ],
+          68
+        ],
+        [
+          1,
+          32,
+          [
+            174,
+            314,
+            439,
+            580
+          ],
+          67
+        ],
+        [
+          1,
+          30,
+          [
+            176,
+            317,
+            439,
+            582
+          ],
+          74
+        ],
+        [
+          1,
+          31,
+          [
+            182,
+            322,
+            434,
+            576
+          ],
+          74
+        ],
+        [
+          1,
+          27,
+          [
+            184,
+            320,
+            438,
+            577
+          ],
+          79
+        ],
+        [
+          1,
+          31,
+          [
+            184,
+            318,
+            441,
+            583
+          ],
+          86
+        ],
+        [
+          1,
+          30,
+          [
+            176,
+            324,
+            440,
+            578
+          ],
+          78
+        ],
+        [
+          1,
+          28,
+          [
+            180,
+            323,
+            450,
+            590
+          ],
+          103
+        ],
+        [
+          1,
+          28,
+          [
+            182,
+            315,
+            433,
+            575
+          ],
+          65
+        ]
+      ],
+      "trace": "ad6830113605ef01440cc2caa60e49e2d5f2b055c90b8e10f8743370fbdd887d"
+    },
+    "check2/fixed": {
+      "alarms": {
+        "hot/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 608,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10411,
+          "outside": 0,
+          "raw": 10411,
+          "wrong": 0
+        },
+        "hot/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 608,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10411,
+          "outside": 0,
+          "raw": 10411,
+          "wrong": 0
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 112,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 1989,
+          "outside": 0,
+          "raw": 1989,
+          "wrong": 0
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 112,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 1989,
+          "outside": 0,
+          "raw": 1989,
+          "wrong": 0
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 609,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10441,
+          "outside": 0,
+          "raw": 10441,
+          "wrong": 0
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 609,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10441,
+          "outside": 0,
+          "raw": 10441,
+          "wrong": 0
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 602,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10295,
+          "outside": 0,
+          "raw": 10295,
+          "wrong": 0
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 602,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10295,
+          "outside": 0,
+          "raw": 10295,
+          "wrong": 0
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 360,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6186,
+          "outside": 0,
+          "raw": 6186,
+          "wrong": 0
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 360,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6186,
+          "outside": 0,
+          "raw": 6186,
+          "wrong": 0
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "ignore": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "reference": {
+            "down": 182,
+            "loss": 314,
+            "net": 358,
+            "wins": 672
+          },
+          "reset": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "retire": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "ignore": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "reference": {
+            "down": 182,
+            "loss": 314,
+            "net": 358,
+            "wins": 672
+          },
+          "reset": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "retire": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "ignore": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "reference": {
+            "down": 182,
+            "loss": 314,
+            "net": 358,
+            "wins": 672
+          },
+          "reset": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "retire": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "ignore": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "reference": {
+            "down": 182,
+            "loss": 314,
+            "net": 358,
+            "wins": 672
+          },
+          "reset": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "retire": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "ignore": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "reference": {
+            "down": 175,
+            "loss": 277,
+            "net": 436,
+            "wins": 713
+          },
+          "reset": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "retire": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "ignore": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "reference": {
+            "down": 175,
+            "loss": 277,
+            "net": 436,
+            "wins": 713
+          },
+          "reset": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "retire": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "ignore": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "reference": {
+            "down": 175,
+            "loss": 277,
+            "net": 436,
+            "wins": 713
+          },
+          "reset": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          },
+          "retire": {
+            "down": 118,
+            "loss": 291,
+            "net": 179,
+            "wins": 470
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "ignore": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "reference": {
+            "down": 175,
+            "loss": 277,
+            "net": 436,
+            "wins": 713
+          },
+          "reset": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          },
+          "retire": {
+            "down": 192,
+            "loss": 363,
+            "net": 51,
+            "wins": 414
+          }
+        }
+      },
+      "home": 10295,
+      "knn": 10535,
+      "rows": [
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          26,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          27,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          28,
+          [],
+          0
+        ],
+        [
+          1,
+          28,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ]
+      ],
+      "trace": "fe83733dd18dd0c8e71258464518e882e836cb48353a472661b66de467643cb6"
+    },
+    "check2/reversing": {
+      "alarms": {
+        "hot/14": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 608,
+          "exact": 20,
+          "extra": 0,
+          "longest": 37,
+          "on_time": 80,
+          "oriented": 9333,
+          "outside": 0,
+          "raw": 6607,
+          "wrong": 1608
+        },
+        "hot/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 608,
+          "exact": 20,
+          "extra": 0,
+          "longest": 27,
+          "on_time": 80,
+          "oriented": 9813,
+          "outside": 0,
+          "raw": 6607,
+          "wrong": 914
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 112,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5793,
+          "outside": 0,
+          "raw": 5793,
+          "wrong": 5600
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 112,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5793,
+          "outside": 0,
+          "raw": 5793,
+          "wrong": 5600
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 609,
+          "exact": 20,
+          "extra": 0,
+          "longest": 34,
+          "on_time": 80,
+          "oriented": 9357,
+          "outside": 0,
+          "raw": 6565,
+          "wrong": 1550
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 609,
+          "exact": 20,
+          "extra": 0,
+          "longest": 24,
+          "on_time": 80,
+          "oriented": 9837,
+          "outside": 0,
+          "raw": 6565,
+          "wrong": 858
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 2,
+          "calibration": 602,
+          "exact": 0,
+          "extra": 1,
+          "longest": 20,
+          "miss": 79,
+          "on_time": 1,
+          "oriented": 9585,
+          "outside": 0,
+          "raw": 9599,
+          "wrong": 5584
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 602,
+          "exact": 0,
+          "extra": 40,
+          "longest": 34,
+          "miss": 40,
+          "on_time": 40,
+          "oriented": 9336,
+          "outside": 0,
+          "raw": 9599,
+          "wrong": 5367
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 360,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6242,
+          "outside": 0,
+          "raw": 6242,
+          "wrong": 5600
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 360,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6242,
+          "outside": 0,
+          "raw": 6242,
+          "wrong": 5600
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 131,
+            "loss": 238,
+            "net": 88,
+            "wins": 326
+          },
+          "ignore": {
+            "down": 195,
+            "loss": 415,
+            "net": 126,
+            "wins": 541
+          },
+          "reference": {
+            "down": 302,
+            "loss": 551,
+            "net": 0,
+            "wins": 551
+          },
+          "reset": {
+            "down": 141,
+            "loss": 246,
+            "net": 86,
+            "wins": 332
+          },
+          "retire": {
+            "down": 37,
+            "loss": 43,
+            "net": 40,
+            "wins": 83
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 183,
+            "loss": 283,
+            "net": -105,
+            "wins": 178
+          },
+          "ignore": {
+            "down": 300,
+            "loss": 484,
+            "net": -256,
+            "wins": 228
+          },
+          "reference": {
+            "down": 302,
+            "loss": 551,
+            "net": 0,
+            "wins": 551
+          },
+          "reset": {
+            "down": 226,
+            "loss": 356,
+            "net": -118,
+            "wins": 238
+          },
+          "retire": {
+            "down": 86,
+            "loss": 107,
+            "net": -24,
+            "wins": 83
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 143,
+            "loss": 248,
+            "net": 69,
+            "wins": 317
+          },
+          "ignore": {
+            "down": 195,
+            "loss": 415,
+            "net": 126,
+            "wins": 541
+          },
+          "reference": {
+            "down": 207,
+            "loss": 436,
+            "net": 358,
+            "wins": 794
+          },
+          "reset": {
+            "down": 154,
+            "loss": 264,
+            "net": 69,
+            "wins": 333
+          },
+          "retire": {
+            "down": 30,
+            "loss": 35,
+            "net": 31,
+            "wins": 66
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 194,
+            "loss": 291,
+            "net": -112,
+            "wins": 179
+          },
+          "ignore": {
+            "down": 300,
+            "loss": 484,
+            "net": -256,
+            "wins": 228
+          },
+          "reference": {
+            "down": 207,
+            "loss": 436,
+            "net": 358,
+            "wins": 794
+          },
+          "reset": {
+            "down": 242,
+            "loss": 382,
+            "net": -145,
+            "wins": 237
+          },
+          "retire": {
+            "down": 75,
+            "loss": 92,
+            "net": -15,
+            "wins": 77
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 132,
+            "loss": 237,
+            "net": 88,
+            "wins": 325
+          },
+          "ignore": {
+            "down": 195,
+            "loss": 415,
+            "net": 126,
+            "wins": 541
+          },
+          "reference": {
+            "down": 288,
+            "loss": 507,
+            "net": 69,
+            "wins": 576
+          },
+          "reset": {
+            "down": 142,
+            "loss": 245,
+            "net": 83,
+            "wins": 328
+          },
+          "retire": {
+            "down": 35,
+            "loss": 41,
+            "net": 40,
+            "wins": 81
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 186,
+            "loss": 285,
+            "net": -107,
+            "wins": 178
+          },
+          "ignore": {
+            "down": 300,
+            "loss": 484,
+            "net": -256,
+            "wins": 228
+          },
+          "reference": {
+            "down": 288,
+            "loss": 507,
+            "net": 69,
+            "wins": 576
+          },
+          "reset": {
+            "down": 228,
+            "loss": 356,
+            "net": -130,
+            "wins": 226
+          },
+          "retire": {
+            "down": 87,
+            "loss": 106,
+            "net": -23,
+            "wins": 83
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 140,
+            "loss": 239,
+            "net": 77,
+            "wins": 316
+          },
+          "ignore": {
+            "down": 195,
+            "loss": 415,
+            "net": 126,
+            "wins": 541
+          },
+          "reference": {
+            "down": 205,
+            "loss": 381,
+            "net": 411,
+            "wins": 792
+          },
+          "reset": {
+            "down": 147,
+            "loss": 264,
+            "net": 83,
+            "wins": 347
+          },
+          "retire": {
+            "down": 28,
+            "loss": 33,
+            "net": 32,
+            "wins": 65
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 195,
+            "loss": 285,
+            "net": -113,
+            "wins": 172
+          },
+          "ignore": {
+            "down": 300,
+            "loss": 484,
+            "net": -256,
+            "wins": 228
+          },
+          "reference": {
+            "down": 205,
+            "loss": 381,
+            "net": 411,
+            "wins": 792
+          },
+          "reset": {
+            "down": 238,
+            "loss": 375,
+            "net": -138,
+            "wins": 237
+          },
+          "retire": {
+            "down": 75,
+            "loss": 91,
+            "net": -14,
+            "wins": 77
+          }
+        }
+      },
+      "home": 9599,
+      "knn": 9085,
+      "rows": [
+        [
+          1,
+          33,
+          [
+            180,
+            320,
+            442,
+            580
+          ],
+          82
+        ],
+        [
+          1,
+          32,
+          [
+            180,
+            320,
+            438,
+            577
+          ],
+          75
+        ],
+        [
+          1,
+          30,
+          [
+            180,
+            323,
+            452,
+            585
+          ],
+          100
+        ],
+        [
+          1,
+          33,
+          [
+            180,
+            316,
+            435,
+            572
+          ],
+          63
+        ],
+        [
+          1,
+          29,
+          [
+            197,
+            318,
+            445,
+            581
+          ],
+          101
+        ],
+        [
+          1,
+          26,
+          [
+            179,
+            333,
+            446,
+            577
+          ],
+          95
+        ],
+        [
+          1,
+          33,
+          [
+            187,
+            323,
+            442,
+            596
+          ],
+          108
+        ],
+        [
+          1,
+          31,
+          [
+            178,
+            314,
+            444,
+            580
+          ],
+          76
+        ],
+        [
+          1,
+          32,
+          [
+            178,
+            317,
+            436,
+            578
+          ],
+          69
+        ],
+        [
+          1,
+          32,
+          [
+            176,
+            320,
+            438,
+            578
+          ],
+          72
+        ],
+        [
+          1,
+          30,
+          [
+            180,
+            320,
+            434,
+            574
+          ],
+          68
+        ],
+        [
+          1,
+          32,
+          [
+            174,
+            314,
+            439,
+            580
+          ],
+          67
+        ],
+        [
+          1,
+          30,
+          [
+            176,
+            317,
+            439,
+            582
+          ],
+          74
+        ],
+        [
+          1,
+          31,
+          [
+            182,
+            322,
+            434,
+            576
+          ],
+          74
+        ],
+        [
+          1,
+          27,
+          [
+            184,
+            320,
+            438,
+            577
+          ],
+          79
+        ],
+        [
+          1,
+          31,
+          [
+            184,
+            318,
+            441,
+            583
+          ],
+          86
+        ],
+        [
+          1,
+          30,
+          [
+            176,
+            324,
+            440,
+            578
+          ],
+          78
+        ],
+        [
+          1,
+          28,
+          [
+            180,
+            323,
+            450,
+            590
+          ],
+          103
+        ],
+        [
+          1,
+          28,
+          [
+            182,
+            315,
+            433,
+            575
+          ],
+          65
+        ],
+        [
+          1,
+          30,
+          [
+            175,
+            322,
+            436,
+            580
+          ],
+          73
+        ]
+      ],
+      "trace": "088b33874d5ad5f2003170f3fb253301ae0d4e6a66ad8bb027bb041141bd0f67"
+    },
+    "fresh1/fixed": {
+      "alarms": {
+        "hot/14": {
+          "armed": 19,
+          "bells": 0,
+          "calibration": 591,
+          "exact": 19,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10293,
+          "outside": 0,
+          "raw": 10293,
+          "wrong": 0
+        },
+        "hot/8": {
+          "armed": 19,
+          "bells": 0,
+          "calibration": 591,
+          "exact": 19,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10293,
+          "outside": 0,
+          "raw": 10293,
+          "wrong": 0
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 129,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 2107,
+          "outside": 0,
+          "raw": 2107,
+          "wrong": 0
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 129,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 2107,
+          "outside": 0,
+          "raw": 2107,
+          "wrong": 0
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 614,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10338,
+          "outside": 0,
+          "raw": 10338,
+          "wrong": 0
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 614,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10338,
+          "outside": 0,
+          "raw": 10338,
+          "wrong": 0
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 588,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10244,
+          "outside": 0,
+          "raw": 10244,
+          "wrong": 0
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 588,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10244,
+          "outside": 0,
+          "raw": 10244,
+          "wrong": 0
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 368,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6194,
+          "outside": 0,
+          "raw": 6194,
+          "wrong": 0
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 368,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6194,
+          "outside": 0,
+          "raw": 6194,
+          "wrong": 0
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 103,
+            "loss": 257,
+            "net": 243,
+            "wins": 500
+          },
+          "ignore": {
+            "down": 108,
+            "loss": 270,
+            "net": 270,
+            "wins": 540
+          },
+          "reference": {
+            "down": 171,
+            "loss": 311,
+            "net": 345,
+            "wins": 656
+          },
+          "reset": {
+            "down": 103,
+            "loss": 257,
+            "net": 243,
+            "wins": 500
+          },
+          "retire": {
+            "down": 103,
+            "loss": 257,
+            "net": 243,
+            "wins": 500
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 175,
+            "loss": 355,
+            "net": 137,
+            "wins": 492
+          },
+          "ignore": {
+            "down": 185,
+            "loss": 375,
+            "net": 139,
+            "wins": 514
+          },
+          "reference": {
+            "down": 171,
+            "loss": 311,
+            "net": 345,
+            "wins": 656
+          },
+          "reset": {
+            "down": 175,
+            "loss": 355,
+            "net": 137,
+            "wins": 492
+          },
+          "retire": {
+            "down": 175,
+            "loss": 355,
+            "net": 137,
+            "wins": 492
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 103,
+            "loss": 257,
+            "net": 243,
+            "wins": 500
+          },
+          "ignore": {
+            "down": 108,
+            "loss": 270,
+            "net": 270,
+            "wins": 540
+          },
+          "reference": {
+            "down": 171,
+            "loss": 311,
+            "net": 345,
+            "wins": 656
+          },
+          "reset": {
+            "down": 103,
+            "loss": 257,
+            "net": 243,
+            "wins": 500
+          },
+          "retire": {
+            "down": 103,
+            "loss": 257,
+            "net": 243,
+            "wins": 500
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 175,
+            "loss": 355,
+            "net": 137,
+            "wins": 492
+          },
+          "ignore": {
+            "down": 185,
+            "loss": 375,
+            "net": 139,
+            "wins": 514
+          },
+          "reference": {
+            "down": 171,
+            "loss": 311,
+            "net": 345,
+            "wins": 656
+          },
+          "reset": {
+            "down": 175,
+            "loss": 355,
+            "net": 137,
+            "wins": 492
+          },
+          "retire": {
+            "down": 175,
+            "loss": 355,
+            "net": 137,
+            "wins": 492
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 108,
+            "loss": 270,
+            "net": 270,
+            "wins": 540
+          },
+          "ignore": {
+            "down": 108,
+            "loss": 270,
+            "net": 270,
+            "wins": 540
+          },
+          "reference": {
+            "down": 170,
+            "loss": 309,
+            "net": 367,
+            "wins": 676
+          },
+          "reset": {
+            "down": 108,
+            "loss": 270,
+            "net": 270,
+            "wins": 540
+          },
+          "retire": {
+            "down": 108,
+            "loss": 270,
+            "net": 270,
+            "wins": 540
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 185,
+            "loss": 375,
+            "net": 139,
+            "wins": 514
+          },
+          "ignore": {
+            "down": 185,
+            "loss": 375,
+            "net": 139,
+            "wins": 514
+          },
+          "reference": {
+            "down": 170,
+            "loss": 309,
+            "net": 367,
+            "wins": 676
+          },
+          "reset": {
+            "down": 185,
+            "loss": 375,
+            "net": 139,
+            "wins": 514
+          },
+          "retire": {
+            "down": 185,
+            "loss": 375,
+            "net": 139,
+            "wins": 514
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 108,
+            "loss": 270,
+            "net": 270,
+            "wins": 540
+          },
+          "ignore": {
+            "down": 108,
+            "loss": 270,
+            "net": 270,
+            "wins": 540
+          },
+          "reference": {
+            "down": 170,
+            "loss": 309,
+            "net": 367,
+            "wins": 676
+          },
+          "reset": {
+            "down": 108,
+            "loss": 270,
+            "net": 270,
+            "wins": 540
+          },
+          "retire": {
+            "down": 108,
+            "loss": 270,
+            "net": 270,
+            "wins": 540
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 185,
+            "loss": 375,
+            "net": 139,
+            "wins": 514
+          },
+          "ignore": {
+            "down": 185,
+            "loss": 375,
+            "net": 139,
+            "wins": 514
+          },
+          "reference": {
+            "down": 170,
+            "loss": 309,
+            "net": 367,
+            "wins": 676
+          },
+          "reset": {
+            "down": 185,
+            "loss": 375,
+            "net": 139,
+            "wins": 514
+          },
+          "retire": {
+            "down": 185,
+            "loss": 375,
+            "net": 139,
+            "wins": 514
+          }
+        }
+      },
+      "home": 10244,
+      "knn": 10546,
+      "rows": [
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          27,
+          [],
+          0
+        ],
+        [
+          0,
+          22,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          27,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          26,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          27,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ]
+      ],
+      "trace": "4c2d0768223390b8955867069eaad433248bb2431fe76bb5c3eaeecefd530aeb"
+    },
+    "fresh1/reversing": {
+      "alarms": {
+        "hot/14": {
+          "armed": 19,
+          "bells": 76,
+          "calibration": 591,
+          "exact": 19,
+          "extra": 0,
+          "longest": 36,
+          "miss": 4,
+          "on_time": 76,
+          "oriented": 9102,
+          "outside": 0,
+          "raw": 6567,
+          "wrong": 1805
+        },
+        "hot/8": {
+          "armed": 19,
+          "bells": 76,
+          "calibration": 591,
+          "exact": 19,
+          "extra": 0,
+          "longest": 23,
+          "miss": 4,
+          "on_time": 76,
+          "oriented": 9558,
+          "outside": 0,
+          "raw": 6567,
+          "wrong": 1119
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 129,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5833,
+          "outside": 0,
+          "raw": 5833,
+          "wrong": 5600
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 129,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5833,
+          "outside": 0,
+          "raw": 5833,
+          "wrong": 5600
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 614,
+          "exact": 20,
+          "extra": 0,
+          "longest": 31,
+          "on_time": 80,
+          "oriented": 9263,
+          "outside": 0,
+          "raw": 6594,
+          "wrong": 1549
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 614,
+          "exact": 20,
+          "extra": 0,
+          "longest": 21,
+          "on_time": 80,
+          "oriented": 9743,
+          "outside": 0,
+          "raw": 6594,
+          "wrong": 855
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 2,
+          "calibration": 588,
+          "exact": 0,
+          "extra": 1,
+          "longest": 19,
+          "miss": 79,
+          "on_time": 1,
+          "oriented": 9600,
+          "outside": 0,
+          "raw": 9614,
+          "wrong": 5582
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 74,
+          "calibration": 588,
+          "exact": 0,
+          "extra": 37,
+          "longest": 39,
+          "miss": 43,
+          "on_time": 37,
+          "oriented": 9374,
+          "outside": 0,
+          "raw": 9614,
+          "wrong": 5624
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 368,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6216,
+          "outside": 0,
+          "raw": 6216,
+          "wrong": 5600
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 368,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6216,
+          "outside": 0,
+          "raw": 6216,
+          "wrong": 5600
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 110,
+            "loss": 183,
+            "net": 99,
+            "wins": 282
+          },
+          "ignore": {
+            "down": 164,
+            "loss": 374,
+            "net": 192,
+            "wins": 566
+          },
+          "reference": {
+            "down": 279,
+            "loss": 470,
+            "net": -4,
+            "wins": 466
+          },
+          "reset": {
+            "down": 122,
+            "loss": 216,
+            "net": 103,
+            "wins": 319
+          },
+          "retire": {
+            "down": 28,
+            "loss": 35,
+            "net": 35,
+            "wins": 70
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 190,
+            "loss": 296,
+            "net": -110,
+            "wins": 186
+          },
+          "ignore": {
+            "down": 307,
+            "loss": 527,
+            "net": -269,
+            "wins": 258
+          },
+          "reference": {
+            "down": 279,
+            "loss": 470,
+            "net": -4,
+            "wins": 466
+          },
+          "reset": {
+            "down": 204,
+            "loss": 322,
+            "net": -73,
+            "wins": 249
+          },
+          "retire": {
+            "down": 80,
+            "loss": 101,
+            "net": -4,
+            "wins": 97
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 112,
+            "loss": 185,
+            "net": 108,
+            "wins": 293
+          },
+          "ignore": {
+            "down": 164,
+            "loss": 374,
+            "net": 192,
+            "wins": 566
+          },
+          "reference": {
+            "down": 213,
+            "loss": 383,
+            "net": 269,
+            "wins": 652
+          },
+          "reset": {
+            "down": 129,
+            "loss": 227,
+            "net": 71,
+            "wins": 298
+          },
+          "retire": {
+            "down": 22,
+            "loss": 28,
+            "net": 29,
+            "wins": 57
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 190,
+            "loss": 302,
+            "net": -120,
+            "wins": 182
+          },
+          "ignore": {
+            "down": 307,
+            "loss": 527,
+            "net": -269,
+            "wins": 258
+          },
+          "reference": {
+            "down": 213,
+            "loss": 383,
+            "net": 269,
+            "wins": 652
+          },
+          "reset": {
+            "down": 235,
+            "loss": 359,
+            "net": -117,
+            "wins": 242
+          },
+          "retire": {
+            "down": 63,
+            "loss": 80,
+            "net": 6,
+            "wins": 86
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 121,
+            "loss": 194,
+            "net": 102,
+            "wins": 296
+          },
+          "ignore": {
+            "down": 164,
+            "loss": 374,
+            "net": 192,
+            "wins": 566
+          },
+          "reference": {
+            "down": 292,
+            "loss": 497,
+            "net": -19,
+            "wins": 478
+          },
+          "reset": {
+            "down": 124,
+            "loss": 225,
+            "net": 129,
+            "wins": 354
+          },
+          "retire": {
+            "down": 30,
+            "loss": 37,
+            "net": 35,
+            "wins": 72
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 206,
+            "loss": 319,
+            "net": -129,
+            "wins": 190
+          },
+          "ignore": {
+            "down": 307,
+            "loss": 527,
+            "net": -269,
+            "wins": 258
+          },
+          "reference": {
+            "down": 292,
+            "loss": 497,
+            "net": -19,
+            "wins": 478
+          },
+          "reset": {
+            "down": 225,
+            "loss": 353,
+            "net": -104,
+            "wins": 249
+          },
+          "retire": {
+            "down": 84,
+            "loss": 107,
+            "net": -5,
+            "wins": 102
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 118,
+            "loss": 190,
+            "net": 125,
+            "wins": 315
+          },
+          "ignore": {
+            "down": 164,
+            "loss": 374,
+            "net": 192,
+            "wins": 566
+          },
+          "reference": {
+            "down": 207,
+            "loss": 393,
+            "net": 305,
+            "wins": 698
+          },
+          "reset": {
+            "down": 136,
+            "loss": 236,
+            "net": 84,
+            "wins": 320
+          },
+          "retire": {
+            "down": 25,
+            "loss": 30,
+            "net": 27,
+            "wins": 57
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 202,
+            "loss": 316,
+            "net": -130,
+            "wins": 186
+          },
+          "ignore": {
+            "down": 307,
+            "loss": 527,
+            "net": -269,
+            "wins": 258
+          },
+          "reference": {
+            "down": 207,
+            "loss": 393,
+            "net": 305,
+            "wins": 698
+          },
+          "reset": {
+            "down": 247,
+            "loss": 383,
+            "net": -119,
+            "wins": 264
+          },
+          "retire": {
+            "down": 66,
+            "loss": 83,
+            "net": 8,
+            "wins": 91
+          }
+        }
+      },
+      "home": 9614,
+      "knn": 9181,
+      "rows": [
+        [
+          1,
+          29,
+          [
+            177,
+            317,
+            441,
+            584
+          ],
+          79
+        ],
+        [
+          1,
+          31,
+          [
+            179,
+            317,
+            436,
+            581
+          ],
+          73
+        ],
+        [
+          1,
+          27,
+          [
+            187,
+            320,
+            444,
+            589
+          ],
+          100
+        ],
+        [
+          0,
+          22,
+          [],
+          280
+        ],
+        [
+          1,
+          29,
+          [
+            184,
+            320,
+            436,
+            576
+          ],
+          76
+        ],
+        [
+          1,
+          27,
+          [
+            175,
+            324,
+            436,
+            583
+          ],
+          78
+        ],
+        [
+          1,
+          29,
+          [
+            188,
+            331,
+            444,
+            583
+          ],
+          106
+        ],
+        [
+          1,
+          33,
+          [
+            175,
+            322,
+            435,
+            576
+          ],
+          68
+        ],
+        [
+          1,
+          30,
+          [
+            184,
+            316,
+            437,
+            574
+          ],
+          71
+        ],
+        [
+          1,
+          26,
+          [
+            178,
+            317,
+            442,
+            582
+          ],
+          79
+        ],
+        [
+          1,
+          32,
+          [
+            178,
+            322,
+            442,
+            585
+          ],
+          87
+        ],
+        [
+          1,
+          32,
+          [
+            179,
+            320,
+            443,
+            577
+          ],
+          79
+        ],
+        [
+          1,
+          31,
+          [
+            187,
+            318,
+            441,
+            578
+          ],
+          84
+        ],
+        [
+          1,
+          33,
+          [
+            190,
+            316,
+            440,
+            582
+          ],
+          88
+        ],
+        [
+          1,
+          29,
+          [
+            174,
+            319,
+            437,
+            573
+          ],
+          63
+        ],
+        [
+          1,
+          33,
+          [
+            176,
+            321,
+            441,
+            576
+          ],
+          74
+        ],
+        [
+          1,
+          33,
+          [
+            176,
+            318,
+            438,
+            576
+          ],
+          68
+        ],
+        [
+          1,
+          29,
+          [
+            178,
+            324,
+            456,
+            582
+          ],
+          100
+        ],
+        [
+          1,
+          27,
+          [
+            187,
+            319,
+            434,
+            580
+          ],
+          80
+        ],
+        [
+          1,
+          29,
+          [
+            178,
+            316,
+            436,
+            582
+          ],
+          72
+        ]
+      ],
+      "trace": "ec284c8371455175f91ccac4117ac4cba38326be6c764bfd9c501e8ec7789dbd"
+    },
+    "fresh2/fixed": {
+      "alarms": {
+        "hot/14": {
+          "armed": 19,
+          "bells": 0,
+          "calibration": 591,
+          "exact": 19,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10296,
+          "outside": 0,
+          "raw": 10296,
+          "wrong": 0
+        },
+        "hot/8": {
+          "armed": 19,
+          "bells": 0,
+          "calibration": 591,
+          "exact": 19,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10296,
+          "outside": 0,
+          "raw": 10296,
+          "wrong": 0
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 129,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 2104,
+          "outside": 0,
+          "raw": 2104,
+          "wrong": 0
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 129,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 2104,
+          "outside": 0,
+          "raw": 2104,
+          "wrong": 0
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 617,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10368,
+          "outside": 0,
+          "raw": 10368,
+          "wrong": 0
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 617,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10368,
+          "outside": 0,
+          "raw": 10368,
+          "wrong": 0
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 592,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10229,
+          "outside": 0,
+          "raw": 10229,
+          "wrong": 0
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 592,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10229,
+          "outside": 0,
+          "raw": 10229,
+          "wrong": 0
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 362,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6200,
+          "outside": 0,
+          "raw": 6200,
+          "wrong": 0
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 362,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6200,
+          "outside": 0,
+          "raw": 6200,
+          "wrong": 0
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 110,
+            "loss": 265,
+            "net": 229,
+            "wins": 494
+          },
+          "ignore": {
+            "down": 117,
+            "loss": 279,
+            "net": 236,
+            "wins": 515
+          },
+          "reference": {
+            "down": 172,
+            "loss": 317,
+            "net": 339,
+            "wins": 656
+          },
+          "reset": {
+            "down": 110,
+            "loss": 265,
+            "net": 229,
+            "wins": 494
+          },
+          "retire": {
+            "down": 110,
+            "loss": 265,
+            "net": 229,
+            "wins": 494
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 176,
+            "loss": 350,
+            "net": 157,
+            "wins": 507
+          },
+          "ignore": {
+            "down": 187,
+            "loss": 367,
+            "net": 164,
+            "wins": 531
+          },
+          "reference": {
+            "down": 172,
+            "loss": 317,
+            "net": 339,
+            "wins": 656
+          },
+          "reset": {
+            "down": 176,
+            "loss": 350,
+            "net": 157,
+            "wins": 507
+          },
+          "retire": {
+            "down": 176,
+            "loss": 350,
+            "net": 157,
+            "wins": 507
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 110,
+            "loss": 265,
+            "net": 229,
+            "wins": 494
+          },
+          "ignore": {
+            "down": 117,
+            "loss": 279,
+            "net": 236,
+            "wins": 515
+          },
+          "reference": {
+            "down": 172,
+            "loss": 317,
+            "net": 339,
+            "wins": 656
+          },
+          "reset": {
+            "down": 110,
+            "loss": 265,
+            "net": 229,
+            "wins": 494
+          },
+          "retire": {
+            "down": 110,
+            "loss": 265,
+            "net": 229,
+            "wins": 494
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 176,
+            "loss": 350,
+            "net": 157,
+            "wins": 507
+          },
+          "ignore": {
+            "down": 187,
+            "loss": 367,
+            "net": 164,
+            "wins": 531
+          },
+          "reference": {
+            "down": 172,
+            "loss": 317,
+            "net": 339,
+            "wins": 656
+          },
+          "reset": {
+            "down": 176,
+            "loss": 350,
+            "net": 157,
+            "wins": 507
+          },
+          "retire": {
+            "down": 176,
+            "loss": 350,
+            "net": 157,
+            "wins": 507
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 117,
+            "loss": 279,
+            "net": 236,
+            "wins": 515
+          },
+          "ignore": {
+            "down": 117,
+            "loss": 279,
+            "net": 236,
+            "wins": 515
+          },
+          "reference": {
+            "down": 167,
+            "loss": 305,
+            "net": 378,
+            "wins": 683
+          },
+          "reset": {
+            "down": 117,
+            "loss": 279,
+            "net": 236,
+            "wins": 515
+          },
+          "retire": {
+            "down": 117,
+            "loss": 279,
+            "net": 236,
+            "wins": 515
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 187,
+            "loss": 367,
+            "net": 164,
+            "wins": 531
+          },
+          "ignore": {
+            "down": 187,
+            "loss": 367,
+            "net": 164,
+            "wins": 531
+          },
+          "reference": {
+            "down": 167,
+            "loss": 305,
+            "net": 378,
+            "wins": 683
+          },
+          "reset": {
+            "down": 187,
+            "loss": 367,
+            "net": 164,
+            "wins": 531
+          },
+          "retire": {
+            "down": 187,
+            "loss": 367,
+            "net": 164,
+            "wins": 531
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 117,
+            "loss": 279,
+            "net": 236,
+            "wins": 515
+          },
+          "ignore": {
+            "down": 117,
+            "loss": 279,
+            "net": 236,
+            "wins": 515
+          },
+          "reference": {
+            "down": 167,
+            "loss": 305,
+            "net": 378,
+            "wins": 683
+          },
+          "reset": {
+            "down": 117,
+            "loss": 279,
+            "net": 236,
+            "wins": 515
+          },
+          "retire": {
+            "down": 117,
+            "loss": 279,
+            "net": 236,
+            "wins": 515
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 187,
+            "loss": 367,
+            "net": 164,
+            "wins": 531
+          },
+          "ignore": {
+            "down": 187,
+            "loss": 367,
+            "net": 164,
+            "wins": 531
+          },
+          "reference": {
+            "down": 167,
+            "loss": 305,
+            "net": 378,
+            "wins": 683
+          },
+          "reset": {
+            "down": 187,
+            "loss": 367,
+            "net": 164,
+            "wins": 531
+          },
+          "retire": {
+            "down": 187,
+            "loss": 367,
+            "net": 164,
+            "wins": 531
+          }
+        }
+      },
+      "home": 10229,
+      "knn": 10548,
+      "rows": [
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          27,
+          [],
+          0
+        ],
+        [
+          0,
+          22,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          27,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          26,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          27,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ]
+      ],
+      "trace": "42c39ca5b2756396b101102ed3279eb9f9213cdbc04891294e0b0f283c081f26"
+    },
+    "fresh2/reversing": {
+      "alarms": {
+        "hot/14": {
+          "armed": 19,
+          "bells": 76,
+          "calibration": 591,
+          "exact": 19,
+          "extra": 0,
+          "longest": 36,
+          "miss": 4,
+          "on_time": 76,
+          "oriented": 9105,
+          "outside": 0,
+          "raw": 6558,
+          "wrong": 1805
+        },
+        "hot/8": {
+          "armed": 19,
+          "bells": 76,
+          "calibration": 591,
+          "exact": 19,
+          "extra": 0,
+          "longest": 23,
+          "miss": 4,
+          "on_time": 76,
+          "oriented": 9561,
+          "outside": 0,
+          "raw": 6558,
+          "wrong": 1119
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 129,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5842,
+          "outside": 0,
+          "raw": 5842,
+          "wrong": 5600
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 129,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5842,
+          "outside": 0,
+          "raw": 5842,
+          "wrong": 5600
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 617,
+          "exact": 20,
+          "extra": 0,
+          "longest": 31,
+          "on_time": 80,
+          "oriented": 9295,
+          "outside": 0,
+          "raw": 6598,
+          "wrong": 1551
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 617,
+          "exact": 20,
+          "extra": 0,
+          "longest": 21,
+          "on_time": 80,
+          "oriented": 9775,
+          "outside": 0,
+          "raw": 6598,
+          "wrong": 855
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 2,
+          "calibration": 592,
+          "exact": 0,
+          "extra": 1,
+          "longest": 19,
+          "miss": 79,
+          "on_time": 1,
+          "oriented": 9586,
+          "outside": 0,
+          "raw": 9600,
+          "wrong": 5582
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 76,
+          "calibration": 592,
+          "exact": 0,
+          "extra": 38,
+          "longest": 39,
+          "miss": 42,
+          "on_time": 38,
+          "oriented": 9355,
+          "outside": 0,
+          "raw": 9600,
+          "wrong": 5641
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 362,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6184,
+          "outside": 0,
+          "raw": 6184,
+          "wrong": 5600
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 362,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6184,
+          "outside": 0,
+          "raw": 6184,
+          "wrong": 5600
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 110,
+            "loss": 185,
+            "net": 136,
+            "wins": 321
+          },
+          "ignore": {
+            "down": 172,
+            "loss": 394,
+            "net": 212,
+            "wins": 606
+          },
+          "reference": {
+            "down": 276,
+            "loss": 477,
+            "net": -5,
+            "wins": 472
+          },
+          "reset": {
+            "down": 117,
+            "loss": 217,
+            "net": 146,
+            "wins": 363
+          },
+          "retire": {
+            "down": 28,
+            "loss": 36,
+            "net": 38,
+            "wins": 74
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 181,
+            "loss": 297,
+            "net": -96,
+            "wins": 201
+          },
+          "ignore": {
+            "down": 297,
+            "loss": 539,
+            "net": -245,
+            "wins": 294
+          },
+          "reference": {
+            "down": 276,
+            "loss": 477,
+            "net": -5,
+            "wins": 472
+          },
+          "reset": {
+            "down": 200,
+            "loss": 331,
+            "net": -74,
+            "wins": 257
+          },
+          "retire": {
+            "down": 73,
+            "loss": 95,
+            "net": 6,
+            "wins": 101
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 116,
+            "loss": 186,
+            "net": 140,
+            "wins": 326
+          },
+          "ignore": {
+            "down": 172,
+            "loss": 394,
+            "net": 212,
+            "wins": 606
+          },
+          "reference": {
+            "down": 212,
+            "loss": 392,
+            "net": 263,
+            "wins": 655
+          },
+          "reset": {
+            "down": 127,
+            "loss": 229,
+            "net": 126,
+            "wins": 355
+          },
+          "retire": {
+            "down": 20,
+            "loss": 25,
+            "net": 33,
+            "wins": 58
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 181,
+            "loss": 301,
+            "net": -99,
+            "wins": 202
+          },
+          "ignore": {
+            "down": 297,
+            "loss": 539,
+            "net": -245,
+            "wins": 294
+          },
+          "reference": {
+            "down": 212,
+            "loss": 392,
+            "net": 263,
+            "wins": 655
+          },
+          "reset": {
+            "down": 229,
+            "loss": 366,
+            "net": -95,
+            "wins": 271
+          },
+          "retire": {
+            "down": 63,
+            "loss": 80,
+            "net": 10,
+            "wins": 90
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 120,
+            "loss": 198,
+            "net": 129,
+            "wins": 327
+          },
+          "ignore": {
+            "down": 172,
+            "loss": 394,
+            "net": 212,
+            "wins": 606
+          },
+          "reference": {
+            "down": 287,
+            "loss": 499,
+            "net": -7,
+            "wins": 492
+          },
+          "reset": {
+            "down": 126,
+            "loss": 232,
+            "net": 154,
+            "wins": 386
+          },
+          "retire": {
+            "down": 31,
+            "loss": 40,
+            "net": 35,
+            "wins": 75
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 197,
+            "loss": 319,
+            "net": -107,
+            "wins": 212
+          },
+          "ignore": {
+            "down": 297,
+            "loss": 539,
+            "net": -245,
+            "wins": 294
+          },
+          "reference": {
+            "down": 287,
+            "loss": 499,
+            "net": -7,
+            "wins": 492
+          },
+          "reset": {
+            "down": 217,
+            "loss": 360,
+            "net": -90,
+            "wins": 270
+          },
+          "retire": {
+            "down": 79,
+            "loss": 104,
+            "net": 2,
+            "wins": 106
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 123,
+            "loss": 198,
+            "net": 140,
+            "wins": 338
+          },
+          "ignore": {
+            "down": 172,
+            "loss": 394,
+            "net": 212,
+            "wins": 606
+          },
+          "reference": {
+            "down": 203,
+            "loss": 391,
+            "net": 321,
+            "wins": 712
+          },
+          "reset": {
+            "down": 138,
+            "loss": 243,
+            "net": 118,
+            "wins": 361
+          },
+          "retire": {
+            "down": 24,
+            "loss": 29,
+            "net": 30,
+            "wins": 59
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 191,
+            "loss": 320,
+            "net": -100,
+            "wins": 220
+          },
+          "ignore": {
+            "down": 297,
+            "loss": 539,
+            "net": -245,
+            "wins": 294
+          },
+          "reference": {
+            "down": 203,
+            "loss": 391,
+            "net": 321,
+            "wins": 712
+          },
+          "reset": {
+            "down": 240,
+            "loss": 391,
+            "net": -92,
+            "wins": 299
+          },
+          "retire": {
+            "down": 68,
+            "loss": 85,
+            "net": 10,
+            "wins": 95
+          }
+        }
+      },
+      "home": 9600,
+      "knn": 9191,
+      "rows": [
+        [
+          1,
+          31,
+          [
+            179,
+            317,
+            436,
+            581
+          ],
+          73
+        ],
+        [
+          1,
+          27,
+          [
+            187,
+            320,
+            444,
+            589
+          ],
+          100
+        ],
+        [
+          0,
+          22,
+          [],
+          280
+        ],
+        [
+          1,
+          29,
+          [
+            184,
+            320,
+            436,
+            576
+          ],
+          76
+        ],
+        [
+          1,
+          27,
+          [
+            175,
+            324,
+            436,
+            583
+          ],
+          78
+        ],
+        [
+          1,
+          29,
+          [
+            188,
+            331,
+            444,
+            583
+          ],
+          106
+        ],
+        [
+          1,
+          33,
+          [
+            175,
+            322,
+            435,
+            576
+          ],
+          68
+        ],
+        [
+          1,
+          30,
+          [
+            184,
+            316,
+            437,
+            574
+          ],
+          71
+        ],
+        [
+          1,
+          26,
+          [
+            178,
+            317,
+            442,
+            582
+          ],
+          79
+        ],
+        [
+          1,
+          32,
+          [
+            178,
+            322,
+            442,
+            585
+          ],
+          87
+        ],
+        [
+          1,
+          32,
+          [
+            179,
+            320,
+            443,
+            577
+          ],
+          79
+        ],
+        [
+          1,
+          31,
+          [
+            187,
+            318,
+            441,
+            578
+          ],
+          84
+        ],
+        [
+          1,
+          33,
+          [
+            190,
+            316,
+            440,
+            582
+          ],
+          88
+        ],
+        [
+          1,
+          29,
+          [
+            174,
+            319,
+            437,
+            573
+          ],
+          63
+        ],
+        [
+          1,
+          33,
+          [
+            176,
+            321,
+            441,
+            576
+          ],
+          74
+        ],
+        [
+          1,
+          33,
+          [
+            176,
+            318,
+            438,
+            576
+          ],
+          68
+        ],
+        [
+          1,
+          29,
+          [
+            178,
+            324,
+            456,
+            582
+          ],
+          100
+        ],
+        [
+          1,
+          27,
+          [
+            187,
+            319,
+            434,
+            580
+          ],
+          80
+        ],
+        [
+          1,
+          29,
+          [
+            178,
+            316,
+            436,
+            582
+          ],
+          72
+        ],
+        [
+          1,
+          29,
+          [
+            178,
+            323,
+            435,
+            583
+          ],
+          79
+        ]
+      ],
+      "trace": "d05ad036072e012a99a74eb76b1c3520f21620bb2b69bfd6c952e3ddbbfe36c1"
+    },
+    "real/fixed": {
+      "alarms": {
+        "hot/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 605,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10244,
+          "outside": 0,
+          "raw": 10244,
+          "wrong": 0
+        },
+        "hot/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 605,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10244,
+          "outside": 0,
+          "raw": 10244,
+          "wrong": 0
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 115,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 2156,
+          "outside": 0,
+          "raw": 2156,
+          "wrong": 0
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 115,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 2156,
+          "outside": 0,
+          "raw": 2156,
+          "wrong": 0
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 625,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10415,
+          "outside": 0,
+          "raw": 10415,
+          "wrong": 0
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 625,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10415,
+          "outside": 0,
+          "raw": 10415,
+          "wrong": 0
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 596,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10249,
+          "outside": 0,
+          "raw": 10249,
+          "wrong": 0
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 596,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10249,
+          "outside": 0,
+          "raw": 10249,
+          "wrong": 0
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 366,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6183,
+          "outside": 0,
+          "raw": 6183,
+          "wrong": 0
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 366,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6183,
+          "outside": 0,
+          "raw": 6183,
+          "wrong": 0
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "ignore": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "reference": {
+            "down": 184,
+            "loss": 364,
+            "net": 309,
+            "wins": 673
+          },
+          "reset": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "retire": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "ignore": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "reference": {
+            "down": 184,
+            "loss": 364,
+            "net": 309,
+            "wins": 673
+          },
+          "reset": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "retire": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "ignore": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "reference": {
+            "down": 184,
+            "loss": 364,
+            "net": 309,
+            "wins": 673
+          },
+          "reset": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "retire": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "ignore": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "reference": {
+            "down": 184,
+            "loss": 364,
+            "net": 309,
+            "wins": 673
+          },
+          "reset": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "retire": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "ignore": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "reference": {
+            "down": 161,
+            "loss": 280,
+            "net": 500,
+            "wins": 780
+          },
+          "reset": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "retire": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "ignore": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "reference": {
+            "down": 161,
+            "loss": 280,
+            "net": 500,
+            "wins": 780
+          },
+          "reset": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "retire": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "ignore": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "reference": {
+            "down": 161,
+            "loss": 280,
+            "net": 500,
+            "wins": 780
+          },
+          "reset": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          },
+          "retire": {
+            "down": 109,
+            "loss": 260,
+            "net": 272,
+            "wins": 532
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "ignore": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "reference": {
+            "down": 161,
+            "loss": 280,
+            "net": 500,
+            "wins": 780
+          },
+          "reset": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          },
+          "retire": {
+            "down": 192,
+            "loss": 366,
+            "net": 105,
+            "wins": 471
+          }
+        }
+      },
+      "home": 10249,
+      "knn": 10493,
+      "rows": [
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          28,
+          [],
+          0
+        ],
+        [
+          1,
+          28,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          25,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          28,
+          [],
+          0
+        ],
+        [
+          1,
+          28,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          27,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ]
+      ],
+      "trace": "f4b572885a3727ea34e2d1c73eb1c9c7a27f68c93bd01b3a3eb63c399b1ddfb1"
+    },
+    "real/reversing": {
+      "alarms": {
+        "hot/14": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 605,
+          "exact": 20,
+          "extra": 0,
+          "longest": 36,
+          "on_time": 80,
+          "oriented": 9170,
+          "outside": 0,
+          "raw": 6628,
+          "wrong": 1638
+        },
+        "hot/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 605,
+          "exact": 20,
+          "extra": 0,
+          "longest": 24,
+          "on_time": 80,
+          "oriented": 9650,
+          "outside": 0,
+          "raw": 6628,
+          "wrong": 914
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 115,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5772,
+          "outside": 0,
+          "raw": 5772,
+          "wrong": 5600
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 115,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5772,
+          "outside": 0,
+          "raw": 5772,
+          "wrong": 5600
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 625,
+          "exact": 20,
+          "extra": 0,
+          "longest": 32,
+          "on_time": 80,
+          "oriented": 9329,
+          "outside": 0,
+          "raw": 6649,
+          "wrong": 1554
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 625,
+          "exact": 20,
+          "extra": 0,
+          "longest": 24,
+          "on_time": 80,
+          "oriented": 9809,
+          "outside": 0,
+          "raw": 6649,
+          "wrong": 814
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 596,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 9595,
+          "outside": 0,
+          "raw": 9595,
+          "wrong": 5600
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 84,
+          "calibration": 596,
+          "exact": 0,
+          "extra": 42,
+          "longest": 42,
+          "miss": 38,
+          "on_time": 42,
+          "oriented": 9334,
+          "outside": 1,
+          "raw": 9595,
+          "wrong": 5703
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 366,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6161,
+          "outside": 0,
+          "raw": 6161,
+          "wrong": 5600
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 366,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6161,
+          "outside": 0,
+          "raw": 6161,
+          "wrong": 5600
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 126,
+            "loss": 220,
+            "net": 89,
+            "wins": 309
+          },
+          "ignore": {
+            "down": 183,
+            "loss": 392,
+            "net": 148,
+            "wins": 540
+          },
+          "reference": {
+            "down": 300,
+            "loss": 586,
+            "net": -56,
+            "wins": 530
+          },
+          "reset": {
+            "down": 112,
+            "loss": 210,
+            "net": 129,
+            "wins": 339
+          },
+          "retire": {
+            "down": 32,
+            "loss": 43,
+            "net": 43,
+            "wins": 86
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 200,
+            "loss": 316,
+            "net": -142,
+            "wins": 174
+          },
+          "ignore": {
+            "down": 301,
+            "loss": 500,
+            "net": -268,
+            "wins": 232
+          },
+          "reference": {
+            "down": 300,
+            "loss": 586,
+            "net": -56,
+            "wins": 530
+          },
+          "reset": {
+            "down": 225,
+            "loss": 375,
+            "net": -128,
+            "wins": 247
+          },
+          "retire": {
+            "down": 99,
+            "loss": 131,
+            "net": -36,
+            "wins": 95
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 124,
+            "loss": 224,
+            "net": 108,
+            "wins": 332
+          },
+          "ignore": {
+            "down": 183,
+            "loss": 392,
+            "net": 148,
+            "wins": 540
+          },
+          "reference": {
+            "down": 209,
+            "loss": 465,
+            "net": 289,
+            "wins": 754
+          },
+          "reset": {
+            "down": 131,
+            "loss": 222,
+            "net": 120,
+            "wins": 342
+          },
+          "retire": {
+            "down": 28,
+            "loss": 34,
+            "net": 45,
+            "wins": 79
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 203,
+            "loss": 310,
+            "net": -146,
+            "wins": 164
+          },
+          "ignore": {
+            "down": 301,
+            "loss": 500,
+            "net": -268,
+            "wins": 232
+          },
+          "reference": {
+            "down": 209,
+            "loss": 465,
+            "net": 289,
+            "wins": 754
+          },
+          "reset": {
+            "down": 257,
+            "loss": 403,
+            "net": -169,
+            "wins": 234
+          },
+          "retire": {
+            "down": 81,
+            "loss": 107,
+            "net": -27,
+            "wins": 80
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 127,
+            "loss": 219,
+            "net": 84,
+            "wins": 303
+          },
+          "ignore": {
+            "down": 183,
+            "loss": 392,
+            "net": 148,
+            "wins": 540
+          },
+          "reference": {
+            "down": 261,
+            "loss": 522,
+            "net": 91,
+            "wins": 613
+          },
+          "reset": {
+            "down": 116,
+            "loss": 206,
+            "net": 132,
+            "wins": 338
+          },
+          "retire": {
+            "down": 32,
+            "loss": 40,
+            "net": 44,
+            "wins": 84
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 202,
+            "loss": 318,
+            "net": -141,
+            "wins": 177
+          },
+          "ignore": {
+            "down": 301,
+            "loss": 500,
+            "net": -268,
+            "wins": 232
+          },
+          "reference": {
+            "down": 261,
+            "loss": 522,
+            "net": 91,
+            "wins": 613
+          },
+          "reset": {
+            "down": 224,
+            "loss": 366,
+            "net": -125,
+            "wins": 241
+          },
+          "retire": {
+            "down": 96,
+            "loss": 127,
+            "net": -33,
+            "wins": 94
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 126,
+            "loss": 224,
+            "net": 107,
+            "wins": 331
+          },
+          "ignore": {
+            "down": 183,
+            "loss": 392,
+            "net": 148,
+            "wins": 540
+          },
+          "reference": {
+            "down": 192,
+            "loss": 378,
+            "net": 448,
+            "wins": 826
+          },
+          "reset": {
+            "down": 138,
+            "loss": 228,
+            "net": 110,
+            "wins": 338
+          },
+          "retire": {
+            "down": 28,
+            "loss": 34,
+            "net": 41,
+            "wins": 75
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 203,
+            "loss": 313,
+            "net": -144,
+            "wins": 169
+          },
+          "ignore": {
+            "down": 301,
+            "loss": 500,
+            "net": -268,
+            "wins": 232
+          },
+          "reference": {
+            "down": 192,
+            "loss": 378,
+            "net": 448,
+            "wins": 826
+          },
+          "reset": {
+            "down": 264,
+            "loss": 415,
+            "net": -184,
+            "wins": 231
+          },
+          "retire": {
+            "down": 80,
+            "loss": 106,
+            "net": -26,
+            "wins": 80
+          }
+        }
+      },
+      "home": 9595,
+      "knn": 9148,
+      "rows": [
+        [
+          1,
+          33,
+          [
+            176,
+            320,
+            436,
+            573
+          ],
+          65
+        ],
+        [
+          1,
+          28,
+          [
+            194,
+            324,
+            438,
+            576
+          ],
+          92
+        ],
+        [
+          1,
+          28,
+          [
+            178,
+            320,
+            445,
+            582
+          ],
+          85
+        ],
+        [
+          1,
+          32,
+          [
+            175,
+            318,
+            441,
+            578
+          ],
+          72
+        ],
+        [
+          1,
+          32,
+          [
+            178,
+            319,
+            444,
+            588
+          ],
+          89
+        ],
+        [
+          1,
+          30,
+          [
+            181,
+            322,
+            444,
+            587
+          ],
+          94
+        ],
+        [
+          1,
+          31,
+          [
+            196,
+            317,
+            438,
+            582
+          ],
+          93
+        ],
+        [
+          1,
+          30,
+          [
+            184,
+            328,
+            444,
+            584
+          ],
+          100
+        ],
+        [
+          1,
+          31,
+          [
+            178,
+            329,
+            440,
+            573
+          ],
+          80
+        ],
+        [
+          1,
+          25,
+          [
+            175,
+            321,
+            441,
+            580
+          ],
+          77
+        ],
+        [
+          1,
+          33,
+          [
+            174,
+            320,
+            436,
+            584
+          ],
+          74
+        ],
+        [
+          1,
+          32,
+          [
+            176,
+            314,
+            437,
+            587
+          ],
+          74
+        ],
+        [
+          1,
+          28,
+          [
+            180,
+            318,
+            431,
+            579
+          ],
+          68
+        ],
+        [
+          1,
+          28,
+          [
+            190,
+            321,
+            445,
+            585
+          ],
+          101
+        ],
+        [
+          1,
+          30,
+          [
+            176,
+            326,
+            442,
+            582
+          ],
+          86
+        ],
+        [
+          1,
+          33,
+          [
+            178,
+            321,
+            442,
+            579
+          ],
+          80
+        ],
+        [
+          1,
+          27,
+          [
+            191,
+            316,
+            442,
+            586
+          ],
+          95
+        ],
+        [
+          1,
+          31,
+          [
+            174,
+            316,
+            438,
+            575
+          ],
+          63
+        ],
+        [
+          1,
+          31,
+          [
+            184,
+            318,
+            439,
+            580
+          ],
+          81
+        ],
+        [
+          1,
+          32,
+          [
+            177,
+            324,
+            434,
+            574
+          ],
+          69
+        ]
+      ],
+      "trace": "9c20ea06bceeccb64129b1c61427f72b8e347fc4b9a14e2cbef1e87598fb47af"
+    },
+    "repeat/fixed": {
+      "alarms": {
+        "hot/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 617,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10525,
+          "outside": 0,
+          "raw": 10525,
+          "wrong": 0
+        },
+        "hot/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 617,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10525,
+          "outside": 0,
+          "raw": 10525,
+          "wrong": 0
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 103,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 1875,
+          "outside": 0,
+          "raw": 1875,
+          "wrong": 0
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 103,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 1875,
+          "outside": 0,
+          "raw": 1875,
+          "wrong": 0
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 607,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10308,
+          "outside": 0,
+          "raw": 10308,
+          "wrong": 0
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 607,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10308,
+          "outside": 0,
+          "raw": 10308,
+          "wrong": 0
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 605,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10331,
+          "outside": 0,
+          "raw": 10331,
+          "wrong": 0
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 0,
+          "calibration": 605,
+          "exact": 20,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 10331,
+          "outside": 0,
+          "raw": 10331,
+          "wrong": 0
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 366,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6182,
+          "outside": 0,
+          "raw": 6182,
+          "wrong": 0
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 366,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "oriented": 6182,
+          "outside": 0,
+          "raw": 6182,
+          "wrong": 0
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "ignore": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "reference": {
+            "down": 175,
+            "loss": 328,
+            "net": 449,
+            "wins": 777
+          },
+          "reset": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "retire": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "ignore": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "reference": {
+            "down": 175,
+            "loss": 328,
+            "net": 449,
+            "wins": 777
+          },
+          "reset": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "retire": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "ignore": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "reference": {
+            "down": 175,
+            "loss": 328,
+            "net": 449,
+            "wins": 777
+          },
+          "reset": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "retire": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "ignore": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "reference": {
+            "down": 175,
+            "loss": 328,
+            "net": 449,
+            "wins": 777
+          },
+          "reset": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "retire": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "ignore": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "reference": {
+            "down": 189,
+            "loss": 326,
+            "net": 344,
+            "wins": 670
+          },
+          "reset": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "retire": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "ignore": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "reference": {
+            "down": 189,
+            "loss": 326,
+            "net": 344,
+            "wins": 670
+          },
+          "reset": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "retire": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "ignore": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "reference": {
+            "down": 189,
+            "loss": 326,
+            "net": 344,
+            "wins": 670
+          },
+          "reset": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          },
+          "retire": {
+            "down": 121,
+            "loss": 255,
+            "net": 240,
+            "wins": 495
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "ignore": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "reference": {
+            "down": 189,
+            "loss": 326,
+            "net": 344,
+            "wins": 670
+          },
+          "reset": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          },
+          "retire": {
+            "down": 198,
+            "loss": 378,
+            "net": 69,
+            "wins": 447
+          }
+        }
+      },
+      "home": 10331,
+      "knn": 10488,
+      "rows": [
+        [
+          1,
+          25,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          34,
+          [],
+          0
+        ],
+        [
+          1,
+          33,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          34,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          30,
+          [],
+          0
+        ],
+        [
+          1,
+          28,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          31,
+          [],
+          0
+        ],
+        [
+          1,
+          32,
+          [],
+          0
+        ],
+        [
+          1,
+          29,
+          [],
+          0
+        ]
+      ],
+      "trace": "83987156686f81a489ba5bb20494e15256cde0803ec73de34668f6dd7accdcc8"
+    },
+    "repeat/reversing": {
+      "alarms": {
+        "hot/14": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 617,
+          "exact": 20,
+          "extra": 0,
+          "longest": 33,
+          "on_time": 80,
+          "oriented": 9433,
+          "outside": 0,
+          "raw": 6603,
+          "wrong": 1576
+        },
+        "hot/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 617,
+          "exact": 20,
+          "extra": 0,
+          "longest": 23,
+          "on_time": 80,
+          "oriented": 9913,
+          "outside": 0,
+          "raw": 6603,
+          "wrong": 862
+        },
+        "inverted/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 103,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5797,
+          "outside": 0,
+          "raw": 5797,
+          "wrong": 5600
+        },
+        "inverted/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 103,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 5797,
+          "outside": 0,
+          "raw": 5797,
+          "wrong": 5600
+        },
+        "line/14": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 607,
+          "exact": 20,
+          "extra": 0,
+          "longest": 33,
+          "on_time": 80,
+          "oriented": 9208,
+          "outside": 0,
+          "raw": 6560,
+          "wrong": 1632
+        },
+        "line/8": {
+          "armed": 20,
+          "bells": 80,
+          "calibration": 607,
+          "exact": 20,
+          "extra": 0,
+          "longest": 24,
+          "on_time": 80,
+          "oriented": 9688,
+          "outside": 0,
+          "raw": 6560,
+          "wrong": 926
+        },
+        "moving/14": {
+          "armed": 20,
+          "bells": 4,
+          "calibration": 605,
+          "exact": 0,
+          "extra": 2,
+          "late": 1,
+          "longest": 46,
+          "miss": 78,
+          "on_time": 1,
+          "oriented": 9624,
+          "outside": 2,
+          "raw": 9650,
+          "wrong": 5602
+        },
+        "moving/8": {
+          "armed": 20,
+          "bells": 88,
+          "calibration": 605,
+          "exact": 0,
+          "extra": 44,
+          "late": 1,
+          "longest": 43,
+          "miss": 36,
+          "on_time": 43,
+          "oriented": 9367,
+          "outside": 1,
+          "raw": 9650,
+          "wrong": 5653
+        },
+        "zero/14": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 366,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6364,
+          "outside": 0,
+          "raw": 6364,
+          "wrong": 5600
+        },
+        "zero/8": {
+          "armed": 0,
+          "bells": 0,
+          "calibration": 366,
+          "exact": 0,
+          "extra": 0,
+          "longest": 0,
+          "miss": 80,
+          "oriented": 6364,
+          "outside": 0,
+          "raw": 6364,
+          "wrong": 5600
+        }
+      },
+      "choices": {
+        "hot/14/dual64": {
+          "gate": {
+            "down": 136,
+            "loss": 213,
+            "net": 54,
+            "wins": 267
+          },
+          "ignore": {
+            "down": 197,
+            "loss": 394,
+            "net": 105,
+            "wins": 499
+          },
+          "reference": {
+            "down": 291,
+            "loss": 539,
+            "net": 53,
+            "wins": 592
+          },
+          "reset": {
+            "down": 142,
+            "loss": 239,
+            "net": 66,
+            "wins": 305
+          },
+          "retire": {
+            "down": 28,
+            "loss": 37,
+            "net": 26,
+            "wins": 63
+          }
+        },
+        "hot/14/native": {
+          "gate": {
+            "down": 212,
+            "loss": 312,
+            "net": -144,
+            "wins": 168
+          },
+          "ignore": {
+            "down": 318,
+            "loss": 513,
+            "net": -279,
+            "wins": 234
+          },
+          "reference": {
+            "down": 291,
+            "loss": 539,
+            "net": 53,
+            "wins": 592
+          },
+          "reset": {
+            "down": 234,
+            "loss": 359,
+            "net": -136,
+            "wins": 223
+          },
+          "retire": {
+            "down": 89,
+            "loss": 114,
+            "net": -18,
+            "wins": 96
+          }
+        },
+        "hot/8/dual64": {
+          "gate": {
+            "down": 138,
+            "loss": 221,
+            "net": 80,
+            "wins": 301
+          },
+          "ignore": {
+            "down": 197,
+            "loss": 394,
+            "net": 105,
+            "wins": 499
+          },
+          "reference": {
+            "down": 204,
+            "loss": 416,
+            "net": 440,
+            "wins": 856
+          },
+          "reset": {
+            "down": 156,
+            "loss": 269,
+            "net": 49,
+            "wins": 318
+          },
+          "retire": {
+            "down": 21,
+            "loss": 26,
+            "net": 26,
+            "wins": 52
+          }
+        },
+        "hot/8/native": {
+          "gate": {
+            "down": 219,
+            "loss": 322,
+            "net": -149,
+            "wins": 173
+          },
+          "ignore": {
+            "down": 318,
+            "loss": 513,
+            "net": -279,
+            "wins": 234
+          },
+          "reference": {
+            "down": 204,
+            "loss": 416,
+            "net": 440,
+            "wins": 856
+          },
+          "reset": {
+            "down": 261,
+            "loss": 399,
+            "net": -156,
+            "wins": 243
+          },
+          "retire": {
+            "down": 74,
+            "loss": 93,
+            "net": -9,
+            "wins": 84
+          }
+        },
+        "line/14/dual64": {
+          "gate": {
+            "down": 137,
+            "loss": 215,
+            "net": 60,
+            "wins": 275
+          },
+          "ignore": {
+            "down": 197,
+            "loss": 394,
+            "net": 105,
+            "wins": 499
+          },
+          "reference": {
+            "down": 305,
+            "loss": 547,
+            "net": -58,
+            "wins": 489
+          },
+          "reset": {
+            "down": 140,
+            "loss": 233,
+            "net": 80,
+            "wins": 313
+          },
+          "retire": {
+            "down": 29,
+            "loss": 38,
+            "net": 28,
+            "wins": 66
+          }
+        },
+        "line/14/native": {
+          "gate": {
+            "down": 211,
+            "loss": 311,
+            "net": -146,
+            "wins": 165
+          },
+          "ignore": {
+            "down": 318,
+            "loss": 513,
+            "net": -279,
+            "wins": 234
+          },
+          "reference": {
+            "down": 305,
+            "loss": 547,
+            "net": -58,
+            "wins": 489
+          },
+          "reset": {
+            "down": 233,
+            "loss": 359,
+            "net": -138,
+            "wins": 221
+          },
+          "retire": {
+            "down": 90,
+            "loss": 117,
+            "net": -21,
+            "wins": 96
+          }
+        },
+        "line/8/dual64": {
+          "gate": {
+            "down": 133,
+            "loss": 216,
+            "net": 85,
+            "wins": 301
+          },
+          "ignore": {
+            "down": 197,
+            "loss": 394,
+            "net": 105,
+            "wins": 499
+          },
+          "reference": {
+            "down": 215,
+            "loss": 433,
+            "net": 297,
+            "wins": 730
+          },
+          "reset": {
+            "down": 159,
+            "loss": 269,
+            "net": 42,
+            "wins": 311
+          },
+          "retire": {
+            "down": 22,
+            "loss": 27,
+            "net": 26,
+            "wins": 53
+          }
+        },
+        "line/8/native": {
+          "gate": {
+            "down": 217,
+            "loss": 316,
+            "net": -143,
+            "wins": 173
+          },
+          "ignore": {
+            "down": 318,
+            "loss": 513,
+            "net": -279,
+            "wins": 234
+          },
+          "reference": {
+            "down": 215,
+            "loss": 433,
+            "net": 297,
+            "wins": 730
+          },
+          "reset": {
+            "down": 262,
+            "loss": 397,
+            "net": -159,
+            "wins": 238
+          },
+          "retire": {
+            "down": 77,
+            "loss": 97,
+            "net": -14,
+            "wins": 83
+          }
+        }
+      },
+      "home": 9650,
+      "knn": 9146,
+      "rows": [
+        [
+          1,
+          25,
+          [
+            178,
+            318,
+            435,
+            580
+          ],
+          71
+        ],
+        [
+          1,
+          32,
+          [
+            178,
+            326,
+            448,
+            578
+          ],
+          90
+        ],
+        [
+          1,
+          31,
+          [
+            177,
+            322,
+            438,
+            574
+          ],
+          71
+        ],
+        [
+          1,
+          31,
+          [
+            176,
+            316,
+            451,
+            583
+          ],
+          86
+        ],
+        [
+          1,
+          33,
+          [
+            176,
+            315,
+            435,
+            588
+          ],
+          74
+        ],
+        [
+          1,
+          34,
+          [
+            176,
+            320,
+            439,
+            578
+          ],
+          73
+        ],
+        [
+          1,
+          33,
+          [
+            175,
+            326,
+            438,
+            578
+          ],
+          77
+        ],
+        [
+          1,
+          31,
+          [
+            187,
+            328,
+            448,
+            576
+          ],
+          99
+        ],
+        [
+          1,
+          29,
+          [
+            178,
+            332,
+            444,
+            582
+          ],
+          96
+        ],
+        [
+          1,
+          34,
+          [
+            180,
+            316,
+            442,
+            581
+          ],
+          79
+        ],
+        [
+          1,
+          32,
+          [
+            180,
+            317,
+            438,
+            578
+          ],
+          73
+        ],
+        [
+          1,
+          30,
+          [
+            178,
+            316,
+            436,
+            574
+          ],
+          64
+        ],
+        [
+          1,
+          28,
+          [
+            183,
+            314,
+            440,
+            575
+          ],
+          72
+        ],
+        [
+          1,
+          31,
+          [
+            180,
+            320,
+            433,
+            576
+          ],
+          69
+        ],
+        [
+          1,
+          29,
+          [
+            186,
+            333,
+            433,
+            592
+          ],
+          104
+        ],
+        [
+          1,
+          31,
+          [
+            180,
+            320,
+            434,
+            588
+          ],
+          82
+        ],
+        [
+          1,
+          31,
+          [
+            173,
+            316,
+            440,
+            578
+          ],
+          67
+        ],
+        [
+          1,
+          31,
+          [
+            188,
+            314,
+            442,
+            576
+          ],
+          80
+        ],
+        [
+          1,
+          32,
+          [
+            176,
+            321,
+            439,
+            578
+          ],
+          74
+        ],
+        [
+          1,
+          29,
+          [
+            176,
+            320,
+            445,
+            574
+          ],
+          75
+        ]
+      ],
+      "trace": "9796c0addcf0d1705e87fe93138e644a8d50442441e67b99a40aac07cd3008e8"
+    }
+  },
+  "parent": "77e4e7e6ca6516964e589ff208917e69923d35cdb4ccb17ba7d56ff147ae3c16",
+  "protocol": "a24f6da5ee4dca0ff82f13b3749c39972483c9b0e1533c1896b0d6c525adb0e6",
+  "schema": "tfcd.anchor-return.v1"
+}
