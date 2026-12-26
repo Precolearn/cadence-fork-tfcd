@@ -1,0 +1,27 @@
+{
+  "axioms": {
+    "TFCD.outageAddress": "propext, Quot.sound",
+    "TFCD.outageAll": "propext, Quot.sound",
+    "TFCD.outageExchange": "propext, Quot.sound",
+    "TFCD.outageLow": "propext, Quot.sound",
+    "TFCD.outageMax": "propext, Quot.sound",
+    "TFCD.outageMin": "propext, Quot.sound",
+    "TFCD.outageMove": "propext, Classical.choice, Quot.sound",
+    "TFCD.outageNoWrap": "propext, Quot.sound",
+    "TFCD.outageSafe": "propext, Quot.sound",
+    "TFCD.outageStill": "propext, Classical.choice, Quot.sound",
+    "TFCD.outageStrict": "propext, Quot.sound",
+    "TFCD.outageVoter": "propext, Quot.sound"
+  },
+  "checked_sha256": "def91841061c9643b769a0e4669729c1ca71248e5fc3c8382bae8af3487af20e",
+  "checker": "7b91a1c91b723c5acb6af9d29f53d157c785d94bd48372470085e1e8149b1834",
+  "exact_equalities_and_inequalities": 64,
+  "examples": 64,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "implementation": "931a54dce37af0d4b84079a1608feb1dd441c50c8b73a8bef41ebfea02361941",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "protocol": "03f2eb8c019141f13772a653c883e56f17d8ff07742fd42d7215f25249bae66a",
+  "schema": "tfcd.switch-outage-formal.v1",
+  "scope": "Integer outward rounding of the measured endpoints at one frozen query, plus local replacement and strict ordering. Does not model the floating-point actor or establish causality outside this cube.",
+  "source_sha256": "4fac0860a8a7718dae41bfe2eb8cd3c68278fed767156fc30ee83147584f6e9f"
+}

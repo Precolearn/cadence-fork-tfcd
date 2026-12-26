@@ -169,6 +169,11 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 十組門檻 | `bash tools/run_margin_grid.sh` |
 | 交接分解 | `bash tools/run_advice_timing.sh` |
 | 門檻反例 | `bash tools/run_margin_witness.sh` |
+| 本人標記排列 | `bash tools/run_label_orbit.sh "$HOME/tfcd-work/har.zip"` |
+| 衝突三用途 | `bash tools/run_conflict_roles.sh "$HOME/tfcd-work/har.zip"` |
+| 單獨切換範圍 | `bash tools/run_switch_range.sh "$HOME/tfcd-work/har.zip"` |
+| 中點確認 | `bash tools/run_switch_confirm.sh "$HOME/tfcd-work/har.zip"` |
+| 缺答後的記憶 | `bash tools/run_switch_outage.sh "$HOME/tfcd-work/har.zip"` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -367,6 +372,16 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [交接分解](ADVICE_TIMING_RESULTS.md)逐人驗算資格、兩個交接時刻、四格建議與停借修正。交叉格只用於說明已知差額。
 
 [門檻反例](MARGIN_WITNESS_RESULTS.md)按精確雙精度界線檢查 2,383 條即時重播及五組延遲案例，掃過每欄，並核對實際不落後區域的交集。
+
+[本人標記排列](LABEL_ORBIT_RESULTS.md)每輪重建 9,447,840 列，另按少數類位置重排、解增廣方程、精算臨界分數，逐人還原保底、替換層與整數對比。
+
+[衝突三用途](CONFLICT_ROLES_RESULTS.md)重建八格的 43,520 條即時及 157,024 條延遲紀錄，比對七個對比、十二條邊和各自真實詢問分母。
+
+[單獨切換範圍](SWITCH_RANGE_RESULTS.md)重建 37,284 段即時與 20,931 段延遲分支，從各段另一端驗算，檢查每段詢問位置與完整覆蓋。
+
+[中點確認](SWITCH_CONFIRM_RESULTS.md)重建 64 組配對與 9,322 條移位路徑，核對首個失敗和 327,642 個未測家族。
+
+[缺答後的記憶](SWITCH_OUTAGE_RESULTS.md)重算新 17,251 段與移位家族 244 條路徑，獨立還原最後兩區的寫入歷史與八種交叉讀取。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

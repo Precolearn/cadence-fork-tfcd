@@ -138,6 +138,11 @@ python tools/check_rotating_source_bound.py
 python tools/check_margin_grid_bound.py
 python tools/check_advice_timing_bound.py
 python tools/check_margin_witness_bound.py
+python tools/check_label_orbit_bound.py
+python tools/check_conflict_roles_bound.py
+python tools/check_switch_range_bound.py
+python tools/check_switch_confirm_bound.py
+python tools/check_switch_outage_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py
