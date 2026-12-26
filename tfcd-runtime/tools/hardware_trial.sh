@@ -47,26 +47,28 @@ pair=(--core "${cores[0]}" --background "${cores[1]}")
 run -m tfcd.hardware --preflight "${pair[@]}" --priority 90 --output "$out/preflight"
 
 if [[ "$stage" == short ]]; then
+    # The disk arms must use the output filesystem, even if /tmp is a RAM disk.
+    export TMPDIR="$out"
+    run tools/check_interference.py --prepare "$out"
     # 0.4-B, about 10 minutes: four ABBA windows, SCHED_FIFO 90, zero misses allowed.
     run -m tfcd.hardware --run "${pair[@]}" --priority 90 --period-us 1000 --deadline-us 1000 \
         --pairs 2 --output "$out/certify"
     # 0.5-B, about 40 minutes: the frozen grid, one long window and the joint verdict.
     run tools/interference_eval.py "$har" --cores "${cores[@]}" --output "$out/interference.json"
     run tools/interference_eval.py "$har" --cores "${cores[@]}" --long --output "$out/interference-long.json"
-    run tools/interference_eval.py --conclude "$out/interference.json" "$out/interference-long.json" \
-        --output "$out/interference-verdict.json"
-    # The tool records misses without failing, so the frozen rules are enforced here.
-    run - "$out/interference-verdict.json" <<'PY'
-import json
-import sys
-
-verdict = json.load(open(sys.argv[1]))
-found = verdict["analysis"]
-if not (verdict["rule3_pass"] and found["hog_sensitive"] and found["rule2"] == "no substantial"):
-    sys.exit(f"FAILED 0.5-B: {found['rule2']}, zero misses {verdict['rule3_pass']}, sensitive {found['hog_sensitive']}")
-PY
+    # Validate every original before trusting either summary. Preserve failed timing results.
+    run tools/check_interference.py --trial "$out" --cores "${cores[@]}"
 elif [[ "$stage" == day ]]; then
     # 0.4-E: 86,400,000 consecutive 1 ms steps.
     run -m tfcd.soak --run "${pair[@]}" --output "$out/soak"
+    run - "$out/soak" <<'CHECK_DAY'
+import sys
+from pathlib import Path
+
+from recheck import check_soak
+
+if check_soak(Path(sys.argv[1]))["profile"] != "soak":
+    sys.exit("FAILED 0.4-E: expected a full-day receipt")
+CHECK_DAY
 fi
 echo "stage $stage passed, evidence in $out"

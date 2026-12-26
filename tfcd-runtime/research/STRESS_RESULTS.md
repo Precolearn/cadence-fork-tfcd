@@ -82,14 +82,40 @@
 2. 長窗逾時原本沒計入判定，量測不靈敏時也沒有擋下「沒有干擾」。修正後結論不變。
 3. 96 窗由第一版程式取得（`tools/interference_eval.py` 的 SHA-256 開頭為 `ce171f46`）。之後只改記憶體讀法、判定、失敗紀錄與殘留行程的處理，沒有重跑，由原始資料重新判定。
 
+## 先驗原始紀錄，再判定期限
+
+只將 16 個完整功能窗和長窗的彙總逾時數改成零，保留逐段的 62 和 120 次逾時，舊的 `--conclude` 會算出通過。這是記憶體中的反例，封存結果沒有改動。舊工具仍供既有研究重算統計，不能單獨用於驗收。
+
+[新檢查](../tools/check_interference.py)逐段重算 413 段，核對固定順序、四個處理器編號、期限、記憶提交及回訪，再重算統計。若排程延遲未超過 1 毫秒、完成時卻已逾時，該筆核心時間至少要補足差距再多一奈秒。長停頓跨過區塊時，下一段的入場延遲也必須相容。這兩項防止用不可能的逾時數製造陽性對照。只有區塊彙總，無法還原每次停頓。
+
+新試驗要保留暫存位置的檔案系統紀錄、96 份短窗、1 份長窗原檔和兩份彙總。缺件、失敗紀錄或彙總與原檔不合都會中止。判定檔只可建立一次，記錄每份輸入的雜湊。若計時未過，仍保留判定檔並以非零結束。
+
+直接執行 `python tools/check_interference.py` 只複核已封存的兩份 WSL2 彙總內的分段資料和原判定。舊資料沒有 97 份獨立原檔，複核成功代表仍能重現未通過的結果。這項檢查無法證明量測主機身分或排除整套資料同時遭到替換。實機資格另依[專用硬體流程](../docs/hardware-trial.md)判定。
+
+### 持續執行的最後 4,096 筆
+
+0.4-E 的[原生程式](../native/soak.c)會因逾時、脫離或使用過期快照而退出。舊的事後檢查能驗證時序和逾時總數，卻可能接受與原始紀錄矛盾的結果。例如，最後一筆回應從 8,001 奈秒改成 900,002 奈秒，兩者都在 1 毫秒內，但後者已經超出申報的最大值。把這筆改成脫離狀態、使用逾期的主庫或讓最長排程等待超過整段回應時間，也曾漏檢。這些反例都來自測試資料。
+
+[複核工具](../tools/recheck.py)現在[按環形紀錄重算](../tools/trial_receipts.py)延遲、分布、工作模式及回退筆數。快照在封印時剛好 8 毫秒仍有效，若在回傳時超過期限，就必須記在逾期計數內。每個總數都要涵蓋保留下來的事件。已被覆寫的前段只能提供計數上限。實機的 `day` 流程完成後也要通過這項複核。聲稱合格的長測紀錄還須核對來源、主機即時核心、虛擬化標記、核心隔離與處理器活動。記憶體取樣要從啟動前開始，相鄰至少一秒，不可超過結束時刻。這可以找出紀錄內部的矛盾，仍須在指定機器現場驗證真實來源。
+
+七份舊診斷的外層紀錄逐位元吻合，共核對 28,672 筆尾端資料。依序為 [60](evidence/soak-60.json)、[60b](evidence/soak-60b.json)、[60c](evidence/soak-60c.json)、[確認](evidence/soak-confirm.json)、[最終](evidence/soak-final.json)、[並行](evidence/soak-parallel-120.json)、[低負載](evidence/soak-quiet-120.json)。全程逾時各 10、27、10、3、10、83、28 次。第一份缺少等待與計算的分項，仍只可驗為診斷。沒有新增物理試驗，沒取得 24 小時合格證據。
+
 ## 重現
 
 ```bash
-T=$(mktemp -d)
+T=$(mktemp -d "$PWD/interference.XXXXXXXX")
+export TMPDIR="$T"
+python tools/check_interference.py --prepare "$T"
 python tools/feedback_eval.py --output "$T/feedback.json"
 python tools/interference_eval.py "$DATA/har.zip" --output "$T/interference.json"
 python tools/interference_eval.py "$DATA/har.zip" --long --output "$T/interference-long.json"
-python tools/interference_eval.py --conclude "$T/interference.json" "$T/interference-long.json" --output "$T/verdict.json"
+python tools/check_interference.py --trial "$T" --cores 2 4 6 8
 ```
 
-第一項兩次執行逐位元相同。計時結果每次都會不同。96 窗約 33 分鐘，需要邏輯處理器 2、4、6、8。
+請在磁碟上的工作目錄執行。計時程式使用系統暫存位置寫入記憶，故指定與輸出相同的目錄，並在開始前排除已知的記憶體檔案系統。檔案系統名稱不能證明底層儲存設備，實機仍要確認掛載位置。回報試驗兩次執行逐位元相同。計時結果每次都會不同。96 窗約 33 分鐘，需要邏輯處理器 2、4、6、8。
+
+新試驗完成後，可以唯讀複核同一批紀錄。處理器編號須與量測時一致。計時未過仍回傳非零。
+
+```bash
+python tools/check_interference.py --verify "$T" --cores 2 4 6 8
+```

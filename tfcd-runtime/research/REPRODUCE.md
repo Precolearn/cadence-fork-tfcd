@@ -206,6 +206,7 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 回報總說對 | `bash tools/run_reported_pass.sh` |
 | 清空、舊例與回退 | `bash tools/run_core_ablation.sh "$HOME/tfcd-work/har.zip"` |
 | 原題時鐘與追問成本 | `bash tools/run_clock_transfer.sh` |
+| [背景壓縮干擾](STRESS_RESULTS.md)的封存判定 | `python tools/check_interference.py` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |

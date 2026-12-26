@@ -159,6 +159,7 @@ import wrist_clock_eval
 import wrist_quality
 from power import PHASES
 from rta_eval import ABBA
+from trial_receipts import check_resources, check_soak_host, check_tail, load, natural
 
 from tfcd import hardware, soak, software
 from tfcd.artifacts import BIN, DATA, SOURCES, digest, fixture, programs
@@ -282,19 +283,27 @@ def check_hardware(directory):
 
 
 def check_soak(directory):
-    r = read(directory / "receipt.json")
+    r, _ = load(directory / "receipt.json")
     checked_tree(directory, r["hashes"], "receipt.json")
-    stats = read(directory / "stats.json")
+    stats, _ = load(directory / "stats.json")
+    same(
+        [r[k] for k in ("schema", "period_ns", "tail_capacity", "exit_code", "physical_authority")],
+        ["soak.v1", soak.PERIOD, soak.RING, 0, False],
+        "wrong soak identity or worker exit",
+    )
     same(
         {k: v for k, v in stats.items() if k not in ("core_us", "latency_us")},
         r["metrics"],
         "changed diagnostic counters",
     )
-    t = soak.audit_tail((directory / "tail.bin").read_bytes())
+    blob = (directory / "tail.bin").read_bytes()
+    t = soak.audit_tail(blob)
     same(t, r["tail"], "altered tail")
     profile = ("diagnostic", "soak", "thermal").index(r["profile"])
     ensure(
-        r["qualified"] == bool(profile) and r["status"] == ("PASS" if profile else "DIAGNOSTIC_ONLY"),
+        natural(r["requested"])
+        and r["qualified"] is bool(profile)
+        and r["status"] == ("PASS" if profile else "DIAGNOSTIC_ONLY"),
         "no successful run",
     )
     if not profile and "worst_tick" not in stats:
@@ -311,31 +320,20 @@ def check_soak(directory):
         )
     else:
         soak.qualify(stats, t, r["requested"], profile)
-    if "worker" in r:
+    check_tail(blob, t, stats)
+    if profile or "worker" in r:
         same(soak._worker(stats), r["worker"], "worker load")
     if profile:
+        check_soak_host(r)
+        same(r["source"], SOURCES, "soak inputs")
         ensure(
-            not r["blockers"]
+            r["blockers"] == []
             and r["initial_memory_bytes"] == r["peak_bytes"]
             and r["initial_memory_bytes"][1] > 0,
             "memory change",
         )
-        count = 0
-        prev = -1
-        with (directory / "resource.jsonl").open() as f:
-            for line in f:
-                fields = json.loads(line)
-                ensure(
-                    len(fields) == (7 if profile == 2 else 4) and prev < fields[0], "invalid resource row"
-                )
-                prev = fields[0]
-                ensure(
-                    fields[2] <= r["initial_memory_bytes"][0]
-                    and fields[3] == r["initial_memory_bytes"][1],
-                    "memory change",
-                )
-                count += 1
-        ensure(count == r["samples"] and count >= r["requested"] // 1000 * 9 // 10, "sampling")
+        with (directory / "resource.jsonl").open() as stream:
+            check_resources(stream, r, stats, profile)
     if profile == 2:
         cost = integrate(
             soak.samples(directory / "meter.bin"),
