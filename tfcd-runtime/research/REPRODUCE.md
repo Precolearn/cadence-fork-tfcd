@@ -188,6 +188,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 分歧選擇 | `bash tools/run_disagreement_route.sh "$HOME/tfcd-work/har.zip"` |
 | 意圖時機 | `bash tools/run_intent_timing.sh "$HOME/tfcd-work/har.zip"` |
 | 零分把關 | `bash tools/run_zero_point.sh "$HOME/tfcd-work/har.zip"` |
+| 出手配額 | `bash tools/run_intent_quota.sh "$HOME/tfcd-work/har.zip"` |
+| 跨人分歧 | `bash tools/run_triad_route.sh "$HOME/tfcd-work/har.zip"` |
+| 分歧補驗 | `bash tools/run_resolve_split.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -424,6 +427,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [意圖時機](INTENT_TIMING_RESULTS.md)核對 412,800 條意圖路徑和 82,560 次首次觸底期望。
 
 [零分把關](ZERO_POINT_RESULTS.md)核對新舊 30,880 份抽樣及十四種控制的 864,640 條帳目。
+
+[出手配額](INTENT_QUOTA_RESULTS.md)核對 61,760 條、三種抽法的整數分子、停止時刻與補滿次數。
+
+[跨人分歧](TRIAD_ROUTE_RESULTS.md)核對不同人員、相同訓練量、打亂標記和 5,952,000 次逐步比較。
+
+[分歧補驗](RESOLVE_SPLIT_RESULTS.md)從零產生兩遍，核對 308,410,368 條逐切點計分及 458 次介面重播。已有紀錄可用腳本的 `--verify` 選項，需提供分歧補驗目錄與兩張錯票試驗的 singles.gz。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
