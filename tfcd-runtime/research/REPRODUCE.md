@@ -150,6 +150,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 截短個人證據 | `bash tools/run_recent_scope.sh` |
 | 參照來源 | `bash tools/run_reference_size.sh` |
 | 實際發出試驗 | `bash tools/run_issued_history.sh` |
+| 兩張錯票 | `bash tools/run_double_receipt.sh "issued/first/issued.gz"` |
+| 三票判號 | `bash tools/run_local_sign.sh` |
+| 即時提議 | `bash tools/run_live_proposal.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -310,6 +313,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [參照來源](REFERENCE_SIZE_RESULTS.md)從 HAR 重新擬合八個參照，在同一題上比較停借之前與之後。
 
 [實際發出試驗](ISSUED_HISTORY_RESULTS.md)從封存前後兩種介入重建所有行動、延遲成敗、背景更新及終點狀態。
+
+[兩張錯票](DOUBLE_RECEIPT_RESULTS.md)必須傳入已發動作試驗產生的 issued.gz。列舉第二處可達問點，對照每條單錯，另核對未達標、失守與保留。已有兩張錯票原始紀錄可在路徑前加 `--verify "double/first"`。
+
+[三票判號](LOCAL_SIGN_RESULTS.md)比較原生兩欄與共同除數前的整數格點結果，核對原始困難題及超齡回退。
+
+[即時提議](LIVE_PROPOSAL_RESULTS.md)把各臂自己的當下動作和下步回報交還原生控制器，比對實際人別的前綴得失。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
