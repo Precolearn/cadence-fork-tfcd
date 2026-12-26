@@ -204,6 +204,7 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 跨段的個人帳 | `bash tools/run_person_chain.sh "$HOME/tfcd-work/har.zip"` |
 | 配對風險 | `bash tools/run_paired_shift.sh` |
 | 回報總說對 | `bash tools/run_reported_pass.sh` |
+| 清空、舊例與回退 | `bash tools/run_core_ablation.sh "$HOME/tfcd-work/har.zip"` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -472,6 +473,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [配對風險](PAIRED_SHIFT_RESULTS.md)從三份感測資料重建既有 17,664 條紀錄。已有核對過的紀錄時可用 `--verify` 指定 `events.jsonl`。
 
 [回報總說對](REPORTED_PASS_RESULTS.md)以相同感測紀錄核對查核錯誤、回報延遲及可見上限。可用 `--verify` 指定同一份 `events.jsonl`。
+
+[清空、舊例與回退](CORE_ABLATION_RESULTS.md)先核對既有證據與封存規格，再從相同輸入重建兩次。每位使用者只用同一個 `$HOME/tfcd-work/ablation-replay` 協定目錄。已有完整資料就只覆核，未完成不會自動重開額度。另有完整的一對時，可在 HAR 路徑後加 `--verify` 及該預留目錄，目錄內須有 `reservation.json`、`first` 和 `second`。兩次重建不增加獨立人數。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 
