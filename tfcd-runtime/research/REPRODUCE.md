@@ -153,6 +153,9 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 兩張錯票 | `bash tools/run_double_receipt.sh "issued/first/issued.gz"` |
 | 三票判號 | `bash tools/run_local_sign.sh` |
 | 即時提議 | `bash tools/run_live_proposal.sh` |
+| 提議歷史 | `bash tools/run_proposal_effect.sh` |
+| 等量借用 | `bash tools/run_equal_origin.sh` |
+| 首次時機 | `bash tools/run_start_timing.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -319,6 +322,12 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [三票判號](LOCAL_SIGN_RESULTS.md)比較原生兩欄與共同除數前的整數格點結果，核對原始困難題及超齡回退。
 
 [即時提議](LIVE_PROPOSAL_RESULTS.md)把各臂自己的當下動作和下步回報交還原生控制器，比對實際人別的前綴得失。
+
+[提議歷史](PROPOSAL_EFFECT_RESULTS.md)從原始檔重建每次警示、原生提議與採用後各人的累積得失。
+
+[等量借用](EQUAL_ORIGIN_RESULTS.md)重新抽取不重疊的兩組，另解線性參照並逐步比較封存前後的七種動作。
+
+[首次時機](START_TIMING_RESULTS.md)對每條按機會次序比較四種首次採用條件，以精確分派數核對對照。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

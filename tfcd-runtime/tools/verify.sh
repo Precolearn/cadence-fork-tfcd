@@ -122,6 +122,9 @@ python tools/check_issued_history_bound.py
 python tools/check_double_receipt_bound.py
 python tools/check_local_sign_bound.py
 python tools/check_live_proposal_bound.py
+python tools/check_proposal_effect_bound.py
+python tools/check_equal_origin_bound.py
+python tools/check_start_timing_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py
