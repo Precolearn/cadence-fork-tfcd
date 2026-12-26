@@ -147,6 +147,12 @@ python tools/check_write_reasons_bound.py
 python tools/check_negative_table_bound.py
 python tools/check_negative_split_bound.py
 python tools/check_shared_alert_bound.py
+python tools/check_policy_check_bound.py
+python tools/check_cut_elimination_bound.py
+python tools/check_cut_followup_bound.py
+python tools/check_alert_clock_bound.py
+python tools/check_cut_held_bound.py
+python tools/check_cut_stress_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py

@@ -1,0 +1,27 @@
+{
+  "axioms": {
+    "TFCD.policyAnyLoss": "propext, Quot.sound",
+    "TFCD.policyBadTime": "propext, Classical.choice, Quot.sound",
+    "TFCD.policyBoth": "propext, Quot.sound",
+    "TFCD.policyCounter": "propext, Quot.sound",
+    "TFCD.policyDelayOnly": "propext, Quot.sound",
+    "TFCD.policyGap": "propext, Classical.choice, Quot.sound",
+    "TFCD.policyHead": "propext",
+    "TFCD.policyLate": "propext, Quot.sound",
+    "TFCD.policyLocal": "propext, Classical.choice, Quot.sound",
+    "TFCD.policyNoDrop": "propext, Classical.choice, Quot.sound",
+    "TFCD.policyRelative": "propext, Quot.sound",
+    "TFCD.policyVeto": "propext, Classical.choice, Quot.sound"
+  },
+  "checked_sha256": "3aff9b47b0df710255e7a564862b5277143299a7a7fc40c3616a97e207c05605",
+  "checker": "6ddcad2faccb9748872a8a970f54fc5221569a15420efa303a5d05b20f085814",
+  "exact_equalities_and_inequalities": 664,
+  "examples": 664,
+  "founders_sha256": "db53e480a787f85967549644138b8b64351c8e64c005a4cd2fb42dedabf6d3d9",
+  "implementation": "b9dc9dbf0f96c8dc05904c96606e45d03221e45a4ee7292450dccb53ce22d871",
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "protocol": "a86471e7e7f3eb4df0cb657cc4581476aa210c9cdc299212622d8d352edbe682",
+  "schema": "tfcd.policy-check-formal.v1",
+  "scope": "Paired batch noninferiority, relative retention, and simultaneous gates. No population guarantee or theorem about the compiled policy.",
+  "source_sha256": "54bfe6dceefb2951234974578df2e7549bb66b2de5a84e831db9f5a1bd1c4ee6"
+}
