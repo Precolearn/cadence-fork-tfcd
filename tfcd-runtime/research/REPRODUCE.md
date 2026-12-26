@@ -174,6 +174,10 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 單獨切換範圍 | `bash tools/run_switch_range.sh "$HOME/tfcd-work/har.zip"` |
 | 中點確認 | `bash tools/run_switch_confirm.sh "$HOME/tfcd-work/har.zip"` |
 | 缺答後的記憶 | `bash tools/run_switch_outage.sh "$HOME/tfcd-work/har.zip"` |
+| 寫入理由 | `bash tools/run_write_reasons.sh "$HOME/tfcd-work/har.zip"` |
+| 負票全表 | `bash tools/run_negative_table.sh "$HOME/tfcd-work/har.zip"` |
+| 連續分段 | `bash tools/run_negative_split.sh "$HOME/tfcd-work/har.zip"` |
+| 事後預警 | `bash tools/run_shared_alert.sh` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
 | 另開八個完整診斷窗，沿用記憶體暫存 | `TMPDIR=/dev/shm bash tools/run_footprint.sh --measure` |
@@ -382,6 +386,14 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [中點確認](SWITCH_CONFIRM_RESULTS.md)重建 64 組配對與 9,322 條移位路徑，核對首個失敗和 327,642 個未測家族。
 
 [缺答後的記憶](SWITCH_OUTAGE_RESULTS.md)重算新 17,251 段與移位家族 244 條路徑，獨立還原最後兩區的寫入歷史與八種交叉讀取。
+
+[寫入理由](WRITE_REASONS_RESULTS.md)重跑 15 個寫入對照，獨立驗算 120,000 條即時路徑與 334,318 份延遲紀錄。
+
+[負票全表](NEGATIVE_TABLE_RESULTS.md)重播任意三條件布林表的 512 條延遲與 10,240 條即時路徑，逐一核對未用位址和否決原因。
+
+[連續分段](NEGATIVE_SPLIT_RESULTS.md)在每條路徑核對左端、最右可表示點及兩個極端寫法，重算 32,211 個共同分段。
+
+[事後預警](SHARED_ALERT_RESULTS.md)重建 246 條歷史的實發、接收及採納，凍結每一步狀態，逐格比對移除背景讀出、動作偏差與切換備案。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

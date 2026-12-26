@@ -143,6 +143,10 @@ python tools/check_conflict_roles_bound.py
 python tools/check_switch_range_bound.py
 python tools/check_switch_confirm_bound.py
 python tools/check_switch_outage_bound.py
+python tools/check_write_reasons_bound.py
+python tools/check_negative_table_bound.py
+python tools/check_negative_split_bound.py
+python tools/check_shared_alert_bound.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
 python examples/try_edge.py
