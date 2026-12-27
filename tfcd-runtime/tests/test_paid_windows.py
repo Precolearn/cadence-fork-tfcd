@@ -111,3 +111,22 @@ def test_next_ticket_cannot_be_requested_before_full_event(monkeypatch):
     monkeypatch.setattr(paid, "exchange", check_reply)
     assert paid.isolated([("once", sequential())])["once"] == reconstruct(receipts)
     assert count == 10
+
+
+def test_cancelling_vote_swap_escapes_loss_totals_but_fails_replay(monkeypatch):
+    sample = tickets()
+    sample[0][3] = 1
+    real = paid.exchange
+
+    def swapped(child, item):
+        reply = real(child, item)
+        if item is not None and item[0] == 9:
+            assert reply[0][4] == [[10, 2], [5, 0]]
+            # Both sources have label zero and belong only to the longer window.
+            assert reply[3][1:3] == [1, 0]
+            reply[3][1:3] = [0, 1]
+        return reply
+
+    monkeypatch.setattr(paid, "exchange", swapped)
+    with pytest.raises(ValueError, match="inner votes at 13"):
+        paid.isolated([("swap", sample)])

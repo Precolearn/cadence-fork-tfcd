@@ -9,6 +9,7 @@ import subprocess
 import sys
 from pathlib import Path
 from threading import Timer
+from types import FunctionType
 
 
 def verify(ok, description):
@@ -65,16 +66,20 @@ class Stream:
         before = [*previous, (j, x, y, earlier)]
         span = len(before)
         raw, swapped = [], []
+        # Align suffix-major votes with the detector's source-major traversal.
+        by_source = [[] for _ in before]
         ties = 0
         for width in (span, span // 2, span // 4):
             if width != span and width < 5:
                 continue
             suffix = before[-width:]
             # A tie (including the empty prefix) chooses zero on both namings.
+            by_source[span - width].append(0)
             losses = suffix[0][2]
             alternate = 1 - losses
             for i, (_, _, expected, pairs) in enumerate(suffix[1:], 1):
                 sign = side(sorted(pairs[p[0]] for p in suffix[:i])[:5])
+                by_source[span - width + i].append(int(sign > 0))
                 losses += (sign > 0) != expected
                 alternate += (sign < 0) != (1 - expected)
                 ties += sign == 0
@@ -87,14 +92,18 @@ class Stream:
         keep = select(raw)
         order = [2 * t + bit for t, _, bit, _ in before]
         self.kept = before[-keep:]
-        return [[j + 4, j, y, order, raw, keep, keep < span], select(swapped), ties]
+        votes = [bit for source in by_source for bit in source]
+        return [[j + 4, j, y, order, raw, keep, keep < span], select(swapped), ties, votes]
 
 
 def summarize(results):
     events, renamed, hidden = [], [], []
     span = visible = changed = ties = 0
     last = -1
-    for event, alt, n in results:
+    replay = 0
+    for event, alt, n, votes in results:
+        verify(len(votes) == sum(width for width, _ in event[4]), "inner vote count")
+        replay += len(votes)
         due, _, _, before, _, keep, pulse = event
         hidden.extend([span - visible] * (due - last))
         span = keep
@@ -112,7 +121,7 @@ def summarize(results):
         "triggers": [e[0] for e in events if e[-1]],
         "reset_hidden": sum(v > 0 for v in hidden),
         "comparisons": sum(len(e[4]) for e in events),
-        "replay": sum(n for e in events for n, _ in e[4]),
+        "replay": replay,
         "sum_hidden": sum(hidden),
         "peak_hidden": max(hidden),
         "changed": changed,
@@ -159,6 +168,33 @@ def exchange(child, item):
     return json.loads(child.stdout.readline())
 
 
+def checked_receipts(child, tickets):
+    import local_selection as policy
+
+    captured = []
+
+    def record(nearest):
+        answer = policy.vote(nearest)
+        captured.append(answer)
+        return answer
+
+    # Observe the archived loop in the parent without changing the module or the child.
+    detect = FunctionType(policy.detect.__code__, {**vars(policy), "vote": record})
+    geometry = policy.Geometry()
+    kept = []
+    for item in tickets:
+        reply = exchange(child, item)
+        j, vector, issued, failed = item
+        point = policy.Point(j, tuple(vector), issued ^ failed, issued)
+        points = policy.candidate(kept, point)
+        captured.clear()
+        signal = detect(geometry, points, j + 4)
+        verify(json.loads(json.dumps(signal)) == reply[0], f"floating signal at {j + 4}")
+        verify(captured == reply[3], f"inner votes at {j + 4}")
+        kept = points[-signal.keep :]
+        yield reply
+
+
 def isolated(streams):
     # Transfer one paid ticket at a time. Wait for the full event before sending the next one.
     cmd = [sys.executable, "-I", "-S", "-B", str(Path(__file__).resolve()), "--worker"]
@@ -169,7 +205,7 @@ def isolated(streams):
         try:
             for name, tickets in streams:
                 verify(name not in results and exchange(proc, None) is None, "stream reset")
-                results[name] = summarize(exchange(proc, item) for item in tickets)
+                results[name] = summarize(checked_receipts(proc, tickets))
             proc.stdin.close()
             verify(proc.wait(timeout=10) == 0 and not proc.stdout.read(), "extra worker output")
         finally:
@@ -224,7 +260,7 @@ def check(har, trial):
         verify(max(r["peak_hidden"] for r in trial_rows.values()) == costs["peak"], "hidden peak")
         print(
             name,
-            "replays, windows, triggers, renamed, implied Reset hidden ticks:",
+            "matched replay votes, windows, triggers, renamed, implied Reset hidden ticks:",
             sum(r["replay"] for r in trial_rows.values()),
             sum(r["comparisons"] for r in trial_rows.values()),
             sum(len(r["triggers"]) for r in trial_rows.values()),
