@@ -207,6 +207,7 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 | 清空、舊例與回退 | `bash tools/run_core_ablation.sh "$HOME/tfcd-work/har.zip"` |
 | 原題時鐘與追問成本 | `bash tools/run_clock_transfer.sh` |
 | 讀取範圍與三票上界 | `python tools/check_read_support.py` |
+| 本地讀取、訊號隔離與尾段上界 | `bash tools/run_local_selection.sh` |
 | [背景壓縮干擾](STRESS_RESULTS.md)的封存判定 | `python tools/check_interference.py` |
 | 只驗算固定排程的必要額度、時限與反例 | `python tools/check_probe_bound.py` |
 | 驗算封存的記憶體取樣與分段 | `bash tools/run_footprint.sh` |
@@ -482,6 +483,8 @@ python tools/recheck.py --software "$SOFTWARE" --soak "$SOAK" --hardware "$ABBA"
 [時鐘與追問成本](CLOCK_TRANSFER_RESULTS.md)使用封存的無錯答題位置、原始創始者輸入和純量驗算器。已有[單錯票](SINGLE_FAULT_RESULTS.md)的原始紀錄時，執行 `bash tools/run_clock_transfer.sh --verify single/first/paths.bin.gz` 會另驗全部歷程的雜湊並逐題核對無錯紀錄。兩種方式都不啟動新試驗。
 
 [讀取範圍](READ_SUPPORT_RESULTS.md)以原封存輸入、整數相似度排名、逐窗枚舉和 Lean 檢查可選證據。無須下載資料或選取控制器。
+
+[延遲本地讀取](LOCAL_SELECTION_RESULTS.md)可直接核對七份封存證據。若本機已有原始紀錄，執行 `bash tools/run_local_selection.sh --verify "$HOME/tfcd-work/har.zip" "$HOME/tfcd-work/next-241225-f7e1252/selection-1227/trial"` 會先核對兩輪的來源、設定、原始輸入、軌跡與計時雜湊。再從原始查核表重算所有候選窗、各組已發答案和模型歸屬，以單筆錯報、同窗標記改名核對差異，再將三組各自送入全新行程，只用已結算票重算每條訊號，再以逐筆往返和大整數驗算每次選窗。最後驗算記憶更新、另計固定輪服務、扣除空欄位的成本估算，以及有無回報步驟的原始耗時。沒有原始紀錄仍可核對結論、例子、計費恆等式、雙向動態規劃與 80,640 個讀取條件。兩種方式都不重新採樣，沒有新增前景決策。
 
 [八個常駐記憶體診斷窗](FOOTPRINT_RESULTS.md)只在指定 `--measure` 時才開始新量測。需 Linux、可執行的暫存目錄、可讀取自己子行程的 smaps 及 smaps_rollup、邏輯 CPU 2、4、6、8 與 HAR ZIP。約需二十多分鐘，另計建置時間。兩組依序執行，結果目錄由腳本印出。在該目錄下有 `footprint` 和 `mapping` 兩個子目錄，在專案中把兩者的完整路徑依序傳給 `bash tools/run_footprint.sh --verify` 即可連原始紀錄一起驗算。重跑只核對資料與測量規則，不要求時間和常駐記憶體讀數相等。
 

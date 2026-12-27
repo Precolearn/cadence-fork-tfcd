@@ -176,6 +176,10 @@ python tools/check_reported_pass_bound.py
 python tools/check_core_ablation_bound.py
 python tools/check_clock_transfer_bound.py
 python tools/check_read_support.py
+python tools/check_local_selection.py
+python tools/check_window_ceiling.py
+python tools/check_detector_channel.py
+python tools/check_detector_costs.py
 python tools/check_interference.py
 bash tools/run_footprint.sh
 python examples/try_agent.py
